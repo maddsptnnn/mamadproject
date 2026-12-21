@@ -269,7 +269,7 @@ export default {
     const wide=(side=1)=>cam([side*(4.6-bp*1.2),7.8-bp*0.5,23.5-bp*1.9],[side*bp*0.5,5.8,-1.5],62)
     const mid=(side=1)=>cam([side*(7.0-bp*1.4),6.4-bp*0.4,18.5-bp*1.6],[0.2,5.2,-0.6],58)
     const low=(side=1)=>cam([side*5.5,3.4-bp*0.3,19-bp*2],[0,7.5,-2],60) // low angle dominan lift/gedung
-    const crowdBack=(faces)=>{const cs=[S.tini,S.sinta,S.ibu]; const xs=[-8.8,8.8,3.6]
+    const crowdBack=(faces)=>{const cs=[S.tini,S.sinta,S.ibu]; const xs=[-8.8,10.4,3.6]
       cs.forEach((c,i)=>{const drift=(bp*3.2)*(i===1?-1:1); show(c,xs[i]+drift*(i===1?1:-1)*0.6,0,i===2?2.6:0.8,(i===1?-95:95),F(n,faces[i])); backWalk(c,0,i*2.1)})}
 
     if(k<=1){ // eksterior gedung wide/low
@@ -290,8 +290,8 @@ export default {
         show(S.mamad,3.8,0,3.8,-14,F(n,['oh','worried','scared'])); sad(S.mamad,-10)
         wide(1)
       }else if(k===4){doorOpen(0.15+bp*0.5)
-        show(S.mamad,-3.5+bp*1.3,0,5.9-bp*1.1,10,F(n,['neutral','oh','shock'])); S.mamad.walk(t*6.8,30)
-        put(S.tas,-5.9+bp*1.3,0,6.2-bp*1.1,-12,0.85)
+        show(S.mamad,-2.1+bp*0.9,0,6.7-bp*0.7,10,F(n,['neutral','oh','shock'])); S.mamad.walk(t*6.8,30)
+        put(S.tas,-4.4+bp*0.9,0,6.9-bp*0.7,-12,0.85)
         mid(-1)
       }else if(k===5){doorOpen(0.35+bp*0.6)
         show(S.mamad,4.6,0,4.6,-16,F(n,['oh','shock','scared'])); up(S.mamad,-18)
@@ -320,8 +320,8 @@ export default {
         show(S.mamad2,5.2-bp*2.4,0,1.6,-95,F(n,['neutral','oh','neutral'])); backWalk(S.mamad2,0,1.3)
         mid(1)
       }else if(k===22){doorOpen(0.55); put(S.sign14,0,19.8,-6.2)
-        show(S.mamad,-3.4,0,2.8,16,F(n,['oh','shock','scared'])); point(S.mamad,26)
-        if(n>=1) d.closeUp(S.mamad,{side:16,tight:1.0}); else cam([-4+bp*2,6.4,14-bp*3],[2.5,8.2,-2.6],54) // extreme push ke tombol 14
+        show(S.mamad,-2.3,0,3.6,16,F(n,['oh','shock','scared'])); point(S.mamad,26)
+        if(n>=1) d.closeUp(S.mamad,{side:16,tight:1.0}); else cam([-3.4+bp*1.6,6.4,15-bp*2.4],[1.2,7.6,-2.2],56) // extreme push ke tombol 14
       }
     }else{ // kota mundur 12-20
       put(S.kota,0,0,0)
@@ -336,7 +336,7 @@ export default {
         show(S.mamad,-7.6,0,3.2,18,F(n,['oh','shock','oh'])); point(S.mamad,24)
         cam([5-bp*4,7.2,23-bp*1.5],[-1.5,5.4,1],64) // tracking mengikuti mobil mundur
       }else if(k===14){put(S.signWarung,-14.5,8.6,-4.6,0,0.82)
-        show(S.tini,-8.6+bp*2.2,0,-0.8,95,F(n,['neutral','oh','neutral'])); backWalk(S.tini,0,0.7)
+        show(S.tini,-7.6+bp*1.9,0,0.7,95,F(n,['neutral','oh','neutral'])); backWalk(S.tini,0,0.7)
         show(S.sinta,-15.2+bp*1.8,0,1.4,95,F(n,['neutral','oh','neutral'])); backWalk(S.sinta,0,2.4)
         show(S.mamad,-3.4,0,3.6,20,F(n,['oh','shock','oh'])); point(S.mamad,24)
         mid(-1)
@@ -350,7 +350,7 @@ export default {
         cam([-7+bp*4,6.2,18.5],[ -2-bp*2,5.2,1],58) // tracking mundur
       }else if(k===17){
         show(S.mamad,-4.6,0,3.6,16,F(n,['oh','shock','scared'])); point(S.mamad,22)
-        show(S.mamad2,6.4-bp*1.8,0,1.4,-95,F(n,['neutral','neutral','oh'])); backWalk(S.mamad2,0,1.3)
+        show(S.mamad2,5.4-bp*1.1,0,1.6,-95,F(n,['neutral','neutral','oh'])); backWalk(S.mamad2,0,1.3)
         crowdBack([['neutral','worried','oh'],['smile','oh','worried'],['neutral','oh','scared']])
         wide(1)
       }else if(k===18){
