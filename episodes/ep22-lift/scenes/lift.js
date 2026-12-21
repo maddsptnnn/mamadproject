@@ -345,7 +345,7 @@ export default {
         crowdBack([['neutral','worried','oh'],['smile','oh','worried'],['neutral','oh','scared']])
         cam([0,5.6+bp*2.5,24-bp*2],[0,9+bp*3.5,-6],64) // crane/tilt up ke jam menara
       }else if(k===16){
-        show(S.mamad,-1.2-bp*2.8,0,3.6,95,F(n,['determined','oh','shock'])); S.mamad.walk(t*7.2,32)
+        show(S.mamad,-0.4-bp*2.1,0,3.8,95,F(n,['determined','oh','shock'])); S.mamad.walk(t*7.2,32)
         crowdBack([['neutral','worried','oh'],['smile','oh','worried'],['neutral','oh','scared']])
         cam([-7+bp*4,6.2,18.5],[ -2-bp*2,5.2,1],58) // tracking mundur
       }else if(k===17){
