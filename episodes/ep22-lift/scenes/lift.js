@@ -336,7 +336,7 @@ export default {
         show(S.mamad,-7.6,0,3.2,18,F(n,['oh','shock','oh'])); point(S.mamad,24)
         cam([5-bp*4,7.2,23-bp*1.5],[-1.5,5.4,1],64) // tracking mengikuti mobil mundur
       }else if(k===14){put(S.signWarung,-14.5,8.6,-4.6,0,0.82)
-        show(S.tini,-7.6+bp*1.9,0,0.7,95,F(n,['neutral','oh','neutral'])); backWalk(S.tini,0,0.7)
+        show(S.tini,-6.0+bp*1.7,0,2.0,95,F(n,['neutral','oh','neutral'])); backWalk(S.tini,0,0.7)
         show(S.sinta,-15.2+bp*1.8,0,1.4,95,F(n,['neutral','oh','neutral'])); backWalk(S.sinta,0,2.4)
         show(S.mamad,-3.4,0,3.6,20,F(n,['oh','shock','oh'])); point(S.mamad,24)
         mid(-1)
@@ -350,7 +350,7 @@ export default {
         cam([-7+bp*4,6.2,18.5],[ -2-bp*2,5.2,1],58) // tracking mundur
       }else if(k===17){
         show(S.mamad,-4.6,0,3.6,16,F(n,['oh','shock','scared'])); point(S.mamad,22)
-        show(S.mamad2,5.4-bp*1.1,0,1.6,-95,F(n,['neutral','neutral','oh'])); backWalk(S.mamad2,0,1.3)
+        show(S.mamad2,6.3-bp*2.0,0,1.6,-95,F(n,['neutral','neutral','oh'])); backWalk(S.mamad2,0,1.3)
         crowdBack([['neutral','worried','oh'],['smile','oh','worried'],['neutral','oh','scared']])
         wide(1)
       }else if(k===18){
