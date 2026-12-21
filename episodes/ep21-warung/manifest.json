@@ -1,0 +1,8 @@
+{"episode":21,"audit":[
+{"asset":"interior warung: dinding,lantai,jendela,tirai,lampu gantung","status":"MODIFY","note":"blocky in-kit, padat properti"},
+{"asset":"etalase kaca, rak piring/gelas/toples, meja kursi, bangku panjang","status":"MODIFY","note":"blocky in-kit"},
+{"asset":"panci besar uap, wajan, kompor, galon dispenser, termos, kerupuk kaleng","status":"MODIFY","note":"blocky, uap bergerak"},
+{"asset":"piring nasi/ayam/rendang/bakso skala porsi, uang kertas, dompet","status":"MODIFY","note":"blocky in-kit"},
+{"asset":"kucing, sandal, tas","status":"MODIFY","note":"blocky in-kit"},
+{"asset":"papan menu WARUNG BU TINI / BAYAR CERITA LUCU / BESOK MAAF","status":"AVAILABLE","note":"sign kit"},
+{"asset":"GLB rumah_kampung dll latar luar jendela","status":"AVAILABLE","note":"bundled"}]}
