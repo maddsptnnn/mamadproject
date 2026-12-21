@@ -336,7 +336,7 @@ export default {
         show(S.mamad,-7.6,0,3.2,18,F(n,['oh','shock','oh'])); point(S.mamad,24)
         cam([5-bp*4,7.2,23-bp*1.5],[-1.5,5.4,1],64) // tracking mengikuti mobil mundur
       }else if(k===14){put(S.signWarung,-14.5,8.6,-4.6,0,0.82)
-        show(S.tini,-6.0+bp*1.7,0,2.0,95,F(n,['neutral','oh','neutral'])); backWalk(S.tini,0,0.7)
+        show(S.tini,-6.6+bp*1.3,0,3.3,95,F(n,['neutral','oh','neutral'])); backWalk(S.tini,0,0.7)
         show(S.sinta,-15.2+bp*1.8,0,1.4,95,F(n,['neutral','oh','neutral'])); backWalk(S.sinta,0,2.4)
         show(S.mamad,-1.4,0,4.4,20,F(n,['oh','shock','oh'])); point(S.mamad,24)
         mid(-1)
