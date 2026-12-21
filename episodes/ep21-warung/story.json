@@ -1,0 +1,446 @@
+{
+ "title": "Warung Ini Menolak Uang!",
+ "format": "vertical",
+ "fps": 30,
+ "captions": false,
+ "mode": "narrator",
+ "render": {
+  "preset": "cpu-vivid"
+ },
+ "voice": {
+  "provider": "import",
+  "language": "id-ID",
+  "align": "none",
+  "paceWpm": [
+   150,
+   165
+  ]
+ },
+ "music": "audio/lofi-loop.mp3",
+ "musicVolume": 0.11,
+ "sound": {
+  "bed": "city",
+  "music": -15
+ },
+ "keys": [
+  "menolak",
+  "uang",
+  "cerita",
+  "lucu",
+  "porsi",
+  "bakso",
+  "tertawa",
+  "gratis",
+  "maaf"
+ ],
+ "caption": {
+  "words": 1,
+  "y": 0.7
+ },
+ "places": [
+  {
+   "name": "interior warung Bu Tini padat properti",
+   "lines": [
+    "1-23"
+   ],
+   "build": "hand",
+   "models": [],
+   "why": "interior warung padat properti sesuai upgrade visual"
+  }
+ ],
+ "beats": [
+  {
+   "line": "Pagi ini, warung Bu Tini menolak uang gue.",
+   "scene": "warung",
+   "style": "town",
+   "actions": [
+    {
+     "word": "Pagi",
+     "label": "a1"
+    },
+    {
+     "word": "menolak",
+     "label": "a2"
+    }
+   ]
+  },
+  {
+   "line": "Dia cuma mau dibayar pakai cerita lucu.",
+   "scene": "warung",
+   "style": "town",
+   "actions": [
+    {
+     "word": "cuma",
+     "label": "a1"
+    },
+    {
+     "word": "lucu",
+     "label": "a2"
+    }
+   ]
+  },
+  {
+   "line": "Makin lucu ceritanya, makin besar porsinya.",
+   "scene": "warung",
+   "style": "town",
+   "actions": [
+    {
+     "word": "Makin",
+     "label": "a1"
+    },
+    {
+     "word": "besar",
+     "label": "a2"
+    }
+   ]
+  },
+  {
+   "line": "Papan menunya baru. Nasi campur, satu lelucon.",
+   "scene": "warung",
+   "style": "town",
+   "actions": [
+    {
+     "word": "Papan",
+     "label": "a1"
+    },
+    {
+     "word": "lelucon",
+     "label": "a2"
+    }
+   ]
+  },
+  {
+   "line": "Ayam goreng, dua cerita. Rendang, tiga.",
+   "scene": "warung",
+   "style": "town",
+   "actions": [
+    {
+     "word": "Ayam",
+     "label": "a1"
+    },
+    {
+     "word": "Rendang",
+     "label": "a2"
+    }
+   ]
+  },
+  {
+   "line": "Pak RT cerita soal sandal hilang di masjid.",
+   "scene": "warung",
+   "style": "town",
+   "actions": [
+    {
+     "word": "Pak",
+     "label": "a1"
+    },
+    {
+     "word": "sandal",
+     "label": "a2"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "group_laugh",
+     "at": "tertawa"
+    }
+   ]
+  },
+  {
+   "line": "Semua tertawa. Dia dapat porsi raksasa.",
+   "scene": "warung",
+   "style": "town",
+   "actions": [
+    {
+     "word": "Semua",
+     "label": "a1"
+    },
+    {
+     "word": "raksasa",
+     "label": "a2"
+    }
+   ]
+  },
+  {
+   "line": "Sinta cerita kucingnya masuk ke dalam tas.",
+   "scene": "warung",
+   "style": "town",
+   "actions": [
+    {
+     "word": "Sinta",
+     "label": "a1"
+    },
+    {
+     "word": "kucingnya",
+     "label": "a2"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "cat_meow",
+     "at": "kucingnya"
+    }
+   ]
+  },
+  {
+   "line": "Bu Tini tertawa sampai menangis. Ayamnya dobel.",
+   "scene": "warung",
+   "style": "town",
+   "actions": [
+    {
+     "word": "Bu",
+     "label": "a1"
+    },
+    {
+     "word": "dobel",
+     "label": "a2"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "group_laugh",
+     "at": "tertawa"
+    }
+   ]
+  },
+  {
+   "line": "Giliran gue. Dompet penuh, cerita kosong.",
+   "scene": "warung",
+   "style": "town",
+   "actions": [
+    {
+     "word": "Giliran",
+     "label": "a1"
+    },
+    {
+     "word": "kosong",
+     "label": "a2"
+    }
+   ]
+  },
+  {
+   "line": "Gue cerita soal angkot. Tidak ada yang tertawa.",
+   "scene": "warung",
+   "style": "town",
+   "actions": [
+    {
+     "word": "Gue",
+     "label": "a1"
+    },
+    {
+     "word": "tertawa",
+     "label": "a2"
+    }
+   ]
+  },
+  {
+   "line": "Gue cerita soal hujan. Bu Tini menguap.",
+   "scene": "warung",
+   "style": "town",
+   "actions": [
+    {
+     "word": "Gue",
+     "label": "a1"
+    },
+    {
+     "word": "menguap",
+     "label": "a2"
+    }
+   ]
+  },
+  {
+   "line": "Piring gue makin kecil. Isinya cuma kerupuk.",
+   "scene": "warung",
+   "style": "town",
+   "actions": [
+    {
+     "word": "Piring",
+     "label": "a1"
+    },
+    {
+     "word": "kerupuk",
+     "label": "a2"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "bite_crunch",
+     "at": "kerupuk"
+    }
+   ]
+  },
+  {
+   "line": "Perut gue bunyi. Semua menoleh ke gue.",
+   "scene": "warung",
+   "style": "town",
+   "actions": [
+    {
+     "word": "Perut",
+     "label": "a1"
+    },
+    {
+     "word": "menoleh",
+     "label": "a2"
+    }
+   ]
+  },
+  {
+   "line": "Terpaksa. Gue ceritakan utang bakso gue sendiri.",
+   "scene": "warung",
+   "style": "town",
+   "actions": [
+    {
+     "word": "Terpaksa",
+     "label": "a1"
+    },
+    {
+     "word": "bakso",
+     "label": "a2"
+    }
+   ]
+  },
+  {
+   "line": "Empat ribu mangkuk. Empat puluh warung.",
+   "scene": "warung",
+   "style": "town",
+   "actions": [
+    {
+     "word": "Empat",
+     "label": "a1"
+    },
+    {
+     "word": "warung",
+     "label": "a2"
+    }
+   ]
+  },
+  {
+   "line": "Setiap bilang besok kubayar, baksonya muncul lagi.",
+   "scene": "warung",
+   "style": "town",
+   "actions": [
+    {
+     "word": "Setiap",
+     "label": "a1"
+    },
+    {
+     "word": "muncul",
+     "label": "a2"
+    }
+   ]
+  },
+  {
+   "line": "Bu Tini berhenti mengaduk. Matanya membesar.",
+   "scene": "warung",
+   "style": "town",
+   "actions": [
+    {
+     "word": "Bu",
+     "label": "a1"
+    },
+    {
+     "word": "membesar",
+     "label": "a2"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "muncul"
+    }
+   ]
+  },
+  {
+   "line": "Lalu dia tertawa paling keras di warung itu.",
+   "scene": "warung",
+   "style": "town",
+   "actions": [
+    {
+     "word": "Lalu",
+     "label": "a1"
+    },
+    {
+     "word": "keras",
+     "label": "a2"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "group_laugh",
+     "at": "tertawa"
+    }
+   ]
+  },
+  {
+   "line": "Semua ikut tertawa. Meja sampai bergetar.",
+   "scene": "warung",
+   "style": "town",
+   "actions": [
+    {
+     "word": "Semua",
+     "label": "a1"
+    },
+    {
+     "word": "bergetar",
+     "label": "a2"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "group_laugh",
+     "at": "tertawa"
+    }
+   ]
+  },
+  {
+   "line": "Porsi gue datang. Lebih besar dari kepala gue.",
+   "scene": "warung",
+   "style": "town",
+   "actions": [
+    {
+     "word": "Porsi",
+     "label": "a1"
+    },
+    {
+     "word": "kepala",
+     "label": "a2"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "datang"
+    }
+   ]
+  },
+  {
+   "line": "Gratis. Itu cerita terbaik tahun ini, katanya.",
+   "scene": "warung",
+   "style": "town",
+   "actions": [
+    {
+     "word": "Gratis",
+     "label": "a1"
+    },
+    {
+     "word": "terbaik",
+     "label": "a2"
+    }
+   ]
+  },
+  {
+   "line": "Besok bayarnya pakai permintaan maaf. Gue panik.",
+   "scene": "warung",
+   "style": "town",
+   "actions": [
+    {
+     "word": "Besok",
+     "label": "a1"
+    },
+    {
+     "word": "panik",
+     "label": "a2"
+    }
+   ]
+  }
+ ]
+}
