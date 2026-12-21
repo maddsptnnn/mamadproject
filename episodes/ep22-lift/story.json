@@ -1,0 +1,445 @@
+{
+ "title": "Lift ke Lantai yang Tidak Ada! (Bagian 1)",
+ "format": "vertical",
+ "fps": 30,
+ "captions": false,
+ "mode": "narrator",
+ "render": {
+  "preset": "cpu-vivid"
+ },
+ "voice": {
+  "provider": "import",
+  "language": "id-ID",
+  "align": "none",
+  "paceWpm": [
+   150,
+   165
+  ]
+ },
+ "music": "audio/lofi-dark.mp3",
+ "musicVolume": 0.11,
+ "sound": {
+  "bed": "city",
+  "music": -15
+ },
+ "keys": [
+  "lift",
+  "tiga",
+  "belas",
+  "mundur",
+  "terbalik",
+  "jangan",
+  "turun",
+  "besok"
+ ],
+ "caption": {
+  "words": 1,
+  "y": 0.7
+ },
+ "places": [
+  {
+   "name": "interior lift apartemen tua + kota mundur sinematik",
+   "lines": [
+    "1-23"
+   ],
+   "build": "hand",
+   "models": [],
+   "why": "interior lift beneran + kota sinematik sesuai upgrade visual QC"
+  }
+ ],
+ "beats": [
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Lift"
+    },
+    {
+     "label": "a2",
+     "word": "lantai"
+    }
+   ],
+   "line": "Lift apartemen tua gue cuma dua belas lantai.",
+   "scene": "lift",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Tapi"
+    },
+    {
+     "label": "a2",
+     "word": "tiga"
+    }
+   ],
+   "line": "Tapi tombol liftnya ada tiga belas.",
+   "scene": "lift",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Tombol"
+    },
+    {
+     "label": "a2",
+     "word": "tengah"
+    }
+   ],
+   "line": "Tombol tiga belas menyala sendiri tiap tengah malam.",
+   "scene": "lift",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "menyala"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Kata"
+    },
+    {
+     "label": "a2",
+     "word": "ditekan"
+    }
+   ],
+   "line": "Kata satpam, jangan pernah sekalipun ditekan.",
+   "scene": "lift",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Malam"
+    },
+    {
+     "label": "a2",
+     "word": "sendiri"
+    }
+   ],
+   "line": "Malam ini gue pulang larut, lift berhenti sendiri.",
+   "scene": "lift",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "berhenti"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Pintunya"
+    },
+    {
+     "label": "a2",
+     "word": "siapa-siapa"
+    }
+   ],
+   "line": "Pintunya terbuka pelan, tidak ada siapa-siapa.",
+   "scene": "lift",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "terbuka"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Tombol"
+    },
+    {
+     "label": "a2",
+     "word": "gue"
+    }
+   ],
+   "line": "Tombol tiga belas berkedip-kedip memanggil gue.",
+   "scene": "lift",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "masuk"
+    },
+    {
+     "label": "a2",
+     "word": "bergetar"
+    }
+   ],
+   "line": "Gue masuk, gue tekan, lift langsung bergetar.",
+   "scene": "lift",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "bergetar"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Angka"
+    },
+    {
+     "label": "a2",
+     "word": "belas"
+    }
+   ],
+   "line": "Angka lantai naik melewati dua belas.",
+   "scene": "lift",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Tiga"
+    },
+    {
+     "label": "a2",
+     "word": "langit"
+    }
+   ],
+   "line": "Tiga belas, lalu atap, lalu langit malam.",
+   "scene": "lift",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Lift"
+    },
+    {
+     "label": "a2",
+     "word": "ada"
+    }
+   ],
+   "line": "Lift berhenti di lantai yang tidak ada.",
+   "scene": "lift",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Pintu"
+    },
+    {
+     "label": "a2",
+     "word": "terbalik"
+    }
+   ],
+   "line": "Pintu terbuka, ini kota gue, tapi terbalik.",
+   "scene": "lift",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "terbuka"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Semua"
+    },
+    {
+     "label": "a2",
+     "word": "mundur"
+    }
+   ],
+   "line": "Semua orang di jalan berjalan mundur.",
+   "scene": "lift",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Mobil"
+    },
+    {
+     "label": "a2",
+     "word": "langit"
+    }
+   ],
+   "line": "Mobil mundur, kucing mundur, hujan naik ke langit.",
+   "scene": "lift",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "rain_patter",
+     "at": "hujan"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Warung"
+    },
+    {
+     "label": "a2",
+     "word": "keluar"
+    }
+   ],
+   "line": "Warung Bu Tini buka, pelanggannya mundur keluar.",
+   "scene": "lift",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Jam"
+    },
+    {
+     "label": "a2",
+     "word": "belakang"
+    }
+   ],
+   "line": "Jam menara kota berputar ke belakang.",
+   "scene": "lift",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "melangkah"
+    },
+    {
+     "label": "a2",
+     "word": "mundur"
+    }
+   ],
+   "line": "Gue melangkah keluar, kaki gue ikut mundur.",
+   "scene": "lift",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Lalu"
+    },
+    {
+     "label": "a2",
+     "word": "sendiri"
+    }
+   ],
+   "line": "Lalu di keramaian gue melihat diriku sendiri.",
+   "scene": "lift",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "berjalan"
+    },
+    {
+     "label": "a2",
+     "word": "gue"
+    }
+   ],
+   "line": "Dia berjalan mundur, menabrak bahu gue.",
+   "scene": "lift",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "menabrak"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "berhenti"
+    },
+    {
+     "label": "a2",
+     "word": "pelan"
+    }
+   ],
+   "line": "Dia berhenti, menatap gue, lalu berbisik pelan.",
+   "scene": "lift",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "jangan"
+    },
+    {
+     "label": "a2",
+     "word": "mundur"
+    }
+   ],
+   "line": "\"jangan turun besok\" katanya, lalu pergi mundur.",
+   "scene": "lift",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "belakangnya"
+    },
+    {
+     "label": "a2",
+     "word": "sendiri"
+    }
+   ],
+   "line": "Di belakangnya, pintu lift mulai menutup sendiri.",
+   "scene": "lift",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "tombol"
+    },
+    {
+     "label": "a2",
+     "word": "belas"
+    }
+   ],
+   "line": "Dan tombol turunnya, ternyata tombol empat belas.",
+   "scene": "lift",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "empat"
+    }
+   ]
+  }
+ ]
+}
