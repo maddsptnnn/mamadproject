@@ -249,11 +249,11 @@ export default {
     const sway=(ph,amp=1)=>Math.sin(t*2.1+ph)*amp
     const breathe=(c,ph=0)=>{c.root.position.y+=0.035+Math.sin(t*1.9+ph)*0.035}
     const hop=(c,amt=0.06)=>breathe(c,amt*37) // bekas hop -> bob napas halus, bukan lompat
-    const up=(c,ry)=>{const a=sway(ry,4);c.pose({armL:[118+a,22],armR:[118-a,22],legL:[4,3],legR:[-4,3],head:[-14+sway(1,2),ry,sway(2,2)],torso:[-3,sway(3,2),0]});breathe(c,ry)}
+    const up=(c,ry)=>{const a=sway(ry,4);c.pose({armL:[118+a,22],armR:[118-a,22],head:[-14+sway(1,2),ry,sway(2,2)],torso:[-3,sway(3,2),0]});breathe(c,ry)}
     const cheer=(c,ry)=>{const a=sway(ry,5);c.pose({armL:[132+a,30],armR:[132-a,30],head:[-12,ry,sway(1,3)],torso:[-3,0,sway(2,2)]});breathe(c,ry)}
-    const sad=(c,ry)=>{const a=sway(ry,3);c.pose({armL:[8+a,10],armR:[8-a,10],legL:[3,3],legR:[-3,3],head:[17+sway(1,2),ry,sway(2,2)],torso:[7,0,0]});breathe(c,ry)}
-    const point=(c,ry)=>{const a=sway(ry,4);c.pose({armL:[14+a,8],armR:[96+sway(1,5),-4],legL:[7,3],legR:[-6,3],head:[-7+sway(2,2),ry,0],torso:[3,sway(3,3),0]});breathe(c,ry)}
-    const warn=(c,ry)=>{const a=Math.sin(t*3.4)*7;c.pose({armL:[16,9],armR:[104+a,-2],legL:[6,3],legR:[-6,3],head:[2,ry,Math.sin(t*3.4)*3],torso:[4,0,0]});breathe(c,ry)}
+    const sad=(c,ry)=>{const a=sway(ry,3);c.pose({armL:[8+a,10],armR:[8-a,10],head:[17+sway(1,2),ry,sway(2,2)],torso:[7,0,0]});breathe(c,ry)}
+    const point=(c,ry)=>{const a=sway(ry,4);c.pose({armL:[14+a,8],armR:[96+sway(1,5),-4],head:[-7+sway(2,2),ry,0],torso:[3,sway(3,3),0]});breathe(c,ry)}
+    const warn=(c,ry)=>{const a=Math.sin(t*3.4)*7;c.pose({armL:[16,9],armR:[104+a,-2],head:[2,ry,Math.sin(t*3.4)*3],torso:[4,0,0]});breathe(c,ry)}
     const backWalk=(c,ry,ph=0)=>{c.walk(t*6.4+ph,30);breathe(c,ph)}
     const acts=[['Lift','lantai'],['Tapi','tiga'],['Tombol','tengah'],['Kata','ditekan'],['Malam','sendiri'],['Pintunya','siapa-siapa'],['Tombol','gue'],['masuk','bergetar'],['Angka','belas'],['Tiga','langit'],['Lift','ada'],['Pintu','terbalik'],['Semua','mundur'],['Mobil','langit'],['Warung','keluar'],['Jam','belakang'],['melangkah','mundur'],['Lalu','sendiri'],['berjalan','gue'],['berhenti','pelan'],['jangan','mundur'],['belakangnya','sendiri'],['tombol','belas']]
     const n=d.cut(acts[k][0],acts[k][1])
@@ -290,14 +290,14 @@ export default {
         show(S.mamad,3.8,0,3.8,-14,F(n,['oh','worried','scared'])); sad(S.mamad,-10)
         wide(1)
       }else if(k===4){doorOpen(0.15+bp*0.5)
-        show(S.mamad,-4.4+bp*1.6,0,5.4-bp*1.2,10,F(n,['neutral','oh','shock'])); S.mamad.walk(t*6.8,30)
-        put(S.tas,-6.8+bp*1.6,0,5.8-bp*1.2,-12,0.85)
+        show(S.mamad,-3.5+bp*1.3,0,5.9-bp*1.1,10,F(n,['neutral','oh','shock'])); S.mamad.walk(t*6.8,30)
+        put(S.tas,-5.9+bp*1.3,0,6.2-bp*1.1,-12,0.85)
         mid(-1)
       }else if(k===5){doorOpen(0.35+bp*0.6)
         show(S.mamad,4.6,0,4.6,-16,F(n,['oh','shock','scared'])); up(S.mamad,-18)
         if(n>=1) cam([4.5,6.8,17-bp*2],[0.5,6.8,-2],60); else mid(1) // dolly in ke kabin kosong
       }else if(k===6){doorOpen(1)
-        show(S.mamad,-3.6,0,3.2,16,F(n,['shock','determined','oh'])); point(S.mamad,26)
+        show(S.mamad,-2.7,0,3.6,16,F(n,['shock','determined','oh'])); point(S.mamad,26)
         cam([-6+bp*2,6.4,18-bp*2],[0,7.0,-2],60) // tracking ke panel tombol
       }else if(k===7){doorOpen(Math.max(0,1-bp*1.4))
         show(S.mamad,bp*1.2,0,1.8-bp*2.6,8,F(n,['determined','oh','shock'])); point(S.mamad,24); hop(S.mamad,0.1,17)
@@ -336,8 +336,8 @@ export default {
         show(S.mamad,-7.6,0,3.2,18,F(n,['oh','shock','oh'])); point(S.mamad,24)
         cam([5-bp*4,7.2,23-bp*1.5],[-1.5,5.4,1],64) // tracking mengikuti mobil mundur
       }else if(k===14){put(S.signWarung,-14.5,8.6,-4.6,0,0.82)
-        show(S.tini,-9.8+bp*2.6,0,-0.6,95,F(n,['neutral','oh','neutral'])); backWalk(S.tini,0,0.7)
-        show(S.sinta,-13.8+bp*2.2,0,0.8,95,F(n,['neutral','oh','neutral'])); backWalk(S.sinta,0,2.4)
+        show(S.tini,-8.6+bp*2.2,0,-0.8,95,F(n,['neutral','oh','neutral'])); backWalk(S.tini,0,0.7)
+        show(S.sinta,-15.2+bp*1.8,0,1.4,95,F(n,['neutral','oh','neutral'])); backWalk(S.sinta,0,2.4)
         show(S.mamad,-3.4,0,3.6,20,F(n,['oh','shock','oh'])); point(S.mamad,24)
         mid(-1)
       }else if(k===15){
@@ -345,7 +345,7 @@ export default {
         crowdBack([['neutral','worried','oh'],['smile','oh','worried'],['neutral','oh','scared']])
         cam([0,5.6+bp*2.5,24-bp*2],[0,9+bp*3.5,-6],64) // crane/tilt up ke jam menara
       }else if(k===16){
-        show(S.mamad,-2.2-bp*3.4,0,2.8,95,F(n,['determined','oh','shock'])); S.mamad.walk(t*7.2,32)
+        show(S.mamad,-1.2-bp*2.8,0,3.6,95,F(n,['determined','oh','shock'])); S.mamad.walk(t*7.2,32)
         crowdBack([['neutral','worried','oh'],['smile','oh','worried'],['neutral','oh','scared']])
         cam([-7+bp*4,6.2,18.5],[ -2-bp*2,5.2,1],58) // tracking mundur
       }else if(k===17){
@@ -355,7 +355,7 @@ export default {
         wide(1)
       }else if(k===18){
         show(S.mamad,-3.4,0,3.2,18,F(n,['oh','shock','scared'])); up(S.mamad,18); hop(S.mamad,0.12,18)
-        show(S.mamad2,3.6-bp*4.6,0,2.4,-95,F(n,['neutral','oh','neutral'])); backWalk(S.mamad2,0,1.3)
+        show(S.mamad2,3.8-bp*3.4,0,2.4,-95,F(n,['neutral','oh','neutral'])); backWalk(S.mamad2,0,1.3)
         mid(-1)
       }else if(k===19){
         show(S.mamad,-3.2,0,3.2,16,F(n,['scared','oh','shock'])); sad(S.mamad,10)
