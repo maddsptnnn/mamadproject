@@ -338,7 +338,7 @@ export default {
       }else if(k===14){put(S.signWarung,-14.5,8.6,-4.6,0,0.82)
         show(S.tini,-6.0+bp*1.7,0,2.0,95,F(n,['neutral','oh','neutral'])); backWalk(S.tini,0,0.7)
         show(S.sinta,-15.2+bp*1.8,0,1.4,95,F(n,['neutral','oh','neutral'])); backWalk(S.sinta,0,2.4)
-        show(S.mamad,-3.4,0,3.6,20,F(n,['oh','shock','oh'])); point(S.mamad,24)
+        show(S.mamad,-1.4,0,4.4,20,F(n,['oh','shock','oh'])); point(S.mamad,24)
         mid(-1)
       }else if(k===15){
         show(S.mamad,-4.4,0,3.8,14,F(n,['oh','shock','scared'])); point(S.mamad,20)
