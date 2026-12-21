@@ -1,0 +1,999 @@
+{
+ "provider": "imported-lines",
+ "voice": "23 per-line files",
+ "duration": 66.426,
+ "lines": [
+  {
+   "index": 0,
+   "text": "Lift apartemen tua gue cuma dua belas lantai.",
+   "start": 0,
+   "speechStart": 0.05,
+   "end": 2.589,
+   "words": [
+    {
+     "word": "Lift",
+     "start": 0.05,
+     "end": 0.247
+    },
+    {
+     "word": "apartemen",
+     "start": 0.247,
+     "end": 0.866
+    },
+    {
+     "word": "tua",
+     "start": 0.866,
+     "end": 1.05
+    },
+    {
+     "word": "gue",
+     "start": 1.05,
+     "end": 1.234
+    },
+    {
+     "word": "cuma",
+     "start": 1.234,
+     "end": 1.549
+    },
+    {
+     "word": "dua",
+     "start": 1.549,
+     "end": 1.733
+    },
+    {
+     "word": "belas",
+     "start": 1.733,
+     "end": 2.062
+    },
+    {
+     "word": "lantai.",
+     "start": 2.062,
+     "end": 2.539
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "text": "Tapi tombol liftnya ada tiga belas.",
+   "start": 2.739,
+   "speechStart": 2.789,
+   "end": 5.134,
+   "words": [
+    {
+     "word": "Tapi",
+     "start": 2.789,
+     "end": 3.135
+    },
+    {
+     "word": "tombol",
+     "start": 3.135,
+     "end": 3.509
+    },
+    {
+     "word": "liftnya",
+     "start": 3.509,
+     "end": 3.899
+    },
+    {
+     "word": "ada",
+     "start": 3.899,
+     "end": 4.23
+    },
+    {
+     "word": "tiga",
+     "start": 4.23,
+     "end": 4.575
+    },
+    {
+     "word": "belas.",
+     "start": 4.575,
+     "end": 5.084
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Tombol tiga belas menyala sendiri tiap tengah malam.",
+   "start": 5.284,
+   "speechStart": 5.334,
+   "end": 7.731,
+   "words": [
+    {
+     "word": "Tombol",
+     "start": 5.334,
+     "end": 5.607
+    },
+    {
+     "word": "tiga",
+     "start": 5.607,
+     "end": 5.859
+    },
+    {
+     "word": "belas",
+     "start": 5.859,
+     "end": 6.122
+    },
+    {
+     "word": "menyala",
+     "start": 6.122,
+     "end": 6.5
+    },
+    {
+     "word": "sendiri",
+     "start": 6.5,
+     "end": 6.879
+    },
+    {
+     "word": "tiap",
+     "start": 6.879,
+     "end": 7.036
+    },
+    {
+     "word": "tengah",
+     "start": 7.036,
+     "end": 7.31
+    },
+    {
+     "word": "malam.",
+     "start": 7.31,
+     "end": 7.681
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Kata satpam, jangan pernah sekalipun ditekan.",
+   "start": 7.881,
+   "speechStart": 7.931,
+   "end": 11.391,
+   "words": [
+    {
+     "word": "Kata",
+     "start": 7.931,
+     "end": 8.337
+    },
+    {
+     "word": "satpam,",
+     "start": 8.337,
+     "end": 8.876
+    },
+    {
+     "word": "jangan",
+     "start": 8.876,
+     "end": 9.317
+    },
+    {
+     "word": "pernah",
+     "start": 9.317,
+     "end": 9.758
+    },
+    {
+     "word": "sekalipun",
+     "start": 9.758,
+     "end": 10.556
+    },
+    {
+     "word": "ditekan.",
+     "start": 10.556,
+     "end": 11.341
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Malam ini gue pulang larut, lift berhenti sendiri.",
+   "start": 11.541,
+   "speechStart": 11.591,
+   "end": 14.182,
+   "words": [
+    {
+     "word": "Malam",
+     "start": 11.591,
+     "end": 11.883
+    },
+    {
+     "word": "ini",
+     "start": 11.883,
+     "end": 12.152
+    },
+    {
+     "word": "gue",
+     "start": 12.152,
+     "end": 12.316
+    },
+    {
+     "word": "pulang",
+     "start": 12.316,
+     "end": 12.621
+    },
+    {
+     "word": "larut,",
+     "start": 12.621,
+     "end": 12.981
+    },
+    {
+     "word": "lift",
+     "start": 12.981,
+     "end": 13.157
+    },
+    {
+     "word": "berhenti",
+     "start": 13.157,
+     "end": 13.59
+    },
+    {
+     "word": "sendiri.",
+     "start": 13.59,
+     "end": 14.132
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Pintunya terbuka pelan, tidak ada siapa-siapa.",
+   "start": 14.332,
+   "speechStart": 14.382,
+   "end": 16.846,
+   "words": [
+    {
+     "word": "Pintunya",
+     "start": 14.382,
+     "end": 14.81
+    },
+    {
+     "word": "terbuka",
+     "start": 14.81,
+     "end": 15.225
+    },
+    {
+     "word": "pelan,",
+     "start": 15.225,
+     "end": 15.581
+    },
+    {
+     "word": "tidak",
+     "start": 15.581,
+     "end": 15.869
+    },
+    {
+     "word": "ada",
+     "start": 15.869,
+     "end": 16.135
+    },
+    {
+     "word": "siapa-siapa.",
+     "start": 16.135,
+     "end": 16.796
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Tombol tiga belas berkedip-kedip memanggil gue.",
+   "start": 16.996,
+   "speechStart": 17.046,
+   "end": 19.625,
+   "words": [
+    {
+     "word": "Tombol",
+     "start": 17.046,
+     "end": 17.385
+    },
+    {
+     "word": "tiga",
+     "start": 17.385,
+     "end": 17.697
+    },
+    {
+     "word": "belas",
+     "start": 17.697,
+     "end": 18.022
+    },
+    {
+     "word": "berkedip-kedip",
+     "start": 18.022,
+     "end": 18.764
+    },
+    {
+     "word": "memanggil",
+     "start": 18.764,
+     "end": 19.259
+    },
+    {
+     "word": "gue.",
+     "start": 19.259,
+     "end": 19.575
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Gue masuk, gue tekan, lift langsung bergetar.",
+   "start": 19.775,
+   "speechStart": 19.825,
+   "end": 22.316,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 19.825,
+     "end": 20.014
+    },
+    {
+     "word": "masuk,",
+     "start": 20.014,
+     "end": 20.432
+    },
+    {
+     "word": "gue",
+     "start": 20.432,
+     "end": 20.622
+    },
+    {
+     "word": "tekan,",
+     "start": 20.622,
+     "end": 21.04
+    },
+    {
+     "word": "lift",
+     "start": 21.04,
+     "end": 21.244
+    },
+    {
+     "word": "langsung",
+     "start": 21.244,
+     "end": 21.624
+    },
+    {
+     "word": "bergetar.",
+     "start": 21.624,
+     "end": 22.266
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Angka lantai naik melewati dua belas.",
+   "start": 22.466,
+   "speechStart": 22.516,
+   "end": 25.768,
+   "words": [
+    {
+     "word": "Angka",
+     "start": 22.516,
+     "end": 23.012
+    },
+    {
+     "word": "lantai",
+     "start": 23.012,
+     "end": 23.529
+    },
+    {
+     "word": "naik",
+     "start": 23.529,
+     "end": 23.826
+    },
+    {
+     "word": "melewati",
+     "start": 23.826,
+     "end": 24.74
+    },
+    {
+     "word": "dua",
+     "start": 24.74,
+     "end": 25.017
+    },
+    {
+     "word": "belas.",
+     "start": 25.017,
+     "end": 25.718
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Tiga belas, lalu atap, lalu langit malam.",
+   "start": 25.918,
+   "speechStart": 25.968,
+   "end": 28.584,
+   "words": [
+    {
+     "word": "Tiga",
+     "start": 25.968,
+     "end": 26.285
+    },
+    {
+     "word": "belas,",
+     "start": 26.285,
+     "end": 26.693
+    },
+    {
+     "word": "lalu",
+     "start": 26.693,
+     "end": 27.01
+    },
+    {
+     "word": "atap,",
+     "start": 27.01,
+     "end": 27.405
+    },
+    {
+     "word": "lalu",
+     "start": 27.405,
+     "end": 27.722
+    },
+    {
+     "word": "langit",
+     "start": 27.722,
+     "end": 28.067
+    },
+    {
+     "word": "malam.",
+     "start": 28.067,
+     "end": 28.534
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Lift berhenti di lantai yang tidak ada.",
+   "start": 28.734,
+   "speechStart": 28.784,
+   "end": 31.41,
+   "words": [
+    {
+     "word": "Lift",
+     "start": 28.784,
+     "end": 29.019
+    },
+    {
+     "word": "berhenti",
+     "start": 29.019,
+     "end": 29.6
+    },
+    {
+     "word": "di",
+     "start": 29.6,
+     "end": 29.803
+    },
+    {
+     "word": "lantai",
+     "start": 29.803,
+     "end": 30.211
+    },
+    {
+     "word": "yang",
+     "start": 30.211,
+     "end": 30.446
+    },
+    {
+     "word": "tidak",
+     "start": 30.446,
+     "end": 30.839
+    },
+    {
+     "word": "ada.",
+     "start": 30.839,
+     "end": 31.36
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Pintu terbuka, ini kota gue, tapi terbalik.",
+   "start": 31.56,
+   "speechStart": 31.61,
+   "end": 34.232,
+   "words": [
+    {
+     "word": "Pintu",
+     "start": 31.61,
+     "end": 31.924
+    },
+    {
+     "word": "terbuka,",
+     "start": 31.924,
+     "end": 32.449
+    },
+    {
+     "word": "ini",
+     "start": 32.449,
+     "end": 32.737
+    },
+    {
+     "word": "kota",
+     "start": 32.737,
+     "end": 33.039
+    },
+    {
+     "word": "gue,",
+     "start": 33.039,
+     "end": 33.287
+    },
+    {
+     "word": "tapi",
+     "start": 33.287,
+     "end": 33.588
+    },
+    {
+     "word": "terbalik.",
+     "start": 33.588,
+     "end": 34.182
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Semua orang di jalan berjalan mundur.",
+   "start": 34.382,
+   "speechStart": 34.432,
+   "end": 37.199,
+   "words": [
+    {
+     "word": "Semua",
+     "start": 34.432,
+     "end": 34.853
+    },
+    {
+     "word": "orang",
+     "start": 34.853,
+     "end": 35.274
+    },
+    {
+     "word": "di",
+     "start": 35.274,
+     "end": 35.493
+    },
+    {
+     "word": "jalan",
+     "start": 35.493,
+     "end": 35.914
+    },
+    {
+     "word": "berjalan",
+     "start": 35.914,
+     "end": 36.537
+    },
+    {
+     "word": "mundur.",
+     "start": 36.537,
+     "end": 37.149
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Mobil mundur, kucing mundur, hujan naik ke langit.",
+   "start": 37.349,
+   "speechStart": 37.399,
+   "end": 39.787,
+   "words": [
+    {
+     "word": "Mobil",
+     "start": 37.399,
+     "end": 37.685
+    },
+    {
+     "word": "mundur,",
+     "start": 37.685,
+     "end": 38.05
+    },
+    {
+     "word": "kucing",
+     "start": 38.05,
+     "end": 38.348
+    },
+    {
+     "word": "mundur,",
+     "start": 38.348,
+     "end": 38.713
+    },
+    {
+     "word": "hujan",
+     "start": 38.713,
+     "end": 39
+    },
+    {
+     "word": "naik",
+     "start": 39,
+     "end": 39.172
+    },
+    {
+     "word": "ke",
+     "start": 39.172,
+     "end": 39.321
+    },
+    {
+     "word": "langit.",
+     "start": 39.321,
+     "end": 39.737
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Warung Bu Tini buka, pelanggannya mundur keluar.",
+   "start": 39.937,
+   "speechStart": 39.987,
+   "end": 42.709,
+   "words": [
+    {
+     "word": "Warung",
+     "start": 39.987,
+     "end": 40.329
+    },
+    {
+     "word": "Bu",
+     "start": 40.329,
+     "end": 40.5
+    },
+    {
+     "word": "Tini",
+     "start": 40.5,
+     "end": 40.816
+    },
+    {
+     "word": "buka,",
+     "start": 40.816,
+     "end": 41.207
+    },
+    {
+     "word": "pelanggannya",
+     "start": 41.207,
+     "end": 41.839
+    },
+    {
+     "word": "mundur",
+     "start": 41.839,
+     "end": 42.182
+    },
+    {
+     "word": "keluar.",
+     "start": 42.182,
+     "end": 42.659
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Jam menara kota berputar ke belakang.",
+   "start": 42.859,
+   "speechStart": 42.909,
+   "end": 45.469,
+   "words": [
+    {
+     "word": "Jam",
+     "start": 42.909,
+     "end": 43.115
+    },
+    {
+     "word": "menara",
+     "start": 43.115,
+     "end": 43.631
+    },
+    {
+     "word": "kota",
+     "start": 43.631,
+     "end": 43.985
+    },
+    {
+     "word": "berputar",
+     "start": 43.985,
+     "end": 44.53
+    },
+    {
+     "word": "ke",
+     "start": 44.53,
+     "end": 44.722
+    },
+    {
+     "word": "belakang.",
+     "start": 44.722,
+     "end": 45.419
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Gue melangkah keluar, kaki gue ikut mundur.",
+   "start": 45.619,
+   "speechStart": 45.669,
+   "end": 48.341,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 45.669,
+     "end": 45.87
+    },
+    {
+     "word": "melangkah",
+     "start": 45.87,
+     "end": 46.418
+    },
+    {
+     "word": "keluar,",
+     "start": 46.418,
+     "end": 46.876
+    },
+    {
+     "word": "kaki",
+     "start": 46.876,
+     "end": 47.221
+    },
+    {
+     "word": "gue",
+     "start": 47.221,
+     "end": 47.423
+    },
+    {
+     "word": "ikut",
+     "start": 47.423,
+     "end": 47.768
+    },
+    {
+     "word": "mundur.",
+     "start": 47.768,
+     "end": 48.291
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Lalu di keramaian gue melihat diriku sendiri.",
+   "start": 48.491,
+   "speechStart": 48.541,
+   "end": 51.023,
+   "words": [
+    {
+     "word": "Lalu",
+     "start": 48.541,
+     "end": 48.824
+    },
+    {
+     "word": "di",
+     "start": 48.824,
+     "end": 48.977
+    },
+    {
+     "word": "keramaian",
+     "start": 48.977,
+     "end": 49.425
+    },
+    {
+     "word": "gue",
+     "start": 49.425,
+     "end": 49.59
+    },
+    {
+     "word": "melihat",
+     "start": 49.59,
+     "end": 50.015
+    },
+    {
+     "word": "diriku",
+     "start": 50.015,
+     "end": 50.428
+    },
+    {
+     "word": "sendiri.",
+     "start": 50.428,
+     "end": 50.973
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "text": "Dia berjalan mundur, menabrak bahu gue.",
+   "start": 51.173,
+   "speechStart": 51.223,
+   "end": 53.451,
+   "words": [
+    {
+     "word": "Dia",
+     "start": 51.223,
+     "end": 51.405
+    },
+    {
+     "word": "berjalan",
+     "start": 51.405,
+     "end": 51.884
+    },
+    {
+     "word": "mundur,",
+     "start": 51.884,
+     "end": 52.296
+    },
+    {
+     "word": "menabrak",
+     "start": 52.296,
+     "end": 52.776
+    },
+    {
+     "word": "bahu",
+     "start": 52.776,
+     "end": 53.087
+    },
+    {
+     "word": "gue.",
+     "start": 53.087,
+     "end": 53.401
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "text": "Dia berhenti, menatap gue, lalu berbisik pelan.",
+   "start": 53.601,
+   "speechStart": 53.651,
+   "end": 56.373,
+   "words": [
+    {
+     "word": "Dia",
+     "start": 53.651,
+     "end": 53.83
+    },
+    {
+     "word": "berhenti,",
+     "start": 53.83,
+     "end": 54.378
+    },
+    {
+     "word": "menatap",
+     "start": 54.378,
+     "end": 54.838
+    },
+    {
+     "word": "gue,",
+     "start": 54.838,
+     "end": 55.091
+    },
+    {
+     "word": "lalu",
+     "start": 55.091,
+     "end": 55.398
+    },
+    {
+     "word": "berbisik",
+     "start": 55.398,
+     "end": 55.871
+    },
+    {
+     "word": "pelan.",
+     "start": 55.871,
+     "end": 56.323
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "text": "\"jangan turun besok\" katanya, lalu pergi mundur.",
+   "start": 56.523,
+   "speechStart": 56.573,
+   "end": 59.814,
+   "words": [
+    {
+     "word": "\"jangan",
+     "start": 56.573,
+     "end": 56.993
+    },
+    {
+     "word": "turun",
+     "start": 56.993,
+     "end": 57.382
+    },
+    {
+     "word": "besok\"",
+     "start": 57.382,
+     "end": 57.787
+    },
+    {
+     "word": "katanya,",
+     "start": 57.787,
+     "end": 58.437
+    },
+    {
+     "word": "lalu",
+     "start": 58.437,
+     "end": 58.81
+    },
+    {
+     "word": "pergi",
+     "start": 58.81,
+     "end": 59.199
+    },
+    {
+     "word": "mundur.",
+     "start": 59.199,
+     "end": 59.764
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "text": "Di belakangnya, pintu lift mulai menutup sendiri.",
+   "start": 59.964,
+   "speechStart": 60.014,
+   "end": 62.736,
+   "words": [
+    {
+     "word": "Di",
+     "start": 60.014,
+     "end": 60.177
+    },
+    {
+     "word": "belakangnya,",
+     "start": 60.177,
+     "end": 60.839
+    },
+    {
+     "word": "pintu",
+     "start": 60.839,
+     "end": 61.152
+    },
+    {
+     "word": "lift",
+     "start": 61.152,
+     "end": 61.341
+    },
+    {
+     "word": "mulai",
+     "start": 61.341,
+     "end": 61.654
+    },
+    {
+     "word": "menutup",
+     "start": 61.654,
+     "end": 62.106
+    },
+    {
+     "word": "sendiri.",
+     "start": 62.106,
+     "end": 62.686
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "text": "Dan tombol turunnya, ternyata tombol empat belas.",
+   "start": 62.886,
+   "speechStart": 62.936,
+   "end": 65.826,
+   "words": [
+    {
+     "word": "Dan",
+     "start": 62.936,
+     "end": 63.129
+    },
+    {
+     "word": "tombol",
+     "start": 63.129,
+     "end": 63.487
+    },
+    {
+     "word": "turunnya,",
+     "start": 63.487,
+     "end": 64.077
+    },
+    {
+     "word": "ternyata",
+     "start": 64.077,
+     "end": 64.587
+    },
+    {
+     "word": "tombol",
+     "start": 64.587,
+     "end": 64.945
+    },
+    {
+     "word": "empat",
+     "start": 64.945,
+     "end": 65.29
+    },
+    {
+     "word": "belas.",
+     "start": 65.29,
+     "end": 65.776
+    }
+   ]
+  }
+ ]
+}
