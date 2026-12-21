@@ -1,0 +1,91 @@
+name: Render Cerita Kota Mamad
+
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Folder episode di episodes/ (contoh: ep21-warung)"
+        required: true
+        default: "ep21-warung"
+      preset:
+        description: "Preset render"
+        required: true
+        default: "cpu-vivid"
+        type: choice
+        options: [cpu-vivid, cpu-vivid-night, cpu-fast, draft]
+      mode:
+        description: "video = render penuh, check = preflight saja, stills = contact sheet"
+        required: true
+        default: "video"
+        type: choice
+        options: [video, check, stills]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: render-${{ inputs.episode }}
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Checkout repo ini
+        uses: actions/checkout@v4
+
+      - name: Clone kit roblox-shorts (Nbill27, MIT)
+        run: git clone --depth 1 https://github.com/Nbill27/Roblox-short-skill.git kit
+
+      - name: Siapkan project episode
+        run: bash scripts/prepare-episode.sh "${{ inputs.episode }}"
+
+      - name: Setup Node 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: project/package-lock.json
+
+      - name: Install ffmpeg sistem
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+
+      - name: Install deps (npm ci, termasuk Chrome Puppeteer)
+        working-directory: project
+        run: npm ci
+
+      - name: Cache Chrome Puppeteer
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/puppeteer
+          key: puppeteer-${{ hashFiles('project/package-lock.json') }}
+
+      - name: Render
+        working-directory: project
+        env:
+          FK_GL: --use-angle=swiftshader
+        run: |
+          set -o pipefail
+          if [ "${{ inputs.mode }}" = "video" ]; then
+            node render.mjs video --preset "${{ inputs.preset }}" --segment 10 --resume 2>&1 | tee render.log
+          elif [ "${{ inputs.mode }}" = "stills" ]; then
+            node render.mjs stills --preset draft 2>&1 | tee render.log
+          else
+            node render.mjs check --preset draft 2>&1 | tee render.log
+          fi
+
+      - name: Upload hasil (master + lite + report)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.episode }}-${{ inputs.mode }}-${{ github.run_number }}
+          path: |
+            project/out/video.mp4
+            project/out/video-lite.mp4
+            project/out/render-report.json
+            project/out/preflight.json
+            project/stills/sheet.jpg
+            project/render.log
+          if-no-files-found: warn
+          retention-days: 14
