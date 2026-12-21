@@ -239,32 +239,38 @@ export default {
   },
   update(env){
     const {state:S,globalT:t,index:k,p:bp=0}=env
-    const d=direct(env,S.all); const {show,cam,hop,gest}=d
+    const d=direct(env,S.all); const {show,cam,gest}=d
     if(S.vividFx) updateVivid(S.vividFx,t,S.all.map(c=>c.root))
     for(const p of S.props){p.visible=false;p.position.set(0,-80,0);p.rotation.set(0,0,0)}
     const F=(n,f)=>f[Math.min(n,f.length-1)]
     const put=(p,x,y,z,ry=0,s=1)=>{p.visible=true;p.position.set(x,y,z);p.rotation.y=D(ry);p.scale.setScalar(s)}
-    const up=(c,ry)=>c.pose({armL:[55,6],armR:[55,6],head:[-12,ry,0]})
-    const cheer=(c,ry)=>c.pose({armL:[55,-32],armR:[55,-32],head:[-12,ry,0]})
-    const sad=(c,ry)=>c.pose({armL:[55,18],armR:[55,18],head:[16,ry,0]})
-    const point=(c,ry)=>c.pose({armL:[55,-6],armR:[55,-6],head:[-6,ry,0]})
-    const backWalk=(c,ry)=>c.pose({armL:[55,-14],armR:[55,14],head:[-4,ry,0]})
+    // Gerakan natural & bertujuan (standar Achmad): napas halus, ayunan kecil mengikuti emosi,
+    // tanpa hop/squash berlebihan; ekspresi wajah yang membawa emosi, badan tetap tenang.
+    const sway=(ph,amp=1)=>Math.sin(t*2.1+ph)*amp
+    const breathe=(c,ph=0)=>{c.root.position.y+=0.035+Math.sin(t*1.9+ph)*0.035}
+    const hop=(c,amt=0.06)=>breathe(c,amt*37) // bekas hop -> bob napas halus, bukan lompat
+    const up=(c,ry)=>{const a=sway(ry,4);c.pose({armL:[118+a,22],armR:[118-a,22],legL:[4,3],legR:[-4,3],head:[-14+sway(1,2),ry,sway(2,2)],torso:[-3,sway(3,2),0]});breathe(c,ry)}
+    const cheer=(c,ry)=>{const a=sway(ry,5);c.pose({armL:[132+a,30],armR:[132-a,30],head:[-12,ry,sway(1,3)],torso:[-3,0,sway(2,2)]});breathe(c,ry)}
+    const sad=(c,ry)=>{const a=sway(ry,3);c.pose({armL:[8+a,10],armR:[8-a,10],legL:[3,3],legR:[-3,3],head:[17+sway(1,2),ry,sway(2,2)],torso:[7,0,0]});breathe(c,ry)}
+    const point=(c,ry)=>{const a=sway(ry,4);c.pose({armL:[14+a,8],armR:[96+sway(1,5),-4],legL:[7,3],legR:[-6,3],head:[-7+sway(2,2),ry,0],torso:[3,sway(3,3),0]});breathe(c,ry)}
+    const warn=(c,ry)=>{const a=Math.sin(t*3.4)*7;c.pose({armL:[16,9],armR:[104+a,-2],legL:[6,3],legR:[-6,3],head:[2,ry,Math.sin(t*3.4)*3],torso:[4,0,0]});breathe(c,ry)}
+    const backWalk=(c,ry,ph=0)=>{c.walk(t*6.4+ph,30);breathe(c,ph)}
     const acts=[['Lift','lantai'],['Tapi','tiga'],['Tombol','tengah'],['Kata','ditekan'],['Malam','sendiri'],['Pintunya','siapa-siapa'],['Tombol','gue'],['masuk','bergetar'],['Angka','belas'],['Tiga','langit'],['Lift','ada'],['Pintu','terbalik'],['Semua','mundur'],['Mobil','langit'],['Warung','keluar'],['Jam','belakang'],['melangkah','mundur'],['Lalu','sendiri'],['berjalan','gue'],['berhenti','pelan'],['jangan','mundur'],['belakangnya','sendiri'],['tombol','belas']]
     const n=d.cut(acts[k][0],acts[k][1])
     d.actionAt(acts[k][0],'a1x',()=>{}); d.actionAt(acts[k][1],'a2x',()=>{})
     // animasi set: pintu lift, tombol berkedip, hujan naik, jarum jam mundur, roda mobil
     const doorOpen=(amt)=>{S.lift.userData.doorL.position.x=-2.5-amt*4.4; S.lift.userData.doorR.position.x=2.5+amt*4.4}
-    S.lift.userData.buttons.forEach((b,i)=>{const on=i===12?(Math.sin(t*7)>0?1:0.35):i===13?(k>=22?(Math.sin(t*9)>0?1:0.3):0.25):0.85; b.scale.setScalar(on)})
-    S.lift.userData.dust.forEach((dd,i)=>{dd.position.y+=Math.sin(t*0.7+i*1.9)*0.0035; dd.position.x+=Math.cos(t*0.5+i)*0.0028})
+    S.lift.userData.buttons.forEach((b,i)=>{const on=i===12?0.78+Math.sin(t*6)*0.22:i===13?(k>=22?0.78+Math.sin(t*7.5)*0.22:0.4):0.85; b.scale.setScalar(on)})
+    S.lift.userData.dust.forEach((dd,i)=>{dd.position.y=3.5+((i*53)%95)/10+Math.sin(t*0.6+i*1.9)*0.22; dd.position.x=-11+((i*37)%22)+Math.cos(t*0.45+i)*0.18})
     S.gedung.userData.blink.material.color.set(Math.sin(t*4)>0?'#e8392c':'#5a1212')
-    S.kota.userData.rain.forEach((r,i)=>{r.position.y=((r.position.y+0.14)%16); r.rotation.z=0.12})
+    S.kota.userData.rain.forEach((r,i)=>{r.position.y=(((i*53)%150)/10+t*3.2)%16; r.rotation.z=0.12})
     S.kota.userData.handM.rotation.z=t*1.4; S.kota.userData.handH.rotation.z=t*0.22
-    S.kucing.userData.tail.rotation.z=0.7+Math.sin(t*6)*0.25
+    S.kucing.userData.tail.rotation.z=0.7+Math.sin(t*4.2)*0.22; if(S.kucing.visible)S.kucing.position.y=Math.abs(Math.sin(t*7))*0.09
     const wide=(side=1)=>cam([side*(4.6-bp*1.2),7.8-bp*0.5,23.5-bp*1.9],[side*bp*0.5,5.8,-1.5],62)
     const mid=(side=1)=>cam([side*(7.0-bp*1.4),6.4-bp*0.4,18.5-bp*1.6],[0.2,5.2,-0.6],58)
     const low=(side=1)=>cam([side*5.5,3.4-bp*0.3,19-bp*2],[0,7.5,-2],60) // low angle dominan lift/gedung
     const crowdBack=(faces)=>{const cs=[S.tini,S.sinta,S.ibu]; const xs=[-8.8,8.8,3.6]
-      cs.forEach((c,i)=>{const drift=(bp*3.2)*(i===1?-1:1); show(c,xs[i]+drift*(i===1?1:-1)*0.6,0,i===2?2.6:0.8,(i===1?-95:95),F(n,faces[i])); backWalk(c,0); hop(c,0.09,13+i*2)})}
+      cs.forEach((c,i)=>{const drift=(bp*3.2)*(i===1?-1:1); show(c,xs[i]+drift*(i===1?1:-1)*0.6,0,i===2?2.6:0.8,(i===1?-95:95),F(n,faces[i])); backWalk(c,0,i*2.1)})}
 
     if(k<=1){ // eksterior gedung wide/low
       put(S.gedung,0,0,0); put(S.sign12,0,26.5,-3.2)
@@ -280,11 +286,11 @@ export default {
         show(S.mamad,-3.8,0,3.6,14,F(n,['oh','shock','scared'])); point(S.mamad,22)
         if(n>=1) d.closeUp(S.mamad,{side:14,tight:1.05}); else mid(-1)
       }else if(k===3){put(S.signJangan,0,19.6,-6.2); doorOpen(0.1)
-        show(S.satpam,-3.8,0,3.4,14,F(n,['determined','oh','determined'])); gest(S.satpam)
+        show(S.satpam,-3.8,0,3.4,14,F(n,['determined','oh','determined'])); warn(S.satpam,14)
         show(S.mamad,3.8,0,3.8,-14,F(n,['oh','worried','scared'])); sad(S.mamad,-10)
         wide(1)
       }else if(k===4){doorOpen(0.15+bp*0.5)
-        show(S.mamad,-4.4+bp*1.6,0,5.4-bp*1.2,10,F(n,['neutral','oh','shock'])); backWalk(S.mamad,6); hop(S.mamad,0.07,13)
+        show(S.mamad,-4.4+bp*1.6,0,5.4-bp*1.2,10,F(n,['neutral','oh','shock'])); S.mamad.walk(t*6.8,30)
         put(S.tas,-6.8+bp*1.6,0,5.8-bp*1.2,-12,0.85)
         mid(-1)
       }else if(k===5){doorOpen(0.35+bp*0.6)
@@ -307,11 +313,11 @@ export default {
         cam([3.5-bp*1.5,6.6,14.5-bp*2],[0,7.4,-3],56)
       }else if(k===11){doorOpen(1); put(S.signMundur,0,19.8,-6.2)
         show(S.mamad,-2.6,0,0.6,14,F(n,['shock','oh','scared'])); up(S.mamad,16); hop(S.mamad,0.09,15)
-        crowdBack([['neutral','oh','neutral'],['neutral','oh','neutral'],['neutral','oh','neutral']])
+        crowdBack([['neutral','worried','oh'],['smile','oh','worried'],['neutral','oh','scared']])
         wide(-1)
       }else if(k===21){doorOpen(Math.max(0.15,1-bp*0.85))
         show(S.mamad,-3.2,0,4.4,16,F(n,['scared','shock','oh'])); up(S.mamad,18); hop(S.mamad,0.11,17)
-        show(S.mamad2,5.2-bp*2.4,0,1.6,-95,F(n,['neutral','oh','neutral'])); backWalk(S.mamad2,0); hop(S.mamad2,0.09,14)
+        show(S.mamad2,5.2-bp*2.4,0,1.6,-95,F(n,['neutral','oh','neutral'])); backWalk(S.mamad2,0,1.3)
         mid(1)
       }else if(k===22){doorOpen(0.55); put(S.sign14,0,19.8,-6.2)
         show(S.mamad,-3.4,0,2.8,16,F(n,['oh','shock','scared'])); point(S.mamad,26)
@@ -321,7 +327,7 @@ export default {
       put(S.kota,0,0,0)
       if(k===12){put(S.signMundur,0,15.8,-6.4)
         show(S.mamad,-3.8,0,3.4,14,F(n,['shock','oh','scared'])); up(S.mamad,16)
-        crowdBack([['neutral','oh','neutral'],['neutral','oh','neutral'],['neutral','oh','neutral']])
+        crowdBack([['neutral','worried','oh'],['smile','oh','worried'],['neutral','oh','scared']])
         wide(-1)
       }else if(k===13){
         put(S.mobil,7.5-bp*9,0,5.6,180,0.92) // mobil mundur (hadap kanan, gerak kiri)
@@ -330,26 +336,26 @@ export default {
         show(S.mamad,-7.6,0,3.2,18,F(n,['oh','shock','oh'])); point(S.mamad,24)
         cam([5-bp*4,7.2,23-bp*1.5],[-1.5,5.4,1],64) // tracking mengikuti mobil mundur
       }else if(k===14){put(S.signWarung,-14.5,8.6,-4.6,0,0.82)
-        show(S.tini,-9.8+bp*2.6,0,-0.6,95,F(n,['neutral','oh','neutral'])); backWalk(S.tini,0); hop(S.tini,0.09,14)
-        show(S.sinta,-13.8+bp*2.2,0,0.8,95,F(n,['neutral','oh','neutral'])); backWalk(S.sinta,0); hop(S.sinta,0.09,15)
+        show(S.tini,-9.8+bp*2.6,0,-0.6,95,F(n,['neutral','oh','neutral'])); backWalk(S.tini,0,0.7)
+        show(S.sinta,-13.8+bp*2.2,0,0.8,95,F(n,['neutral','oh','neutral'])); backWalk(S.sinta,0,2.4)
         show(S.mamad,-3.4,0,3.6,20,F(n,['oh','shock','oh'])); point(S.mamad,24)
         mid(-1)
       }else if(k===15){
         show(S.mamad,-4.4,0,3.8,14,F(n,['oh','shock','scared'])); point(S.mamad,20)
-        crowdBack([['neutral','oh','neutral'],['neutral','oh','neutral'],['neutral','oh','neutral']])
+        crowdBack([['neutral','worried','oh'],['smile','oh','worried'],['neutral','oh','scared']])
         cam([0,5.6+bp*2.5,24-bp*2],[0,9+bp*3.5,-6],64) // crane/tilt up ke jam menara
       }else if(k===16){
-        show(S.mamad,-2.2-bp*3.4,0,2.8,95,F(n,['determined','oh','shock'])); backWalk(S.mamad,0); hop(S.mamad,0.11,16)
-        crowdBack([['neutral','oh','neutral'],['neutral','oh','neutral'],['neutral','oh','neutral']])
+        show(S.mamad,-2.2-bp*3.4,0,2.8,95,F(n,['determined','oh','shock'])); S.mamad.walk(t*7.2,32)
+        crowdBack([['neutral','worried','oh'],['smile','oh','worried'],['neutral','oh','scared']])
         cam([-7+bp*4,6.2,18.5],[ -2-bp*2,5.2,1],58) // tracking mundur
       }else if(k===17){
         show(S.mamad,-4.6,0,3.6,16,F(n,['oh','shock','scared'])); point(S.mamad,22)
-        show(S.mamad2,6.4-bp*1.8,0,1.4,-95,F(n,['neutral','neutral','oh'])); backWalk(S.mamad2,0); hop(S.mamad2,0.09,14)
-        crowdBack([['neutral','oh','neutral'],['neutral','oh','neutral'],['neutral','oh','neutral']])
+        show(S.mamad2,6.4-bp*1.8,0,1.4,-95,F(n,['neutral','neutral','oh'])); backWalk(S.mamad2,0,1.3)
+        crowdBack([['neutral','worried','oh'],['smile','oh','worried'],['neutral','oh','scared']])
         wide(1)
       }else if(k===18){
         show(S.mamad,-3.4,0,3.2,18,F(n,['oh','shock','scared'])); up(S.mamad,18); hop(S.mamad,0.12,18)
-        show(S.mamad2,3.6-bp*4.6,0,2.4,-95,F(n,['neutral','oh','neutral'])); backWalk(S.mamad2,0); hop(S.mamad2,0.1,15)
+        show(S.mamad2,3.6-bp*4.6,0,2.4,-95,F(n,['neutral','oh','neutral'])); backWalk(S.mamad2,0,1.3)
         mid(-1)
       }else if(k===19){
         show(S.mamad,-3.2,0,3.2,16,F(n,['scared','oh','shock'])); sad(S.mamad,10)
@@ -357,11 +363,11 @@ export default {
         if(n>=1) d.closeUp(S.mamad2,{side:-16,tight:1.05}); else mid(1) // OTS-ish close-up bisikan
       }else if(k===20){
         show(S.mamad,-3.6,0,3.4,14,F(n,['shock','scared','oh'])); up(S.mamad,16); hop(S.mamad,0.11,17)
-        show(S.mamad2,1.6+bp*4.2,0,2.0,-95,F(n,['neutral','oh','neutral'])); backWalk(S.mamad2,0); hop(S.mamad2,0.09,14)
+        show(S.mamad2,1.6+bp*4.2,0,2.0,-95,F(n,['neutral','oh','neutral'])); backWalk(S.mamad2,0,1.3)
         if(n>=1) d.closeUp(S.mamad,{side:14,tight:1.0}); else mid(-1)
       }
     }
-    S.mood('night',[0,0,-2]); S.tone='cool'; S.life.step(t); d.done()
+    S.all.forEach((c,i)=>{if(c.root.visible&&c.blink)c.blink(k<22&&((t+i*1.31)%3.7)<0.12)}); S.mood('night',[0,0,-2]); S.tone='cool'; S.life.step(t); d.done()
   },
   render({renderer,scene,camera,state}){renderer.toneMapping=T.NoToneMapping; renderShot(renderer,scene,camera,{dof:state.dof})},
   overlay(env){grade(env.ctx,env.W,env.H,{look:env.state.tone??'cool',amount:0.5}); captions(env)},
