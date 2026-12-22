@@ -1,0 +1,445 @@
+{
+ "title": "Tombol 13 Hilang, Muncul Tombol 0! (Bagian 3)",
+ "format": "vertical",
+ "fps": 30,
+ "captions": false,
+ "mode": "narrator",
+ "render": {
+  "preset": "cpu-vivid"
+ },
+ "voice": {
+  "provider": "import",
+  "language": "id-ID",
+  "align": "none",
+  "paceWpm": [
+   150,
+   165
+  ]
+ },
+ "music": "audio/lofi-dark-warm.mp3",
+ "musicVolume": 0.11,
+ "sound": {
+  "bed": "city",
+  "music": -15
+ },
+ "keys": [
+  "lift",
+  "tiga",
+  "belas",
+  "besok",
+  "mundur",
+  "satpam",
+  "nol",
+  "jangan"
+ ],
+ "caption": {
+  "words": 1,
+  "y": 0.7
+ },
+ "places": [
+  {
+   "name": "ruang tamu rumah di dalam lift + kabin lift + kota pagi cerah",
+   "lines": [
+    "1-23"
+   ],
+   "build": "hand",
+   "models": [],
+   "why": "interior rumah beneran padat di dalam lift dan kota pagi berlapis sesuai Visual QC dan referensi visual"
+  }
+ ],
+ "beats": [
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "masuk"
+    },
+    {
+     "label": "a2",
+     "word": "ruang"
+    }
+   ],
+   "line": "Gue masuk lift, isinya ruang tamu rumah gue.",
+   "scene": "lift3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Sofa"
+    },
+    {
+     "label": "a2",
+     "word": "dapur"
+    }
+   ],
+   "line": "Sofa, televisi, dapur, semuanya punya gue.",
+   "scene": "lift3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "teh"
+    },
+    {
+     "label": "a2",
+     "word": "teko"
+    }
+   ],
+   "line": "Tapi teh di meja balik masuk ke teko.",
+   "scene": "lift3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "balik"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Foto"
+    },
+    {
+     "label": "a2",
+     "word": "muda"
+    }
+   ],
+   "line": "Foto di dinding pelan-pelan makin muda.",
+   "scene": "lift3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Jam"
+    },
+    {
+     "label": "a2",
+     "word": "mundur"
+    }
+   ],
+   "line": "Jam dinding berputar mundur makin pelan.",
+   "scene": "lift3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "mundur"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Diriku"
+    },
+    {
+     "label": "a2",
+     "word": "sofa"
+    }
+   ],
+   "line": "Diriku yang besok duduk di sofa.",
+   "scene": "lift3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "besok"
+    },
+    {
+     "label": "a2",
+     "word": "tiga"
+    }
+   ],
+   "line": "Katanya besok gue tekan tombol tiga belas lagi.",
+   "scene": "lift3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Alasannya"
+    },
+    {
+     "label": "a2",
+     "word": "penasaran"
+    }
+   ],
+   "line": "Alasannya cuma satu, gue penasaran lagi.",
+   "scene": "lift3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "datang"
+    },
+    {
+     "label": "a2",
+     "word": "memperingatkan"
+    }
+   ],
+   "line": "Makanya dia datang untuk memperingatkan gue.",
+   "scene": "lift3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Jangan"
+    },
+    {
+     "label": "a2",
+     "word": "kembali"
+    }
+   ],
+   "line": "Jangan turun besok, jangan kembali ke lift itu.",
+   "scene": "lift3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Panel"
+    },
+    {
+     "label": "a2",
+     "word": "televisi"
+    }
+   ],
+   "line": "Panel lift muncul di samping televisi.",
+   "scene": "lift3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "muncul"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Tombol"
+    },
+    {
+     "label": "a2",
+     "word": "menyala"
+    }
+   ],
+   "line": "Tombol satu dan tiga belas sama-sama menyala.",
+   "scene": "lift3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "menyala"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Tekan"
+    },
+    {
+     "label": "a2",
+     "word": "selamanya"
+    }
+   ],
+   "line": "Tekan tiga belas, tinggal di kota mundur selamanya.",
+   "scene": "lift3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "satpam"
+    },
+    {
+     "label": "a2",
+     "word": "penjaga"
+    }
+   ],
+   "line": "Gue bakal jadi satpam muda penjaga lift.",
+   "scene": "lift3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Ternyata"
+    },
+    {
+     "label": "a2",
+     "word": "sebelumnya"
+    }
+   ],
+   "line": "Ternyata satpam muda itu gue, putaran sebelumnya.",
+   "scene": "lift3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "berdiri"
+    },
+    {
+     "label": "a2",
+     "word": "samping"
+    }
+   ],
+   "line": "Diriku yang besok berdiri di samping gue.",
+   "scene": "lift3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "tekan"
+    },
+    {
+     "label": "a2",
+     "word": "bersama"
+    }
+   ],
+   "line": "Kami tekan tombol satu, dua tangan bersama.",
+   "scene": "lift3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "tekan"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "turun"
+    },
+    {
+     "label": "a2",
+     "word": "atap"
+    }
+   ],
+   "line": "Lift turun melewati langit dan atap apartemen.",
+   "scene": "lift3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "turun"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "kota"
+    },
+    {
+     "label": "a2",
+     "word": "maju"
+    }
+   ],
+   "line": "Di bawah, kota berjalan maju lagi.",
+   "scene": "lift3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Hujan"
+    },
+    {
+     "label": "a2",
+     "word": "normal"
+    }
+   ],
+   "line": "Hujan juga turun normal ke jalan.",
+   "scene": "lift3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "rain_patter",
+     "at": "Hujan"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "lobi"
+    },
+    {
+     "label": "a2",
+     "word": "terang"
+    }
+   ],
+   "line": "Sampai lobi, pagi sudah terang sekali.",
+   "scene": "lift3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Satpam"
+    },
+    {
+     "label": "a2",
+     "word": "hilang"
+    }
+   ],
+   "line": "Satpam tua tersenyum, tombol tiga belas hilang.",
+   "scene": "lift3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "nol"
+    },
+    {
+     "label": "a2",
+     "word": "lihat"
+    }
+   ],
+   "line": "Tapi sekarang tombol nol menyala pelan, gue pura-pura tidak lihat.",
+   "scene": "lift3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "nol"
+    }
+   ]
+  }
+ ]
+}
