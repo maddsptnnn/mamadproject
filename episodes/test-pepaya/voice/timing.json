@@ -1,0 +1,908 @@
+{
+ "provider": "imported-lines",
+ "voice": "14 per-line files",
+ "duration": 61.447,
+ "lines": [
+  {
+   "index": 0,
+   "text": "Di kota gue, pohon pepaya tumbuh ngikutin tinggi pemiliknya, bukan ngikutin pupuk.",
+   "start": 0,
+   "speechStart": 0.05,
+   "end": 5.34,
+   "words": [
+    {
+     "word": "Di",
+     "start": 0.05,
+     "end": 0.241
+    },
+    {
+     "word": "kota",
+     "start": 0.241,
+     "end": 0.594
+    },
+    {
+     "word": "gue,",
+     "start": 0.594,
+     "end": 0.885
+    },
+    {
+     "word": "pohon",
+     "start": 0.885,
+     "end": 1.254
+    },
+    {
+     "word": "pepaya",
+     "start": 1.254,
+     "end": 1.769
+    },
+    {
+     "word": "tumbuh",
+     "start": 1.769,
+     "end": 2.152
+    },
+    {
+     "word": "ngikutin",
+     "start": 2.152,
+     "end": 2.697
+    },
+    {
+     "word": "tinggi",
+     "start": 2.697,
+     "end": 3.08
+    },
+    {
+     "word": "pemiliknya,",
+     "start": 3.08,
+     "end": 3.858
+    },
+    {
+     "word": "bukan",
+     "start": 3.858,
+     "end": 4.226
+    },
+    {
+     "word": "ngikutin",
+     "start": 4.226,
+     "end": 4.771
+    },
+    {
+     "word": "pupuk.",
+     "start": 4.771,
+     "end": 5.29
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "text": "Gue nanam bibit sekecil penggaris di tepi sawah, Pak RT langsung ketawa.",
+   "start": 5.49,
+   "speechStart": 5.54,
+   "end": 9.85,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 5.54,
+     "end": 5.735
+    },
+    {
+     "word": "nanam",
+     "start": 5.735,
+     "end": 6.083
+    },
+    {
+     "word": "bibit",
+     "start": 6.083,
+     "end": 6.431
+    },
+    {
+     "word": "sekecil",
+     "start": 6.431,
+     "end": 6.932
+    },
+    {
+     "word": "penggaris",
+     "start": 6.932,
+     "end": 7.461
+    },
+    {
+     "word": "di",
+     "start": 7.461,
+     "end": 7.642
+    },
+    {
+     "word": "tepi",
+     "start": 7.642,
+     "end": 7.976
+    },
+    {
+     "word": "sawah,",
+     "start": 7.976,
+     "end": 8.404
+    },
+    {
+     "word": "Pak",
+     "start": 8.404,
+     "end": 8.599
+    },
+    {
+     "word": "RT",
+     "start": 8.599,
+     "end": 8.78
+    },
+    {
+     "word": "langsung",
+     "start": 8.78,
+     "end": 9.17
+    },
+    {
+     "word": "ketawa.",
+     "start": 9.17,
+     "end": 9.8
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Pohon dia setinggi tiang listrik, katanya buahnya bakal turun sendiri kalau sudah bosan.",
+   "start": 10,
+   "speechStart": 10.05,
+   "end": 14.944,
+   "words": [
+    {
+     "word": "Pohon",
+     "start": 10.05,
+     "end": 10.387
+    },
+    {
+     "word": "dia",
+     "start": 10.387,
+     "end": 10.576
+    },
+    {
+     "word": "setinggi",
+     "start": 10.576,
+     "end": 11.075
+    },
+    {
+     "word": "tiang",
+     "start": 11.075,
+     "end": 11.291
+    },
+    {
+     "word": "listrik,",
+     "start": 11.291,
+     "end": 11.733
+    },
+    {
+     "word": "katanya",
+     "start": 11.733,
+     "end": 12.219
+    },
+    {
+     "word": "buahnya",
+     "start": 12.219,
+     "end": 12.584
+    },
+    {
+     "word": "bakal",
+     "start": 12.584,
+     "end": 12.921
+    },
+    {
+     "word": "turun",
+     "start": 12.921,
+     "end": 13.258
+    },
+    {
+     "word": "sendiri",
+     "start": 13.258,
+     "end": 13.744
+    },
+    {
+     "word": "kalau",
+     "start": 13.744,
+     "end": 14.081
+    },
+    {
+     "word": "sudah",
+     "start": 14.081,
+     "end": 14.418
+    },
+    {
+     "word": "bosan.",
+     "start": 14.418,
+     "end": 14.894
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Seminggu kemudian, pohon Pak RT naik sampai nyentuh kabel listrik.",
+   "start": 15.094,
+   "speechStart": 15.144,
+   "end": 19.092,
+   "words": [
+    {
+     "word": "Seminggu",
+     "start": 15.144,
+     "end": 15.694
+    },
+    {
+     "word": "kemudian,",
+     "start": 15.694,
+     "end": 16.331
+    },
+    {
+     "word": "pohon",
+     "start": 16.331,
+     "end": 16.703
+    },
+    {
+     "word": "Pak",
+     "start": 16.703,
+     "end": 16.911
+    },
+    {
+     "word": "RT",
+     "start": 16.911,
+     "end": 17.104
+    },
+    {
+     "word": "naik",
+     "start": 17.104,
+     "end": 17.327
+    },
+    {
+     "word": "sampai",
+     "start": 17.327,
+     "end": 17.714
+    },
+    {
+     "word": "nyentuh",
+     "start": 17.714,
+     "end": 18.116
+    },
+    {
+     "word": "kabel",
+     "start": 18.116,
+     "end": 18.487
+    },
+    {
+     "word": "listrik.",
+     "start": 18.487,
+     "end": 19.042
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Dia panen pakai tangga, galah, dan doa yang lebih panjang.",
+   "start": 19.242,
+   "speechStart": 19.292,
+   "end": 22.796,
+   "words": [
+    {
+     "word": "Dia",
+     "start": 19.292,
+     "end": 19.5
+    },
+    {
+     "word": "panen",
+     "start": 19.5,
+     "end": 19.873
+    },
+    {
+     "word": "pakai",
+     "start": 19.873,
+     "end": 20.245
+    },
+    {
+     "word": "tangga,",
+     "start": 20.245,
+     "end": 20.719
+    },
+    {
+     "word": "galah,",
+     "start": 20.719,
+     "end": 21.178
+    },
+    {
+     "word": "dan",
+     "start": 21.178,
+     "end": 21.386
+    },
+    {
+     "word": "doa",
+     "start": 21.386,
+     "end": 21.594
+    },
+    {
+     "word": "yang",
+     "start": 21.594,
+     "end": 21.818
+    },
+    {
+     "word": "lebih",
+     "start": 21.818,
+     "end": 22.19
+    },
+    {
+     "word": "panjang.",
+     "start": 22.19,
+     "end": 22.746
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Satu pepaya jatuh masuk ember, embernya mental, lalu kabur ke pematang.",
+   "start": 22.946,
+   "speechStart": 22.996,
+   "end": 27.365,
+   "words": [
+    {
+     "word": "Satu",
+     "start": 22.996,
+     "end": 23.322
+    },
+    {
+     "word": "pepaya",
+     "start": 23.322,
+     "end": 23.797
+    },
+    {
+     "word": "jatuh",
+     "start": 23.797,
+     "end": 24.137
+    },
+    {
+     "word": "masuk",
+     "start": 24.137,
+     "end": 24.477
+    },
+    {
+     "word": "ember,",
+     "start": 24.477,
+     "end": 24.895
+    },
+    {
+     "word": "embernya",
+     "start": 24.895,
+     "end": 25.398
+    },
+    {
+     "word": "mental,",
+     "start": 25.398,
+     "end": 25.831
+    },
+    {
+     "word": "lalu",
+     "start": 25.831,
+     "end": 26.157
+    },
+    {
+     "word": "kabur",
+     "start": 26.157,
+     "end": 26.496
+    },
+    {
+     "word": "ke",
+     "start": 26.496,
+     "end": 26.673
+    },
+    {
+     "word": "pematang.",
+     "start": 26.673,
+     "end": 27.315
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Pohon gue tetap pendek, karena pemiliknya juga nggak tinggi-tinggi amat.",
+   "start": 27.515,
+   "speechStart": 27.565,
+   "end": 31.256,
+   "words": [
+    {
+     "word": "Pohon",
+     "start": 27.565,
+     "end": 27.868
+    },
+    {
+     "word": "gue",
+     "start": 27.868,
+     "end": 28.037
+    },
+    {
+     "word": "tetap",
+     "start": 28.037,
+     "end": 28.339
+    },
+    {
+     "word": "pendek,",
+     "start": 28.339,
+     "end": 28.723
+    },
+    {
+     "word": "karena",
+     "start": 28.723,
+     "end": 29.147
+    },
+    {
+     "word": "pemiliknya",
+     "start": 29.147,
+     "end": 29.727
+    },
+    {
+     "word": "juga",
+     "start": 29.727,
+     "end": 30.017
+    },
+    {
+     "word": "nggak",
+     "start": 30.017,
+     "end": 30.211
+    },
+    {
+     "word": "tinggi-tinggi",
+     "start": 30.211,
+     "end": 30.792
+    },
+    {
+     "word": "amat.",
+     "start": 30.792,
+     "end": 31.206
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Jadi gue bengkokkan batang mudanya menyamping, lalu gue sangga pakai kayu.",
+   "start": 31.406,
+   "speechStart": 31.456,
+   "end": 35.633,
+   "words": [
+    {
+     "word": "Jadi",
+     "start": 31.456,
+     "end": 31.779
+    },
+    {
+     "word": "gue",
+     "start": 31.779,
+     "end": 31.968
+    },
+    {
+     "word": "bengkokkan",
+     "start": 31.968,
+     "end": 32.494
+    },
+    {
+     "word": "batang",
+     "start": 32.494,
+     "end": 32.845
+    },
+    {
+     "word": "mudanya",
+     "start": 32.845,
+     "end": 33.331
+    },
+    {
+     "word": "menyamping,",
+     "start": 33.331,
+     "end": 33.921
+    },
+    {
+     "word": "lalu",
+     "start": 33.921,
+     "end": 34.245
+    },
+    {
+     "word": "gue",
+     "start": 34.245,
+     "end": 34.433
+    },
+    {
+     "word": "sangga",
+     "start": 34.433,
+     "end": 34.784
+    },
+    {
+     "word": "pakai",
+     "start": 34.784,
+     "end": 35.121
+    },
+    {
+     "word": "kayu.",
+     "start": 35.121,
+     "end": 35.583
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Pak RT bilang pohon gue lagi sujud, minta ampun sama tanah.",
+   "start": 35.783,
+   "speechStart": 35.833,
+   "end": 39.453,
+   "words": [
+    {
+     "word": "Pak",
+     "start": 35.833,
+     "end": 36.028
+    },
+    {
+     "word": "RT",
+     "start": 36.028,
+     "end": 36.209
+    },
+    {
+     "word": "bilang",
+     "start": 36.209,
+     "end": 36.572
+    },
+    {
+     "word": "pohon",
+     "start": 36.572,
+     "end": 36.92
+    },
+    {
+     "word": "gue",
+     "start": 36.92,
+     "end": 37.115
+    },
+    {
+     "word": "lagi",
+     "start": 37.115,
+     "end": 37.45
+    },
+    {
+     "word": "sujud,",
+     "start": 37.45,
+     "end": 37.879
+    },
+    {
+     "word": "minta",
+     "start": 37.879,
+     "end": 38.228
+    },
+    {
+     "word": "ampun",
+     "start": 38.228,
+     "end": 38.576
+    },
+    {
+     "word": "sama",
+     "start": 38.576,
+     "end": 38.911
+    },
+    {
+     "word": "tanah.",
+     "start": 38.911,
+     "end": 39.403
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Besoknya buahnya tumbuh setinggi pinggang, berhenti di depan tangan gue.",
+   "start": 39.603,
+   "speechStart": 39.653,
+   "end": 43.344,
+   "words": [
+    {
+     "word": "Besoknya",
+     "start": 39.653,
+     "end": 40.124
+    },
+    {
+     "word": "buahnya",
+     "start": 40.124,
+     "end": 40.467
+    },
+    {
+     "word": "tumbuh",
+     "start": 40.467,
+     "end": 40.798
+    },
+    {
+     "word": "setinggi",
+     "start": 40.798,
+     "end": 41.269
+    },
+    {
+     "word": "pinggang,",
+     "start": 41.269,
+     "end": 41.7
+    },
+    {
+     "word": "berhenti",
+     "start": 41.7,
+     "end": 42.171
+    },
+    {
+     "word": "di",
+     "start": 42.171,
+     "end": 42.336
+    },
+    {
+     "word": "depan",
+     "start": 42.336,
+     "end": 42.654
+    },
+    {
+     "word": "tangan",
+     "start": 42.654,
+     "end": 42.985
+    },
+    {
+     "word": "gue.",
+     "start": 42.985,
+     "end": 43.294
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Gue panen sambil duduk, nggak pakai tangga, nggak pakai drama.",
+   "start": 43.494,
+   "speechStart": 43.544,
+   "end": 47.075,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 43.544,
+     "end": 43.742
+    },
+    {
+     "word": "panen",
+     "start": 43.742,
+     "end": 44.098
+    },
+    {
+     "word": "sambil",
+     "start": 44.098,
+     "end": 44.468
+    },
+    {
+     "word": "duduk,",
+     "start": 44.468,
+     "end": 44.905
+    },
+    {
+     "word": "nggak",
+     "start": 44.905,
+     "end": 45.133
+    },
+    {
+     "word": "pakai",
+     "start": 45.133,
+     "end": 45.489
+    },
+    {
+     "word": "tangga,",
+     "start": 45.489,
+     "end": 45.941
+    },
+    {
+     "word": "nggak",
+     "start": 45.941,
+     "end": 46.168
+    },
+    {
+     "word": "pakai",
+     "start": 46.168,
+     "end": 46.524
+    },
+    {
+     "word": "drama.",
+     "start": 46.524,
+     "end": 47.025
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Angin sore datang, pohon Pak RT bunyi krek, lalu patah jatuh ke sawah.",
+   "start": 47.225,
+   "speechStart": 47.275,
+   "end": 51.949,
+   "words": [
+    {
+     "word": "Angin",
+     "start": 47.275,
+     "end": 47.66
+    },
+    {
+     "word": "sore",
+     "start": 47.66,
+     "end": 48.028
+    },
+    {
+     "word": "datang,",
+     "start": 48.028,
+     "end": 48.517
+    },
+    {
+     "word": "pohon",
+     "start": 48.517,
+     "end": 48.901
+    },
+    {
+     "word": "Pak",
+     "start": 48.901,
+     "end": 49.116
+    },
+    {
+     "word": "RT",
+     "start": 49.116,
+     "end": 49.316
+    },
+    {
+     "word": "bunyi",
+     "start": 49.316,
+     "end": 49.7
+    },
+    {
+     "word": "krek,",
+     "start": 49.7,
+     "end": 50.02
+    },
+    {
+     "word": "lalu",
+     "start": 50.02,
+     "end": 50.388
+    },
+    {
+     "word": "patah",
+     "start": 50.388,
+     "end": 50.773
+    },
+    {
+     "word": "jatuh",
+     "start": 50.773,
+     "end": 51.157
+    },
+    {
+     "word": "ke",
+     "start": 51.157,
+     "end": 51.357
+    },
+    {
+     "word": "sawah.",
+     "start": 51.357,
+     "end": 51.899
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Pak RT minta diajari caranya, tapi pohon dia sudah keburu tinggi.",
+   "start": 52.099,
+   "speechStart": 52.149,
+   "end": 56.324,
+   "words": [
+    {
+     "word": "Pak",
+     "start": 52.149,
+     "end": 52.348
+    },
+    {
+     "word": "RT",
+     "start": 52.348,
+     "end": 52.534
+    },
+    {
+     "word": "minta",
+     "start": 52.534,
+     "end": 52.891
+    },
+    {
+     "word": "diajari",
+     "start": 52.891,
+     "end": 53.404
+    },
+    {
+     "word": "caranya,",
+     "start": 53.404,
+     "end": 54.001
+    },
+    {
+     "word": "tapi",
+     "start": 54.001,
+     "end": 54.343
+    },
+    {
+     "word": "pohon",
+     "start": 54.343,
+     "end": 54.7
+    },
+    {
+     "word": "dia",
+     "start": 54.7,
+     "end": 54.9
+    },
+    {
+     "word": "sudah",
+     "start": 54.9,
+     "end": 55.257
+    },
+    {
+     "word": "keburu",
+     "start": 55.257,
+     "end": 55.756
+    },
+    {
+     "word": "tinggi.",
+     "start": 55.756,
+     "end": 56.274
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Sekarang pohon gue ngikutin pulang, buahnya cuma mau dipetik sambil jalan.",
+   "start": 56.474,
+   "speechStart": 56.524,
+   "end": 60.847,
+   "words": [
+    {
+     "word": "Sekarang",
+     "start": 56.524,
+     "end": 57.039
+    },
+    {
+     "word": "pohon",
+     "start": 57.039,
+     "end": 57.387
+    },
+    {
+     "word": "gue",
+     "start": 57.387,
+     "end": 57.582
+    },
+    {
+     "word": "ngikutin",
+     "start": 57.582,
+     "end": 58.097
+    },
+    {
+     "word": "pulang,",
+     "start": 58.097,
+     "end": 58.539
+    },
+    {
+     "word": "buahnya",
+     "start": 58.539,
+     "end": 58.915
+    },
+    {
+     "word": "cuma",
+     "start": 58.915,
+     "end": 59.249
+    },
+    {
+     "word": "mau",
+     "start": 59.249,
+     "end": 59.443
+    },
+    {
+     "word": "dipetik",
+     "start": 59.443,
+     "end": 59.944
+    },
+    {
+     "word": "sambil",
+     "start": 59.944,
+     "end": 60.306
+    },
+    {
+     "word": "jalan.",
+     "start": 60.306,
+     "end": 60.797
+    }
+   ]
+  }
+ ]
+}
