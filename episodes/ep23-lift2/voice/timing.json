@@ -1,0 +1,999 @@
+{
+ "provider": "imported-lines",
+ "voice": "23 per-line files",
+ "duration": 64.102,
+ "lines": [
+  {
+   "index": 0,
+   "text": "Tombol turunnya ternyata empat belas.",
+   "start": 0,
+   "speechStart": 0.05,
+   "end": 2.271,
+   "words": [
+    {
+     "word": "Tombol",
+     "start": 0.05,
+     "end": 0.402
+    },
+    {
+     "word": "turunnya",
+     "start": 0.402,
+     "end": 0.904
+    },
+    {
+     "word": "ternyata",
+     "start": 0.904,
+     "end": 1.405
+    },
+    {
+     "word": "empat",
+     "start": 1.405,
+     "end": 1.743
+    },
+    {
+     "word": "belas.",
+     "start": 1.743,
+     "end": 2.221
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "text": "Liftnya pergi. Gue terjebak di kota mundur.",
+   "start": 2.421,
+   "speechStart": 2.471,
+   "end": 5.179,
+   "words": [
+    {
+     "word": "Liftnya",
+     "start": 2.471,
+     "end": 2.856
+    },
+    {
+     "word": "pergi.",
+     "start": 2.856,
+     "end": 3.359
+    },
+    {
+     "word": "Gue",
+     "start": 3.359,
+     "end": 3.558
+    },
+    {
+     "word": "terjebak",
+     "start": 3.558,
+     "end": 4.085
+    },
+    {
+     "word": "di",
+     "start": 4.085,
+     "end": 4.27
+    },
+    {
+     "word": "kota",
+     "start": 4.27,
+     "end": 4.612
+    },
+    {
+     "word": "mundur.",
+     "start": 4.612,
+     "end": 5.129
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Di sini, untuk maju gue harus mundur.",
+   "start": 5.329,
+   "speechStart": 5.379,
+   "end": 7.795,
+   "words": [
+    {
+     "word": "Di",
+     "start": 5.379,
+     "end": 5.562
+    },
+    {
+     "word": "sini,",
+     "start": 5.562,
+     "end": 5.984
+    },
+    {
+     "word": "untuk",
+     "start": 5.984,
+     "end": 6.339
+    },
+    {
+     "word": "maju",
+     "start": 6.339,
+     "end": 6.678
+    },
+    {
+     "word": "gue",
+     "start": 6.678,
+     "end": 6.877
+    },
+    {
+     "word": "harus",
+     "start": 6.877,
+     "end": 7.231
+    },
+    {
+     "word": "mundur.",
+     "start": 7.231,
+     "end": 7.745
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Gue coba jalan biasa ke warung.",
+   "start": 7.945,
+   "speechStart": 7.995,
+   "end": 9.947,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 7.995,
+     "end": 8.189
+    },
+    {
+     "word": "coba",
+     "start": 8.189,
+     "end": 8.521
+    },
+    {
+     "word": "jalan",
+     "start": 8.521,
+     "end": 8.868
+    },
+    {
+     "word": "biasa",
+     "start": 8.868,
+     "end": 9.214
+    },
+    {
+     "word": "ke",
+     "start": 9.214,
+     "end": 9.394
+    },
+    {
+     "word": "warung.",
+     "start": 9.394,
+     "end": 9.897
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Warungnya malah makin jauh, bukan makin dekat.",
+   "start": 10.097,
+   "speechStart": 10.147,
+   "end": 12.618,
+   "words": [
+    {
+     "word": "Warungnya",
+     "start": 10.147,
+     "end": 10.621
+    },
+    {
+     "word": "malah",
+     "start": 10.621,
+     "end": 10.933
+    },
+    {
+     "word": "makin",
+     "start": 10.933,
+     "end": 11.245
+    },
+    {
+     "word": "jauh,",
+     "start": 11.245,
+     "end": 11.504
+    },
+    {
+     "word": "bukan",
+     "start": 11.504,
+     "end": 11.816
+    },
+    {
+     "word": "makin",
+     "start": 11.816,
+     "end": 12.128
+    },
+    {
+     "word": "dekat.",
+     "start": 12.128,
+     "end": 12.568
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Akhirnya gue mundur sambil terus menoleh belakang.",
+   "start": 12.768,
+   "speechStart": 12.818,
+   "end": 15.647,
+   "words": [
+    {
+     "word": "Akhirnya",
+     "start": 12.818,
+     "end": 13.305
+    },
+    {
+     "word": "gue",
+     "start": 13.305,
+     "end": 13.489
+    },
+    {
+     "word": "mundur",
+     "start": 13.489,
+     "end": 13.831
+    },
+    {
+     "word": "sambil",
+     "start": 13.831,
+     "end": 14.173
+    },
+    {
+     "word": "terus",
+     "start": 14.173,
+     "end": 14.502
+    },
+    {
+     "word": "menoleh",
+     "start": 14.502,
+     "end": 14.975
+    },
+    {
+     "word": "belakang.",
+     "start": 14.975,
+     "end": 15.597
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Tiga langkah, punggung gue menabrak tiang lampu.",
+   "start": 15.797,
+   "speechStart": 15.847,
+   "end": 18.566,
+   "words": [
+    {
+     "word": "Tiga",
+     "start": 15.847,
+     "end": 16.19
+    },
+    {
+     "word": "langkah,",
+     "start": 16.19,
+     "end": 16.657
+    },
+    {
+     "word": "punggung",
+     "start": 16.657,
+     "end": 17.057
+    },
+    {
+     "word": "gue",
+     "start": 17.057,
+     "end": 17.257
+    },
+    {
+     "word": "menabrak",
+     "start": 17.257,
+     "end": 17.785
+    },
+    {
+     "word": "tiang",
+     "start": 17.785,
+     "end": 18.013
+    },
+    {
+     "word": "lampu.",
+     "start": 18.013,
+     "end": 18.516
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Semua menertawakan gue. Klakson mobil pun mundur.",
+   "start": 18.716,
+   "speechStart": 18.766,
+   "end": 21.633,
+   "words": [
+    {
+     "word": "Semua",
+     "start": 18.766,
+     "end": 19.104
+    },
+    {
+     "word": "menertawakan",
+     "start": 19.104,
+     "end": 19.874
+    },
+    {
+     "word": "gue.",
+     "start": 19.874,
+     "end": 20.201
+    },
+    {
+     "word": "Klakson",
+     "start": 20.201,
+     "end": 20.566
+    },
+    {
+     "word": "mobil",
+     "start": 20.566,
+     "end": 20.904
+    },
+    {
+     "word": "pun",
+     "start": 20.904,
+     "end": 21.093
+    },
+    {
+     "word": "mundur.",
+     "start": 21.093,
+     "end": 21.583
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Di warung, Bu Tini ternyata masih muda.",
+   "start": 21.783,
+   "speechStart": 21.833,
+   "end": 24.426,
+   "words": [
+    {
+     "word": "Di",
+     "start": 21.833,
+     "end": 22.018
+    },
+    {
+     "word": "warung,",
+     "start": 22.018,
+     "end": 22.472
+    },
+    {
+     "word": "Bu",
+     "start": 22.472,
+     "end": 22.658
+    },
+    {
+     "word": "Tini",
+     "start": 22.658,
+     "end": 23.001
+    },
+    {
+     "word": "ternyata",
+     "start": 23.001,
+     "end": 23.529
+    },
+    {
+     "word": "masih",
+     "start": 23.529,
+     "end": 23.887
+    },
+    {
+     "word": "muda.",
+     "start": 23.887,
+     "end": 24.376
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Pelanggannya mundur masuk, duduk tanpa menoleh.",
+   "start": 24.576,
+   "speechStart": 24.626,
+   "end": 27.175,
+   "words": [
+    {
+     "word": "Pelanggannya",
+     "start": 24.626,
+     "end": 25.223
+    },
+    {
+     "word": "mundur",
+     "start": 25.223,
+     "end": 25.546
+    },
+    {
+     "word": "masuk,",
+     "start": 25.546,
+     "end": 25.928
+    },
+    {
+     "word": "duduk",
+     "start": 25.928,
+     "end": 26.239
+    },
+    {
+     "word": "tanpa",
+     "start": 26.239,
+     "end": 26.55
+    },
+    {
+     "word": "menoleh.",
+     "start": 26.55,
+     "end": 27.125
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Nasiku kembali utuh setiap kali gue kunyah.",
+   "start": 27.325,
+   "speechStart": 27.375,
+   "end": 29.779,
+   "words": [
+    {
+     "word": "Nasiku",
+     "start": 27.375,
+     "end": 27.797
+    },
+    {
+     "word": "kembali",
+     "start": 27.797,
+     "end": 28.231
+    },
+    {
+     "word": "utuh",
+     "start": 28.231,
+     "end": 28.52
+    },
+    {
+     "word": "setiap",
+     "start": 28.52,
+     "end": 28.834
+    },
+    {
+     "word": "kali",
+     "start": 28.834,
+     "end": 29.123
+    },
+    {
+     "word": "gue",
+     "start": 29.123,
+     "end": 29.291
+    },
+    {
+     "word": "kunyah.",
+     "start": 29.291,
+     "end": 29.729
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Gue bayar, uangnya kembali masuk ke dompet.",
+   "start": 29.929,
+   "speechStart": 29.979,
+   "end": 32.511,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 29.979,
+     "end": 30.17
+    },
+    {
+     "word": "bayar,",
+     "start": 30.17,
+     "end": 30.589
+    },
+    {
+     "word": "uangnya",
+     "start": 30.589,
+     "end": 30.958
+    },
+    {
+     "word": "kembali",
+     "start": 30.958,
+     "end": 31.448
+    },
+    {
+     "word": "masuk",
+     "start": 31.448,
+     "end": 31.789
+    },
+    {
+     "word": "ke",
+     "start": 31.789,
+     "end": 31.966
+    },
+    {
+     "word": "dompet.",
+     "start": 31.966,
+     "end": 32.461
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Bu Tini bilang semua pulang ke kemarin.",
+   "start": 32.661,
+   "speechStart": 32.711,
+   "end": 35.225,
+   "words": [
+    {
+     "word": "Bu",
+     "start": 32.711,
+     "end": 32.895
+    },
+    {
+     "word": "Tini",
+     "start": 32.895,
+     "end": 33.236
+    },
+    {
+     "word": "bilang",
+     "start": 33.236,
+     "end": 33.606
+    },
+    {
+     "word": "semua",
+     "start": 33.606,
+     "end": 33.962
+    },
+    {
+     "word": "pulang",
+     "start": 33.962,
+     "end": 34.332
+    },
+    {
+     "word": "ke",
+     "start": 34.332,
+     "end": 34.516
+    },
+    {
+     "word": "kemarin.",
+     "start": 34.516,
+     "end": 35.175
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Di tengah jalan, pintu lift muncul sendiri.",
+   "start": 35.375,
+   "speechStart": 35.425,
+   "end": 37.879,
+   "words": [
+    {
+     "word": "Di",
+     "start": 35.425,
+     "end": 35.596
+    },
+    {
+     "word": "tengah",
+     "start": 35.596,
+     "end": 35.939
+    },
+    {
+     "word": "jalan,",
+     "start": 35.939,
+     "end": 36.346
+    },
+    {
+     "word": "pintu",
+     "start": 36.346,
+     "end": 36.676
+    },
+    {
+     "word": "lift",
+     "start": 36.676,
+     "end": 36.874
+    },
+    {
+     "word": "muncul",
+     "start": 36.874,
+     "end": 37.217
+    },
+    {
+     "word": "sendiri.",
+     "start": 37.217,
+     "end": 37.829
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Satpam muda menjaganya, persis satpam apartemen gue.",
+   "start": 38.029,
+   "speechStart": 38.079,
+   "end": 41.257,
+   "words": [
+    {
+     "word": "Satpam",
+     "start": 38.079,
+     "end": 38.439
+    },
+    {
+     "word": "muda",
+     "start": 38.439,
+     "end": 38.77
+    },
+    {
+     "word": "menjaganya,",
+     "start": 38.77,
+     "end": 39.501
+    },
+    {
+     "word": "persis",
+     "start": 39.501,
+     "end": 39.861
+    },
+    {
+     "word": "satpam",
+     "start": 39.861,
+     "end": 40.221
+    },
+    {
+     "word": "apartemen",
+     "start": 40.221,
+     "end": 40.872
+    },
+    {
+     "word": "gue.",
+     "start": 40.872,
+     "end": 41.207
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Dia bilang, lantai empat belas bukan lantai turun.",
+   "start": 41.407,
+   "speechStart": 41.457,
+   "end": 44.274,
+   "words": [
+    {
+     "word": "Dia",
+     "start": 41.457,
+     "end": 41.643
+    },
+    {
+     "word": "bilang,",
+     "start": 41.643,
+     "end": 42.066
+    },
+    {
+     "word": "lantai",
+     "start": 42.066,
+     "end": 42.412
+    },
+    {
+     "word": "empat",
+     "start": 42.412,
+     "end": 42.744
+    },
+    {
+     "word": "belas",
+     "start": 42.744,
+     "end": 43.077
+    },
+    {
+     "word": "bukan",
+     "start": 43.077,
+     "end": 43.409
+    },
+    {
+     "word": "lantai",
+     "start": 43.409,
+     "end": 43.755
+    },
+    {
+     "word": "turun.",
+     "start": 43.755,
+     "end": 44.224
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Itu lantai tempat gue tinggal besok.",
+   "start": 44.424,
+   "speechStart": 44.474,
+   "end": 46.781,
+   "words": [
+    {
+     "word": "Itu",
+     "start": 44.474,
+     "end": 44.817
+    },
+    {
+     "word": "lantai",
+     "start": 44.817,
+     "end": 45.205
+    },
+    {
+     "word": "tempat",
+     "start": 45.205,
+     "end": 45.593
+    },
+    {
+     "word": "gue",
+     "start": 45.593,
+     "end": 45.802
+    },
+    {
+     "word": "tinggal",
+     "start": 45.802,
+     "end": 46.205
+    },
+    {
+     "word": "besok.",
+     "start": 46.205,
+     "end": 46.731
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Lalu diriku yang besok datang jalan maju.",
+   "start": 46.931,
+   "speechStart": 46.981,
+   "end": 49.601,
+   "words": [
+    {
+     "word": "Lalu",
+     "start": 46.981,
+     "end": 47.316
+    },
+    {
+     "word": "diriku",
+     "start": 47.316,
+     "end": 47.804
+    },
+    {
+     "word": "yang",
+     "start": 47.804,
+     "end": 48.013
+    },
+    {
+     "word": "besok",
+     "start": 48.013,
+     "end": 48.362
+    },
+    {
+     "word": "datang",
+     "start": 48.362,
+     "end": 48.725
+    },
+    {
+     "word": "jalan",
+     "start": 48.725,
+     "end": 49.073
+    },
+    {
+     "word": "maju.",
+     "start": 49.073,
+     "end": 49.551
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "text": "Cuma dia yang tidak berjalan mundur.",
+   "start": 49.751,
+   "speechStart": 49.801,
+   "end": 51.832,
+   "words": [
+    {
+     "word": "Cuma",
+     "start": 49.801,
+     "end": 50.115
+    },
+    {
+     "word": "dia",
+     "start": 50.115,
+     "end": 50.298
+    },
+    {
+     "word": "yang",
+     "start": 50.298,
+     "end": 50.495
+    },
+    {
+     "word": "tidak",
+     "start": 50.495,
+     "end": 50.822
+    },
+    {
+     "word": "berjalan",
+     "start": 50.822,
+     "end": 51.307
+    },
+    {
+     "word": "mundur.",
+     "start": 51.307,
+     "end": 51.782
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "text": "Dia kasih kunci kamarku, masih terasa hangat.",
+   "start": 51.982,
+   "speechStart": 52.032,
+   "end": 54.654,
+   "words": [
+    {
+     "word": "Dia",
+     "start": 52.032,
+     "end": 52.21
+    },
+    {
+     "word": "kasih",
+     "start": 52.21,
+     "end": 52.528
+    },
+    {
+     "word": "kunci",
+     "start": 52.528,
+     "end": 52.847
+    },
+    {
+     "word": "kamarku,",
+     "start": 52.847,
+     "end": 53.379
+    },
+    {
+     "word": "masih",
+     "start": 53.379,
+     "end": 53.697
+    },
+    {
+     "word": "terasa",
+     "start": 53.697,
+     "end": 54.142
+    },
+    {
+     "word": "hangat.",
+     "start": 54.142,
+     "end": 54.604
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "text": "Liftnya muncul lagi, pintunya terbuka pelan sekali.",
+   "start": 54.804,
+   "speechStart": 54.854,
+   "end": 57.729,
+   "words": [
+    {
+     "word": "Liftnya",
+     "start": 54.854,
+     "end": 55.192
+    },
+    {
+     "word": "muncul",
+     "start": 55.192,
+     "end": 55.517
+    },
+    {
+     "word": "lagi,",
+     "start": 55.517,
+     "end": 55.889
+    },
+    {
+     "word": "pintunya",
+     "start": 55.889,
+     "end": 56.351
+    },
+    {
+     "word": "terbuka",
+     "start": 56.351,
+     "end": 56.801
+    },
+    {
+     "word": "pelan",
+     "start": 56.801,
+     "end": 57.113
+    },
+    {
+     "word": "sekali.",
+     "start": 57.113,
+     "end": 57.679
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "text": "Isinya bukan kabin, tapi ruang tamuku sendiri.",
+   "start": 57.879,
+   "speechStart": 57.929,
+   "end": 60.639,
+   "words": [
+    {
+     "word": "Isinya",
+     "start": 57.929,
+     "end": 58.368
+    },
+    {
+     "word": "bukan",
+     "start": 58.368,
+     "end": 58.682
+    },
+    {
+     "word": "kabin,",
+     "start": 58.682,
+     "end": 59.068
+    },
+    {
+     "word": "tapi",
+     "start": 59.068,
+     "end": 59.369
+    },
+    {
+     "word": "ruang",
+     "start": 59.369,
+     "end": 59.569
+    },
+    {
+     "word": "tamuku",
+     "start": 59.569,
+     "end": 60.009
+    },
+    {
+     "word": "sendiri.",
+     "start": 60.009,
+     "end": 60.589
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "text": "Diriku besok sudah duduk di sofa, menatap gue.",
+   "start": 60.789,
+   "speechStart": 60.839,
+   "end": 63.502,
+   "words": [
+    {
+     "word": "Diriku",
+     "start": 60.839,
+     "end": 61.268
+    },
+    {
+     "word": "besok",
+     "start": 61.268,
+     "end": 61.575
+    },
+    {
+     "word": "sudah",
+     "start": 61.575,
+     "end": 61.882
+    },
+    {
+     "word": "duduk",
+     "start": 61.882,
+     "end": 62.188
+    },
+    {
+     "word": "di",
+     "start": 62.188,
+     "end": 62.348
+    },
+    {
+     "word": "sofa,",
+     "start": 62.348,
+     "end": 62.713
+    },
+    {
+     "word": "menatap",
+     "start": 62.713,
+     "end": 63.154
+    },
+    {
+     "word": "gue.",
+     "start": 63.154,
+     "end": 63.452
+    }
+   ]
+  }
+ ]
+}
