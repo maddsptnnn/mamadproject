@@ -443,8 +443,8 @@ export default {
     const wide=(side=1)=>cam([side*(4.6-bp*1.2),7.8-bp*0.5,23.5-bp*1.9],[side*bp*0.5,5.8,-1.5],62)
     const mid=(side=1)=>cam([side*(7.0-bp*1.4),6.4-bp*0.4,18.5-bp*1.6],[0.2,5.2,-0.6],58)
     const low=(side=1)=>cam([side*5.5,3.4-bp*0.3,19-bp*2],[0,7.5,-2],60) // low angle dominan lift/gedung
-    const crowdBack=(faces)=>{const cs=[S.tini,S.sinta,S.ibu]; const xs=[-8.8,10.4,3.6]
-      cs.forEach((c,i)=>{const drift=(bp*3.2)*(i===1?-1:1); show(c,xs[i]+drift*(i===1?1:-1)*0.6,0,i===2?2.6:0.8,(i===1?-95:95),F(n,faces[i])); backWalk(c,0,i*2.1)})}
+    const crowdBack=(faces)=>{const cs=[S.tini,S.sinta,S.ibu]; const xs=[-8.8,11.6,-13.4]
+      cs.forEach((c,i)=>{const drift=(bp*3.2)*(i===1?-1:1); show(c,xs[i]+drift*(i===1?1:-1)*0.6,0,i===2?2.8:0.8,(i===1?-95:95),F(n,faces[i])); backWalk(c,0,i*2.1)})}
 
     const doorP=(amt)=>{S.pintu.userData.doorL.position.x=-2.65-amt*4.7; S.pintu.userData.doorR.position.x=2.65+amt*4.7}
     const laughFace=(c)=>{/* ketawa = ekspresi saja, badan tenang (standar Achmad) */}
@@ -521,7 +521,7 @@ export default {
       }else if(k===6){
         put(S.tiang,-5.2,0,6.4)
         const hit=bp>0.62
-        show(S.mamad,hit?-3.8:-0.2-bp*5.6,0,8.0,hit?38:95,F(n,['determined','oh','shock'])); if(!hit)backWalk(S.mamad,0,0.4); else up(S.mamad,30)
+        show(S.mamad,hit?-3.8:-1.4-bp*3.8,0,8.0,hit?38:95,F(n,['determined','oh','shock'])); if(!hit)backWalk(S.mamad,0,0.4); else up(S.mamad,30)
         cam([-6.5+bp*1.5,6.2,18.5],[-2.6,5.8,1.8],56)
       }else if(k===7){
         put(S.tiang,-5.2,0,6.4)
