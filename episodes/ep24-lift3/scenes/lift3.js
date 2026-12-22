@@ -278,7 +278,7 @@ export default {
     setThree(THREE); await loadFonts()
     await loadModels(['rumah_kampung','house_suburban','pagar_kebun','mailbox','flower_planter'])
     const w=world({kind:'suburb',theme:'day',seed:2424,clearStage:{x:0,z:0,rx:36,rz:28}})
-    scene.add(w.root); scene.fog=w.fog
+    scene.add(w.root); w.root.visible=false; scene.fog=w.fog // set hand-built menutup panggung; dressing suburb jangan nyusup
     const S={mood:w.mood,mouth:await loadMouth(),world:w}
     const L=life(w,{people:0,cars:0,seed:242,stage:[[0,2,16]]}); scene.add(L.root); S.life=L
     const C=(o)=>{const c=Classic(o); scene.add(c.root); return c}
@@ -366,10 +366,10 @@ export default {
     if(k===22){pulse('0',1.15,0.25,4.5); btn['13'].scale.setScalar(0.25); btn['13'].material.color.set('#3a3f4a')}
     const wide=(side=1)=>cam([side*(4.6-bp*1.2),7.8-bp*0.5,24.5-bp*1.9],[side*bp*0.5,5.8,-1.5],62)
     const mid=(side=1)=>cam([side*(6.8-bp*1.4),6.4-bp*0.4,18.5-bp*1.6],[0.2,5.2,-0.6],58)
-    const crowd=(faces,back=false)=>{const cs=[S.tini,S.sinta,S.ibu]; const xs=[-9.5,10.5,4.2]
+    const crowd=(faces,back=false)=>{const cs=[S.tini,S.sinta,S.ibu]; const xs=[-9.5,10.5,-0.6]
       cs.forEach((c,i)=>{const dir=back?-1:1; const drift=bp*3.0*dir*(i===1?-1:1);
         show(c,xs[i]+drift,0,i===2?2.8:0.9,(i===1?-95:95)*(back?-1:1),F(n,faces[i])); c.walk(t*6.4+i*2.1,30); breathe(c,i)})}
-    const sitBesok=(face)=>{d.sit(S.besok,3.2,2.55,-3.1,6,face); breathe(S.besok,2)}
+    const sitBesok=(face)=>{d.sit(S.besok,3.2,3.65,-3.0,6,face); breathe(S.besok,2)}
 
     if(k<=11||k===15){ // ruang tamu di dalam lift
       put(S.rumah,0,0,0)
@@ -384,7 +384,7 @@ export default {
       }else if(k===2){
         show(S.mamad,-1.6,0,5.2,18,F(n,['oh','shock','scared'])); point(S.mamad,28)
         sitBesok(F(n,['neutral','oh','neutral'])); gest(S.besok,4)
-        cam([-3.5+bp*1.5,5.8,15.5-bp*2],[2.6,4.2,1.5],56) // push ke meja teh/teko
+        cam([-2.2+bp*1.2,5.8,16.5-bp*2],[2.2,4.2,1.5],56) // push ke meja teh/teko
       }else if(k===3){put(S.signMuda,0,20.4,-6.5)
         show(S.mamad,-2.4,0,4.8,14,F(n,['oh','shock','oh'])); point(S.mamad,18)
         sitBesok(F(n,['neutral','oh','neutral'])); gest(S.besok,4)
@@ -400,7 +400,7 @@ export default {
       }else if(k===6){
         show(S.mamad,-3.2,0,5.9,16,F(n,['oh','worried','scared'])); sad(S.mamad,10)
         sitBesok(F(n,['determined','oh','determined'])); pointL(S.besok,-18)
-        mid(1)
+        mid(-1)
       }else if(k===7){
         show(S.mamad,-3.2,0,5.9,14,F(n,['oh','worried','oh'])); shrug(S.mamad,10)
         sitBesok(F(n,['neutral','oh','determined'])); gest(S.besok,4)
@@ -408,21 +408,21 @@ export default {
       }else if(k===8){
         show(S.mamad,-3.2,0,5.9,16,F(n,['worried','oh','scared'])); sad(S.mamad,10)
         sitBesok(F(n,['determined','oh','determined'])); warn(S.besok,-8)
-        mid(1)
+        mid(-1)
       }else if(k===9){put(S.signJangan,0,20.6,-6.5)
         show(S.mamad,-3.2,0,5.9,16,F(n,['scared','oh','shock'])); sad(S.mamad,10)
         sitBesok(F(n,['determined','determined','neutral'])); warn(S.besok,-8)
         if(n>=1)d.closeUp(S.besok,{side:-14,tight:1.0}); else mid(-1)
       }else if(k===10){
         put(S.panel,-0.6,0.4,-5.6,0,0.35+bp*0.65) // panel muncul di samping TV
-        show(S.mamad,-4.6,0,4.8,16,F(n,['oh','shock','scared'])); point(S.mamad,24)
+        show(S.mamad,-3.8,0,5.2,16,F(n,['oh','shock','scared'])); point(S.mamad,24)
         sitBesok(F(n,['neutral','oh','determined'])); gest(S.besok,4)
         cam([-5+bp*2,6.6,19-bp*2.5],[-0.6,6.2,-4],58)
       }else if(k===11){put(S.signPilih,0,20.6,-6.5)
         put(S.panel,0.4,0.2,-4.6,0,1.05)
-        show(S.mamad,-4.8,0,4.6,18,F(n,['oh','shock','determined'])); point(S.mamad,26)
-        show(S.besok,5.6,0,4.2,-18,F(n,['determined','oh','determined'])); pointL(S.besok,-24)
-        cam([0,6.8,20-bp*3],[0.2,6.4,-3.5],58) // push ke panel 1 vs 13
+        show(S.mamad,-4.2,0,5.2,18,F(n,['oh','shock','determined'])); point(S.mamad,26)
+        show(S.besok,4.8,0,5.0,-18,F(n,['determined','oh','determined'])); pointL(S.besok,-24)
+        cam([0,7.0,23.5-bp*2.5],[0.2,6.2,-3.5],60) // push ke panel 1 vs 13
       }else if(k===15){
         put(S.panel,0.4,0.2,-4.6,0,1.0)
         show(S.mamad,-4.4,0,4.6,16,F(n,['determined','oh','determined'])); gest(S.mamad,14)
@@ -454,7 +454,7 @@ export default {
       put(S.lobi,0,0,0); put(S.panel,7.6,0.2,-5.2,0,0.95)
       S.lobi.userData.doorL.position.x=-4.6; S.lobi.userData.doorR.position.x=4.6
       if(k===13){
-        show(S.satpamMuda,1.8,0,4.4,-12,F(n,['neutral','determined','neutral'])); warn(S.satpamMuda,-10)
+        show(S.satpamMuda,2.2,0,4.8,-12,F(n,['neutral','determined','neutral'])); warn(S.satpamMuda,-10)
         show(S.mamad,-4.6,0,4.8,16,F(n,['oh','shock','scared'])); point(S.mamad,22)
         mid(1)
       }else{put(S.signItuGue,0,20.6,-6.5)
@@ -468,7 +468,7 @@ export default {
       S.kabin.position.x=shake
       show(S.mamad,-3.6,0,4.6,16,F(n,['determined','oh','smile'])); point(S.mamad,28)
       show(S.besok,3.4,0,4.4,-18,F(n,['determined','oh','smile'])); point(S.besok,20)
-      if(k===16)cam([-3+bp*3,6.6,19-bp*3],[2.5,6.2,-3],58) // push dua tangan ke tombol 1
+      if(k===16)cam([-3+bp*2,6.8,21.5-bp*2.5],[0.8,6.2,-3],60) // push dua tangan ke tombol 1
       else cam([4-bp*3,7.6-bp*1.2,21-bp*2],[-1,7.5,-4],60) // turun: langit/atap lewat jendela
     }else{ // lobi pagi 20-22
       put(S.lobi,0,0,0); put(S.panel,7.6,0.2,-5.2,0,1.0)
@@ -477,16 +477,16 @@ export default {
       if(k===20){
         show(S.mamad,-1.2+bp*1.2,0,1.5+bp*3.4,8,F(n,['oh','smile','happy'])); S.mamad.walk(t*6.8,30); breathe(S.mamad,1)
         show(S.besok,5.2,0,3.2,-16,F(n,['smile','oh','happy'])); gest(S.besok,-12)
-        show(S.satpam,-6.4,0,4.2,16,F(n,['smile','happy','smile'])); gest(S.satpam,12)
+        show(S.satpam,-5.4,0,4.6,16,F(n,['smile','happy','smile'])); gest(S.satpam,12)
         wide(-1)
       }else if(k===21){put(S.signHilang,0,20.6,-6.5)
-        show(S.satpam,-4.8,0,4.4,16,F(n,['smile','happy','smile'])); gest(S.satpam,14)
-        show(S.mamad,1.2,0,4.8,-6,F(n,['oh','smile','happy'])); point(S.mamad,18)
-        mid(1)
+        show(S.satpam,-6.6,0,3.4,16,F(n,['smile','happy','smile'])); gest(S.satpam,14)
+        show(S.mamad,0.6,0,5.2,-6,F(n,['oh','smile','happy'])); point(S.mamad,18)
+        mid(-1)
       }else{put(S.signNol,0,20.6,-6.5)
         show(S.mamad,-2.6,0,4.8,24,F(n,['oh','smirk','smile'])); shrug(S.mamad,30) // pura-pura tidak lihat
         show(S.satpam,-7.2,0,3.6,16,F(n,['smile','oh','smile'])); gest(S.satpam,12)
-        if(n>=1)cam([3.5-bp*1.2,6.2,16-bp*3.5],[4.6,5.4,-3.8],54) // extreme push tombol 0
+        if(n>=1){d.allowEmpty(); cam([2.2-bp*0.8,6.4,19.5-bp*2.5],[3.6,5.6,-3.8],56)} // extreme push tombol 0
         else mid(-1)
       }
     }
