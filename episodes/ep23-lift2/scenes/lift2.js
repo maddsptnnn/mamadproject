@@ -515,7 +515,7 @@ export default {
         show(S.tini,-12.5-bp*2,0,0.6,95,F(n,['neutral','oh','neutral'])); backWalk(S.tini,0,0.7)
         mid(-1)
       }else if(k===5){
-        show(S.mamad,3.2-bp*4.2,0,3.6,95,F(n,['determined','oh','determined'])); backWalk(S.mamad,0,0.4)
+        show(S.mamad,2.6-bp*3.8,0,3.6,95,F(n,['determined','oh','determined'])); backWalk(S.mamad,0,0.4)
         crowdBack([['neutral','worried','oh'],['smile','oh','worried'],['neutral','oh','scared']])
         cam([-6+bp*3.5,6.2,18.5],[-0.5-bp*2,5.2,1],58)
       }else if(k===6){
@@ -548,8 +548,8 @@ export default {
         show(S.mamad,4.2,0,3.8,-16,F(n,['shock','oh','scared'])); up(S.mamad,-18)
         if(n>=1) d.closeUp(S.mamad,{side:-14,tight:1.05}); else mid(-1)
       }else if(k===17){
-        show(S.mamad2,7.5-bp*4.5,0,2.8,-95,F(n,['neutral','determined','neutral'])); S.mamad2.walk(t*7.0,32)
-        show(S.mamad,-4.6,0,3.8,18,F(n,['oh','shock','scared'])); point(S.mamad,24)
+        show(S.mamad2,6.0-bp*3.2,0,3.2,-95,F(n,['neutral','determined','neutral'])); S.mamad2.walk(t*7.0,32)
+        show(S.mamad,-3.4,0,4.2,18,F(n,['oh','shock','scared'])); point(S.mamad,24)
         crowdBack([['neutral','worried','oh'],['smile','oh','worried'],['neutral','oh','scared']])
         cam([6-bp*3.5,6.4,19],[0.5,5.4,1],58)
       }else if(k===18){
