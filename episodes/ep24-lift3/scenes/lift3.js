@@ -434,7 +434,7 @@ export default {
       if(k===12){put(S.signSelama,0,16.5,-6.5)
         show(S.mamad,-3.8,0,4.2,16,F(n,['scared','oh','shock'])); up(S.mamad,16)
         show(S.satpamMuda,5.4-bp*1.6,0,1.8,-95,F(n,['neutral','oh','neutral'])); S.satpamMuda.walk(t*6.4,30); breathe(S.satpamMuda,1)
-        crowd([['neutral','worried','oh'],['smile','oh','worried'],['neutral','oh','scared']],true)
+        crowd([['neutral','worried','oh'],['smile','oh','worried'],['neutral','oh','scared']],true); S.ibu.root.visible=false
         wide(-1)
       }else if(k===18){put(S.signMaju,0,16.5,-6.5)
         put(S.mobil,-11+bp*15,0,7.2,0,0.92); S.mobil.userData.wheels.forEach(w=>w.rotation.z+=0.3)
@@ -480,11 +480,11 @@ export default {
         show(S.satpam,-5.4,0,4.6,16,F(n,['smile','happy','smile'])); gest(S.satpam,12)
         wide(-1)
       }else if(k===21){put(S.signHilang,0,20.6,-6.5)
-        show(S.satpam,-6.6,0,3.4,16,F(n,['smile','happy','smile'])); gest(S.satpam,14)
+        show(S.satpam,-5.6,0,4.9,16,F(n,['smile','happy','smile'])); gest(S.satpam,14)
         show(S.mamad,0.6,0,5.2,-6,F(n,['oh','smile','happy'])); point(S.mamad,18)
         mid(-1)
       }else{put(S.signNol,0,20.6,-6.5)
-        show(S.mamad,-2.6,0,4.8,24,F(n,['oh','smirk','smile'])); shrug(S.mamad,30) // pura-pura tidak lihat
+        show(S.mamad,-1.2,0,5.4,24,F(n,['oh','smirk','smile'])); shrug(S.mamad,30) // pura-pura tidak lihat
         show(S.satpam,-7.2,0,3.6,16,F(n,['smile','oh','smile'])); gest(S.satpam,12)
         if(n>=1){d.allowEmpty(); cam([2.2-bp*0.8,6.4,19.5-bp*2.5],[3.6,5.6,-3.8],56)} // extreme push tombol 0
         else mid(-1)
