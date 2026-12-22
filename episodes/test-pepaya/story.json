@@ -1,0 +1,285 @@
+{
+ "title": "Pohon Pepaya Gue Tumbuh Ngikutin Tinggi Pemiliknya! (TES)",
+ "format": "vertical",
+ "fps": 30,
+ "captions": false,
+ "mode": "narrator",
+ "render": {
+  "preset": "cpu-vivid"
+ },
+ "voice": {
+  "provider": "import",
+  "language": "id-ID",
+  "align": "none",
+  "paceWpm": [
+   150,
+   165
+  ]
+ },
+ "music": "audio/lofi-loop.mp3",
+ "musicVolume": 0.11,
+ "sound": {
+  "bed": "city",
+  "music": -15
+ },
+ "keys": [
+  "pepaya",
+  "pemiliknya",
+  "ketawa",
+  "tiang",
+  "tangga",
+  "ember",
+  "bengkokkan",
+  "sujud",
+  "pinggang",
+  "duduk",
+  "krek",
+  "patah",
+  "ngikutin"
+ ],
+ "caption": {
+  "words": 1,
+  "y": 0.7
+ },
+ "places": [
+  {
+   "name": "tepi sawah cerah berlapis: petak padi, pematang tanah, pohon pepaya, tiang listrik, rumah kampung",
+   "lines": [
+    "1-14"
+   ],
+   "build": "hand",
+   "models": [],
+   "why": "set sawah + pohon pepaya bengkok/patah hand-built sesuai referensi visual, tidak ada kit sawah pepaya"
+  }
+ ],
+ "beats": [
+  {
+   "line": "Di kota gue, pohon pepaya tumbuh ngikutin tinggi pemiliknya, bukan ngikutin pupuk.",
+   "scene": "pepaya",
+   "style": "town",
+   "actions": [
+    {
+     "label": "a1",
+     "word": "pepaya"
+    },
+    {
+     "label": "a2",
+     "word": "pemiliknya"
+    }
+   ]
+  },
+  {
+   "line": "Gue nanam bibit sekecil penggaris di tepi sawah, Pak RT langsung ketawa.",
+   "scene": "pepaya",
+   "style": "town",
+   "actions": [
+    {
+     "label": "a1",
+     "word": "nanam"
+    },
+    {
+     "label": "a2",
+     "word": "ketawa"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "group_laugh",
+     "at": "ketawa"
+    }
+   ]
+  },
+  {
+   "line": "Pohon dia setinggi tiang listrik, katanya buahnya bakal turun sendiri kalau sudah bosan.",
+   "scene": "pepaya",
+   "style": "town",
+   "actions": [
+    {
+     "label": "a1",
+     "word": "tiang"
+    },
+    {
+     "label": "a2",
+     "word": "turun"
+    }
+   ]
+  },
+  {
+   "line": "Seminggu kemudian, pohon Pak RT naik sampai nyentuh kabel listrik.",
+   "scene": "pepaya",
+   "style": "town",
+   "actions": [
+    {
+     "label": "a1",
+     "word": "naik"
+    },
+    {
+     "label": "a2",
+     "word": "kabel"
+    }
+   ]
+  },
+  {
+   "line": "Dia panen pakai tangga, galah, dan doa yang lebih panjang.",
+   "scene": "pepaya",
+   "style": "town",
+   "actions": [
+    {
+     "label": "a1",
+     "word": "tangga"
+    },
+    {
+     "label": "a2",
+     "word": "doa"
+    }
+   ]
+  },
+  {
+   "line": "Satu pepaya jatuh masuk ember, embernya mental, lalu kabur ke pematang.",
+   "scene": "pepaya",
+   "style": "town",
+   "actions": [
+    {
+     "label": "a1",
+     "word": "jatuh"
+    },
+    {
+     "label": "a2",
+     "word": "kabur"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "jatuh"
+    }
+   ]
+  },
+  {
+   "line": "Pohon gue tetap pendek, karena pemiliknya juga nggak tinggi-tinggi amat.",
+   "scene": "pepaya",
+   "style": "town",
+   "actions": [
+    {
+     "label": "a1",
+     "word": "pendek"
+    },
+    {
+     "label": "a2",
+     "word": "pemiliknya"
+    }
+   ]
+  },
+  {
+   "line": "Jadi gue bengkokkan batang mudanya menyamping, lalu gue sangga pakai kayu.",
+   "scene": "pepaya",
+   "style": "town",
+   "actions": [
+    {
+     "label": "a1",
+     "word": "bengkokkan"
+    },
+    {
+     "label": "a2",
+     "word": "sangga"
+    }
+   ]
+  },
+  {
+   "line": "Pak RT bilang pohon gue lagi sujud, minta ampun sama tanah.",
+   "scene": "pepaya",
+   "style": "town",
+   "actions": [
+    {
+     "label": "a1",
+     "word": "sujud"
+    },
+    {
+     "label": "a2",
+     "word": "tanah"
+    }
+   ]
+  },
+  {
+   "line": "Besoknya buahnya tumbuh setinggi pinggang, berhenti di depan tangan gue.",
+   "scene": "pepaya",
+   "style": "town",
+   "actions": [
+    {
+     "label": "a1",
+     "word": "pinggang"
+    },
+    {
+     "label": "a2",
+     "word": "tangan"
+    }
+   ]
+  },
+  {
+   "line": "Gue panen sambil duduk, nggak pakai tangga, nggak pakai drama.",
+   "scene": "pepaya",
+   "style": "town",
+   "actions": [
+    {
+     "label": "a1",
+     "word": "duduk"
+    },
+    {
+     "label": "a2",
+     "word": "drama"
+    }
+   ]
+  },
+  {
+   "line": "Angin sore datang, pohon Pak RT bunyi krek, lalu patah jatuh ke sawah.",
+   "scene": "pepaya",
+   "style": "town",
+   "actions": [
+    {
+     "label": "a1",
+     "word": "krek"
+    },
+    {
+     "label": "a2",
+     "word": "patah"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "patah"
+    }
+   ]
+  },
+  {
+   "line": "Pak RT minta diajari caranya, tapi pohon dia sudah keburu tinggi.",
+   "scene": "pepaya",
+   "style": "town",
+   "actions": [
+    {
+     "label": "a1",
+     "word": "diajari"
+    },
+    {
+     "label": "a2",
+     "word": "tinggi"
+    }
+   ]
+  },
+  {
+   "line": "Sekarang pohon gue ngikutin pulang, buahnya cuma mau dipetik sambil jalan.",
+   "scene": "pepaya",
+   "style": "town",
+   "actions": [
+    {
+     "label": "a1",
+     "word": "ngikutin"
+    },
+    {
+     "label": "a2",
+     "word": "jalan"
+    }
+   ]
+  }
+ ]
+}
