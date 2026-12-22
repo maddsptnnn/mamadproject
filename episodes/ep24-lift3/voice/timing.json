@@ -1,0 +1,1009 @@
+{
+ "provider": "imported-lines",
+ "voice": "23 per-line files",
+ "duration": 62.776,
+ "lines": [
+  {
+   "index": 0,
+   "text": "Gue masuk lift, isinya ruang tamu rumah gue.",
+   "start": 0,
+   "speechStart": 0.05,
+   "end": 2.615,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 0.05,
+     "end": 0.241
+    },
+    {
+     "word": "masuk",
+     "start": 0.241,
+     "end": 0.583
+    },
+    {
+     "word": "lift,",
+     "start": 0.583,
+     "end": 0.867
+    },
+    {
+     "word": "isinya",
+     "start": 0.867,
+     "end": 1.345
+    },
+    {
+     "word": "ruang",
+     "start": 1.345,
+     "end": 1.564
+    },
+    {
+     "word": "tamu",
+     "start": 1.564,
+     "end": 1.892
+    },
+    {
+     "word": "rumah",
+     "start": 1.892,
+     "end": 2.233
+    },
+    {
+     "word": "gue.",
+     "start": 2.233,
+     "end": 2.565
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "text": "Sofa, televisi, dapur, semuanya punya gue.",
+   "start": 2.765,
+   "speechStart": 2.815,
+   "end": 5.439,
+   "words": [
+    {
+     "word": "Sofa,",
+     "start": 2.815,
+     "end": 3.2
+    },
+    {
+     "word": "televisi,",
+     "start": 3.2,
+     "end": 3.872
+    },
+    {
+     "word": "dapur,",
+     "start": 3.872,
+     "end": 4.27
+    },
+    {
+     "word": "semuanya",
+     "start": 4.27,
+     "end": 4.75
+    },
+    {
+     "word": "punya",
+     "start": 4.75,
+     "end": 5.074
+    },
+    {
+     "word": "gue.",
+     "start": 5.074,
+     "end": 5.389
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Tapi teh di meja balik masuk ke teko.",
+   "start": 5.589,
+   "speechStart": 5.639,
+   "end": 7.989,
+   "words": [
+    {
+     "word": "Tapi",
+     "start": 5.639,
+     "end": 5.959
+    },
+    {
+     "word": "teh",
+     "start": 5.959,
+     "end": 6.146
+    },
+    {
+     "word": "di",
+     "start": 6.146,
+     "end": 6.319
+    },
+    {
+     "word": "meja",
+     "start": 6.319,
+     "end": 6.64
+    },
+    {
+     "word": "balik",
+     "start": 6.64,
+     "end": 6.974
+    },
+    {
+     "word": "masuk",
+     "start": 6.974,
+     "end": 7.308
+    },
+    {
+     "word": "ke",
+     "start": 7.308,
+     "end": 7.481
+    },
+    {
+     "word": "teko.",
+     "start": 7.481,
+     "end": 7.939
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Foto di dinding pelan-pelan makin muda.",
+   "start": 8.139,
+   "speechStart": 8.189,
+   "end": 10.629,
+   "words": [
+    {
+     "word": "Foto",
+     "start": 8.189,
+     "end": 8.524
+    },
+    {
+     "word": "di",
+     "start": 8.524,
+     "end": 8.705
+    },
+    {
+     "word": "dinding",
+     "start": 8.705,
+     "end": 9.082
+    },
+    {
+     "word": "pelan-pelan",
+     "start": 9.082,
+     "end": 9.752
+    },
+    {
+     "word": "makin",
+     "start": 9.752,
+     "end": 10.101
+    },
+    {
+     "word": "muda.",
+     "start": 10.101,
+     "end": 10.579
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Jam dinding berputar mundur makin pelan.",
+   "start": 10.779,
+   "speechStart": 10.829,
+   "end": 13.162,
+   "words": [
+    {
+     "word": "Jam",
+     "start": 10.829,
+     "end": 11.023
+    },
+    {
+     "word": "dinding",
+     "start": 11.023,
+     "end": 11.399
+    },
+    {
+     "word": "berputar",
+     "start": 11.399,
+     "end": 11.913
+    },
+    {
+     "word": "mundur",
+     "start": 11.913,
+     "end": 12.274
+    },
+    {
+     "word": "makin",
+     "start": 12.274,
+     "end": 12.621
+    },
+    {
+     "word": "pelan.",
+     "start": 12.621,
+     "end": 13.112
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Diriku yang besok duduk di sofa.",
+   "start": 13.312,
+   "speechStart": 13.362,
+   "end": 15.261,
+   "words": [
+    {
+     "word": "Diriku",
+     "start": 13.362,
+     "end": 13.801
+    },
+    {
+     "word": "yang",
+     "start": 13.801,
+     "end": 13.99
+    },
+    {
+     "word": "besok",
+     "start": 13.99,
+     "end": 14.304
+    },
+    {
+     "word": "duduk",
+     "start": 14.304,
+     "end": 14.618
+    },
+    {
+     "word": "di",
+     "start": 14.618,
+     "end": 14.781
+    },
+    {
+     "word": "sofa.",
+     "start": 14.781,
+     "end": 15.211
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Katanya besok gue tekan tombol tiga belas lagi.",
+   "start": 15.411,
+   "speechStart": 15.461,
+   "end": 17.918,
+   "words": [
+    {
+     "word": "Katanya",
+     "start": 15.461,
+     "end": 15.875
+    },
+    {
+     "word": "besok",
+     "start": 15.875,
+     "end": 16.163
+    },
+    {
+     "word": "gue",
+     "start": 16.163,
+     "end": 16.324
+    },
+    {
+     "word": "tekan",
+     "start": 16.324,
+     "end": 16.611
+    },
+    {
+     "word": "tombol",
+     "start": 16.611,
+     "end": 16.91
+    },
+    {
+     "word": "tiga",
+     "start": 16.91,
+     "end": 17.186
+    },
+    {
+     "word": "belas",
+     "start": 17.186,
+     "end": 17.473
+    },
+    {
+     "word": "lagi.",
+     "start": 17.473,
+     "end": 17.868
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Alasannya cuma satu, gue penasaran lagi.",
+   "start": 18.068,
+   "speechStart": 18.118,
+   "end": 20.821,
+   "words": [
+    {
+     "word": "Alasannya",
+     "start": 18.118,
+     "end": 18.754
+    },
+    {
+     "word": "cuma",
+     "start": 18.754,
+     "end": 19.079
+    },
+    {
+     "word": "satu,",
+     "start": 19.079,
+     "end": 19.482
+    },
+    {
+     "word": "gue",
+     "start": 19.482,
+     "end": 19.671
+    },
+    {
+     "word": "penasaran",
+     "start": 19.671,
+     "end": 20.307
+    },
+    {
+     "word": "lagi.",
+     "start": 20.307,
+     "end": 20.771
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Makanya dia datang untuk memperingatkan gue.",
+   "start": 20.971,
+   "speechStart": 21.021,
+   "end": 23.394,
+   "words": [
+    {
+     "word": "Makanya",
+     "start": 21.021,
+     "end": 21.48
+    },
+    {
+     "word": "dia",
+     "start": 21.48,
+     "end": 21.658
+    },
+    {
+     "word": "datang",
+     "start": 21.658,
+     "end": 21.99
+    },
+    {
+     "word": "untuk",
+     "start": 21.99,
+     "end": 22.308
+    },
+    {
+     "word": "memperingatkan",
+     "start": 22.308,
+     "end": 23.035
+    },
+    {
+     "word": "gue.",
+     "start": 23.035,
+     "end": 23.344
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Jangan turun besok, jangan kembali ke lift itu.",
+   "start": 23.544,
+   "speechStart": 23.594,
+   "end": 26.073,
+   "words": [
+    {
+     "word": "Jangan",
+     "start": 23.594,
+     "end": 23.903
+    },
+    {
+     "word": "turun",
+     "start": 23.903,
+     "end": 24.199
+    },
+    {
+     "word": "besok,",
+     "start": 24.199,
+     "end": 24.563
+    },
+    {
+     "word": "jangan",
+     "start": 24.563,
+     "end": 24.871
+    },
+    {
+     "word": "kembali",
+     "start": 24.871,
+     "end": 25.298
+    },
+    {
+     "word": "ke",
+     "start": 25.298,
+     "end": 25.451
+    },
+    {
+     "word": "lift",
+     "start": 25.451,
+     "end": 25.629
+    },
+    {
+     "word": "itu.",
+     "start": 25.629,
+     "end": 26.023
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Panel lift muncul di samping televisi.",
+   "start": 26.223,
+   "speechStart": 26.273,
+   "end": 28.649,
+   "words": [
+    {
+     "word": "Panel",
+     "start": 26.273,
+     "end": 26.631
+    },
+    {
+     "word": "lift",
+     "start": 26.631,
+     "end": 26.846
+    },
+    {
+     "word": "muncul",
+     "start": 26.846,
+     "end": 27.219
+    },
+    {
+     "word": "di",
+     "start": 27.219,
+     "end": 27.405
+    },
+    {
+     "word": "samping",
+     "start": 27.405,
+     "end": 27.792
+    },
+    {
+     "word": "televisi.",
+     "start": 27.792,
+     "end": 28.599
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Tombol satu dan tiga belas sama-sama menyala.",
+   "start": 28.799,
+   "speechStart": 28.849,
+   "end": 31.39,
+   "words": [
+    {
+     "word": "Tombol",
+     "start": 28.849,
+     "end": 29.163
+    },
+    {
+     "word": "satu",
+     "start": 29.163,
+     "end": 29.453
+    },
+    {
+     "word": "dan",
+     "start": 29.453,
+     "end": 29.622
+    },
+    {
+     "word": "tiga",
+     "start": 29.622,
+     "end": 29.911
+    },
+    {
+     "word": "belas",
+     "start": 29.911,
+     "end": 30.213
+    },
+    {
+     "word": "sama-sama",
+     "start": 30.213,
+     "end": 30.781
+    },
+    {
+     "word": "menyala.",
+     "start": 30.781,
+     "end": 31.34
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Tekan tiga belas, tinggal di kota mundur selamanya.",
+   "start": 31.54,
+   "speechStart": 31.59,
+   "end": 34.537,
+   "words": [
+    {
+     "word": "Tekan",
+     "start": 31.59,
+     "end": 31.909
+    },
+    {
+     "word": "tiga",
+     "start": 31.909,
+     "end": 32.215
+    },
+    {
+     "word": "belas,",
+     "start": 32.215,
+     "end": 32.608
+    },
+    {
+     "word": "tinggal",
+     "start": 32.608,
+     "end": 32.953
+    },
+    {
+     "word": "di",
+     "start": 32.953,
+     "end": 33.118
+    },
+    {
+     "word": "kota",
+     "start": 33.118,
+     "end": 33.425
+    },
+    {
+     "word": "mundur",
+     "start": 33.425,
+     "end": 33.756
+    },
+    {
+     "word": "selamanya.",
+     "start": 33.756,
+     "end": 34.487
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Gue bakal jadi satpam muda penjaga lift.",
+   "start": 34.687,
+   "speechStart": 34.737,
+   "end": 37.274,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 34.737,
+     "end": 34.937
+    },
+    {
+     "word": "bakal",
+     "start": 34.937,
+     "end": 35.294
+    },
+    {
+     "word": "jadi",
+     "start": 35.294,
+     "end": 35.636
+    },
+    {
+     "word": "satpam",
+     "start": 35.636,
+     "end": 36.007
+    },
+    {
+     "word": "muda",
+     "start": 36.007,
+     "end": 36.35
+    },
+    {
+     "word": "penjaga",
+     "start": 36.35,
+     "end": 36.864
+    },
+    {
+     "word": "lift.",
+     "start": 36.864,
+     "end": 37.224
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Ternyata satpam muda itu gue, putaran sebelumnya.",
+   "start": 37.424,
+   "speechStart": 37.474,
+   "end": 40.142,
+   "words": [
+    {
+     "word": "Ternyata",
+     "start": 37.474,
+     "end": 37.909
+    },
+    {
+     "word": "satpam",
+     "start": 37.909,
+     "end": 38.214
+    },
+    {
+     "word": "muda",
+     "start": 38.214,
+     "end": 38.496
+    },
+    {
+     "word": "itu",
+     "start": 38.496,
+     "end": 38.765
+    },
+    {
+     "word": "gue,",
+     "start": 38.765,
+     "end": 38.997
+    },
+    {
+     "word": "putaran",
+     "start": 38.997,
+     "end": 39.42
+    },
+    {
+     "word": "sebelumnya.",
+     "start": 39.42,
+     "end": 40.092
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Diriku yang besok berdiri di samping gue.",
+   "start": 40.292,
+   "speechStart": 40.342,
+   "end": 42.539,
+   "words": [
+    {
+     "word": "Diriku",
+     "start": 40.342,
+     "end": 40.771
+    },
+    {
+     "word": "yang",
+     "start": 40.771,
+     "end": 40.955
+    },
+    {
+     "word": "besok",
+     "start": 40.955,
+     "end": 41.261
+    },
+    {
+     "word": "berdiri",
+     "start": 41.261,
+     "end": 41.702
+    },
+    {
+     "word": "di",
+     "start": 41.702,
+     "end": 41.861
+    },
+    {
+     "word": "samping",
+     "start": 41.861,
+     "end": 42.192
+    },
+    {
+     "word": "gue.",
+     "start": 42.192,
+     "end": 42.489
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Kami tekan tombol satu, dua tangan bersama.",
+   "start": 42.689,
+   "speechStart": 42.739,
+   "end": 45.308,
+   "words": [
+    {
+     "word": "Kami",
+     "start": 42.739,
+     "end": 43.055
+    },
+    {
+     "word": "tekan",
+     "start": 43.055,
+     "end": 43.385
+    },
+    {
+     "word": "tombol",
+     "start": 43.385,
+     "end": 43.728
+    },
+    {
+     "word": "satu,",
+     "start": 43.728,
+     "end": 44.12
+    },
+    {
+     "word": "dua",
+     "start": 44.12,
+     "end": 44.305
+    },
+    {
+     "word": "tangan",
+     "start": 44.305,
+     "end": 44.648
+    },
+    {
+     "word": "bersama.",
+     "start": 44.648,
+     "end": 45.258
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Lift turun melewati langit dan atap apartemen.",
+   "start": 45.458,
+   "speechStart": 45.508,
+   "end": 48.174,
+   "words": [
+    {
+     "word": "Lift",
+     "start": 45.508,
+     "end": 45.697
+    },
+    {
+     "word": "turun",
+     "start": 45.697,
+     "end": 46.013
+    },
+    {
+     "word": "melewati",
+     "start": 46.013,
+     "end": 46.593
+    },
+    {
+     "word": "langit",
+     "start": 46.593,
+     "end": 46.922
+    },
+    {
+     "word": "dan",
+     "start": 46.922,
+     "end": 47.098
+    },
+    {
+     "word": "atap",
+     "start": 47.098,
+     "end": 47.401
+    },
+    {
+     "word": "apartemen.",
+     "start": 47.401,
+     "end": 48.124
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "text": "Di bawah, kota berjalan maju lagi.",
+   "start": 48.324,
+   "speechStart": 48.374,
+   "end": 50.832,
+   "words": [
+    {
+     "word": "Di",
+     "start": 48.374,
+     "end": 48.566
+    },
+    {
+     "word": "bawah,",
+     "start": 48.566,
+     "end": 49.02
+    },
+    {
+     "word": "kota",
+     "start": 49.02,
+     "end": 49.375
+    },
+    {
+     "word": "berjalan",
+     "start": 49.375,
+     "end": 49.921
+    },
+    {
+     "word": "maju",
+     "start": 49.921,
+     "end": 50.276
+    },
+    {
+     "word": "lagi.",
+     "start": 50.276,
+     "end": 50.782
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "text": "Hujan juga turun normal ke jalan.",
+   "start": 50.982,
+   "speechStart": 51.032,
+   "end": 52.966,
+   "words": [
+    {
+     "word": "Hujan",
+     "start": 51.032,
+     "end": 51.35
+    },
+    {
+     "word": "juga",
+     "start": 51.35,
+     "end": 51.655
+    },
+    {
+     "word": "turun",
+     "start": 51.655,
+     "end": 51.972
+    },
+    {
+     "word": "normal",
+     "start": 51.972,
+     "end": 52.303
+    },
+    {
+     "word": "ke",
+     "start": 52.303,
+     "end": 52.468
+    },
+    {
+     "word": "jalan.",
+     "start": 52.468,
+     "end": 52.916
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "text": "Sampai lobi, pagi sudah terang sekali.",
+   "start": 53.116,
+   "speechStart": 53.166,
+   "end": 55.347,
+   "words": [
+    {
+     "word": "Sampai",
+     "start": 53.166,
+     "end": 53.481
+    },
+    {
+     "word": "lobi,",
+     "start": 53.481,
+     "end": 53.842
+    },
+    {
+     "word": "pagi",
+     "start": 53.842,
+     "end": 54.132
+    },
+    {
+     "word": "sudah",
+     "start": 54.132,
+     "end": 54.434
+    },
+    {
+     "word": "terang",
+     "start": 54.434,
+     "end": 54.749
+    },
+    {
+     "word": "sekali.",
+     "start": 54.749,
+     "end": 55.297
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "text": "Satpam tua tersenyum, tombol tiga belas hilang.",
+   "start": 55.497,
+   "speechStart": 55.547,
+   "end": 58.242,
+   "words": [
+    {
+     "word": "Satpam",
+     "start": 55.547,
+     "end": 55.9
+    },
+    {
+     "word": "tua",
+     "start": 55.9,
+     "end": 56.089
+    },
+    {
+     "word": "tersenyum,",
+     "start": 56.089,
+     "end": 56.683
+    },
+    {
+     "word": "tombol",
+     "start": 56.683,
+     "end": 57.036
+    },
+    {
+     "word": "tiga",
+     "start": 57.036,
+     "end": 57.361
+    },
+    {
+     "word": "belas",
+     "start": 57.361,
+     "end": 57.7
+    },
+    {
+     "word": "hilang.",
+     "start": 57.7,
+     "end": 58.192
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "text": "Tapi sekarang tombol nol menyala pelan, gue pura-pura tidak lihat.",
+   "start": 58.392,
+   "speechStart": 58.442,
+   "end": 62.176,
+   "words": [
+    {
+     "word": "Tapi",
+     "start": 58.442,
+     "end": 58.748
+    },
+    {
+     "word": "sekarang",
+     "start": 58.748,
+     "end": 59.22
+    },
+    {
+     "word": "tombol",
+     "start": 59.22,
+     "end": 59.551
+    },
+    {
+     "word": "nol",
+     "start": 59.551,
+     "end": 59.729
+    },
+    {
+     "word": "menyala",
+     "start": 59.729,
+     "end": 60.188
+    },
+    {
+     "word": "pelan,",
+     "start": 60.188,
+     "end": 60.581
+    },
+    {
+     "word": "gue",
+     "start": 60.581,
+     "end": 60.759
+    },
+    {
+     "word": "pura-pura",
+     "start": 60.759,
+     "end": 61.358
+    },
+    {
+     "word": "tidak",
+     "start": 61.358,
+     "end": 61.677
+    },
+    {
+     "word": "lihat.",
+     "start": 61.677,
+     "end": 62.126
+    }
+   ]
+  }
+ ]
+}
