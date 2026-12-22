@@ -497,7 +497,7 @@ export default {
       }else{
         put(S.tamu,0,0,-1)
         d.sit(S.mamad2,0.8,3.85,-3.4,0,F(n,['neutral','determined','neutral']))
-        show(S.mamad,-4.3,0,6.0,22,F(n,['shock','scared','oh'])); up(S.mamad,20)
+        show(S.mamad,-5.6,0,7.4,22,F(n,['shock','scared','oh'])); up(S.mamad,20)
         cam([-1.5+bp*1.5,6.8-bp*0.5,18.5-bp*2.5],[0.2,5.6,-2.5],58) // push-in: ruang tamu + sofa + diriku besok
       }
     }else{ // kota mundur: aturan, komedi fisik, pintu di jalan, diriku besok
@@ -519,13 +519,13 @@ export default {
         crowdBack([['neutral','worried','oh'],['smile','oh','worried'],['neutral','oh','scared']])
         cam([-6+bp*3.5,6.2,18.5],[-0.5-bp*2,5.2,1],58)
       }else if(k===6){
-        put(S.tiang,-5.2,0,3.8)
+        put(S.tiang,-5.2,0,4.8)
         const hit=bp>0.62
-        show(S.mamad,hit?-3.8:-0.2-bp*5.6,0,4.4,hit?38:95,F(n,['determined','oh','shock'])); if(!hit)backWalk(S.mamad,0,0.4); else up(S.mamad,30)
+        show(S.mamad,hit?-3.8:-0.2-bp*5.6,0,5.9,hit?38:95,F(n,['determined','oh','shock'])); if(!hit)backWalk(S.mamad,0,0.4); else up(S.mamad,30)
         cam([-6.5+bp*1.5,6.2,18.5],[-2.6,5.8,1.8],56)
       }else if(k===7){
-        put(S.tiang,-5.2,0,3.8)
-        show(S.mamad,-3.6,0,4.8,20,F(n,['oh','worried','oh'])); sad(S.mamad,14)
+        put(S.tiang,-5.2,0,4.8)
+        show(S.mamad,-3.6,0,5.9,20,F(n,['oh','worried','oh'])); sad(S.mamad,14)
         show(S.sinta,3.4,0,2.6,-16,F(n,['laugh','laugh','smile']))
         show(S.ibu,8.2,0,3.4,-20,F(n,['laugh','smile','laugh']))
         show(S.tini,-9.2,0,1.8,18,F(n,['laugh','smile','laugh']))
@@ -556,7 +556,7 @@ export default {
         show(S.mamad2,2.6-bp*1.6,0,2.8,-95,F(n,['determined','neutral','determined'])); S.mamad2.walk(t*7.0,32)
         show(S.mamad,-4.4,0,3.8,18,F(n,['shock','oh','scared'])); up(S.mamad,18)
         show(S.sinta,8.6+bp*2.2,0,4.4,95,F(n,['neutral','oh','neutral'])); backWalk(S.sinta,0,2.4)
-        show(S.ibu,-8.2-bp*1.6,0,4.6,-95,F(n,['neutral','oh','neutral'])); backWalk(S.ibu,0,0.9)
+        show(S.ibu,-7.4-bp*1.2,0,6.4,-95,F(n,['neutral','oh','neutral'])); backWalk(S.ibu,0,0.9)
         mid(-1)
       }else if(k===19){
         show(S.mamad,-3.4,0,3.4,18,F(n,['oh','shock','oh'])); point(S.mamad,22)
