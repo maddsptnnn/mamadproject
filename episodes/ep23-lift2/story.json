@@ -1,0 +1,454 @@
+{
+ "title": "Kota Mundur, Gue Terjebak! (Bagian 2)",
+ "format": "vertical",
+ "fps": 30,
+ "captions": false,
+ "mode": "narrator",
+ "render": {
+  "preset": "cpu-vivid"
+ },
+ "voice": {
+  "provider": "import",
+  "language": "id-ID",
+  "align": "none",
+  "paceWpm": [
+   150,
+   165
+  ]
+ },
+ "music": "audio/lofi-dark.mp3",
+ "musicVolume": 0.11,
+ "sound": {
+  "bed": "city",
+  "music": -15
+ },
+ "keys": [
+  "mundur",
+  "empat",
+  "belas",
+  "kemarin",
+  "besok",
+  "kunci",
+  "sofa"
+ ],
+ "caption": {
+  "words": 1,
+  "y": 0.7
+ },
+ "places": [
+  {
+   "name": "kota mundur + warung interior + pintu lift di jalan + ruang tamu",
+   "lines": [
+    "1-23"
+   ],
+   "build": "hand",
+   "models": [],
+   "why": "interior warung/ruang tamu beneran + kota padat berlapis sesuai Visual QC dan referensi zaylento"
+  }
+ ],
+ "beats": [
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Tombol"
+    },
+    {
+     "label": "a2",
+     "word": "empat"
+    }
+   ],
+   "line": "Tombol turunnya ternyata empat belas.",
+   "scene": "lift2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "empat"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Liftnya"
+    },
+    {
+     "label": "a2",
+     "word": "terjebak"
+    }
+   ],
+   "line": "Liftnya pergi. Gue terjebak di kota mundur.",
+   "scene": "lift2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "pergi"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "maju"
+    },
+    {
+     "label": "a2",
+     "word": "mundur"
+    }
+   ],
+   "line": "Di sini, untuk maju gue harus mundur.",
+   "scene": "lift2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "jalan"
+    },
+    {
+     "label": "a2",
+     "word": "warung"
+    }
+   ],
+   "line": "Gue coba jalan biasa ke warung.",
+   "scene": "lift2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "jauh"
+    },
+    {
+     "label": "a2",
+     "word": "dekat"
+    }
+   ],
+   "line": "Warungnya malah makin jauh, bukan makin dekat.",
+   "scene": "lift2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "mundur"
+    },
+    {
+     "label": "a2",
+     "word": "menoleh"
+    }
+   ],
+   "line": "Akhirnya gue mundur sambil terus menoleh belakang.",
+   "scene": "lift2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "langkah"
+    },
+    {
+     "label": "a2",
+     "word": "menabrak"
+    }
+   ],
+   "line": "Tiga langkah, punggung gue menabrak tiang lampu.",
+   "scene": "lift2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "menabrak"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menertawakan"
+    },
+    {
+     "label": "a2",
+     "word": "Klakson"
+    }
+   ],
+   "line": "Semua menertawakan gue. Klakson mobil pun mundur.",
+   "scene": "lift2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "group_laugh",
+     "at": "menertawakan"
+    },
+    {
+     "sound": "car_horn",
+     "at": "Klakson"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "warung"
+    },
+    {
+     "label": "a2",
+     "word": "muda"
+    }
+   ],
+   "line": "Di warung, Bu Tini ternyata masih muda.",
+   "scene": "lift2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "mundur"
+    },
+    {
+     "label": "a2",
+     "word": "duduk"
+    }
+   ],
+   "line": "Pelanggannya mundur masuk, duduk tanpa menoleh.",
+   "scene": "lift2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "utuh"
+    },
+    {
+     "label": "a2",
+     "word": "kunyah"
+    }
+   ],
+   "line": "Nasiku kembali utuh setiap kali gue kunyah.",
+   "scene": "lift2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "bite_crunch",
+     "at": "kunyah"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "bayar"
+    },
+    {
+     "label": "a2",
+     "word": "dompet"
+    }
+   ],
+   "line": "Gue bayar, uangnya kembali masuk ke dompet.",
+   "scene": "lift2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "coin_rain",
+     "at": "uangnya"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "bilang"
+    },
+    {
+     "label": "a2",
+     "word": "kemarin"
+    }
+   ],
+   "line": "Bu Tini bilang semua pulang ke kemarin.",
+   "scene": "lift2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "jalan"
+    },
+    {
+     "label": "a2",
+     "word": "muncul"
+    }
+   ],
+   "line": "Di tengah jalan, pintu lift muncul sendiri.",
+   "scene": "lift2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "muncul"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Satpam"
+    },
+    {
+     "label": "a2",
+     "word": "apartemen"
+    }
+   ],
+   "line": "Satpam muda menjaganya, persis satpam apartemen gue.",
+   "scene": "lift2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "bilang"
+    },
+    {
+     "label": "a2",
+     "word": "turun"
+    }
+   ],
+   "line": "Dia bilang, lantai empat belas bukan lantai turun.",
+   "scene": "lift2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "lantai"
+    },
+    {
+     "label": "a2",
+     "word": "besok"
+    }
+   ],
+   "line": "Itu lantai tempat gue tinggal besok.",
+   "scene": "lift2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "diriku"
+    },
+    {
+     "label": "a2",
+     "word": "maju"
+    }
+   ],
+   "line": "Lalu diriku yang besok datang jalan maju.",
+   "scene": "lift2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Cuma"
+    },
+    {
+     "label": "a2",
+     "word": "mundur"
+    }
+   ],
+   "line": "Cuma dia yang tidak berjalan mundur.",
+   "scene": "lift2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "kunci"
+    },
+    {
+     "label": "a2",
+     "word": "hangat"
+    }
+   ],
+   "line": "Dia kasih kunci kamarku, masih terasa hangat.",
+   "scene": "lift2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "ting",
+     "at": "kunci"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "muncul"
+    },
+    {
+     "label": "a2",
+     "word": "terbuka"
+    }
+   ],
+   "line": "Liftnya muncul lagi, pintunya terbuka pelan sekali.",
+   "scene": "lift2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "terbuka"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "kabin"
+    },
+    {
+     "label": "a2",
+     "word": "ruang"
+    }
+   ],
+   "line": "Isinya bukan kabin, tapi ruang tamuku sendiri.",
+   "scene": "lift2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "sofa"
+    },
+    {
+     "label": "a2",
+     "word": "menatap"
+    }
+   ],
+   "line": "Diriku besok sudah duduk di sofa, menatap gue.",
+   "scene": "lift2",
+   "style": "town"
+  }
+ ]
+}
