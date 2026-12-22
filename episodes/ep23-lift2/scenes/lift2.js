@@ -519,13 +519,13 @@ export default {
         crowdBack([['neutral','worried','oh'],['smile','oh','worried'],['neutral','oh','scared']])
         cam([-6+bp*3.5,6.2,18.5],[-0.5-bp*2,5.2,1],58)
       }else if(k===6){
-        put(S.tiang,-5.2,0,4.8)
+        put(S.tiang,-5.2,0,6.4)
         const hit=bp>0.62
-        show(S.mamad,hit?-3.8:-0.2-bp*5.6,0,5.9,hit?38:95,F(n,['determined','oh','shock'])); if(!hit)backWalk(S.mamad,0,0.4); else up(S.mamad,30)
+        show(S.mamad,hit?-3.8:-0.2-bp*5.6,0,8.0,hit?38:95,F(n,['determined','oh','shock'])); if(!hit)backWalk(S.mamad,0,0.4); else up(S.mamad,30)
         cam([-6.5+bp*1.5,6.2,18.5],[-2.6,5.8,1.8],56)
       }else if(k===7){
-        put(S.tiang,-5.2,0,4.8)
-        show(S.mamad,-3.6,0,5.9,20,F(n,['oh','worried','oh'])); sad(S.mamad,14)
+        put(S.tiang,-5.2,0,6.4)
+        show(S.mamad,-3.6,0,8.0,20,F(n,['oh','worried','oh'])); sad(S.mamad,14)
         show(S.sinta,3.4,0,2.6,-16,F(n,['laugh','laugh','smile']))
         show(S.ibu,8.2,0,3.4,-20,F(n,['laugh','smile','laugh']))
         show(S.tini,-9.2,0,1.8,18,F(n,['laugh','smile','laugh']))
