@@ -441,13 +441,13 @@ export default {
         put(S.kucing,-6+bp*6,0,3.0,0,0.9); S.kucing.position.y=Math.abs(Math.sin(t*7))*0.09
         show(S.mamad,-4.2,0,4.4,16,F(n,['oh','smile','happy'])); gest(S.mamad,14)
         show(S.besok,4.6,0,4.2,-16,F(n,['smile','oh','happy'])); gest(S.besok,-12)
-        crowd([['smile','happy','smile'],['smile','oh','happy'],['neutral','smile','happy']],false)
+        crowd([['smile','happy','smile'],['smile','oh','happy'],['neutral','smile','happy']],false); S.tini.root.visible=false
         cam([-5+bp*4,7.4,23-bp*1.5],[0,5.4,1],62)
       }else{
         put(S.kucing,-4+bp*7,0,3.2,0,0.9); S.kucing.position.y=Math.abs(Math.sin(t*7))*0.09
         show(S.mamad,-3.6,0,4.6,14,F(n,['oh','smile','happy'])); up(S.mamad,10)
         show(S.besok,4.8,0,4.4,-16,F(n,['smile','oh','smile'])); gest(S.besok,-12)
-        crowd([['smile','oh','smile'],['oh','smile','happy'],['neutral','oh','smile']],false)
+        crowd([['smile','oh','smile'],['oh','smile','happy'],['neutral','oh','smile']],false); S.tini.root.visible=false
         mid(1)
       }
     }else if(k===13||k===14){ // satpam muda = gue
