@@ -368,7 +368,7 @@ export default {
     const mid=(side=1)=>cam([side*(6.8-bp*1.4),6.4-bp*0.4,18.5-bp*1.6],[0.2,5.2,-0.6],58)
     const crowd=(faces,back=false)=>{const cs=[S.tini,S.sinta,S.ibu]; const xs=[-9.5,10.5,-0.6]
       cs.forEach((c,i)=>{const dir=back?-1:1; const drift=bp*3.0*dir*(i===1?-1:1);
-        show(c,xs[i]+drift,0,i===2?2.8:0.9,(i===1?-95:95)*(back?-1:1),F(n,faces[i])); c.walk(t*6.4+i*2.1,30); breathe(c,i)})}
+        show(c,xs[i]+drift,0,0.9,(i===1?-95:95)*(back?-1:1),F(n,faces[i])); c.walk(t*6.4+i*2.1,30); breathe(c,i)})}
     const sitBesok=(face)=>{d.sit(S.besok,3.2,3.65,-3.0,6,face); breathe(S.besok,2)}
 
     if(k<=11||k===15){ // ruang tamu di dalam lift
