@@ -394,7 +394,7 @@
    "style": "town",
    "sfx": [
     {
-     "sound": "ting",
+     "sound": "ding",
      "at": "kunci"
     }
    ]
