@@ -1,0 +1,456 @@
+{
+ "title": "Kota Pulang Bawa Oleh-oleh! (Bagian 3)",
+ "format": "vertical",
+ "fps": 30,
+ "captions": false,
+ "mode": "narrator",
+ "render": {
+  "preset": "cpu-vivid"
+ },
+ "voice": {
+  "provider": "import",
+  "language": "id-ID",
+  "align": "none",
+  "paceWpm": [
+   150,
+   165
+  ]
+ },
+ "music": "audio/lofi-beat-loop.mp3",
+ "musicVolume": 0.11,
+ "sound": {
+  "bed": "city",
+  "music": -15
+ },
+ "keys": [
+  "cuti",
+  "oleh-oleh",
+  "magnet",
+  "kacamata",
+  "angkot",
+  "warung",
+  "menoleh"
+ ],
+ "caption": {
+  "words": 1,
+  "y": 0.7
+ },
+ "places": [
+  {
+   "name": "kota cerah padat berlapis, warung, jam kota",
+   "lines": [
+    "1-23"
+   ],
+   "build": "hand",
+   "models": [],
+   "why": "kota pulang liburan dengan oleh-oleh absurd besar sesuai Visual QC dan referensi visual zaylento"
+  }
+ ],
+ "beats": [
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "tolak"
+    },
+    {
+     "label": "a2",
+     "word": "tanda"
+    }
+   ],
+   "line": "Formulir cuti kota gue tolak tanda tangan.",
+   "scene": "kotalibur3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "sebesar"
+    },
+    {
+     "label": "a2",
+     "word": "penanya"
+    }
+   ],
+   "line": "Formulirnya sebesar lapangan, penanya sebesar tiang lampu.",
+   "scene": "kotalibur3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "diam"
+    },
+    {
+     "label": "a2",
+     "word": "klakson"
+    }
+   ],
+   "line": "Kota diam sebentar, lalu terdengar klakson dari jauh.",
+   "scene": "kotalibur3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "car_horn",
+     "at": "klakson"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "pulang"
+    },
+    {
+     "label": "a2",
+     "word": "oleh-oleh"
+    }
+   ],
+   "line": "Ternyata seluruh kota pulang kerja membawa oleh-oleh.",
+   "scene": "kotalibur3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menyeret"
+    },
+    {
+     "label": "a2",
+     "word": "magnet"
+    }
+   ],
+   "line": "Jalannya menyeret magnet kulkas raksasa berwarna merah.",
+   "scene": "kotalibur3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "raksasa"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "nempel"
+    },
+    {
+     "label": "a2",
+     "word": "motor"
+    }
+   ],
+   "line": "Magnet itu nempel ke semua pagar dan motor.",
+   "scene": "kotalibur3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "nempel"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Gedung-gedung"
+    },
+    {
+     "label": "a2",
+     "word": "kacamata"
+    }
+   ],
+   "line": "Gedung-gedung pulang memakai kacamata hitam semua.",
+   "scene": "kotalibur3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "gedung"
+    },
+    {
+     "label": "a2",
+     "word": "topi"
+    }
+   ],
+   "line": "Satu gedung masih pakai topi pantai miring.",
+   "scene": "kotalibur3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Angkot"
+    },
+    {
+     "label": "a2",
+     "word": "gantungan"
+    }
+   ],
+   "line": "Angkot kuning datang membawa gantungan kunci raksasa.",
+   "scene": "kotalibur3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "car_horn",
+     "at": "datang"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "sebesar"
+    },
+    {
+     "label": "a2",
+     "word": "kring-kring"
+    }
+   ],
+   "line": "Gantungannya sebesar angkotnya, bunyinya kring-kring terus.",
+   "scene": "kotalibur3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "kring-kring"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "buka"
+    },
+    {
+     "label": "a2",
+     "word": "menyala"
+    }
+   ],
+   "line": "Warung Bu Tini buka lagi, lampunya menyala terang.",
+   "scene": "kotalibur3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "menyala"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Menunya"
+    },
+    {
+     "label": "a2",
+     "word": "sisa"
+    }
+   ],
+   "line": "Menunya cuma satu: sisa liburan, pedasnya terserah.",
+   "scene": "kotalibur3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "antre"
+    },
+    {
+     "label": "a2",
+     "word": "tas"
+    }
+   ],
+   "line": "Warga langsung antre membawa tas dan cerita.",
+   "scene": "kotalibur3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "merah"
+    },
+    {
+     "label": "a2",
+     "word": "menguap"
+    }
+   ],
+   "line": "Lampu merah kembali kerja, tapi masih menguap.",
+   "scene": "kotalibur3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Awan"
+    },
+    {
+     "label": "a2",
+     "word": "hujannya"
+    }
+   ],
+   "line": "Awan piknik pulang, hujannya turun pelan-pelan.",
+   "scene": "kotalibur3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "rain_patter",
+     "at": "hujannya"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "berdentang"
+    },
+    {
+     "label": "a2",
+     "word": "normal"
+    }
+   ],
+   "line": "Jam kota berdentang, jarumnya bergerak normal lagi.",
+   "scene": "kotalibur3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "berdentang"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "ramai"
+    },
+    {
+     "label": "a2",
+     "word": "penuh"
+    }
+   ],
+   "line": "Kota ramai lagi, jalan penuh, warung penuh.",
+   "scene": "kotalibur3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "pengumuman"
+    },
+    {
+     "label": "a2",
+     "word": "papan"
+    }
+   ],
+   "line": "Lalu pengumuman muncul di papan kota besar.",
+   "scene": "kotalibur3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "muncul"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "cuti"
+    },
+    {
+     "label": "a2",
+     "word": "sekarang"
+    }
+   ],
+   "line": "Mamad resmi cuti lima menit, mulai sekarang.",
+   "scene": "kotalibur3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "duduk"
+    },
+    {
+     "label": "a2",
+     "word": "teh"
+    }
+   ],
+   "line": "Gue duduk santai, minum teh, kaki selonjor.",
+   "scene": "kotalibur3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menit"
+    },
+    {
+     "label": "a2",
+     "word": "berbunyi"
+    }
+   ],
+   "line": "Baru dua menit, jam kota berbunyi lagi.",
+   "scene": "kotalibur3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "berbunyi"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menoleh"
+    },
+    {
+     "label": "a2",
+     "word": "bersamaan"
+    }
+   ],
+   "line": "Seluruh kota menoleh ke gue bersamaan.",
+   "scene": "kotalibur3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "selesai"
+    },
+    {
+     "label": "a2",
+     "word": "ditinggal"
+    }
+   ],
+   "line": "Cuti gue selesai. Kota ini memang tidak bisa ditinggal.",
+   "scene": "kotalibur3",
+   "style": "town"
+  }
+ ]
+}
