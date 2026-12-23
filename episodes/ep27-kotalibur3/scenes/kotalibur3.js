@@ -307,8 +307,8 @@ export default {
     }else if(k===5){
       put(S.magnet,-7.6,0,4.6,14,0.95)
       put(S.motor,-3.6+bp*1.4,0,5.3,0,0.95); S.motor.rotation.z=bp*0.1
-      show(S.mamad,2.8,0,4.8,-14,F(n,['oh','shock','oh'])); pointL(S.mamad,-24)
-      show(S.sinta,8.5,0,2.4,-18,F(n,['oh','shock','smile'])); gest(S.sinta,-12)
+      show(S.mamad,0.8,0,4.8,-14,F(n,['oh','shock','oh'])); pointL(S.mamad,-24)
+      show(S.sinta,6.2,0,2.4,-18,F(n,['oh','shock','smile'])); gest(S.sinta,-12)
       cam([2.5-bp*1.5,6.6,19.5-bp*1.5],[-2.5,5.0,1.5],60)
     }else if(k===6){put(S.signKacamata,0,16.2,-6)
       show(S.mamad,-3.4,0,4.6,14,F(n,['oh','shock','smile'])); up(S.mamad,10)
