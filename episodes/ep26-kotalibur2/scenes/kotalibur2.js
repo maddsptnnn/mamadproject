@@ -346,7 +346,7 @@ export default {
     if(k===21||k===22) S.kota.position.x=k===21?Math.sin(t*26)*0.14*bp:0
 
     if(k<=1){ // hook: pegawai satu kota
-      put(S.signPegawai,0,16.5,-6.5)
+      put(S.signPegawai,0,14.8,-6.5)
       put(S.angkot,-13+bp*7,0,7.4,0,0.92); S.angkot.userData.wheels.forEach(w=>w.rotation.z-=0.25)
       put(S.kucing,6-bp*5,0,3.0,-180,0.9); S.kucing.position.y=Math.abs(Math.sin(t*7))*0.09
       show(S.mamad,-2.6,0,4.6,14,F(n,['determined','oh','smile'])); if(k===0)up(S.mamad,12); else gest(S.mamad,12)
@@ -354,64 +354,64 @@ export default {
       walker(S.ibu,11,-1,F(n,['neutral','smile','oh']),4.2)
       if(n>=1&&k===0)d.closeUp(S.mamad,{side:14,tight:1.05}); else mid(-1)
     }else if(k<=7){ // perempatan lampu ngantuk
-      put(S.lampu,7.8,0,-1.6,0,0.92)
-      if(k===3)put(S.signZzz,7.8,20.5,-3)
-      if(k===4)put(S.signSemua,0,16.5,-6.5)
-      if(k===6)put(S.signPeluit,-3,15.5,-5)
-      if(k===7)put(S.signHijau,0,16.5,-6.5)
-      const angX=k===7?-9.5+bp*13:-9.5+(k===5?Math.sin(t*9)*0.12:0)
-      put(S.angkot,angX,0,7.2,0,0.92); if(k===7)S.angkot.userData.wheels.forEach(w=>w.rotation.z-=0.3)
-      put(S.sepeda,-8.6,0,1.2,0,0.95)
-      show(S.sinta,-8.6,0,3.4,20,F(n,['oh','worried','smile'])); gest(S.sinta,16)
+      put(S.lampu,6.2,0,-1.6,0,0.92)
+      if(k===3)put(S.signZzz,6.2,19.6,-3)
+      if(k===4)put(S.signSemua,0,14.8,-6.5)
+      if(k===6)put(S.signPeluit,-3,14.2,-5)
+      if(k===7)put(S.signHijau,0,14.8,-6.5)
+      const angX=k===7?-6.8+bp*11.5:-6.8+(k===5?Math.sin(t*9)*0.12:0)
+      put(S.angkot,angX,0,8.4,0,0.85); if(k===7)S.angkot.userData.wheels.forEach(w=>w.rotation.z-=0.3)
+      put(S.sepeda,-6.0,0,1.0,0,0.9)
+      show(S.sinta,-6.0,0,3.6,20,F(n,['oh','worried','smile'])); gest(S.sinta,16)
       const onTrotoar=k===6
-      show(S.mamad,-2.4,0,onTrotoar?0.4:4.6,18,F(n,['determined','oh','smile']))
-      if(onTrotoar){S.mamad.root.position.y+=0.35; warn(S.mamad,20)}
+      show(S.mamad,-1.2,0,onTrotoar?0.6:4.4,18,F(n,['determined','oh','smile']))
+      if(onTrotoar){warn(S.mamad,20)}
       else if(k===4||k===5)point(S.mamad,26)
       else gest(S.mamad,14)
       if(k===2)walker(S.ibu,12.5,-1,F(n,['neutral','oh','smile']),1.2)
       if(k===3){cam([-1-bp*1.5,7.6,23-bp*2],[2.2,7.2,-1],60)} // push ke lampu ngantuk
       else if(k===6){cam([-6+bp*2,6.6,19-bp*2],[-0.5,6.0,0],58)}
-      else if(k===7){cam([-4+bp*5,7.2,22-bp*1.5],[1,6.2,0],62)}
-      else mid(-1)
+      else if(k===7){cam([-3+bp*4,9.0,23-bp*1.5],[0.5,6.0,0],62)}
+      else cam([-3+bp*1.5,7.4,24-bp*1.5],[0,6.2,-0.5],64)
     }else if(k<=12){ // rumah kosong + paket + kotak surat
-      put(S.rumah,-3.4,0,-3.2,0,0.98)
-      put(S.kotak,8.6,0,1.6,-12,1)
-      if(k===11)put(S.signLiburan,-4,16.8,-5)
-      if(k===12)put(S.signMakasih,4,15.8,-5)
+      put(S.rumah,-2.4,0,-3.2,0,0.98)
+      put(S.kotak,6.3,0,1.4,-12,1)
+      if(k===11)put(S.signLiburan,-4,14.6,-5)
+      if(k===12)put(S.signMakasih,4,14.4,-5)
       const mamX=k===9?-3.4:k===11?-2.2:-3.0
       show(S.mamad,mamX,0,4.4,16,F(n,['oh','determined','smile']))
-      if(k===8){put(S.paket,mamX+0.2,4.6,5.6,10,0.95); carry(S.mamad,12)}
+      if(k===8){put(S.paket,mamX+2.0,3.1,5.4,10,0.8); carry(S.mamad,12)}
       else if(k===9){put(S.paket,mamX-2.6,0,4.6,8,0.95); warn(S.mamad,-14)}
       else if(k===10){put(S.paket,mamX-2.6,0,4.6,8,0.95); point(S.mamad,-18)}
-      else if(k===11){put(S.paket,3.4+bp*4.4,3.4+bp*2.6,3.4,10,0.9); point(S.mamad,26)}
-      else{put(S.paket,8.6,6.4,2.2,10,0.85); shrug(S.mamad,14)}
+      else if(k===11){put(S.paket,2.6+bp*3.5,3.2+bp*2.8,3.2,10,0.85); point(S.mamad,26)}
+      else{put(S.paket,6.3,6.4,2.0,10,0.8); shrug(S.mamad,14)}
       put(S.kucing,11-bp*4,0,4.6,-180,0.9); S.kucing.position.y=Math.abs(Math.sin(t*7))*0.09
       if(k===9)cam([-7+bp*2,6.4,18.5-bp*2],[-4.5,5.4,-1],58)
-      else if(k===11)cam([-2+bp*4,6.8,20-bp*2],[2.5,6.0,0],60)
+      else if(k===11)cam([-3+bp*2,6.8,21-bp*1.5],[0.5,6.0,0],62)
       else mid(-1)
     }else if(k<=16){ // awan antre piknik
       const awY=k===16?11.5+bp*2.5:11.5
       put(S.awan,k===16?bp*3.5:0,awY,-3.4,0,1.02)
-      if(k===14)put(S.signPiknik,0,20.6,-6)
+      if(k===14)put(S.signPiknik,0,19.2,-6)
       if(k===15)put(S.signTunda,-4,16.5,-5)
       show(S.mamad,-2.8,0,4.6,14,F(n,['oh','determined','smile']))
       if(k===13)up(S.mamad,10); else if(k===15)warn(S.mamad,8); else point(S.mamad,20)
       walker(S.sinta,11,-1,F(n,['oh','smile','happy']),3.1)
       put(S.sepeda,8.8,0,2.2,0,0.95)
-      cam([-5+bp*2,8.6+bp*1.6,22-bp*2],[0,9.5+bp*1.5,-2],62) // tilt up ke awan piknik
+      cam([-4+bp*2,8.2+bp*1.4,19.5-bp*1.5],[0,8.8+bp*1.2,-2],62) // tilt up ke awan piknik
     }else if(k<=20){ // warung tutup + kunci kulkas
       put(S.warung,-3.2,0,-3.4,0,0.98)
-      if(k===17)put(S.signTutup,-5,16.5,-6)
-      if(k===18)put(S.signKunci,3,16.5,-6)
-      if(k===19)put(S.signHaha,6.5,14.5,-5)
+      if(k===17)put(S.signTutup,-5,14.8,-6)
+      if(k===18)put(S.signKunci,3,14.8,-6)
+      if(k===19)put(S.signHaha,6.5,13.8,-5)
       show(S.tini,-6.4,0,3.6,18,F(n,['smile','oh','smile'])); gest(S.tini,14)
       show(S.mamad,0.4,0,4.6,-10,F(n,['oh','determined','smile']))
       if(k===17){put(S.kunci,-3.0,6.4,4.6,0,0.95); point(S.mamad,-20)}
       else if(k===18){put(S.kunci,2.6,6.8,5.2,0,1.0); warn(S.mamad,22)}
       else if(k===19){put(S.kunci,2.6,5.6,5.2,0,0.9); point(S.mamad,26)}
       else{put(S.kunci,2.6,5.2,5.2,0,0.85); shrug(S.mamad,34)} // pura-pura tidak dengar, nengok pergi
-      if(k===19)cam([0+bp*3,6.6,19.5-bp*2],[4.5,4.6,-1],58) // push kulkas/es tertawa
-      else mid(1)
+      if(k===19)cam([-1+bp*2.5,6.8,21-bp*2],[3.2,5.0,-1],60) // push kulkas/es tertawa
+      else cam([-2.5+bp*1.5,7.4,23.5-bp*1.5],[0.3,5.8,-1],64)
     }else if(k===21){ // duduk, tanah bergetar
       put(S.bangku,-2.6,0,2.2,0,1)
       d.sit(S.mamad,-2.6,2.55,2.3,8,F(n,['smile','oh','scared'])); breathe(S.mamad,1)
@@ -419,11 +419,11 @@ export default {
       walker(S.ibu,11,-1,F(n,['smile','oh','scared']),2.4)
       cam([-6+bp*2+Math.sin(t*26)*0.12*bp,6.2,18.5-bp*1.5],[-1.5,5.0,0.5],58)
     }else{ // formulir sebesar lapangan
-      put(S.formulir,1.5,0,-5.2,0,1.05)
-      put(S.signCuti,0,21.5,-6)
+      put(S.formulir,1.2,0,-5.6,0,0.92)
+      put(S.signCuti,0,19.8,-6)
       show(S.mamad,-6.4,0,5.3,20,F(n,['shock','oh','scared'])); up(S.mamad,18)
       walker(S.sinta,12,-1,F(n,['oh','scared','oh']),1.7)
-      if(n>=1){d.allowEmpty(); cam([-2+bp*3.5,7.2-bp*1.2,20.5-bp*4],[3.2,4.4,-3.5],56)} // extreme push garis tanda tangan
+      if(n>=1){d.allowEmpty(); cam([-3+bp*2.5,7.6-bp*0.8,24-bp*3],[1.2,6.2,-3.5],60)} // extreme push garis tanda tangan
       else wide(-1)
     }
     S.all.forEach((c,i)=>{if(c.root.visible&&c.blink)c.blink(((t+i*1.31)%3.7)<0.12)})
