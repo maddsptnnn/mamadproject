@@ -1,0 +1,1024 @@
+{
+ "provider": "imported-lines",
+ "voice": "23 per-line files",
+ "duration": 65.928,
+ "lines": [
+  {
+   "index": 0,
+   "text": "Formulir cuti kota gue tolak tanda tangan.",
+   "start": 0,
+   "speechStart": 0.05,
+   "end": 2.34,
+   "words": [
+    {
+     "word": "Formulir",
+     "start": 0.05,
+     "end": 0.498
+    },
+    {
+     "word": "cuti",
+     "start": 0.498,
+     "end": 0.788
+    },
+    {
+     "word": "kota",
+     "start": 0.788,
+     "end": 1.078
+    },
+    {
+     "word": "gue",
+     "start": 1.078,
+     "end": 1.247
+    },
+    {
+     "word": "tolak",
+     "start": 1.247,
+     "end": 1.549
+    },
+    {
+     "word": "tanda",
+     "start": 1.549,
+     "end": 1.851
+    },
+    {
+     "word": "tangan.",
+     "start": 1.851,
+     "end": 2.29
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "text": "Formulirnya sebesar lapangan, penanya sebesar tiang lampu.",
+   "start": 2.49,
+   "speechStart": 2.54,
+   "end": 5.833,
+   "words": [
+    {
+     "word": "Formulirnya",
+     "start": 2.54,
+     "end": 3.163
+    },
+    {
+     "word": "sebesar",
+     "start": 3.163,
+     "end": 3.63
+    },
+    {
+     "word": "lapangan,",
+     "start": 3.63,
+     "end": 4.185
+    },
+    {
+     "word": "penanya",
+     "start": 4.185,
+     "end": 4.651
+    },
+    {
+     "word": "sebesar",
+     "start": 4.651,
+     "end": 5.118
+    },
+    {
+     "word": "tiang",
+     "start": 5.118,
+     "end": 5.326
+    },
+    {
+     "word": "lampu.",
+     "start": 5.326,
+     "end": 5.783
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Kota diam sebentar, lalu terdengar klakson dari jauh.",
+   "start": 5.983,
+   "speechStart": 6.033,
+   "end": 9.107,
+   "words": [
+    {
+     "word": "Kota",
+     "start": 6.033,
+     "end": 6.362
+    },
+    {
+     "word": "diam",
+     "start": 6.362,
+     "end": 6.569
+    },
+    {
+     "word": "sebentar,",
+     "start": 6.569,
+     "end": 7.157
+    },
+    {
+     "word": "lalu",
+     "start": 7.157,
+     "end": 7.486
+    },
+    {
+     "word": "terdengar",
+     "start": 7.486,
+     "end": 8.009
+    },
+    {
+     "word": "klakson",
+     "start": 8.009,
+     "end": 8.38
+    },
+    {
+     "word": "dari",
+     "start": 8.38,
+     "end": 8.71
+    },
+    {
+     "word": "jauh.",
+     "start": 8.71,
+     "end": 9.057
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Ternyata seluruh kota pulang kerja membawa oleh-oleh.",
+   "start": 9.257,
+   "speechStart": 9.307,
+   "end": 12.022,
+   "words": [
+    {
+     "word": "Ternyata",
+     "start": 9.307,
+     "end": 9.716
+    },
+    {
+     "word": "seluruh",
+     "start": 9.716,
+     "end": 10.113
+    },
+    {
+     "word": "kota",
+     "start": 10.113,
+     "end": 10.378
+    },
+    {
+     "word": "pulang",
+     "start": 10.378,
+     "end": 10.665
+    },
+    {
+     "word": "kerja",
+     "start": 10.665,
+     "end": 10.941
+    },
+    {
+     "word": "membawa",
+     "start": 10.941,
+     "end": 11.339
+    },
+    {
+     "word": "oleh-oleh.",
+     "start": 11.339,
+     "end": 11.972
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Jalannya menyeret magnet kulkas raksasa berwarna merah.",
+   "start": 12.172,
+   "speechStart": 12.222,
+   "end": 14.769,
+   "words": [
+    {
+     "word": "Jalannya",
+     "start": 12.222,
+     "end": 12.616
+    },
+    {
+     "word": "menyeret",
+     "start": 12.616,
+     "end": 13.011
+    },
+    {
+     "word": "magnet",
+     "start": 13.011,
+     "end": 13.288
+    },
+    {
+     "word": "kulkas",
+     "start": 13.288,
+     "end": 13.565
+    },
+    {
+     "word": "raksasa",
+     "start": 13.565,
+     "end": 13.949
+    },
+    {
+     "word": "berwarna",
+     "start": 13.949,
+     "end": 14.343
+    },
+    {
+     "word": "merah.",
+     "start": 14.343,
+     "end": 14.719
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Magnet itu nempel ke semua pagar dan motor.",
+   "start": 14.919,
+   "speechStart": 14.969,
+   "end": 17.563,
+   "words": [
+    {
+     "word": "Magnet",
+     "start": 14.969,
+     "end": 15.322
+    },
+    {
+     "word": "itu",
+     "start": 15.322,
+     "end": 15.635
+    },
+    {
+     "word": "nempel",
+     "start": 15.635,
+     "end": 15.988
+    },
+    {
+     "word": "ke",
+     "start": 15.988,
+     "end": 16.164
+    },
+    {
+     "word": "semua",
+     "start": 16.164,
+     "end": 16.504
+    },
+    {
+     "word": "pagar",
+     "start": 16.504,
+     "end": 16.843
+    },
+    {
+     "word": "dan",
+     "start": 16.843,
+     "end": 17.033
+    },
+    {
+     "word": "motor.",
+     "start": 17.033,
+     "end": 17.513
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Gedung-gedung pulang memakai kacamata hitam semua.",
+   "start": 17.713,
+   "speechStart": 17.763,
+   "end": 20.234,
+   "words": [
+    {
+     "word": "Gedung-gedung",
+     "start": 17.763,
+     "end": 18.3
+    },
+    {
+     "word": "pulang",
+     "start": 18.3,
+     "end": 18.591
+    },
+    {
+     "word": "memakai",
+     "start": 18.591,
+     "end": 18.994
+    },
+    {
+     "word": "kacamata",
+     "start": 18.994,
+     "end": 19.509
+    },
+    {
+     "word": "hitam",
+     "start": 19.509,
+     "end": 19.789
+    },
+    {
+     "word": "semua.",
+     "start": 19.789,
+     "end": 20.184
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Satu gedung masih pakai topi pantai miring.",
+   "start": 20.384,
+   "speechStart": 20.434,
+   "end": 22.704,
+   "words": [
+    {
+     "word": "Satu",
+     "start": 20.434,
+     "end": 20.72
+    },
+    {
+     "word": "gedung",
+     "start": 20.72,
+     "end": 21.03
+    },
+    {
+     "word": "masih",
+     "start": 21.03,
+     "end": 21.328
+    },
+    {
+     "word": "pakai",
+     "start": 21.328,
+     "end": 21.626
+    },
+    {
+     "word": "topi",
+     "start": 21.626,
+     "end": 21.911
+    },
+    {
+     "word": "pantai",
+     "start": 21.911,
+     "end": 22.221
+    },
+    {
+     "word": "miring.",
+     "start": 22.221,
+     "end": 22.654
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Angkot kuning datang membawa gantungan kunci raksasa.",
+   "start": 22.854,
+   "speechStart": 22.904,
+   "end": 25.754,
+   "words": [
+    {
+     "word": "Angkot",
+     "start": 22.904,
+     "end": 23.23
+    },
+    {
+     "word": "kuning",
+     "start": 23.23,
+     "end": 23.556
+    },
+    {
+     "word": "datang",
+     "start": 23.556,
+     "end": 23.882
+    },
+    {
+     "word": "membawa",
+     "start": 23.882,
+     "end": 24.333
+    },
+    {
+     "word": "gantungan",
+     "start": 24.333,
+     "end": 24.81
+    },
+    {
+     "word": "kunci",
+     "start": 24.81,
+     "end": 25.123
+    },
+    {
+     "word": "raksasa.",
+     "start": 25.123,
+     "end": 25.704
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Gantungannya sebesar angkotnya, bunyinya kring-kring terus.",
+   "start": 25.904,
+   "speechStart": 25.954,
+   "end": 29.019,
+   "words": [
+    {
+     "word": "Gantungannya",
+     "start": 25.954,
+     "end": 26.583
+    },
+    {
+     "word": "sebesar",
+     "start": 26.583,
+     "end": 27.054
+    },
+    {
+     "word": "angkotnya,",
+     "start": 27.054,
+     "end": 27.628
+    },
+    {
+     "word": "bunyinya",
+     "start": 27.628,
+     "end": 28.113
+    },
+    {
+     "word": "kring-kring",
+     "start": 28.113,
+     "end": 28.507
+    },
+    {
+     "word": "terus.",
+     "start": 28.507,
+     "end": 28.969
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Warung Bu Tini buka lagi, lampunya menyala terang.",
+   "start": 29.169,
+   "speechStart": 29.219,
+   "end": 32.323,
+   "words": [
+    {
+     "word": "Warung",
+     "start": 29.219,
+     "end": 29.57
+    },
+    {
+     "word": "Bu",
+     "start": 29.57,
+     "end": 29.746
+    },
+    {
+     "word": "Tini",
+     "start": 29.746,
+     "end": 30.07
+    },
+    {
+     "word": "buka",
+     "start": 30.07,
+     "end": 30.394
+    },
+    {
+     "word": "lagi,",
+     "start": 30.394,
+     "end": 30.796
+    },
+    {
+     "word": "lampunya",
+     "start": 30.796,
+     "end": 31.296
+    },
+    {
+     "word": "menyala",
+     "start": 31.296,
+     "end": 31.782
+    },
+    {
+     "word": "terang.",
+     "start": 31.782,
+     "end": 32.273
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Menunya cuma satu: sisa liburan, pedasnya terserah.",
+   "start": 32.473,
+   "speechStart": 32.523,
+   "end": 35.656,
+   "words": [
+    {
+     "word": "Menunya",
+     "start": 32.523,
+     "end": 32.986
+    },
+    {
+     "word": "cuma",
+     "start": 32.986,
+     "end": 33.294
+    },
+    {
+     "word": "satu:",
+     "start": 33.294,
+     "end": 33.677
+    },
+    {
+     "word": "sisa",
+     "start": 33.677,
+     "end": 33.985
+    },
+    {
+     "word": "liburan,",
+     "start": 33.985,
+     "end": 34.522
+    },
+    {
+     "word": "pedasnya",
+     "start": 34.522,
+     "end": 34.998
+    },
+    {
+     "word": "terserah.",
+     "start": 34.998,
+     "end": 35.606
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Warga langsung antre membawa tas dan cerita.",
+   "start": 35.806,
+   "speechStart": 35.856,
+   "end": 38.117,
+   "words": [
+    {
+     "word": "Warga",
+     "start": 35.856,
+     "end": 36.151
+    },
+    {
+     "word": "langsung",
+     "start": 36.151,
+     "end": 36.482
+    },
+    {
+     "word": "antre",
+     "start": 36.482,
+     "end": 36.777
+    },
+    {
+     "word": "membawa",
+     "start": 36.777,
+     "end": 37.202
+    },
+    {
+     "word": "tas",
+     "start": 37.202,
+     "end": 37.368
+    },
+    {
+     "word": "dan",
+     "start": 37.368,
+     "end": 37.533
+    },
+    {
+     "word": "cerita.",
+     "start": 37.533,
+     "end": 38.067
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Lampu merah kembali kerja, tapi masih menguap.",
+   "start": 38.267,
+   "speechStart": 38.317,
+   "end": 40.839,
+   "words": [
+    {
+     "word": "Lampu",
+     "start": 38.317,
+     "end": 38.621
+    },
+    {
+     "word": "merah",
+     "start": 38.621,
+     "end": 38.926
+    },
+    {
+     "word": "kembali",
+     "start": 38.926,
+     "end": 39.364
+    },
+    {
+     "word": "kerja,",
+     "start": 39.364,
+     "end": 39.739
+    },
+    {
+     "word": "tapi",
+     "start": 39.739,
+     "end": 40.031
+    },
+    {
+     "word": "masih",
+     "start": 40.031,
+     "end": 40.335
+    },
+    {
+     "word": "menguap.",
+     "start": 40.335,
+     "end": 40.789
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Awan piknik pulang, hujannya turun pelan-pelan.",
+   "start": 40.989,
+   "speechStart": 41.039,
+   "end": 43.585,
+   "words": [
+    {
+     "word": "Awan",
+     "start": 41.039,
+     "end": 41.336
+    },
+    {
+     "word": "piknik",
+     "start": 41.336,
+     "end": 41.659
+    },
+    {
+     "word": "pulang,",
+     "start": 41.659,
+     "end": 42.054
+    },
+    {
+     "word": "hujannya",
+     "start": 42.054,
+     "end": 42.513
+    },
+    {
+     "word": "turun",
+     "start": 42.513,
+     "end": 42.824
+    },
+    {
+     "word": "pelan-pelan.",
+     "start": 42.824,
+     "end": 43.535
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Jam kota berdentang, jarumnya bergerak normal lagi.",
+   "start": 43.735,
+   "speechStart": 43.785,
+   "end": 46.881,
+   "words": [
+    {
+     "word": "Jam",
+     "start": 43.785,
+     "end": 43.982
+    },
+    {
+     "word": "kota",
+     "start": 43.982,
+     "end": 44.32
+    },
+    {
+     "word": "berdentang,",
+     "start": 44.32,
+     "end": 44.937
+    },
+    {
+     "word": "jarumnya",
+     "start": 44.937,
+     "end": 45.459
+    },
+    {
+     "word": "bergerak",
+     "start": 45.459,
+     "end": 45.981
+    },
+    {
+     "word": "normal",
+     "start": 45.981,
+     "end": 46.348
+    },
+    {
+     "word": "lagi.",
+     "start": 46.348,
+     "end": 46.831
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Kota ramai lagi, jalan penuh, warung penuh.",
+   "start": 47.031,
+   "speechStart": 47.081,
+   "end": 49.665,
+   "words": [
+    {
+     "word": "Kota",
+     "start": 47.081,
+     "end": 47.391
+    },
+    {
+     "word": "ramai",
+     "start": 47.391,
+     "end": 47.715
+    },
+    {
+     "word": "lagi,",
+     "start": 47.715,
+     "end": 48.1
+    },
+    {
+     "word": "jalan",
+     "start": 48.1,
+     "end": 48.423
+    },
+    {
+     "word": "penuh,",
+     "start": 48.423,
+     "end": 48.822
+    },
+    {
+     "word": "warung",
+     "start": 48.822,
+     "end": 49.158
+    },
+    {
+     "word": "penuh.",
+     "start": 49.158,
+     "end": 49.615
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Lalu pengumuman muncul di papan kota besar.",
+   "start": 49.815,
+   "speechStart": 49.865,
+   "end": 52.245,
+   "words": [
+    {
+     "word": "Lalu",
+     "start": 49.865,
+     "end": 50.151
+    },
+    {
+     "word": "pengumuman",
+     "start": 50.151,
+     "end": 50.724
+    },
+    {
+     "word": "muncul",
+     "start": 50.724,
+     "end": 51.035
+    },
+    {
+     "word": "di",
+     "start": 51.035,
+     "end": 51.189
+    },
+    {
+     "word": "papan",
+     "start": 51.189,
+     "end": 51.488
+    },
+    {
+     "word": "kota",
+     "start": 51.488,
+     "end": 51.774
+    },
+    {
+     "word": "besar.",
+     "start": 51.774,
+     "end": 52.195
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "text": "Mamad resmi cuti lima menit, mulai sekarang.",
+   "start": 52.395,
+   "speechStart": 52.445,
+   "end": 54.731,
+   "words": [
+    {
+     "word": "Mamad",
+     "start": 52.445,
+     "end": 52.723
+    },
+    {
+     "word": "resmi",
+     "start": 52.723,
+     "end": 53.001
+    },
+    {
+     "word": "cuti",
+     "start": 53.001,
+     "end": 53.268
+    },
+    {
+     "word": "lima",
+     "start": 53.268,
+     "end": 53.535
+    },
+    {
+     "word": "menit,",
+     "start": 53.535,
+     "end": 53.877
+    },
+    {
+     "word": "mulai",
+     "start": 53.877,
+     "end": 54.155
+    },
+    {
+     "word": "sekarang.",
+     "start": 54.155,
+     "end": 54.681
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "text": "Gue duduk santai, minum teh, kaki selonjor.",
+   "start": 54.881,
+   "speechStart": 54.931,
+   "end": 57.54,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 54.931,
+     "end": 55.123
+    },
+    {
+     "word": "duduk",
+     "start": 55.123,
+     "end": 55.465
+    },
+    {
+     "word": "santai,",
+     "start": 55.465,
+     "end": 55.901
+    },
+    {
+     "word": "minum",
+     "start": 55.901,
+     "end": 56.243
+    },
+    {
+     "word": "teh,",
+     "start": 56.243,
+     "end": 56.514
+    },
+    {
+     "word": "kaki",
+     "start": 56.514,
+     "end": 56.842
+    },
+    {
+     "word": "selonjor.",
+     "start": 56.842,
+     "end": 57.49
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "text": "Baru dua menit, jam kota berbunyi lagi.",
+   "start": 57.69,
+   "speechStart": 57.74,
+   "end": 59.972,
+   "words": [
+    {
+     "word": "Baru",
+     "start": 57.74,
+     "end": 58.034
+    },
+    {
+     "word": "dua",
+     "start": 58.034,
+     "end": 58.206
+    },
+    {
+     "word": "menit,",
+     "start": 58.206,
+     "end": 58.583
+    },
+    {
+     "word": "jam",
+     "start": 58.583,
+     "end": 58.755
+    },
+    {
+     "word": "kota",
+     "start": 58.755,
+     "end": 59.049
+    },
+    {
+     "word": "berbunyi",
+     "start": 59.049,
+     "end": 59.502
+    },
+    {
+     "word": "lagi.",
+     "start": 59.502,
+     "end": 59.922
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "text": "Seluruh kota menoleh ke gue bersamaan.",
+   "start": 60.122,
+   "speechStart": 60.172,
+   "end": 62.312,
+   "words": [
+    {
+     "word": "Seluruh",
+     "start": 60.172,
+     "end": 60.612
+    },
+    {
+     "word": "kota",
+     "start": 60.612,
+     "end": 60.904
+    },
+    {
+     "word": "menoleh",
+     "start": 60.904,
+     "end": 61.344
+    },
+    {
+     "word": "ke",
+     "start": 61.344,
+     "end": 61.502
+    },
+    {
+     "word": "gue",
+     "start": 61.502,
+     "end": 61.673
+    },
+    {
+     "word": "bersamaan.",
+     "start": 61.673,
+     "end": 62.262
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "text": "Cuti gue selesai. Kota ini memang tidak bisa ditinggal.",
+   "start": 62.462,
+   "speechStart": 62.512,
+   "end": 65.328,
+   "words": [
+    {
+     "word": "Cuti",
+     "start": 62.512,
+     "end": 62.773
+    },
+    {
+     "word": "gue",
+     "start": 62.773,
+     "end": 62.925
+    },
+    {
+     "word": "selesai.",
+     "start": 62.925,
+     "end": 63.428
+    },
+    {
+     "word": "Kota",
+     "start": 63.428,
+     "end": 63.688
+    },
+    {
+     "word": "ini",
+     "start": 63.688,
+     "end": 63.938
+    },
+    {
+     "word": "memang",
+     "start": 63.938,
+     "end": 64.221
+    },
+    {
+     "word": "tidak",
+     "start": 64.221,
+     "end": 64.492
+    },
+    {
+     "word": "bisa",
+     "start": 64.492,
+     "end": 64.753
+    },
+    {
+     "word": "ditinggal.",
+     "start": 64.753,
+     "end": 65.278
+    }
+   ]
+  }
+ ]
+}
