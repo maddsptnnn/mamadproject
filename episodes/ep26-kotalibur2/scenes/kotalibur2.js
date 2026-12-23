@@ -350,7 +350,7 @@ export default {
       put(S.angkot,-13+bp*7,0,7.4,0,0.92); S.angkot.userData.wheels.forEach(w=>w.rotation.z-=0.25)
       put(S.kucing,6-bp*5,0,3.0,-180,0.9); S.kucing.position.y=Math.abs(Math.sin(t*7))*0.09
       show(S.mamad,-2.6,0,4.6,14,F(n,['determined','oh','smile'])); if(k===0)up(S.mamad,12); else gest(S.mamad,12)
-      walker(S.sinta,-11,1,F(n,['smile','oh','smile']),2.1)
+      walker(S.sinta,-13.5,1,F(n,['smile','oh','smile']),2.1)
       walker(S.ibu,11,-1,F(n,['neutral','smile','oh']),4.2)
       if(n>=1&&k===0)d.closeUp(S.mamad,{side:14,tight:1.05}); else mid(-1)
     }else if(k<=7){ // perempatan lampu ngantuk
@@ -365,11 +365,11 @@ export default {
       show(S.sinta,-8.6,0,3.4,20,F(n,['oh','worried','smile'])); gest(S.sinta,16)
       const onTrotoar=k===6
       show(S.mamad,-2.4,0,onTrotoar?0.4:4.6,18,F(n,['determined','oh','smile']))
-      if(onTrotoar){S.mamad.root.position.y+=0.55; warn(S.mamad,20)}
+      if(onTrotoar){S.mamad.root.position.y+=0.35; warn(S.mamad,20)}
       else if(k===4||k===5)point(S.mamad,26)
       else gest(S.mamad,14)
       if(k===2)walker(S.ibu,12.5,-1,F(n,['neutral','oh','smile']),1.2)
-      if(k===3){cam([2-bp*2,8.5,21-bp*3],[4.5,10.5,-2],58)} // push ke lampu ngantuk
+      if(k===3){cam([-1-bp*1.5,7.6,23-bp*2],[2.2,7.2,-1],60)} // push ke lampu ngantuk
       else if(k===6){cam([-6+bp*2,6.6,19-bp*2],[-0.5,6.0,0],58)}
       else if(k===7){cam([-4+bp*5,7.2,22-bp*1.5],[1,6.2,0],62)}
       else mid(-1)
@@ -378,7 +378,7 @@ export default {
       put(S.kotak,8.6,0,1.6,-12,1)
       if(k===11)put(S.signLiburan,-4,16.8,-5)
       if(k===12)put(S.signMakasih,4,15.8,-5)
-      const mamX=k===9?-4.6:k===11?-2.2:-3.0
+      const mamX=k===9?-3.4:k===11?-2.2:-3.0
       show(S.mamad,mamX,0,4.4,16,F(n,['oh','determined','smile']))
       if(k===8){put(S.paket,mamX+0.2,4.6,5.6,10,0.95); carry(S.mamad,12)}
       else if(k===9){put(S.paket,mamX-2.6,0,4.6,8,0.95); warn(S.mamad,-14)}
@@ -421,7 +421,7 @@ export default {
     }else{ // formulir sebesar lapangan
       put(S.formulir,1.5,0,-5.2,0,1.05)
       put(S.signCuti,0,21.5,-6)
-      show(S.mamad,-6.2,0,4.8,20,F(n,['shock','oh','scared'])); up(S.mamad,18)
+      show(S.mamad,-6.4,0,5.3,20,F(n,['shock','oh','scared'])); up(S.mamad,18)
       walker(S.sinta,12,-1,F(n,['oh','scared','oh']),1.7)
       if(n>=1){d.allowEmpty(); cam([-2+bp*3.5,7.2-bp*1.2,20.5-bp*4],[3.2,4.4,-3.5],56)} // extreme push garis tanda tangan
       else wide(-1)
