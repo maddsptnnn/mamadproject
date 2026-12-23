@@ -354,7 +354,7 @@ export default {
       show(S.mamad,-3.4,0,4.6,14,F(n,['oh','smile','happy'])); up(S.mamad,10)
       put(S.kucing,3.5+bp*5,0,3.4,0,0.9); S.kucing.position.y=Math.abs(Math.sin(t*7))*0.09
       crowdWalk([['smile','oh','smile'],['oh','smile','happy'],['neutral','oh','smile']]); S.budi.root.visible=false
-      cam([-3+bp*2,7.8+bp*3.4,23-bp*2],[0,8+bp*6,-4],62)
+      cam([-3+bp*1.5,7.4+bp*1.8,24-bp*1.5],[-0.5,7+bp*3.2,-4],62)
     }else if(k===15){
       show(S.mamad,-3.6,0,4.6,14,F(n,['oh','smile','happy'])); point(S.mamad,14)
       show(S.satpam,5.6,0,3.2,-16,F(n,['smile','oh','happy'])); gest(S.satpam,-12)
