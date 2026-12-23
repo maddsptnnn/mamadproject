@@ -1,0 +1,445 @@
+{
+ "title": "Gue Pegawai Satu Kota! (Bagian 2)",
+ "format": "vertical",
+ "fps": 30,
+ "captions": false,
+ "mode": "narrator",
+ "render": {
+  "preset": "cpu-vivid"
+ },
+ "voice": {
+  "provider": "import",
+  "language": "id-ID",
+  "align": "none",
+  "paceWpm": [
+   150,
+   165
+  ]
+ },
+ "music": "audio/lofi-loop.mp3",
+ "musicVolume": 0.11,
+ "sound": {
+  "bed": "city",
+  "music": -15
+ },
+ "keys": [
+  "pegawai",
+  "kota",
+  "ngantuk",
+  "peluit",
+  "liburan",
+  "hujan",
+  "kulkas",
+  "formulir"
+ ],
+ "caption": {
+  "words": 1,
+  "y": 0.7
+ },
+ "places": [
+  {
+   "name": "kota cerah padat: perempatan lampu ngantuk, rumah kosong, awan piknik, warung tutup, lapangan formulir raksasa",
+   "lines": [
+    "1-23"
+   ],
+   "build": "hand",
+   "models": [],
+   "why": "lokasi berganti tiap gag, set berlapis padat sesuai Visual QC dan referensi visual zaylento"
+  }
+ ],
+ "beats": [
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "resmi"
+    },
+    {
+     "label": "a2",
+     "word": "sendirian"
+    }
+   ],
+   "line": "Hari ini gue resmi jadi pegawai satu kota sendirian.",
+   "scene": "kotalibur2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "kantor"
+    },
+    {
+     "label": "a2",
+     "word": "penuh"
+    }
+   ],
+   "line": "Bukan satu kantor, tapi satu kota penuh.",
+   "scene": "kotalibur2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "pertama"
+    },
+    {
+     "label": "a2",
+     "word": "perempatan"
+    }
+   ],
+   "line": "Tugas pertama datang dari perempatan depan pasar.",
+   "scene": "kotalibur2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "ngantuk"
+    },
+    {
+     "label": "a2",
+     "word": "pagi"
+    }
+   ],
+   "line": "Lampu merahnya ngantuk berat sejak pagi tadi.",
+   "scene": "kotalibur2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Merah"
+    },
+    {
+     "label": "a2",
+     "word": "nyala"
+    }
+   ],
+   "line": "Merah, kuning, hijau nyala bareng semua.",
+   "scene": "kotalibur2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "nyala"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Angkot"
+    },
+    {
+     "label": "a2",
+     "word": "kebingungan"
+    }
+   ],
+   "line": "Angkot berhenti, sepeda ikut berhenti kebingungan.",
+   "scene": "kotalibur2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "brake_squeal",
+     "at": "berhenti"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "naik"
+    },
+    {
+     "label": "a2",
+     "word": "peluit"
+    }
+   ],
+   "line": "Gue naik trotoar, atur jalan pakai peluit.",
+   "scene": "kotalibur2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "police_whistle",
+     "at": "peluit"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menguap"
+    },
+    {
+     "label": "a2",
+     "word": "hijau"
+    }
+   ],
+   "line": "Lampu itu menguap panjang, lalu hijau saja.",
+   "scene": "kotalibur2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "kedua"
+    },
+    {
+     "label": "a2",
+     "word": "paket"
+    }
+   ],
+   "line": "Tugas kedua, antar paket ke rumah kosong.",
+   "scene": "kotalibur2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "ketuk"
+    },
+    {
+     "label": "a2",
+     "word": "tiga"
+    }
+   ],
+   "line": "Gue ketuk pintu rumah itu tiga kali.",
+   "scene": "kotalibur2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "ketuk"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "suara"
+    },
+    {
+     "label": "a2",
+     "word": "liburan"
+    }
+   ],
+   "line": "Dari dalam ada suara, lagi liburan, bro.",
+   "scene": "kotalibur2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Paketnya"
+    },
+    {
+     "label": "a2",
+     "word": "kotak"
+    }
+   ],
+   "line": "Paketnya akhirnya gue titip ke kotak surat.",
+   "scene": "kotalibur2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "bilang"
+    },
+    {
+     "label": "a2",
+     "word": "kasih"
+    }
+   ],
+   "line": "Kotak surat bilang terima kasih saja.",
+   "scene": "kotalibur2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "ketiga"
+    },
+    {
+     "label": "a2",
+     "word": "hujan"
+    }
+   ],
+   "line": "Tugas ketiga, hujan mau turun sekarang juga.",
+   "scene": "kotalibur2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "rain_patter",
+     "at": "hujan"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "antre"
+    },
+    {
+     "label": "a2",
+     "word": "tikar"
+    }
+   ],
+   "line": "Awan-awan antre piknik sambil bawa tikar besar.",
+   "scene": "kotalibur2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "minta"
+    },
+    {
+     "label": "a2",
+     "word": "tunda"
+    }
+   ],
+   "line": "Gue minta hujan tunda satu jam saja.",
+   "scene": "kotalibur2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "setuju"
+    },
+    {
+     "label": "a2",
+     "word": "teduh"
+    }
+   ],
+   "line": "Awan setuju, asal dapat tempat paling teduh.",
+   "scene": "kotalibur2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "keempat"
+    },
+    {
+     "label": "a2",
+     "word": "kunci"
+    }
+   ],
+   "line": "Tugas keempat, warung tutup menitipkan kunci kulkas.",
+   "scene": "kotalibur2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "jangan"
+    },
+    {
+     "label": "a2",
+     "word": "pulang"
+    }
+   ],
+   "line": "Katanya kulkas jangan dibuka sampai kota pulang.",
+   "scene": "kotalibur2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "terdengar"
+    },
+    {
+     "label": "a2",
+     "word": "tertawa"
+    }
+   ],
+   "line": "Dari dalam terdengar es batu tertawa pelan.",
+   "scene": "kotalibur2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "group_laugh",
+     "at": "tertawa"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "pura-pura"
+    },
+    {
+     "label": "a2",
+     "word": "dengar"
+    }
+   ],
+   "line": "Gue pura-pura tidak dengar apa-apa.",
+   "scene": "kotalibur2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "duduk"
+    },
+    {
+     "label": "a2",
+     "word": "bergetar"
+    }
+   ],
+   "line": "Baru mau duduk santai, tanah bergetar pelan.",
+   "scene": "kotalibur2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "bergetar"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "sebesar"
+    },
+    {
+     "label": "a2",
+     "word": "tanda"
+    }
+   ],
+   "line": "Formulir cuti tambahannya sebesar lapangan, butuh tanda tangan gue.",
+   "scene": "kotalibur2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "sebesar"
+    }
+   ]
+  }
+ ]
+}
