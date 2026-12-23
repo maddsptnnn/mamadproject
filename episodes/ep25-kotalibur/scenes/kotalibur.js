@@ -149,7 +149,7 @@ function kotaSet(){
     box(g,2.6,0.3,0.3,'#3c4656',lx+(lx<0?1.1:-1.1),10.9,-0.8)
     const bulb=new T.Mesh(new T.SphereGeometry(0.68,14,10),new T.MeshBasicMaterial({color:'#fff3cf'})); bulb.position.set(lx+(lx<0?2.3:-2.3),10.55,-0.8); g.add(bulb); bulbs.push(bulb)
     box(g,1.15,0.35,1.15,'#3c4656',lx+(lx<0?2.3:-2.3),11.25,-0.8)}
-  for(const px of[-16.8,-6.8,6.8,20]){box(g,0.55,4.6,0.55,'#7a5230',px,2.3,-1.4);
+  for(const px of[-16.8,-6.8,14.8,20]){box(g,0.55,4.6,0.55,'#7a5230',px,2.3,-1.4);
     const leaf=new T.Mesh(new T.SphereGeometry(2.5,14,10),mat('#3e9e4f')); leaf.position.set(px,6.7,-1.4); g.add(leaf);
     const leaf2=new T.Mesh(new T.SphereGeometry(1.7,14,10),mat('#57c96a')); leaf2.position.set(px+1.25,7.9,-1.4); g.add(leaf2)}
   // bangku + pot bunga foreground trotoar
@@ -269,7 +269,7 @@ export default {
     put(S.kacamata,8.7,10.55,-0.05,0,0.95) // di lampu kanan (x=11-2.3)
 
     if(k===0){put(S.signLibur,0,15.2,-6.5)
-      put(S.angkot,6.2,0,8.2,-8,0.95)
+      put(S.angkot,4.6,0,8.4,-8,0.95)
       show(S.mamad,-3.4,0,4.8,16,F(n,['oh','shock','oh'])); gest(S.mamad,14)
       mid(-1)
     }else if(k===1){put(S.signLibur,0,15.2,-6.5)
@@ -285,14 +285,14 @@ export default {
     }else if(k===4){
       // antrean pergi, kursi miring tidur
       const away=bp*7
-      show(S.tini,-8.2-away,0,3.4,-95,F(n,['neutral','oh','neutral'])); S.tini.walk(t*6.4,30); breathe(S.tini,1)
-      show(S.sinta,-4.9-away,0,3.7,-95,F(n,['smile','oh','neutral'])); S.sinta.walk(t*6.4+2,30); breathe(S.sinta,2)
+      show(S.tini,-6.4-away,0,6.3,-95,F(n,['neutral','oh','neutral'])); S.tini.walk(t*6.4,30); breathe(S.tini,1)
+      show(S.sinta,-3.1-away,0,6.6,-95,F(n,['smile','oh','neutral'])); S.sinta.walk(t*6.4+2,30); breathe(S.sinta,2)
       put(S.kursi1,-2.6,0,0.6,12,1); S.kursi1.rotation.z=n>=1?bp*0.5:0
       put(S.kursi2,0.4,0,0.9,-14,1); S.kursi2.rotation.x=n>=1?-bp*0.42:0
       show(S.mamad,4.4,0,4.8,-16,F(n,['oh','shock','oh'])); pointL(S.mamad,-22)
       mid(1)
     }else if(k===5){put(S.signZzz,7.5,10.8,2.5)
-      put(S.angkot,6.0,0,7.4,-6,1.0)
+      put(S.angkot,4.8,0,7.6,-6,1.0)
       show(S.sopir,1.2,0,3.4,18,F(n,['neutral','oh','neutral'])); tidur(S.sopir,10)
       put(S.kursi1,1.2,0,2.5,10,0.95)
       show(S.mamad,-4.4,0,4.8,18,F(n,['oh','shock','oh'])); point(S.mamad,26)
@@ -314,8 +314,8 @@ export default {
       show(S.mamad,-3.6,0,4.8,22,F(n,['oh','shock','oh'])); point(S.mamad,34)
       cam([-4+bp*3,6.6+bp*2.0,22-bp*2],[2.5,9.5+bp*3,-5],60) // tilt up matahari selimut
     }else if(k===10){
-      show(S.mamad,-3.6,0,4.8,20,F(n,['oh','smile','oh'])); gest(S.mamad,22)
-      cam([-3+bp*2.5,7.4+bp*1.8,22-bp*2],[3.5,10.5+bp*2.5,-5],60)
+      show(S.mamad,-2.8,0,4.8,20,F(n,['oh','smile','oh'])); gest(S.mamad,22)
+      cam([-3+bp*2.5,7.0+bp*1.4,22.5-bp*2],[3,9.6+bp*2.2,-5],60)
     }else if(k===11){put(S.signCuma,0,15.2,-6.5)
       put(S.tas,-6.3,0,5.6,14,1.05) // tas di punggung (belakang badan, menghadap kamera miring)
       show(S.mamad,-3.4,0,4.8,14,F(n,['determined','oh','worried'])); gest(S.mamad,12)
@@ -326,7 +326,7 @@ export default {
       show(S.mamad,8.6,0,4.8,-20,F(n,['oh','shock','worried'])); point(S.mamad,-26)
       cam([7+bp*2.5,6.8,20.5-bp*2],[10.5,5.4,-3],60)
     }else if(k===13){
-      show(S.mamad,-11.2,0,5.4,-18,F(n,['oh','shock','oh'])); pointL(S.mamad,-26)
+      show(S.mamad,-9.4,0,6.4,-18,F(n,['oh','shock','oh'])); pointL(S.mamad,-26)
       cam([-9-bp*2,6.6,20.5-bp*2],[-13.5,5.0,-2],58) // pos + bantal
     }else if(k===14){put(S.sign0629,0,14.8,-7.5)
       show(S.mamad,-4.2,0,4.8,16,F(n,['oh','shock','worried'])); point(S.mamad,26)
@@ -345,10 +345,10 @@ export default {
       cam([-4+bp*5,7.2+bp*1.6,21-bp*1.5],[bp*6-2,8.5,0],60)
     }else if(k===18){
       put(S.kucing,-10+bp*16,0,6.4,0,1.55); S.kucing.position.y=Math.abs(Math.sin(t*7))*0.1
-      show(S.mamad,-5.2,0,4.4,10+bp*22,F(n,['oh','shock','smile'])); gest(S.mamad,14+bp*16)
-      cam([-5+bp*4,6.0,20.5-bp*1.5],[-2+bp*4,4.4,2],58)
+      show(S.mamad,-4.2,0,4.4,10+bp*22,F(n,['oh','shock','smile'])); gest(S.mamad,14+bp*16)
+      cam([-4+bp*4,6.0,20.5-bp*1.5],[-1+bp*4,4.4,2],58)
     }else if(k===19){put(S.signPanik,0,15.2,-6.5)
-      put(S.angkot,7.0,0,8.4,-8,0.95)
+      put(S.angkot,5.4,0,8.6,-8,0.95)
       show(S.sopir,3.4,0,3.2,16,F(n,['neutral','oh','neutral'])); tidur(S.sopir,10)
       put(S.kucing,6.8,0,4.6,0,1.1)
       show(S.mamad,-4.2,0,4.8,14,F(n,['worried','shock','scared'])); up(S.mamad,14)
