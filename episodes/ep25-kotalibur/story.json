@@ -1,0 +1,415 @@
+{
+ "title": "Kotaku Ikut Libur! (Bagian 1)",
+ "format": "vertical",
+ "fps": 30,
+ "captions": false,
+ "mode": "narrator",
+ "render": {
+  "preset": "cpu-vivid"
+ },
+ "voice": {
+  "provider": "import",
+  "language": "id-ID",
+  "align": "none",
+  "paceWpm": [
+   150,
+   165
+  ]
+ },
+ "music": "audio/lofi-loop.mp3",
+ "musicVolume": 0.11,
+ "sound": {
+  "bed": "city",
+  "music": -15
+ },
+ "keys": [
+  "libur",
+  "kotanya",
+  "warung",
+  "angkot",
+  "kacamata",
+  "matahari",
+  "cuti",
+  "Mamad"
+ ],
+ "caption": {
+  "words": 1,
+  "y": 0.7
+ },
+ "places": [
+  {
+   "name": "kota pagi cerah padat berlapis: jalan warung angkot lampu jam kota",
+   "lines": [
+    "1-23"
+   ],
+   "build": "hand",
+   "models": [],
+   "why": "kota libur kosong tapi set padat berlapis ala zaylento, Visual QC"
+  }
+ ],
+ "beats": [
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "libur"
+    },
+    {
+     "label": "a2",
+     "word": "orangnya"
+    }
+   ],
+   "line": "Di kota gue, yang libur bukan cuma orangnya.",
+   "scene": "kotalibur",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Kotanya"
+    },
+    {
+     "label": "a2",
+     "word": "kosong"
+    }
+   ],
+   "line": "Kotanya ikut libur juga, pagi ini kosong sekali.",
+   "scene": "kotalibur",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "keluar"
+    },
+    {
+     "label": "a2",
+     "word": "sepi"
+    }
+   ],
+   "line": "Gue keluar rumah, jalanan sepi tidak ada orang.",
+   "scene": "kotalibur",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Warung"
+    },
+    {
+     "label": "a2",
+     "word": "dikunci"
+    }
+   ],
+   "line": "Warung berjejer tutup, pintunya dikunci semua.",
+   "scene": "kotalibur",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "antre"
+    },
+    {
+     "label": "a2",
+     "word": "tidur"
+    }
+   ],
+   "line": "Biasanya antre kopi panjang, sekarang kursinya ikut tidur.",
+   "scene": "kotalibur",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Angkot"
+    },
+    {
+     "label": "a2",
+     "word": "mendengkur"
+    }
+   ],
+   "line": "Angkot kuning berhenti, sopirnya mendengkur keras.",
+   "scene": "kotalibur",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "ketuk"
+    },
+    {
+     "label": "a2",
+     "word": "menjauh"
+    }
+   ],
+   "line": "Gue ketuk kacanya, angkotnya bergeser menjauh.",
+   "scene": "kotalibur",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Lampu"
+    },
+    {
+     "label": "a2",
+     "word": "kacamata"
+    }
+   ],
+   "line": "Lampu jalan memakai kacamata hitam besar.",
+   "scene": "kotalibur",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "padam"
+    },
+    {
+     "label": "a2",
+     "word": "santai"
+    }
+   ],
+   "line": "Lampunya padam, katanya lagi santai dulu.",
+   "scene": "kotalibur",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Matahari"
+    },
+    {
+     "label": "a2",
+     "word": "berselimut"
+    }
+   ],
+   "line": "Matahari baru bangun, masih berselimut awan.",
+   "scene": "kotalibur",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Awan"
+    },
+    {
+     "label": "a2",
+     "word": "terang"
+    }
+   ],
+   "line": "Awan ditarik lagi, pagi jadi setengah terang.",
+   "scene": "kotalibur",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "satu-satunya"
+    },
+    {
+     "label": "a2",
+     "word": "kerja"
+    }
+   ],
+   "line": "Gue satu-satunya yang masuk kerja hari ini.",
+   "scene": "kotalibur",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Tas"
+    },
+    {
+     "label": "a2",
+     "word": "terkunci"
+    }
+   ],
+   "line": "Tas gue penuh, kantornya malah terkunci.",
+   "scene": "kotalibur",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Satpam"
+    },
+    {
+     "label": "a2",
+     "word": "bantal"
+    }
+   ],
+   "line": "Satpam tidak ada, posnya memakai bantal.",
+   "scene": "kotalibur",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Jam"
+    },
+    {
+     "label": "a2",
+     "word": "berhenti"
+    }
+   ],
+   "line": "Jam kota berhenti di enam lewat dua puluh sembilan.",
+   "scene": "kotalibur",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "tunggu"
+    },
+    {
+     "label": "a2",
+     "word": "bergerak"
+    }
+   ],
+   "line": "Gue tunggu semenit, jarumnya tidak bergerak.",
+   "scene": "kotalibur",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "pukul"
+    },
+    {
+     "label": "a2",
+     "word": "berdentang"
+    }
+   ],
+   "line": "Gue pukul tiangnya, jamnya menolak berdentang.",
+   "scene": "kotalibur",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "pukul"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Burung"
+    },
+    {
+     "label": "a2",
+     "word": "koper"
+    }
+   ],
+   "line": "Burung lewat membawa koper kecil sekali.",
+   "scene": "kotalibur",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Kucing"
+    },
+    {
+     "label": "a2",
+     "word": "topi"
+    }
+   ],
+   "line": "Kucing memakai topi, berjalan santai melewati gue.",
+   "scene": "kotalibur",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "cat_meow",
+     "at": "Kucing"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "santai"
+    },
+    {
+     "label": "a2",
+     "word": "panik"
+    }
+   ],
+   "line": "Semua santai, cuma gue yang panik.",
+   "scene": "kotalibur",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "pengumuman"
+    },
+    {
+     "label": "a2",
+     "word": "langit"
+    }
+   ],
+   "line": "Tiba-tiba pengumuman kota muncul di langit.",
+   "scene": "kotalibur",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "muncul"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Seluruh"
+    },
+    {
+     "label": "a2",
+     "word": "cuti"
+    }
+   ],
+   "line": "Seluruh kota cuti, tulisannya besar sekali.",
+   "scene": "kotalibur",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "jaga"
+    },
+    {
+     "label": "a2",
+     "word": "Mamad"
+    }
+   ],
+   "line": "Yang jaga seluruh kota hari ini cuma Mamad.",
+   "scene": "kotalibur",
+   "style": "town"
+  }
+ ]
+}
