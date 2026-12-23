@@ -91,7 +91,7 @@ function kotaSet(){
   const cols=['#e8a0a0','#a0c8e8','#f2d38a','#a8d8a8','#e8b8d8']
   const brick=['#c96a5a','#6a9ac9','#d9a84e','#6ab87a','#c97ab8']
   for(let i=0;i<5;i++){
-    const bx=-21+i*10.5, bh=17+((i*7)%9)
+    const bx=-21+i*10.5, bh=13.5+((i*7)%6)
     box(g,9.4,bh,7,cols[i],bx,bh/2,-12)
     box(g,10,1.1,7.6,brick[i],bx,bh+0.55,-12)
     for(let r=0;r<Math.floor(bh/3.2);r++)for(let c=0;c<3;c++)
@@ -128,15 +128,15 @@ function kotaSet(){
   const pillow=box(g,2.5,0.85,1.5,'#ef5da8',-19.5,3.15,-2.15); pillow.rotation.z=0.08
   box(g,2.5,0.3,1.5,'#ffffff',-19.5,3.62,-2.15)
   // jam menara tengah-belakang, jarum 06.29 diam
-  box(g,5.8,26,5.8,'#e8c98a',0,13,-13.5)
-  for(let r=0;r<8;r++) box(g,5.9,0.22,0.16,'#d3ba8c',0,3+r*2.9,-10.55)
-  const roof=new T.Mesh(new T.ConeGeometry(4.8,5.8,4),mat('#b03a2e')); roof.position.set(0,29.2,-13.5); roof.rotation.y=D(45); g.add(roof)
-  const face=new T.Mesh(new T.CylinderGeometry(2.7,2.7,0.4,28),mat('#ffffff')); face.rotation.x=Math.PI/2; face.position.set(0,22.3,-10.5); g.add(face)
-  const ring=new T.Mesh(new T.TorusGeometry(2.75,0.24,10,32),mat('#c9a24a')); ring.position.set(0,22.3,-10.4); g.add(ring)
-  for(let i=0;i<12;i++){const a=i/12*Math.PI*2; box(g,0.24,0.55,0.15,'#22242c',Math.sin(a)*2.05,22.3+Math.cos(a)*2.05,-10.22)}
-  const handH=box(g,0.34,1.6,0.18,'#22242c',0,22.3,-10.15); handH.geometry.translate(0,0.62,0); handH.rotation.z=-D(194.5) // ~06.29
-  const handM=box(g,0.24,2.25,0.18,'#e8392c',0,22.3,-10.1); handM.geometry.translate(0,0.9,0); handM.rotation.z=-D(174) // 29 menit
-  const hub=new T.Mesh(new T.SphereGeometry(0.34,12,10),mat('#22242c')); hub.position.set(0,22.3,-10.05); g.add(hub)
+  box(g,5.8,26,5.8,'#e8c98a',0,13,-10.8)
+  for(let r=0;r<8;r++) box(g,5.9,0.22,0.16,'#d3ba8c',0,3+r*2.9,-7.85)
+  const roof=new T.Mesh(new T.ConeGeometry(4.8,5.8,4),mat('#b03a2e')); roof.position.set(0,29.2,-10.8); roof.rotation.y=D(45); g.add(roof)
+  const face=new T.Mesh(new T.CylinderGeometry(2.7,2.7,0.4,28),mat('#ffffff')); face.rotation.x=Math.PI/2; face.position.set(0,22.3,-7.8); g.add(face)
+  const ring=new T.Mesh(new T.TorusGeometry(2.75,0.24,10,32),mat('#c9a24a')); ring.position.set(0,22.3,-7.7); g.add(ring)
+  for(let i=0;i<12;i++){const a=i/12*Math.PI*2; box(g,0.24,0.55,0.15,'#22242c',Math.sin(a)*2.05,22.3+Math.cos(a)*2.05,-7.52)}
+  const handH=box(g,0.34,1.6,0.18,'#22242c',0,22.3,-7.45); handH.geometry.translate(0,0.62,0); handH.rotation.z=-D(194.5) // ~06.29
+  const handM=box(g,0.24,2.25,0.18,'#e8392c',0,22.3,-7.4); handM.geometry.translate(0,0.9,0); handM.rotation.z=-D(174) // 29 menit
+  const hub=new T.Mesh(new T.SphereGeometry(0.34,12,10),mat('#22242c')); hub.position.set(0,22.3,-7.35); g.add(hub)
   box(g,0.5,9.5,0.5,'#7a5230',3.4,4.75,-8.6)               // tiang jam kecil yang dipukul
   const smallClock=new T.Mesh(new T.CylinderGeometry(1.5,1.5,0.35,24),mat('#ffffff')); smallClock.rotation.x=Math.PI/2; smallClock.position.set(3.4,10.6,-8.6); g.add(smallClock)
   const sRing=new T.Mesh(new T.TorusGeometry(1.55,0.18,10,28),mat('#b03a2e')); sRing.position.set(3.4,10.6,-8.5); g.add(sRing)
@@ -149,7 +149,7 @@ function kotaSet(){
     box(g,2.6,0.3,0.3,'#3c4656',lx+(lx<0?1.1:-1.1),10.9,-0.8)
     const bulb=new T.Mesh(new T.SphereGeometry(0.68,14,10),new T.MeshBasicMaterial({color:'#fff3cf'})); bulb.position.set(lx+(lx<0?2.3:-2.3),10.55,-0.8); g.add(bulb); bulbs.push(bulb)
     box(g,1.15,0.35,1.15,'#3c4656',lx+(lx<0?2.3:-2.3),11.25,-0.8)}
-  for(const px of[-8.5,8.5,-23,23]){box(g,0.55,4.6,0.55,'#7a5230',px,2.3,-1.4);
+  for(const px of[-16.8,-6.8,6.8,20]){box(g,0.55,4.6,0.55,'#7a5230',px,2.3,-1.4);
     const leaf=new T.Mesh(new T.SphereGeometry(2.5,14,10),mat('#3e9e4f')); leaf.position.set(px,6.7,-1.4); g.add(leaf);
     const leaf2=new T.Mesh(new T.SphereGeometry(1.7,14,10),mat('#57c96a')); leaf2.position.set(px+1.25,7.9,-1.4); g.add(leaf2)}
   // bangku + pot bunga foreground trotoar
@@ -263,16 +263,16 @@ export default {
     // elemen kota yang selalu ada: matahari berselimut + kacamata lampu kanan
     const sunUp=k===10?bp:0
     put(S.kota,0,0,0)
-    put(S.matahari,14.5,23.5+sunUp*1.5,-14.5,0,0.92)
+    put(S.matahari,13.5,22.8+sunUp*1.5,-9.5,0,0.85)
     S.matahari.userData.blanket.position.set(sunUp*3.2,-2.0+sunUp*1.6,1.2) // awan ditarik lagi beat 10
     S.matahari.userData.glow.material.opacity=0.2+sunUp*0.22
-    put(S.kacamata,8.7,10.55,0.35,0,0.95) // di lampu kanan (x=11-2.3)
+    put(S.kacamata,8.7,10.55,-0.05,0,0.95) // di lampu kanan (x=11-2.3)
 
-    if(k===0){put(S.signLibur,0,16.8,-6.5)
-      put(S.angkot,9.5,0,7.6,-8,0.95)
+    if(k===0){put(S.signLibur,0,15.2,-6.5)
+      put(S.angkot,6.2,0,8.2,-8,0.95)
       show(S.mamad,-3.4,0,4.8,16,F(n,['oh','shock','oh'])); gest(S.mamad,14)
       mid(-1)
-    }else if(k===1){put(S.signLibur,0,16.8,-6.5)
+    }else if(k===1){put(S.signLibur,0,15.2,-6.5)
       show(S.mamad,-3.4,0,4.8,14,F(n,['oh','shock','worried'])); shrug(S.mamad,12)
       cam([-7+bp*8,7.6,23-bp*1.5],[bp*5-1,5.8,-2],62) // pan jalan kosong
     }else if(k===2){
@@ -285,53 +285,53 @@ export default {
     }else if(k===4){
       // antrean pergi, kursi miring tidur
       const away=bp*7
-      show(S.tini,-9.5-away,0,1.6,-95,F(n,['neutral','oh','neutral'])); S.tini.walk(t*6.4,30); breathe(S.tini,1)
-      show(S.sinta,-6.2-away,0,1.9,-95,F(n,['smile','oh','neutral'])); S.sinta.walk(t*6.4+2,30); breathe(S.sinta,2)
+      show(S.tini,-8.2-away,0,3.4,-95,F(n,['neutral','oh','neutral'])); S.tini.walk(t*6.4,30); breathe(S.tini,1)
+      show(S.sinta,-4.9-away,0,3.7,-95,F(n,['smile','oh','neutral'])); S.sinta.walk(t*6.4+2,30); breathe(S.sinta,2)
       put(S.kursi1,-2.6,0,0.6,12,1); S.kursi1.rotation.z=n>=1?bp*0.5:0
       put(S.kursi2,0.4,0,0.9,-14,1); S.kursi2.rotation.x=n>=1?-bp*0.42:0
       show(S.mamad,4.4,0,4.8,-16,F(n,['oh','shock','oh'])); pointL(S.mamad,-22)
       mid(1)
     }else if(k===5){put(S.signZzz,7.5,10.8,2.5)
-      put(S.angkot,7.5,0,6.8,-6,1.0)
+      put(S.angkot,6.0,0,7.4,-6,1.0)
       show(S.sopir,1.2,0,3.4,18,F(n,['neutral','oh','neutral'])); tidur(S.sopir,10)
       put(S.kursi1,1.2,0,2.5,10,0.95)
       show(S.mamad,-4.4,0,4.8,18,F(n,['oh','shock','oh'])); point(S.mamad,26)
       mid(-1)
     }else if(k===6){put(S.signZzz,8+bp*4,10.8,2.5)
-      put(S.angkot,6.5+bp*5.5,0,6.8,-6-bp*10,1.0)
+      put(S.angkot,4.2+bp*5.0,0,7.4,-6-bp*10,1.0)
       S.angkot.userData.wheels.forEach(w=>w.rotation.z-=bp*0.35)
-      show(S.sopir,0.2+bp*5.5,0,3.4,18,F(n,['neutral','oh','neutral'])); tidur(S.sopir,10)
-      show(S.mamad,-1.8,0,4.6,20,F(n,['determined','shock','oh']))
+      show(S.sopir,-0.6+bp*5.0,0,3.6,18,F(n,['neutral','oh','neutral'])); tidur(S.sopir,10)
+      show(S.mamad,-3.4,0,4.6,20,F(n,['determined','shock','oh']))
       const knock=Math.sin(t*9)*8; S.mamad.pose({armL:[14,8],armR:[92+knock,-4],head:[-6,22,0],torso:[4,4,0]}); breathe(S.mamad,1)
       cam([-3+bp*3.5,6.6,20-bp*1.5],[1+bp*3,5.2,1],58)
     }else if(k===7){
       show(S.mamad,3.2,0,4.8,20,F(n,['oh','shock','oh'])); point(S.mamad,30)
-      cam([2+bp*2,6.4+bp*2.2,19.5-bp*2],[5.5,8.5+bp*1.5,-1],58) // tilt up lampu berkacamata
-    }else if(k===8){put(S.signSantai,5.5,15.5,-4.5)
+      cam([1.5+bp*2,6.2+bp*1.4,20-bp*2],[4.8,7.2+bp*1.2,-1],58) // tilt up lampu berkacamata
+    }else if(k===8){put(S.signSantai,5.5,14.2,-4.5)
       show(S.mamad,3.2,0,4.8,16,F(n,['oh','worried','oh'])); shrug(S.mamad,18)
-      cam([4-bp*1.5,7.6,20-bp*1.5],[4.5,7.8,-1],58)
+      cam([3.5-bp*1.5,7.0,20.5-bp*1.5],[4.2,7.0,-1],58)
     }else if(k===9){
       show(S.mamad,-3.6,0,4.8,22,F(n,['oh','shock','oh'])); point(S.mamad,34)
-      cam([-4+bp*3,6.8+bp*3.2,21-bp*2],[3,11+bp*4,-5],60) // tilt up matahari selimut
+      cam([-4+bp*3,6.6+bp*2.0,22-bp*2],[2.5,9.5+bp*3,-5],60) // tilt up matahari selimut
     }else if(k===10){
       show(S.mamad,-3.6,0,4.8,20,F(n,['oh','smile','oh'])); gest(S.mamad,22)
-      cam([-3+bp*2.5,8.5+bp*2.5,21-bp*2],[4,12.5+bp*3,-5],60)
-    }else if(k===11){put(S.signCuma,0,16.8,-6.5)
-      put(S.tas,-3.4,2.6,3.55,14,1.0) // tas di punggung (belakang badan, menghadap kamera miring)
+      cam([-3+bp*2.5,7.4+bp*1.8,22-bp*2],[3.5,10.5+bp*2.5,-5],60)
+    }else if(k===11){put(S.signCuma,0,15.2,-6.5)
+      put(S.tas,-6.3,0,5.6,14,1.05) // tas di punggung (belakang badan, menghadap kamera miring)
       show(S.mamad,-3.4,0,4.8,14,F(n,['determined','oh','worried'])); gest(S.mamad,12)
-      if(n>=1)d.closeUp(S.mamad,{side:14,tight:1.05}); else mid(-1)
+      mid(-1)
     }else if(k===12){
       put(S.gembok,16.5,3.4,-4.7,0,1.5)
-      put(S.tas,8.6,2.6,3.55,-14,1.0)
+      put(S.tas,5.7,0,5.6,-14,1.05)
       show(S.mamad,8.6,0,4.8,-20,F(n,['oh','shock','worried'])); point(S.mamad,-26)
       cam([7+bp*2.5,6.8,20.5-bp*2],[10.5,5.4,-3],60)
     }else if(k===13){
-      show(S.mamad,-13.5,0,4.6,-18,F(n,['oh','shock','oh'])); pointL(S.mamad,-26)
-      cam([-10.5-bp*2,6.8,20-bp*2],[-14.5,5.2,-2],58) // pos + bantal
-    }else if(k===14){put(S.sign0629,0,16.2,-7.5)
+      show(S.mamad,-11.2,0,5.4,-18,F(n,['oh','shock','oh'])); pointL(S.mamad,-26)
+      cam([-9-bp*2,6.6,20.5-bp*2],[-13.5,5.0,-2],58) // pos + bantal
+    }else if(k===14){put(S.sign0629,0,14.8,-7.5)
       show(S.mamad,-4.2,0,4.8,16,F(n,['oh','shock','worried'])); point(S.mamad,26)
-      cam([-4+bp*2,7.0+bp*3.4,21.5-bp*2],[0,10.5+bp*5,-6],60) // tilt up jam menara
-    }else if(k===15){put(S.signDiam,0,15.8,-7)
+      cam([-4+bp*2,6.8+bp*2.2,22.5-bp*2],[0,9.5+bp*4,-6],60) // tilt up jam menara
+    }else if(k===15){put(S.signDiam,0,14.6,-7)
       show(S.mamad,-3.6,0,4.8,12,F(n,['worried','oh','worried']))
       const tap=Math.sin(t*7)*5; S.mamad.pose({armL:[58+tap*0.3,34],armR:[58-tap*0.3,34],head:[8,10,sway(1,3)],torso:[3,0,0]}); breathe(S.mamad,1)
       mid(-1)
@@ -344,11 +344,11 @@ export default {
       show(S.mamad,-3.8,0,4.8,-10+bp*36,F(n,['oh','shock','oh'])); point(S.mamad,-6+bp*34)
       cam([-4+bp*5,7.2+bp*1.6,21-bp*1.5],[bp*6-2,8.5,0],60)
     }else if(k===18){
-      put(S.kucing,-11+bp*17,0,5.6,0,1.25); S.kucing.position.y=Math.abs(Math.sin(t*7))*0.1
-      show(S.mamad,-4.6,0,3.6,10+bp*22,F(n,['oh','shock','smile'])); gest(S.mamad,14+bp*16)
-      cam([-5+bp*4,6.2,19-bp*1.5],[-2+bp*4,4.6,2],58)
-    }else if(k===19){put(S.signPanik,0,16.8,-6.5)
-      put(S.angkot,9.5,0,7.6,-8,0.95)
+      put(S.kucing,-10+bp*16,0,6.4,0,1.55); S.kucing.position.y=Math.abs(Math.sin(t*7))*0.1
+      show(S.mamad,-5.2,0,4.4,10+bp*22,F(n,['oh','shock','smile'])); gest(S.mamad,14+bp*16)
+      cam([-5+bp*4,6.0,20.5-bp*1.5],[-2+bp*4,4.4,2],58)
+    }else if(k===19){put(S.signPanik,0,15.2,-6.5)
+      put(S.angkot,7.0,0,8.4,-8,0.95)
       show(S.sopir,3.4,0,3.2,16,F(n,['neutral','oh','neutral'])); tidur(S.sopir,10)
       put(S.kucing,6.8,0,4.6,0,1.1)
       show(S.mamad,-4.2,0,4.8,14,F(n,['worried','shock','scared'])); up(S.mamad,14)
@@ -357,16 +357,16 @@ export default {
       const s=0.35+bp*0.65
       put(S.signCuti,0,17.5,-7,0,s)
       show(S.mamad,-3.6,0,4.8,12,F(n,['oh','shock','scared'])); up(S.mamad,12)
-      cam([-3+bp*2,7.0+bp*2.4,21.5-bp*2],[0,10+bp*3.5,-4],60)
+      cam([-3+bp*2,6.8+bp*1.6,22.5-bp*2],[0,9.2+bp*3,-4],60)
     }else if(k===21){
       put(S.signCuti,0,17.5,-7,0,1.05)
       show(S.mamad,-3.8,0,4.8,14,F(n,['shock','oh','scared'])); point(S.mamad,24)
-      cam([-2+bp*1.5,8.2+bp*1.6,21-bp*2.5],[0,11+bp*2.5,-4],60)
+      cam([-2+bp*1.5,7.4+bp*1.2,22-bp*2.5],[0,9.8+bp*2.2,-4],60)
     }else{
-      put(S.signCuti,0,19.6,-7.5,0,0.9)
-      put(S.signJaga,0,15.6,-6.5,0,1.1)
+      put(S.signCuti,0,18.4,-7.5,0,0.9)
+      put(S.signJaga,0,14.8,-6.5,0,1.1)
       show(S.mamad,-2.6,0,5.0,10,F(n,['scared','shock','determined'])); sad(S.mamad,8)
-      if(n>=1){d.allowEmpty(); cam([1.5-bp*0.8,7.6,20-bp*3],[0.4,10.2,-4],56)} // push punchline pengumuman
+      if(n>=1){d.allowEmpty(); cam([1.5-bp*0.8,7.2,21-bp*3],[0.2,9.4,-4],56)} // push punchline pengumuman
       else mid(-1)
     }
     S.all.forEach((c,i)=>{if(c.root.visible&&c.blink)c.blink(((t+i*1.31)%3.7)<0.12)})
