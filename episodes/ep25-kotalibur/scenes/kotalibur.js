@@ -273,7 +273,7 @@ export default {
       show(S.mamad,-3.4,0,4.8,16,F(n,['oh','shock','oh'])); gest(S.mamad,14)
       mid(-1)
     }else if(k===1){put(S.signLibur,0,15.2,-6.5)
-      show(S.mamad,-3.4,0,4.8,14,F(n,['oh','shock','worried'])); shrug(S.mamad,12)
+      show(S.mamad,-3.4+bp*3.4,0,5.2,14,F(n,['oh','shock','worried'])); shrug(S.mamad,12)
       cam([-7+bp*8,7.6,23-bp*1.5],[bp*5-1,5.8,-2],62) // pan jalan kosong
     }else if(k===2){
       show(S.mamad,-7.0+bp*4.5,0,5.2,72,F(n,['neutral','oh','shock'])); S.mamad.walk(t*6.8,30); breathe(S.mamad,1)
@@ -311,8 +311,8 @@ export default {
       show(S.mamad,3.2,0,4.8,16,F(n,['oh','worried','oh'])); shrug(S.mamad,18)
       cam([3.5-bp*1.5,7.0,20.5-bp*1.5],[4.2,7.0,-1],58)
     }else if(k===9){
-      show(S.mamad,-3.6,0,4.8,22,F(n,['oh','shock','oh'])); point(S.mamad,34)
-      cam([-4+bp*3,6.6+bp*2.0,22-bp*2],[2.5,9.5+bp*3,-5],60) // tilt up matahari selimut
+      show(S.mamad,-3.2,0,5.8,22,F(n,['oh','shock','oh'])); point(S.mamad,34)
+      cam([-4+bp*3,6.6+bp*1.6,22.5-bp*2],[2.5,9.0+bp*2.6,-5],60) // tilt up matahari selimut
     }else if(k===10){
       show(S.mamad,-2.8,0,4.8,20,F(n,['oh','smile','oh'])); gest(S.mamad,22)
       cam([-3+bp*2.5,7.0+bp*1.4,22.5-bp*2],[3,9.6+bp*2.2,-5],60)
@@ -329,8 +329,8 @@ export default {
       show(S.mamad,-9.6,0,7.0,-18,F(n,['oh','shock','oh'])); pointL(S.mamad,-26)
       cam([-9-bp*2,6.6,20.5-bp*2],[-13.5,5.0,-2],58) // pos + bantal
     }else if(k===14){put(S.sign0629,0,14.8,-7.5)
-      show(S.mamad,-4.2,0,4.8,16,F(n,['oh','shock','worried'])); point(S.mamad,26)
-      cam([-4+bp*2,6.8+bp*2.2,22.5-bp*2],[0,9.5+bp*4,-6],60) // tilt up jam menara
+      show(S.mamad,-3.8,0,5.8,16,F(n,['oh','shock','worried'])); point(S.mamad,26)
+      cam([-4+bp*2,6.8+bp*1.8,23-bp*2],[0,9.0+bp*3.4,-6],60) // tilt up jam menara
     }else if(k===15){put(S.signDiam,0,14.6,-7)
       show(S.mamad,-3.6,0,4.8,12,F(n,['worried','oh','worried']))
       const tap=Math.sin(t*7)*5; S.mamad.pose({armL:[58+tap*0.3,34],armR:[58-tap*0.3,34],head:[8,10,sway(1,3)],torso:[3,0,0]}); breathe(S.mamad,1)
