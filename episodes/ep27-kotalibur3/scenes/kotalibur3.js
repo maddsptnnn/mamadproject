@@ -153,7 +153,7 @@ function kotaSet(){
   for(let r=0;r<3;r++) box(g,6.4-r*0.9,0.5,0.18,'#31556e',16.4,12.2-r*1.15,-4.78)
   // lampu jalan + lampu merah (menguap)
   const bulbs=[]
-  for(const lx of[-19,-7,7,19]){
+  for(const lx of[-19,-8.8,7,19]){
     box(g,0.32,10.5,0.32,'#3c4656',lx,5.25,-0.4); box(g,2.4,0.28,0.28,'#3c4656',lx+(lx<0?1:-1),10.4,-0.4)
     const bulb=new T.Mesh(new T.SphereGeometry(0.55,14,10),new T.MeshBasicMaterial({color:'#fff3cf'})); bulb.position.set(lx+(lx<0?2.1:-2.1),10.1,-0.4); g.add(bulb); bulbs.push(bulb)}
   const traffic=new T.Group(); traffic.position.set(10.5,0,1.2); g.add(traffic)
@@ -233,8 +233,9 @@ export default {
     S.signMenu=mkSign('MENU: SISA LIBURAN','#b03a2e','#ffffff',10.5)
     S.signCuti=mkSign('CUTI 5 MENIT!','#2e7d4f','#ffffff')
     S.signMenoleh=mkSign('SEMUA MENOLEH...','#31556e','#ffe9a8')
+    S.signUmum=mkSign('PENGUMUMAN KOTA','#e8392c','#ffffff')
     S.props=[S.kota,S.angkot,S.magnet,S.kunci,S.formulir,S.pena,S.motor,S.kucing,
-      S.signTolak,S.signPulang,S.signMagnet,S.signKacamata,S.signKunci,S.signWarung,S.signMenu,S.signCuti,S.signMenoleh]
+      S.signTolak,S.signPulang,S.signMagnet,S.signKacamata,S.signKunci,S.signWarung,S.signMenu,S.signCuti,S.signMenoleh,S.signUmum]
     if(render?.vivid||renderPreset().vivid) S.vividFx=vividize(scene,{world:w,cast:S.all.map(c=>c.root),night:false})
     return S
   },
@@ -292,9 +293,9 @@ export default {
       put(S.angkot,17-bp*4,0,8.5,180,0.9)
       wide(-1)
     }else if(k===3){put(S.signPulang,0,15.8,-6)
-      put(S.angkot,-11+bp*7,0,8.2,0,0.92); S.angkot.userData.wheels.forEach(w=>w.rotation.z-=0.25)
-      put(S.magnet,10-bp*2.5,0,5.5,14,0.9)
-      put(S.kunci,12,2.5,-1.5,0,0.75); S.kunci.rotation.z=Math.sin(t*2.2)*0.07
+      put(S.angkot,-9+bp*6,0,8.2,0,0.92); S.angkot.userData.wheels.forEach(w=>w.rotation.z-=0.25)
+      put(S.magnet,8.5-bp*2,0,5.5,14,0.9)
+      put(S.kunci,10.2,2.5,-1.5,0,0.75); S.kunci.rotation.z=Math.sin(t*2.2)*0.07
       show(S.mamad,-2.8,0,4.4,14,F(n,['oh','shock','smile'])); up(S.mamad,12)
       crowdWalk([['smile','happy','smile'],['oh','smile','happy'],['neutral','oh','smile']]); S.budi.root.visible=false
       wide(1)
@@ -304,11 +305,11 @@ export default {
       show(S.budi,-9.6,0,2.6,20,F(n,['oh','shock','oh'])); gest(S.budi,14)
       cam([-5+bp*2,7.0,24-bp*1.5],[0.5,5.4,1],62)
     }else if(k===5){
-      put(S.magnet,-10.8,0,4.6,14,0.95)
-      put(S.motor,-5.6+bp*1.6,0,5.1,0,0.95); S.motor.rotation.z=bp*0.1
+      put(S.magnet,-7.6,0,4.6,14,0.95)
+      put(S.motor,-3.6+bp*1.4,0,5.3,0,0.95); S.motor.rotation.z=bp*0.1
       show(S.mamad,2.8,0,4.8,-14,F(n,['oh','shock','oh'])); pointL(S.mamad,-24)
       show(S.sinta,8.5,0,2.4,-18,F(n,['oh','shock','smile'])); gest(S.sinta,-12)
-      mid(1)
+      cam([2.5-bp*1.5,6.6,19.5-bp*1.5],[-2.5,5.0,1.5],60)
     }else if(k===6){put(S.signKacamata,0,16.2,-6)
       show(S.mamad,-3.4,0,4.6,14,F(n,['oh','shock','smile'])); up(S.mamad,10)
       show(S.ibu,5.8,0,2.6,-16,F(n,['oh','smile','happy'])); gest(S.ibu,-10)
@@ -318,7 +319,7 @@ export default {
       show(S.sinta,-6.5,0,2.6,16,F(n,['smile','oh','happy'])); gest(S.sinta,10)
       cam([1-bp*1.5,7.4+bp*2.2,24-bp*1.5],[2,7.5+bp*3.5,-5],62)
     }else if(k===8){
-      put(S.angkot,-13+bp*7,0,8.4,0,0.95); S.angkot.userData.wheels.forEach(w=>w.rotation.z-=0.3)
+      put(S.angkot,-10+bp*6,0,8.4,0,0.95); S.angkot.userData.wheels.forEach(w=>w.rotation.z-=0.3)
       put(S.kunci,9.5,3.2,2.2,0,0.85); S.kunci.rotation.z=Math.sin(t*2.6)*0.08
       show(S.mamad,1.8,0,4.2,14,F(n,['oh','shock','smile'])); point(S.mamad,24)
       cam([-4+bp*4,7.0,23.5-bp*2],[1,5.8,2],62)
@@ -332,9 +333,9 @@ export default {
       show(S.mamad,-4.4,0,4.6,16,F(n,['oh','smile','happy'])); gest(S.mamad,12)
       show(S.sinta,4.5,0,2.4,-16,F(n,['oh','smile','happy'])); gest(S.sinta,-10)
       cam([-6+bp*2,6.8,21.5-bp*2],[-6,5.4,-2],60)
-    }else if(k===11){put(S.signMenu,-6,15.2,-6)
+    }else if(k===11){put(S.signMenu,-3.5,15.2,-6)
       show(S.tini,-9.5,0,1.9,16,F(n,['smile','oh','happy'])); point(S.tini,22)
-      show(S.mamad,-5.2,0,4.6,16,F(n,['oh','shock','oh'])); shrug(S.mamad,12)
+      show(S.mamad,-3.2,0,4.6,16,F(n,['oh','shock','oh'])); shrug(S.mamad,12)
       show(S.ibu,3.5,0,2.4,-16,F(n,['oh','smile','oh'])); gest(S.ibu,-10)
       mid(-1)
     }else if(k===12){
@@ -359,12 +360,12 @@ export default {
       show(S.satpam,5.6,0,3.2,-16,F(n,['smile','oh','happy'])); gest(S.satpam,-12)
       cam([-3+bp*2,7.2+bp*2.8,24-bp*2],[ -0.5,7.5+bp*5,-5],62)
     }else if(k===16){
-      put(S.angkot,-13+bp*16,0,8.8,0,0.92); S.angkot.userData.wheels.forEach(w=>w.rotation.z-=0.3)
+      put(S.angkot,-11+bp*12,0,8.8,0,0.92); S.angkot.userData.wheels.forEach(w=>w.rotation.z-=0.3)
       put(S.magnet,13.5,0,4.8,-6,0.8)
       show(S.mamad,-3.8,0,4.4,14,F(n,['smile','happy','smile'])); gest(S.mamad,12)
       crowdWalk([['smile','happy','smile'],['smile','oh','happy'],['neutral','smile','happy']])
       wide(1)
-    }else if(k===17){
+    }else if(k===17){put(S.signUmum,8,16.2,-6)
       show(S.mamad,6.5,0,4.6,-16,F(n,['oh','shock','smile'])); point(S.mamad,20)
       show(S.sinta,-3.5,0,3.0,16,F(n,['oh','shock','smile'])); gest(S.sinta,12)
       cam([7-bp*1.5,7.2+bp*2.2,20-bp*1.5],[8.5,7.5+bp*3,-3],60)
