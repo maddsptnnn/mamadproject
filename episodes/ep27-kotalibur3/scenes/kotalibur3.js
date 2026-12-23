@@ -269,13 +269,13 @@ export default {
     K.tLights.green.material.color.set(k>=13?'#57d977':'#2e6b3e')
     K.warungGlow.material.opacity=k>=10?0.22+Math.sin(t*4)*0.05:0.06
     S.kucing.userData.tail.rotation.z=0.7+Math.sin(t*4.2)*0.22
-    const wide=(side=1)=>cam([side*(4.6-bp*1.2),7.8-bp*0.5,25.5-bp*1.9],[side*bp*0.5,5.8,-1.5],62)
-    const mid=(side=1)=>cam([side*(6.8-bp*1.4),6.4-bp*0.4,19.5-bp*1.6],[0.2,5.2,-0.6],58)
+    const wide=(side=1)=>cam([side*(4.2-bp*1.0),7.4-bp*0.5,21.5-bp*1.6],[side*bp*0.5,5.6,-1.5],62)
+    const mid=(side=1)=>cam([side*(5.8-bp*1.2),6.2-bp*0.4,16.5-bp*1.4],[0.2,5.2,-0.6],58)
     const crowdWalk=(faces)=>{const cs=[S.sinta,S.ibu,S.budi]; const xs=[-9.5,10.5,0.5]
       cs.forEach((c,i)=>{const drift=bp*3.2*(i===1?-1:1);
         show(c,xs[i]+drift,0,1.6,(i===1?-95:95),F(n,faces[i])); c.walk(t*6.4+i*2.1,30); breathe(c,i)})}
 
-    if(k===0){put(S.signTolak,0,17.5,-6)
+    if(k===0){put(S.signTolak,0,15.8,-6)
       put(S.formulir,5.5,0,-4.5,-6,0.95)
       show(S.mamad,-3.6,0,4.6,16,F(n,['determined','oh','determined'])); warn(S.mamad,10)
       show(S.satpam,-9.6,0,2.6,20,F(n,['oh','shock','oh'])); gest(S.satpam,14)
@@ -291,25 +291,25 @@ export default {
       show(S.sinta,6.5,0,2.2,-16,F(n,['neutral','oh','shock'])); gest(S.sinta,-10)
       put(S.angkot,17-bp*4,0,8.5,180,0.9)
       wide(-1)
-    }else if(k===3){put(S.signPulang,0,17.5,-6)
+    }else if(k===3){put(S.signPulang,0,15.8,-6)
       put(S.angkot,-11+bp*7,0,8.2,0,0.92); S.angkot.userData.wheels.forEach(w=>w.rotation.z-=0.25)
-      put(S.magnet,11.5-bp*3,0,5.5,-8,0.9)
-      put(S.kunci,14.5,2.5,-1.5,0,0.75); S.kunci.rotation.z=Math.sin(t*2.2)*0.07
+      put(S.magnet,10-bp*2.5,0,5.5,14,0.9)
+      put(S.kunci,12,2.5,-1.5,0,0.75); S.kunci.rotation.z=Math.sin(t*2.2)*0.07
       show(S.mamad,-2.8,0,4.4,14,F(n,['oh','shock','smile'])); up(S.mamad,12)
       crowdWalk([['smile','happy','smile'],['oh','smile','happy'],['neutral','oh','smile']]); S.budi.root.visible=false
       wide(1)
-    }else if(k===4){put(S.signMagnet,0,17.5,-6)
-      put(S.magnet,7.5-bp*5,0,5.2,-6,1.05)
+    }else if(k===4){put(S.signMagnet,0,15.8,-6)
+      put(S.magnet,7-bp*4.5,0,5.2,16,1.12)
       show(S.mamad,-3.6,0,4.6,18,F(n,['oh','shock','scared'])); point(S.mamad,26)
       show(S.budi,-9.6,0,2.6,20,F(n,['oh','shock','oh'])); gest(S.budi,14)
       cam([-5+bp*2,7.0,24-bp*1.5],[0.5,5.4,1],62)
     }else if(k===5){
-      put(S.magnet,-13.5,0,4.6,4,0.95)
-      put(S.motor,-6.8+bp*1.8,0,4.9,0,0.95); S.motor.rotation.z=bp*0.1
-      show(S.mamad,1.8,0,4.8,-14,F(n,['oh','shock','oh'])); pointL(S.mamad,-24)
+      put(S.magnet,-10.8,0,4.6,14,0.95)
+      put(S.motor,-5.6+bp*1.6,0,5.1,0,0.95); S.motor.rotation.z=bp*0.1
+      show(S.mamad,2.8,0,4.8,-14,F(n,['oh','shock','oh'])); pointL(S.mamad,-24)
       show(S.sinta,8.5,0,2.4,-18,F(n,['oh','shock','smile'])); gest(S.sinta,-12)
       mid(1)
-    }else if(k===6){put(S.signKacamata,0,17.8,-6)
+    }else if(k===6){put(S.signKacamata,0,16.2,-6)
       show(S.mamad,-3.4,0,4.6,14,F(n,['oh','shock','smile'])); up(S.mamad,10)
       show(S.ibu,5.8,0,2.6,-16,F(n,['oh','smile','happy'])); gest(S.ibu,-10)
       cam([-3+bp*2,7.2+bp*3.2,23-bp*2],[0,8+bp*5,-6],62)
@@ -318,37 +318,37 @@ export default {
       show(S.sinta,-6.5,0,2.6,16,F(n,['smile','oh','happy'])); gest(S.sinta,10)
       cam([1-bp*1.5,7.4+bp*2.2,24-bp*1.5],[2,7.5+bp*3.5,-5],62)
     }else if(k===8){
-      put(S.angkot,-12+bp*10,0,8.4,0,0.95); S.angkot.userData.wheels.forEach(w=>w.rotation.z-=0.3)
+      put(S.angkot,-13+bp*7,0,8.4,0,0.95); S.angkot.userData.wheels.forEach(w=>w.rotation.z-=0.3)
       put(S.kunci,9.5,3.2,2.2,0,0.85); S.kunci.rotation.z=Math.sin(t*2.6)*0.08
-      show(S.mamad,-2.6,0,4.2,14,F(n,['oh','shock','smile'])); point(S.mamad,24)
+      show(S.mamad,1.8,0,4.2,14,F(n,['oh','shock','smile'])); point(S.mamad,24)
       cam([-4+bp*4,7.0,23.5-bp*2],[1,5.8,2],62)
-    }else if(k===9){put(S.signKunci,0,18,-6)
+    }else if(k===9){put(S.signKunci,0,16.4,-6)
       put(S.angkot,-8.5,0,8.6,0,0.92)
       put(S.kunci,5.5,2.2,4.6,0,1.05); S.kunci.rotation.z=Math.sin(t*3.2)*0.1
       show(S.mamad,-2.2,0,4.4,16,F(n,['oh','shock','oh'])); up(S.mamad,12)
       cam([0,7.2,24.5-bp*2.5],[0.5,6.2,2],62)
-    }else if(k===10){put(S.signWarung,-9,16.5,-6)
+    }else if(k===10){put(S.signWarung,-7,15.2,-6)
       show(S.tini,-9.6,0,1.8,14,F(n,['smile','happy','smile'])); up(S.tini,10)
       show(S.mamad,-4.4,0,4.6,16,F(n,['oh','smile','happy'])); gest(S.mamad,12)
       show(S.sinta,4.5,0,2.4,-16,F(n,['oh','smile','happy'])); gest(S.sinta,-10)
       cam([-6+bp*2,6.8,21.5-bp*2],[-6,5.4,-2],60)
-    }else if(k===11){put(S.signMenu,-8,16.5,-6)
+    }else if(k===11){put(S.signMenu,-6,15.2,-6)
       show(S.tini,-9.5,0,1.9,16,F(n,['smile','oh','happy'])); point(S.tini,22)
       show(S.mamad,-5.2,0,4.6,16,F(n,['oh','shock','oh'])); shrug(S.mamad,12)
       show(S.ibu,3.5,0,2.4,-16,F(n,['oh','smile','oh'])); gest(S.ibu,-10)
       mid(-1)
     }else if(k===12){
-      show(S.tini,-10.2,0,0.6,18,F(n,['smile','happy','smile'])); gest(S.tini,14)
+      show(S.tini,-9.8,0,0.8,18,F(n,['smile','happy','smile'])); gest(S.tini,14)
       const q=[[S.sinta,-5.8,3.4,70], [S.ibu,-1.6,4.6,70], [S.budi,2.8,5.4,70]]
       q.forEach(([c,x,z,ry],i)=>{show(c,x-bp*1.2,0,z,ry,F(n,[['smile','happy','smile'],['oh','smile','happy'],['neutral','oh','smile']][i]));
         c.walk(t*5.2+i*2.0,24); breathe(c,i)})
       show(S.mamad,7.5,0,4.2,-18,F(n,['oh','smile','oh'])); gest(S.mamad,-12)
       wide(-1)
     }else if(k===13){
-      show(S.mamad,3.2,0,4.6,-14,F(n,['oh','smile','happy'])); point(S.mamad,16)
+      show(S.mamad,5.8,0,4.6,-14,F(n,['oh','smile','happy'])); point(S.mamad,16)
       show(S.satpam,-4.5,0,3.4,16,F(n,['neutral','oh','smile'])); gest(S.satpam,12)
       put(S.angkot,-13+bp*6,0,8.6,0,0.9); S.angkot.userData.wheels.forEach(w=>w.rotation.z-=0.22)
-      cam([3-bp*2,7.4+bp*2.6,22-bp*2],[3,7+bp*4,0],60)
+      cam([5-bp*1.5,7.2+bp*2.2,20-bp*1.5],[5.5,7+bp*3.5,0],60)
     }else if(k===14){
       show(S.mamad,-3.4,0,4.6,14,F(n,['oh','smile','happy'])); up(S.mamad,10)
       put(S.kucing,3.5+bp*5,0,3.4,0,0.9); S.kucing.position.y=Math.abs(Math.sin(t*7))*0.09
@@ -365,10 +365,10 @@ export default {
       crowdWalk([['smile','happy','smile'],['smile','oh','happy'],['neutral','smile','happy']])
       wide(1)
     }else if(k===17){
-      show(S.mamad,4.2,0,4.6,-16,F(n,['oh','shock','smile'])); point(S.mamad,20)
+      show(S.mamad,6.5,0,4.6,-16,F(n,['oh','shock','smile'])); point(S.mamad,20)
       show(S.sinta,-3.5,0,3.0,16,F(n,['oh','shock','smile'])); gest(S.sinta,12)
-      cam([4-bp*2,7.2+bp*2.4,22-bp*2],[6,7.5+bp*3.5,-3],60)
-    }else if(k===18){put(S.signCuti,6,17.8,-6)
+      cam([7-bp*1.5,7.2+bp*2.2,20-bp*1.5],[8.5,7.5+bp*3,-3],60)
+    }else if(k===18){put(S.signCuti,4,16.2,-6)
       show(S.mamad,-2.8,0,4.6,14,F(n,['oh','shock','happy'])); up(S.mamad,12)
       show(S.tini,-9.6,0,2.5,18,F(n,['smile','happy','smile'])); gest(S.tini,14)
       show(S.sinta,6.2,0,2.6,-16,F(n,['smile','oh','happy'])); gest(S.sinta,-12)
@@ -385,11 +385,11 @@ export default {
       gest(S.mamad,6)
       show(S.sinta,3.5,0,3.0,-16,F(n,['oh','shock','oh'])); gest(S.sinta,-12)
       cam([-5+bp*3,6.2+bp*3.4,19-bp*2],[-1,7+bp*7,-5],60)
-    }else if(k===21){put(S.signMenoleh,0,17.8,-6)
+    }else if(k===21){put(S.signMenoleh,0,16.2,-6)
       d.sit(S.mamad,-6.5,3.15,-1.4,20,F(n,['oh','shock','scared'])); breathe(S.mamad,2)
       shrug(S.mamad,18)
       // seluruh kota menoleh ke Mamad (kiri)
-      const turners=[[S.tini,-10.4,6.6], [S.sinta,2.5,2.6], [S.ibu,7.5,3.4], [S.satpam,12,2.2], [S.budi,-1.5,5.6]]
+      const turners=[[S.tini,-10.6,7.1], [S.sinta,2.5,2.6], [S.ibu,7.5,3.4], [S.satpam,12,2.2], [S.budi,-1.5,5.6]]
       turners.forEach(([c,x,z],i)=>{show(c,x,0,z,-70,F(n,[['oh','shock','oh'],['oh','shock','oh'],['neutral','oh','shock'],['smile','oh','neutral'],['oh','shock','oh']][i]));
         gest(c,-40); breathe(c,i)})
       put(S.angkot,10.5,0,9.0,180,0.9)
@@ -398,11 +398,11 @@ export default {
     }else{
       d.sit(S.mamad,-6.5,3.15,-1.4,14,F(n,['oh','smirk','smile'])); breathe(S.mamad,2)
       shrug(S.mamad,14)
-      const turners=[[S.tini,-10.4,6.6], [S.sinta,2.5,2.6], [S.ibu,7.5,3.4], [S.satpam,12,2.2]]
+      const turners=[[S.tini,-10.6,7.1], [S.sinta,2.5,2.6], [S.ibu,7.5,3.4], [S.satpam,12,2.2]]
       turners.forEach(([c,x,z],i)=>{show(c,x,0,z,-70,F(n,[['smile','oh','smile'],['oh','smile','happy'],['neutral','oh','smile'],['smile','happy','smile']][i]));
         gest(c,-40); breathe(c,i)})
       put(S.kucing,-2.2,0,3.2,0,0.9)
-      if(n>=1)d.closeUp(S.mamad,{side:14,tight:1.05}); else mid(-1)
+      if(n>=1)d.closeUp(S.mamad,{side:-14,tight:1.05}); else mid(-1)
     }
     S.all.forEach((c,i)=>{if(c.root.visible&&c.blink)c.blink(((t+i*1.31)%3.7)<0.12)})
     S.mood('day',[0,0,-2])
