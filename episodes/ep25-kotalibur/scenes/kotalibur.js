@@ -276,7 +276,7 @@ export default {
       show(S.mamad,-3.4,0,4.8,14,F(n,['oh','shock','worried'])); shrug(S.mamad,12)
       cam([-7+bp*8,7.6,23-bp*1.5],[bp*5-1,5.8,-2],62) // pan jalan kosong
     }else if(k===2){
-      show(S.mamad,-8.5+bp*5.5,0,4.6,72,F(n,['neutral','oh','shock'])); S.mamad.walk(t*6.8,30); breathe(S.mamad,1)
+      show(S.mamad,-7.0+bp*4.5,0,5.2,72,F(n,['neutral','oh','shock'])); S.mamad.walk(t*6.8,30); breathe(S.mamad,1)
       cam([-6+bp*3,6.6,20-bp*1.5],[-4+bp*3,5.2,0],58)
     }else if(k===3){put(S.signTutup,-5,11.5,-5.5)
       put(S.gembok,-5,2.7,-2.9,0,1.15)
@@ -285,8 +285,8 @@ export default {
     }else if(k===4){
       // antrean pergi, kursi miring tidur
       const away=bp*7
-      show(S.tini,-6.4-away,0,6.3,-95,F(n,['neutral','oh','neutral'])); S.tini.walk(t*6.4,30); breathe(S.tini,1)
-      show(S.sinta,-3.1-away,0,6.6,-95,F(n,['smile','oh','neutral'])); S.sinta.walk(t*6.4+2,30); breathe(S.sinta,2)
+      show(S.tini,-5.2-away,0,6.9,-95,F(n,['neutral','oh','neutral'])); S.tini.walk(t*6.4,30); breathe(S.tini,1)
+      show(S.sinta,-1.9-away,0,7.1,-95,F(n,['smile','oh','neutral'])); S.sinta.walk(t*6.4+2,30); breathe(S.sinta,2)
       put(S.kursi1,-2.6,0,0.6,12,1); S.kursi1.rotation.z=n>=1?bp*0.5:0
       put(S.kursi2,0.4,0,0.9,-14,1); S.kursi2.rotation.x=n>=1?-bp*0.42:0
       show(S.mamad,4.4,0,4.8,-16,F(n,['oh','shock','oh'])); pointL(S.mamad,-22)
@@ -300,8 +300,8 @@ export default {
     }else if(k===6){put(S.signZzz,8+bp*4,10.8,2.5)
       put(S.angkot,4.2+bp*5.0,0,7.4,-6-bp*10,1.0)
       S.angkot.userData.wheels.forEach(w=>w.rotation.z-=bp*0.35)
-      show(S.sopir,-0.6+bp*5.0,0,3.6,18,F(n,['neutral','oh','neutral'])); tidur(S.sopir,10)
-      show(S.mamad,-3.4,0,4.6,20,F(n,['determined','shock','oh']))
+      show(S.sopir,0.4+bp*5.0,0,3.6,18,F(n,['neutral','oh','neutral'])); tidur(S.sopir,10)
+      show(S.mamad,-4.6,0,4.8,20,F(n,['determined','shock','oh']))
       const knock=Math.sin(t*9)*8; S.mamad.pose({armL:[14,8],armR:[92+knock,-4],head:[-6,22,0],torso:[4,4,0]}); breathe(S.mamad,1)
       cam([-3+bp*3.5,6.6,20-bp*1.5],[1+bp*3,5.2,1],58)
     }else if(k===7){
@@ -326,7 +326,7 @@ export default {
       show(S.mamad,8.6,0,4.8,-20,F(n,['oh','shock','worried'])); point(S.mamad,-26)
       cam([7+bp*2.5,6.8,20.5-bp*2],[10.5,5.4,-3],60)
     }else if(k===13){
-      show(S.mamad,-9.4,0,6.4,-18,F(n,['oh','shock','oh'])); pointL(S.mamad,-26)
+      show(S.mamad,-9.6,0,7.0,-18,F(n,['oh','shock','oh'])); pointL(S.mamad,-26)
       cam([-9-bp*2,6.6,20.5-bp*2],[-13.5,5.0,-2],58) // pos + bantal
     }else if(k===14){put(S.sign0629,0,14.8,-7.5)
       show(S.mamad,-4.2,0,4.8,16,F(n,['oh','shock','worried'])); point(S.mamad,26)
@@ -341,12 +341,12 @@ export default {
       cam([-2+bp*2,6.6,19.5-bp*2],[1.6,6.8,-4],58) // tiang jam kecil
     }else if(k===17){
       put(S.burung,-13+bp*26,13.5+Math.sin(t*3)*0.5,0.5,0,1.05)
-      show(S.mamad,-3.8,0,4.8,-10+bp*36,F(n,['oh','shock','oh'])); point(S.mamad,-6+bp*34)
-      cam([-4+bp*5,7.2+bp*1.6,21-bp*1.5],[bp*6-2,8.5,0],60)
+      show(S.mamad,-3.8+bp*2.6,0,4.8,-10+bp*36,F(n,['oh','shock','oh'])); point(S.mamad,-6+bp*34)
+      cam([-4+bp*4,7.2+bp*1.2,21.5-bp*1.5],[bp*4.5-2,8.2,0],60)
     }else if(k===18){
       put(S.kucing,-10+bp*16,0,6.4,0,1.55); S.kucing.position.y=Math.abs(Math.sin(t*7))*0.1
-      show(S.mamad,-4.2,0,4.4,10+bp*22,F(n,['oh','shock','smile'])); gest(S.mamad,14+bp*16)
-      cam([-4+bp*4,6.0,20.5-bp*1.5],[-1+bp*4,4.4,2],58)
+      show(S.mamad,-4.2+bp*3.2,0,4.4,10+bp*22,F(n,['oh','shock','smile'])); gest(S.mamad,14+bp*16)
+      cam([-4+bp*3.5,6.0,20.5-bp*1.5],[-0.5+bp*3.5,4.4,2],58)
     }else if(k===19){put(S.signPanik,0,15.2,-6.5)
       put(S.angkot,5.4,0,8.6,-8,0.95)
       show(S.sopir,3.4,0,3.2,16,F(n,['neutral','oh','neutral'])); tidur(S.sopir,10)
