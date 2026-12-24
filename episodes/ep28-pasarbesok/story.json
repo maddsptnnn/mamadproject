@@ -1,0 +1,450 @@
+{
+ "title": "Pasar Ini Jualan Hari Besok! (Bagian 1)",
+ "format": "vertical",
+ "fps": 30,
+ "captions": false,
+ "mode": "narrator",
+ "render": {
+  "preset": "cpu-vivid"
+ },
+ "voice": {
+  "provider": "import",
+  "language": "id-ID",
+  "align": "none",
+  "paceWpm": [
+   150,
+   165
+  ]
+ },
+ "music": "audio/lofi-beat-loop.mp3",
+ "musicVolume": 0.11,
+ "sound": {
+  "bed": "city",
+  "music": -15
+ },
+ "keys": [
+  "pasar",
+  "besok",
+  "cabai",
+  "kemarin",
+  "janji",
+  "cuaca",
+  "alasan"
+ ],
+ "caption": {
+  "words": 1,
+  "y": 0.7
+ },
+ "places": [
+  {
+   "name": "pasar pagi padat cerah, lapak awning warna-warni, tumpukan sayur",
+   "lines": [
+    "1-23"
+   ],
+   "build": "hand",
+   "models": [],
+   "why": "pasar jualan hari besok, gag per lapak, Visual QC dan referensi visual zaylento"
+  }
+ ],
+ "beats": [
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "pasar"
+    },
+    {
+     "label": "a2",
+     "word": "sayur"
+    }
+   ],
+   "line": "Di pasar dekat rumah gue, yang dijual bukan sayur.",
+   "scene": "pasarbesok",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "dijual"
+    },
+    {
+     "label": "a2",
+     "word": "besok"
+    }
+   ],
+   "line": "Yang dijual di sini hari besok.",
+   "scene": "pasarbesok",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "besok"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Pagi"
+    },
+    {
+     "label": "a2",
+     "word": "cabai"
+    }
+   ],
+   "line": "Pagi itu gue cuma mau beli cabai.",
+   "scene": "pasarbesok",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "cuaca"
+    },
+    {
+     "label": "a2",
+     "word": "plastik"
+    }
+   ],
+   "line": "Lapak pertama jualan cuaca besok kemasan plastik.",
+   "scene": "pasarbesok",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "plastik"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "awan"
+    },
+    {
+     "label": "a2",
+     "word": "cerah"
+    }
+   ],
+   "line": "Isinya awan kecil, katanya besok cerah berawan.",
+   "scene": "pasarbesok",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "alasan"
+    },
+    {
+     "label": "a2",
+     "word": "telat"
+    }
+   ],
+   "line": "Lapak sebelah jualan alasan telat untuk besok.",
+   "scene": "pasarbesok",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "macet"
+    },
+    {
+     "label": "a2",
+     "word": "ketiduran"
+    }
+   ],
+   "line": "Ada macet, ada ban bocor, ada ketiduran.",
+   "scene": "pasarbesok",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "car_horn",
+     "at": "macet"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menawar"
+    },
+    {
+     "label": "a2",
+     "word": "kemarin"
+    }
+   ],
+   "line": "Ibu-ibu menawar alasan macet pakai kemarin.",
+   "scene": "pasarbesok",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "kemarin"
+    },
+    {
+     "label": "a2",
+     "word": "naik"
+    }
+   ],
+   "line": "Kata penjualnya, kemarin yang bagus harganya naik.",
+   "scene": "pasarbesok",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "coin_rain",
+     "at": "naik"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "janji"
+    },
+    {
+     "label": "a2",
+     "word": "toplesan"
+    }
+   ],
+   "line": "Di pojok, janji besok gue bayar dijual toplesan.",
+   "scene": "pasarbesok",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "bergetar"
+    },
+    {
+     "label": "a2",
+     "word": "janji"
+    }
+   ],
+   "line": "Toplesnya bergetar, isinya janji orang kampung sebelah.",
+   "scene": "pasarbesok",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "bergetar"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "semangat"
+    },
+    {
+     "label": "a2",
+     "word": "botol"
+    }
+   ],
+   "line": "Ada juga semangat Senin, dijual per botol.",
+   "scene": "pasarbesok",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "cium"
+    },
+    {
+     "label": "a2",
+     "word": "kopi"
+    }
+   ],
+   "line": "Gue cium, baunya kopi sama niat olahraga.",
+   "scene": "pasarbesok",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "tidur"
+    },
+    {
+     "label": "a2",
+     "word": "siang"
+    }
+   ],
+   "line": "Lapak berikutnya jualan tidur siang besok.",
+   "scene": "pasarbesok",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Bantalnya"
+    },
+    {
+     "label": "a2",
+     "word": "alarmnya"
+    }
+   ],
+   "line": "Bantalnya empuk, tapi alarmnya ikut dijual terpisah.",
+   "scene": "pasarbesok",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "ding",
+     "at": "alarmnya"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Penjual"
+    },
+    {
+     "label": "a2",
+     "word": "paket"
+    }
+   ],
+   "line": "Penjual cabai malah menawari gue paket besok.",
+   "scene": "pasarbesok",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "bagus"
+    },
+    {
+     "label": "a2",
+     "word": "habis"
+    }
+   ],
+   "line": "Katanya besok yang bagus cepat habis, mas.",
+   "scene": "pasarbesok",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "tanya"
+    },
+    {
+     "label": "a2",
+     "word": "cabainya"
+    }
+   ],
+   "line": "Gue tanya, cabainya mana, Bu?",
+   "scene": "pasarbesok",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "jawab"
+    },
+    {
+     "label": "a2",
+     "word": "pedas"
+    }
+   ],
+   "line": "Dia jawab, cabai besok lebih pedas.",
+   "scene": "pasarbesok",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "beli"
+    },
+    {
+     "label": "a2",
+     "word": "penasaran"
+    }
+   ],
+   "line": "Akhirnya gue beli besok termurah karena penasaran.",
+   "scene": "pasarbesok",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "coin_rain",
+     "at": "beli"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "tiga"
+    },
+    {
+     "label": "a2",
+     "word": "janji"
+    }
+   ],
+   "line": "Harganya cuma tiga kemarin dan satu janji.",
+   "scene": "pasarbesok",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Kantongnya"
+    },
+    {
+     "label": "a2",
+     "word": "buka"
+    }
+   ],
+   "line": "Kantongnya gue buka pelan-pelan di depan lapak.",
+   "scene": "pasarbesok",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "paper",
+     "at": "buka"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Labelnya"
+    },
+    {
+     "label": "a2",
+     "word": "direncanakan"
+    }
+   ],
+   "line": "Labelnya: besok yang tidak direncanakan.",
+   "scene": "pasarbesok",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "direncanakan"
+    }
+   ]
+  }
+ ]
+}
