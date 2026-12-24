@@ -423,8 +423,8 @@ export default {
       show(S.besok,-10,0,2.4,16,F(n,['determined','smile','determined'])); gest(S.besok,12)
       wide(-1)
     }else if(k===13){
-      put(S.sepeda,0.5+bp*6,0,5.6,0,0.92); S.sepeda.userData.wheels.forEach(w=>w.rotation.z-=0.3)
-      show(S.mamad,-7+bp*6,0,4.0,84,F(n,['determined','oh','determined'])); S.mamad.walk(t*7.2,34); breathe(S.mamad,3)
+      put(S.sepeda,0.5+bp*6,0,4.2,0,0.92); S.sepeda.userData.wheels.forEach(w=>w.rotation.z-=0.3)
+      show(S.mamad,-7+bp*6,0,7.2,84,F(n,['determined','oh','determined'])); S.mamad.walk(t*7.2,34); breathe(S.mamad,3)
       show(S.ibu,9.8,0,2.4,-18,F(n,['oh','smile','happy'])); gest(S.ibu,-14)
       cam([-2+bp*4,7.0,22.5-bp*2],[1+bp*2,6.0,2],62)
     }else if(k===14){
