@@ -1,0 +1,463 @@
+{
+ "title": "Besok yang Gue Beli Salah! (Bagian 2)",
+ "format": "vertical",
+ "fps": 30,
+ "captions": false,
+ "mode": "narrator",
+ "render": {
+  "preset": "cpu-vivid"
+ },
+ "voice": {
+  "provider": "import",
+  "language": "id-ID",
+  "align": "none",
+  "paceWpm": [
+   150,
+   165
+  ]
+ },
+ "music": "audio/lofi-beat-loop.mp3",
+ "musicVolume": 0.11,
+ "sound": {
+  "bed": "city",
+  "music": -15
+ },
+ "keys": [
+  "besok",
+  "pasar",
+  "alarm",
+  "kucing",
+  "sepatu",
+  "hujan",
+  "ditukar",
+  "label"
+ ],
+ "caption": {
+  "words": 1,
+  "y": 0.7
+ },
+ "places": [
+  {
+   "name": "interior rumah beneran lalu pasar besok lapak awning warna-warni",
+   "lines": [
+    "1-23"
+   ],
+   "build": "hand",
+   "models": [],
+   "why": "paket besok orang lain dibuka di rumah lalu ditukar di pasar, Visual QC dan referensi zaylento"
+  }
+ ],
+ "beats": [
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "beli"
+    },
+    {
+     "label": "a2",
+     "word": "bukan"
+    }
+   ],
+   "line": "Besok yang gue beli di pasar ternyata bukan besok gue.",
+   "scene": "pasarbesok2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "buka"
+    },
+    {
+     "label": "a2",
+     "word": "berisik"
+    }
+   ],
+   "line": "Paketnya gue buka, isinya berisik semua.",
+   "scene": "pasarbesok2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "berisik"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Jadwal"
+    },
+    {
+     "label": "a2",
+     "word": "kulkas"
+    }
+   ],
+   "line": "Jadwal orang asing nempel di kulkas gue.",
+   "scene": "pasarbesok2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Alarm"
+    },
+    {
+     "label": "a2",
+     "word": "bunyi"
+    }
+   ],
+   "line": "Alarm tukang roti bunyi jam empat pagi.",
+   "scene": "pasarbesok2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "alarm",
+     "at": "bunyi"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Roti"
+    },
+    {
+     "label": "a2",
+     "word": "antre"
+    }
+   ],
+   "line": "Roti di dapur antre dipanggang duluan.",
+   "scene": "pasarbesok2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Kucing"
+    },
+    {
+     "label": "a2",
+     "word": "sofa"
+    }
+   ],
+   "line": "Kucing oranye duduk di sofa, merasa rumahnya.",
+   "scene": "pasarbesok2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "cat_meow",
+     "at": "Kucing"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menatap"
+    },
+    {
+     "label": "a2",
+     "word": "tamu"
+    }
+   ],
+   "line": "Dia menatap gue seperti tamu kepagian.",
+   "scene": "pasarbesok2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Sepatu"
+    },
+    {
+     "label": "a2",
+     "word": "lantai"
+    }
+   ],
+   "line": "Sepatu raksasa tergeletak di lantai ruang tamu.",
+   "scene": "pasarbesok2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "raksasa"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "pakai"
+    },
+    {
+     "label": "a2",
+     "word": "selangkah"
+    }
+   ],
+   "line": "Gue pakai, selangkah langsung sampai dapur.",
+   "scene": "pasarbesok2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Undangan"
+    },
+    {
+     "label": "a2",
+     "word": "namanya"
+    }
+   ],
+   "line": "Undangan jatuh, namanya bukan nama gue.",
+   "scene": "pasarbesok2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "jatuh"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Kursi"
+    },
+    {
+     "label": "a2",
+     "word": "disiapkan"
+    }
+   ],
+   "line": "Kursi pengantinnya malah disiapkan buat gue.",
+   "scene": "pasarbesok2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "hujan"
+    },
+    {
+     "label": "a2",
+     "word": "kepala"
+    }
+   ],
+   "line": "Lalu hujan turun cuma di kepala gue.",
+   "scene": "pasarbesok2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "rain_patter",
+     "at": "hujan"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "kering"
+    },
+    {
+     "label": "a2",
+     "word": "basah"
+    }
+   ],
+   "line": "Dapur kering, kepala gue basah kuyup.",
+   "scene": "pasarbesok2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "rain_patter",
+     "at": "basah"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "balik"
+    },
+    {
+     "label": "a2",
+     "word": "pasar"
+    }
+   ],
+   "line": "Gue balik ke pasar bawa paketnya.",
+   "scene": "pasarbesok2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Penjualnya"
+    },
+    {
+     "label": "a2",
+     "word": "lapak"
+    }
+   ],
+   "line": "Penjualnya senyum di lapak besok warna-warni.",
+   "scene": "pasarbesok2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "tukar"
+    },
+    {
+     "label": "a2",
+     "word": "orang"
+    }
+   ],
+   "line": "Gue minta tukar, ini besok orang lain.",
+   "scene": "pasarbesok2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "geleng"
+    },
+    {
+     "label": "a2",
+     "word": "alis"
+    }
+   ],
+   "line": "Dia geleng pelan, sambil angkat alis.",
+   "scene": "pasarbesok2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "dibuka"
+    },
+    {
+     "label": "a2",
+     "word": "ditukar"
+    }
+   ],
+   "line": "Besok yang sudah dibuka tidak bisa ditukar.",
+   "scene": "pasarbesok2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "wrong",
+     "at": "ditukar"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "ditambah"
+    },
+    {
+     "label": "a2",
+     "word": "rak"
+    }
+   ],
+   "line": "Cuma bisa ditambah, katanya menunjuk rak atas.",
+   "scene": "pasarbesok2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "rak"
+    },
+    {
+     "label": "a2",
+     "word": "menoleh"
+    }
+   ],
+   "line": "Di rak itu besok lain menoleh.",
+   "scene": "pasarbesok2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "menoleh"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "mundur"
+    },
+    {
+     "label": "a2",
+     "word": "mengikuti"
+    }
+   ],
+   "line": "Gue mundur, kucing tadi mengikuti dari rumah.",
+   "scene": "pasarbesok2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "dasar"
+    },
+    {
+     "label": "a2",
+     "word": "label"
+    }
+   ],
+   "line": "Di dasar paket ada label kecil tersembunyi.",
+   "scene": "pasarbesok2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "label"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "dibeli"
+    },
+    {
+     "label": "a2",
+     "word": "ketemu"
+    }
+   ],
+   "line": "Besok ini juga dibeli orang lain. Besok kalian ketemu.",
+   "scene": "pasarbesok2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "ketemu"
+    }
+   ]
+  }
+ ]
+}
