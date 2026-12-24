@@ -372,7 +372,7 @@ export default {
     S.awan.userData.drops.forEach((r,i)=>{r.position.y=-1-(((i*53)%55)/10+t*6.5)%5.5})
     const wide=(side=1)=>cam([side*(4.0-bp*1.0),7.2-bp*0.5,21.5-bp*1.6],[side*bp*0.5,5.6,-1.5],62)
     const mid=(side=1)=>cam([side*(5.4-bp*1.2),6.0-bp*0.4,16.8-bp*1.4],[0.2,5.2,-0.6],58)
-    const crowdWalk=(faces)=>{const cs=[S.sinta,S.ibu,S.budi]; const xs=[-11,11.5,-4.5]
+    const crowdWalk=(faces)=>{const cs=[S.sinta,S.ibu,S.budi]; const xs=[-8.5,13.5,5.5]
       cs.forEach((c,i)=>{const drift=bp*3.0*(i===1?-1:1);
         show(c,xs[i]+drift,0,2.0,(i===1?-95:95),F(n,faces[i])); c.walk(t*6.4+i*2.1,30); breathe(c,i)})}
 
@@ -406,13 +406,13 @@ export default {
       put(S.alarm,-8.5,2.45,2.4,0,0.7)
       cam([-2+bp*3,6.6,20.5-bp*2],[5,5.8,-2],60)
     }else if(k===5){put(S.signKucing,-4,16.6,-5)
-      put(S.kucing,-10.5,3.35,-3.0,0,1.35)
-      show(S.mamad,2.8,0,5.0,-14,F(n,['oh','shock','oh'])); shrug(S.mamad,-10)
-      mid(-1)
+      put(S.kucing,-7.2,3.35,-2.6,0,1.3)
+      show(S.mamad,1.5,0,5.0,-14,F(n,['oh','shock','oh'])); shrug(S.mamad,-10)
+      wide(-1)
     }else if(k===6){
-      put(S.kucing,-7.6,3.35,-2.6,0,1.55)
-      show(S.mamad,3.4,0,5.0,-16,F(n,['oh','shock','sad'])); sad(S.mamad,-12)
-      cam([-4+bp*2,5.8,17.5-bp*2.2],[-2.5,5.2,-1],56)
+      put(S.kucing,-6.2,3.35,-2.6,0,1.5)
+      show(S.mamad,2.2,0,5.0,-16,F(n,['oh','shock','sad'])); sad(S.mamad,-12)
+      cam([-2+bp*1.5,5.8,19-bp*2.2],[-1,5.2,-1],56)
     }else if(k===7){put(S.signSepatu,0,16.6,-5)
       put(S.sepatu,4.6,0,3.2,-14,1.05)
       show(S.mamad,-5.2,0,5.0,16,F(n,['oh','shock','scared'])); point(S.mamad,26)
@@ -482,10 +482,10 @@ export default {
       show(S.mamad,-5.6,0,5.0,16,F(n,['oh','shock','oh'])); gest(S.mamad,14)
       cam([-4+bp*2,7.2+bp*1.6,22-bp*1.5],[2,6.8+bp*2,-2],62)
     }else if(k===19){
-      put(S.rak,4.2,0,-2.8,-5,1.08)
+      put(S.rak,3.2,0,-2.8,-5,1.08)
       S.rak.userData.boxes.forEach((b,i)=>{b.rotation.y=Math.sin(t*2.2+i*0.9)*0.22})
-      show(S.mamad,-6.8,0,5.0,18,F(n,['oh','shock','scared'])); point(S.mamad,26)
-      show(S.penjual,12.8,0,2.6,-20,F(n,['smile','oh','smirk'])); gest(S.penjual,-14)
+      show(S.mamad,-4.2,0,5.0,18,F(n,['oh','shock','scared'])); point(S.mamad,26)
+      show(S.penjual,8.5,0,2.6,-20,F(n,['smile','oh','smirk'])); gest(S.penjual,-14)
       wide(-1)
     }else if(k===20){
       show(S.mamad,1.5-bp*4.5,0,5.0,-38,F(n,['oh','shock','scared']))
@@ -495,9 +495,9 @@ export default {
       put(S.paket,-4.5-bp*2,2.5,5.2,-8,0.9)
       wide(1)
     }else if(k===21){put(S.signLabel,0,16.8,-5)
-      put(S.paket,2.2,1.4,4.6,-6,1.45)
-      show(S.mamad,-5.4,0,5.0,18,F(n,['oh','shock','oh'])); point(S.mamad,30)
-      show(S.penjual,10.6,0,3.0,-18,F(n,['oh','shock','smirk'])); gest(S.penjual,-12)
+      put(S.paket,1.8,1.4,4.6,-6,1.45)
+      show(S.mamad,-3.6,0,5.0,18,F(n,['oh','shock','oh'])); point(S.mamad,30)
+      show(S.penjual,8.8,0,3.0,-18,F(n,['oh','shock','smirk'])); gest(S.penjual,-12)
       put(S.kucing,-10.5,0,3.4,0,1.0)
       cam([-3+bp*2,6.2,19-bp*2.6],[0.5,5.0,1.5],58)
     }else{put(S.signKetemu,0,16.8,-5)
@@ -505,7 +505,7 @@ export default {
       show(S.mamad,-3.4,0,5.0,14,F(n,['oh','shock','scared'])); shrug(S.mamad,10)
       show(S.penjual,11.8,0,2.8,-18,F(n,['smirk','oh','smirk'])); gest(S.penjual,-12)
       put(S.kucing,-9.8,0,3.6,0,1.1)
-      show(S.sinta,-13.5,0,2.2,18,F(n,['oh','shock','oh'])); gest(S.sinta,12)
+      show(S.sinta,-8.8,0,2.2,18,F(n,['oh','shock','oh'])); gest(S.sinta,12)
       if(n>=1)d.closeUp(S.mamad,{side:-14,tight:1.05}); else mid(-1)
     }
     S.all.forEach((c,i)=>{if(c.root.visible&&c.blink)c.blink(((t+i*1.31)%3.7)<0.12)})
