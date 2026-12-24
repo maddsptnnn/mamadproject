@@ -1,0 +1,469 @@
+{
+ "title": "Besoknya Datang Nagih Gue! (Bagian 3)",
+ "format": "vertical",
+ "fps": 30,
+ "captions": false,
+ "mode": "narrator",
+ "render": {
+  "preset": "cpu-vivid"
+ },
+ "voice": {
+  "provider": "import",
+  "language": "id-ID",
+  "align": "none",
+  "paceWpm": [
+   150,
+   165
+  ]
+ },
+ "music": "audio/lofi-beat-loop.mp3",
+ "musicVolume": 0.11,
+ "sound": {
+  "bed": "city",
+  "music": -15
+ },
+ "keys": [
+  "besok",
+  "nagih",
+  "struk",
+  "kemarin",
+  "kucing",
+  "hujan",
+  "lunas",
+  "lusa"
+ ],
+ "caption": {
+  "words": 1,
+  "y": 0.7
+ },
+ "places": [
+  {
+   "name": "gang rumah pagi, warung, jalan kota padat berlapis",
+   "lines": [
+    "1-23"
+   ],
+   "build": "hand",
+   "models": [],
+   "why": "kurir Besok raksasa nagih struk, tukar hari dengan tukang roti, Visual QC dan referensi zaylento"
+  }
+ ],
+ "beats": [
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "datang"
+    },
+    {
+     "label": "a2",
+     "word": "nagih"
+    }
+   ],
+   "line": "Besoknya beneran datang. Dan dia nagih.",
+   "scene": "pasarbesok3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "datang"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "kurir"
+    },
+    {
+     "label": "a2",
+     "word": "rumah"
+    }
+   ],
+   "line": "Pagi-pagi kurir raksasa berdiri depan rumah gue.",
+   "scene": "pasarbesok3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Besok"
+    },
+    {
+     "label": "a2",
+     "word": "stempel"
+    }
+   ],
+   "line": "Namanya Besok, jaketnya penuh stempel tanggal.",
+   "scene": "pasarbesok3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "stempel"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "struk"
+    },
+    {
+     "label": "a2",
+     "word": "tanah"
+    }
+   ],
+   "line": "Dia bawa struk panjang sampai menyentuh tanah.",
+   "scene": "pasarbesok3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Isinya"
+    },
+    {
+     "label": "a2",
+     "word": "kemarin"
+    }
+   ],
+   "line": "Isinya semua yang gue pakai kemarin.",
+   "scene": "pasarbesok3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Alarm"
+    },
+    {
+     "label": "a2",
+     "word": "bunyinya"
+    }
+   ],
+   "line": "Alarm tukang roti, bunyinya jam empat subuh.",
+   "scene": "pasarbesok3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "police_whistle",
+     "at": "bunyinya"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Kucing"
+    },
+    {
+     "label": "a2",
+     "word": "kasur"
+    }
+   ],
+   "line": "Kucing orang lain, tidurnya di kasur gue.",
+   "scene": "pasarbesok3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "cat_meow",
+     "at": "Kucing"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Hujan"
+    },
+    {
+     "label": "a2",
+     "word": "kepala"
+    }
+   ],
+   "line": "Hujan pribadi, cuma turun di atas kepala.",
+   "scene": "pasarbesok3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "rain_patter",
+     "at": "Hujan"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "tagihannya"
+    },
+    {
+     "label": "a2",
+     "word": "penuh"
+    }
+   ],
+   "line": "Total tagihannya: satu kemarin penuh.",
+   "scene": "pasarbesok3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "penuh"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "dompet"
+    },
+    {
+     "label": "a2",
+     "word": "kosong"
+    }
+   ],
+   "line": "Gue cek dompet waktu, kemarin gue kosong.",
+   "scene": "pasarbesok3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menunjuk"
+    },
+    {
+     "label": "a2",
+     "word": "ini"
+    }
+   ],
+   "line": "Besok menunjuk gue, lalu menunjuk hari ini.",
+   "scene": "pasarbesok3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "bayar"
+    },
+    {
+     "label": "a2",
+     "word": "boleh"
+    }
+   ],
+   "line": "Katanya, bayar pakai hari ini juga boleh.",
+   "scene": "pasarbesok3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "boleh"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menjalani"
+    },
+    {
+     "label": "a2",
+     "word": "roti"
+    }
+   ],
+   "line": "Artinya gue menjalani hari tukang roti itu.",
+   "scene": "pasarbesok3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "antar"
+    },
+    {
+     "label": "a2",
+     "word": "sepeda"
+    }
+   ],
+   "line": "Subuh-subuh gue antar roti pakai sepeda raksasa.",
+   "scene": "pasarbesok3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "car_horn",
+     "at": "sepeda"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Sepatunya"
+    },
+    {
+     "label": "a2",
+     "word": "jedug-jedug"
+    }
+   ],
+   "line": "Sepatunya kebesaran, langkah gue bunyi jedug-jedug.",
+   "scene": "pasarbesok3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "jedug-jedug"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "manggil"
+    },
+    {
+     "label": "a2",
+     "word": "jawab"
+    }
+   ],
+   "line": "Pelanggan manggil gue Pak Roti, gue jawab.",
+   "scene": "pasarbesok3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menjalani"
+    },
+    {
+     "label": "a2",
+     "word": "warung"
+    }
+   ],
+   "line": "Sementara dia menjalani hari gue di warung.",
+   "scene": "pasarbesok3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Duduk"
+    },
+    {
+     "label": "a2",
+     "word": "teh"
+    }
+   ],
+   "line": "Duduk santai, pesan teh, pakai nama gue.",
+   "scene": "pasarbesok3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "nanya"
+    },
+    {
+     "label": "a2",
+     "word": "persis"
+    }
+   ],
+   "line": "Bu Tini nanya kabar, dia jawab persis.",
+   "scene": "pasarbesok3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "kucing"
+    },
+    {
+     "label": "a2",
+     "word": "pangkuannya"
+    }
+   ],
+   "line": "Bahkan kucing itu pindah tidur ke pangkuannya.",
+   "scene": "pasarbesok3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "cat_meow",
+     "at": "kucing"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "lunas"
+    },
+    {
+     "label": "a2",
+     "word": "sobek"
+    }
+   ],
+   "line": "Sore harinya tagihan dinyatakan lunas, struknya sobek.",
+   "scene": "pasarbesok3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "lunas"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "kembalian"
+    },
+    {
+     "label": "a2",
+     "word": "amplop"
+    }
+   ],
+   "line": "Besok kasih kembalian: lusa kecil dalam amplop.",
+   "scene": "pasarbesok3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "amplop"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "simpan"
+    },
+    {
+     "label": "a2",
+     "word": "buka"
+    }
+   ],
+   "line": "Gue simpan amplopnya. Belum berani gue buka.",
+   "scene": "pasarbesok3",
+   "style": "town"
+  }
+ ]
+}
