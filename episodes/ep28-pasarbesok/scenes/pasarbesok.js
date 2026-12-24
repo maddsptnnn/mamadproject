@@ -323,7 +323,7 @@ export default {
       show(S.mamad,-6+bp*4,0,4.6,80,F(n,['neutral','oh','smile'])); S.mamad.walk(t*6.4,30); breathe(S.mamad,1)
       show(S.tini,8.6,0,1.8,-18,F(n,['smile','happy','smile'])); gest(S.tini,-12)
       put(S.cabai,11.5,0,4.2,0,0.85)
-      crowdWalk([['smile','oh','smile'],['oh','smile','happy'],['neutral','oh','smile']]); S.budi.root.visible=false
+      crowdWalk([['smile','oh','smile'],['oh','smile','happy'],['neutral','oh','smile']]); S.budi.root.visible=false; S.ibu.root.visible=false
       wide(-1)
     }else if(k===3){put(S.signCuaca,2,15.8,-6)
       put(S.cuaca,6.8,0,3.4,-8,1.05)
