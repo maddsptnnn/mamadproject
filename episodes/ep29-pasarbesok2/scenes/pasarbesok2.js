@@ -199,10 +199,10 @@ function rumahSet(){
   for(const [dx,dz,col] of [[-0.8,0,'#e8392c'],[0.7,0.4,'#f2a03c'],[0,-0.7,'#57d977'],[0.4,-0.2,'#f2c14e']]){
     const fruit=new T.Mesh(new T.SphereGeometry(0.68,14,10),mat(col)); fruit.position.set(21.5+dx,7.25,-4.2+dz); g.add(fruit)}
   // kulkas raksasa kanan + jadwal asing (toggle)
-  box(g,6.4,15.5,5.2,'#d8eef8',20.6,7.75,-5.2)
-  box(g,6.5,0.5,5.3,'#9ac8e0',20.6,11.6,-5.2)
-  box(g,0.4,4.6,0.4,'#7a8a9a',17.75,13.6,-2.45); box(g,0.4,6.4,0.4,'#7a8a9a',17.75,7.6,-2.45)
-  const jadwal=new T.Group(); jadwal.position.set(20.4,12.6,-2.45); jadwal.rotation.z=-0.06; g.add(jadwal)
+  box(g,6.4,15.5,5.2,'#d8eef8',18.8,7.75,-5.2)
+  box(g,6.5,0.5,5.3,'#9ac8e0',18.8,11.6,-5.2)
+  box(g,0.4,4.6,0.4,'#7a8a9a',15.95,13.6,-2.45); box(g,0.4,6.4,0.4,'#7a8a9a',15.95,7.6,-2.45)
+  const jadwal=new T.Group(); jadwal.position.set(18.6,12.6,-2.35); jadwal.rotation.z=-0.06; g.add(jadwal)
   box(jadwal,4.6,6.2,0.22,'#fff8e6',0,0,0)
   box(jadwal,4.6,1.15,0.28,'#e8392c',0,2.5,0.05)
   for(let r=0;r<5;r++){box(jadwal,0.75,0.75,0.26,'#ffffff',-1.65,1.35-r*1.05,0.08);
@@ -314,19 +314,19 @@ export default {
     const fill=new THREE.DirectionalLight(0xffd9a0,0.5); fill.position.set(14,10,16); scene.add(fill)
     const rim=new THREE.DirectionalLight(0x8fb8e8,0.45); rim.position.set(0,18,-14); scene.add(rim)
     scene.add(new THREE.HemisphereLight(0xcfe4ff,0x8a7a5a,0.7))
-    const mkSign=(txt,bg,fg,w=8.2)=>{const s=sign(txt,w,2.0,bg,fg,165); s.userData.carried=true; scene.add(s); return s}
+    const mkSign=(txt,bg,fg,w=7.2)=>{const s=sign(txt,w,2.0,bg,fg,165); s.userData.carried=true; scene.add(s); return s}
     S.signSalah=mkSign('BUKAN BESOK GUE!','#e8392c','#ffffff')
-    S.signJadwal=mkSign('JADWAL ORANG ASING','#31556e','#ffe9a8',9.2)
+    S.signJadwal=mkSign('JADWAL ORANG ASING','#31556e','#ffe9a8',7.6)
     S.signAlarm=mkSign('ALARM JAM 4 PAGI!','#e8392c','#ffffff')
-    S.signKucing=mkSign('KUCING PUNYA RUMAH','#f06423','#ffffff',9.0)
+    S.signKucing=mkSign('KUCING PUNYA RUMAH','#f06423','#ffffff',7.6)
     S.signSepatu=mkSign('SEPATU RAKSASA!','#3d8bfd','#ffffff')
     S.signUndangan=mkSign('UNDANGAN SIAPA?','#ef5da8','#ffffff')
     S.signHujan=mkSign('HUJAN DI KEPALA!','#31556e','#bfe0f4')
     S.signPasar=mkSign('PASAR BESOK','#7b2d8b','#ffe9a8')
-    S.signTukar=mkSign('TIDAK BISA DITUKAR','#e8392c','#ffffff',9.2)
-    S.signTambah=mkSign('CUMA BISA DITAMBAH','#2e7d4f','#ffffff',9.2)
+    S.signTukar=mkSign('TIDAK BISA DITUKAR','#e8392c','#ffffff',7.6)
+    S.signTambah=mkSign('CUMA BISA DITAMBAH','#2e7d4f','#ffffff',7.6)
     S.signLabel=mkSign('LABEL KECIL...','#31556e','#ffe9a8')
-    S.signKetemu=mkSign('BESOK KALIAN KETEMU','#14161c','#ffe9a8',9.4)
+    S.signKetemu=mkSign('BESOK KALIAN KETEMU','#14161c','#ffe9a8',7.8)
     S.props=[S.rumah,S.pasar,S.paket,S.alarm,S.kucing,S.sepatu,S.undangan,S.kursi,S.awan,S.rak,S.roti,
       S.signSalah,S.signJadwal,S.signAlarm,S.signKucing,S.signSepatu,S.signUndangan,S.signHujan,
       S.signPasar,S.signTukar,S.signTambah,S.signLabel,S.signKetemu]
@@ -407,8 +407,8 @@ export default {
       put(S.alarm,-8.5,2.45,2.4,0,0.7)
       cam([-2+bp*3,6.6,20.5-bp*2],[5,5.8,-2],60)
     }else if(k===5){put(S.signKucing,-4,15.0,-5)
-      put(S.kucing,-4.6,3.35,-2.4,0,1.35)
-      show(S.mamad,0.8,0,5.0,-14,F(n,['oh','shock','oh'])); shrug(S.mamad,-10)
+      put(S.kucing,-3.4,3.35,-1.8,0,1.35)
+      show(S.mamad,1.4,0,5.0,-14,F(n,['oh','shock','oh'])); shrug(S.mamad,-10)
       wide(-1)
     }else if(k===6){
       put(S.kucing,-4.2,3.35,-2.4,0,1.55)
@@ -455,16 +455,16 @@ export default {
       crowdWalk([['smile','oh','smile'],['oh','smile','happy'],['neutral','oh','smile']])
       wide(-1)
     }else if(k===14){
-      show(S.penjual,6.0,0,2.4,-8,F(n,['smile','happy','smile'])); gest(S.penjual,-6)
-      show(S.mamad,-3.6,0,5.0,16,F(n,['oh','determined','oh'])); gest(S.mamad,12)
-      put(S.paket,-0.2,2.1,3.6,-8,0.72)
+      show(S.penjual,3.8,0,2.6,-8,F(n,['smile','happy','smile'])); gest(S.penjual,-6)
+      show(S.mamad,-3.2,0,5.0,16,F(n,['oh','determined','oh'])); gest(S.mamad,12)
+      put(S.paket,0.2,2.1,3.6,-8,0.72)
       crowdWalk([['smile','happy','smile'],['oh','smile','happy'],['neutral','oh','smile']]); S.budi.root.visible=false
-      mid(-1)
+      cam([0,6.2,19.5-bp*1.4],[0.5,5.4,0],58)
     }else if(k===15){
-      show(S.mamad,-3.4,0,5.0,18,F(n,['determined','oh','determined'])); point(S.mamad,28)
-      put(S.paket,0.4,2.1,3.6,-8,0.76)
-      show(S.penjual,5.6,0,3.4,-16,F(n,['smile','oh','smirk'])); shrug(S.penjual,-12)
-      mid(-1)
+      show(S.mamad,-3.2,0,5.0,18,F(n,['determined','oh','determined'])); point(S.mamad,28)
+      put(S.paket,0.2,2.1,3.6,-8,0.76)
+      show(S.penjual,3.9,0,3.2,-16,F(n,['smile','oh','smirk'])); shrug(S.penjual,-12)
+      cam([0,6.2,19.5-bp*1.4],[0.5,5.4,0],58)
     }else if(k===16){
       show(S.penjual,3.8,0,3.4,-12,F(n,['smirk','oh','smirk']))
       const geleng=Math.sin(t*3.2)*16
