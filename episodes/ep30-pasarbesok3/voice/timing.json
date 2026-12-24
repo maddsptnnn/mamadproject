@@ -1,0 +1,989 @@
+{
+ "provider": "imported-lines",
+ "voice": "23 per-line files",
+ "duration": 63.303,
+ "lines": [
+  {
+   "index": 0,
+   "text": "Besoknya beneran datang. Dan dia nagih.",
+   "start": 0,
+   "speechStart": 0.05,
+   "end": 2.671,
+   "words": [
+    {
+     "word": "Besoknya",
+     "start": 0.05,
+     "end": 0.602
+    },
+    {
+     "word": "beneran",
+     "start": 0.602,
+     "end": 1.138
+    },
+    {
+     "word": "datang.",
+     "start": 1.138,
+     "end": 1.679
+    },
+    {
+     "word": "Dan",
+     "start": 1.679,
+     "end": 1.887
+    },
+    {
+     "word": "dia",
+     "start": 1.887,
+     "end": 2.095
+    },
+    {
+     "word": "nagih.",
+     "start": 2.095,
+     "end": 2.621
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "text": "Pagi-pagi kurir raksasa berdiri depan rumah gue.",
+   "start": 2.821,
+   "speechStart": 2.871,
+   "end": 5.614,
+   "words": [
+    {
+     "word": "Pagi-pagi",
+     "start": 2.871,
+     "end": 3.451
+    },
+    {
+     "word": "kurir",
+     "start": 3.451,
+     "end": 3.759
+    },
+    {
+     "word": "raksasa",
+     "start": 3.759,
+     "end": 4.204
+    },
+    {
+     "word": "berdiri",
+     "start": 4.204,
+     "end": 4.648
+    },
+    {
+     "word": "depan",
+     "start": 4.648,
+     "end": 4.956
+    },
+    {
+     "word": "rumah",
+     "start": 4.956,
+     "end": 5.265
+    },
+    {
+     "word": "gue.",
+     "start": 5.265,
+     "end": 5.564
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Namanya Besok, jaketnya penuh stempel tanggal.",
+   "start": 5.764,
+   "speechStart": 5.814,
+   "end": 8.616,
+   "words": [
+    {
+     "word": "Namanya",
+     "start": 5.814,
+     "end": 6.327
+    },
+    {
+     "word": "Besok,",
+     "start": 6.327,
+     "end": 6.766
+    },
+    {
+     "word": "jaketnya",
+     "start": 6.766,
+     "end": 7.293
+    },
+    {
+     "word": "penuh",
+     "start": 7.293,
+     "end": 7.649
+    },
+    {
+     "word": "stempel",
+     "start": 7.649,
+     "end": 8.034
+    },
+    {
+     "word": "tanggal.",
+     "start": 8.034,
+     "end": 8.566
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Dia bawa struk panjang sampai menyentuh tanah.",
+   "start": 8.766,
+   "speechStart": 8.816,
+   "end": 11.507,
+   "words": [
+    {
+     "word": "Dia",
+     "start": 8.816,
+     "end": 9.021
+    },
+    {
+     "word": "bawa",
+     "start": 9.021,
+     "end": 9.372
+    },
+    {
+     "word": "struk",
+     "start": 9.372,
+     "end": 9.607
+    },
+    {
+     "word": "panjang",
+     "start": 9.607,
+     "end": 10.002
+    },
+    {
+     "word": "sampai",
+     "start": 10.002,
+     "end": 10.383
+    },
+    {
+     "word": "menyentuh",
+     "start": 10.383,
+     "end": 10.94
+    },
+    {
+     "word": "tanah.",
+     "start": 10.94,
+     "end": 11.457
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Isinya semua yang gue pakai kemarin.",
+   "start": 11.657,
+   "speechStart": 11.707,
+   "end": 13.697,
+   "words": [
+    {
+     "word": "Isinya",
+     "start": 11.707,
+     "end": 12.131
+    },
+    {
+     "word": "semua",
+     "start": 12.131,
+     "end": 12.433
+    },
+    {
+     "word": "yang",
+     "start": 12.433,
+     "end": 12.615
+    },
+    {
+     "word": "gue",
+     "start": 12.615,
+     "end": 12.784
+    },
+    {
+     "word": "pakai",
+     "start": 12.784,
+     "end": 13.087
+    },
+    {
+     "word": "kemarin.",
+     "start": 13.087,
+     "end": 13.647
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Alarm tukang roti, bunyinya jam empat subuh.",
+   "start": 13.847,
+   "speechStart": 13.897,
+   "end": 16.466,
+   "words": [
+    {
+     "word": "Alarm",
+     "start": 13.897,
+     "end": 14.225
+    },
+    {
+     "word": "tukang",
+     "start": 14.225,
+     "end": 14.566
+    },
+    {
+     "word": "roti,",
+     "start": 14.566,
+     "end": 14.956
+    },
+    {
+     "word": "bunyinya",
+     "start": 14.956,
+     "end": 15.442
+    },
+    {
+     "word": "jam",
+     "start": 15.442,
+     "end": 15.625
+    },
+    {
+     "word": "empat",
+     "start": 15.625,
+     "end": 15.953
+    },
+    {
+     "word": "subuh.",
+     "start": 15.953,
+     "end": 16.416
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Kucing orang lain, tidurnya di kasur gue.",
+   "start": 16.616,
+   "speechStart": 16.666,
+   "end": 19.116,
+   "words": [
+    {
+     "word": "Kucing",
+     "start": 16.666,
+     "end": 17.031
+    },
+    {
+     "word": "orang",
+     "start": 17.031,
+     "end": 17.381
+    },
+    {
+     "word": "lain,",
+     "start": 17.381,
+     "end": 17.673
+    },
+    {
+     "word": "tidurnya",
+     "start": 17.673,
+     "end": 18.192
+    },
+    {
+     "word": "di",
+     "start": 18.192,
+     "end": 18.374
+    },
+    {
+     "word": "kasur",
+     "start": 18.374,
+     "end": 18.725
+    },
+    {
+     "word": "gue.",
+     "start": 18.725,
+     "end": 19.066
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Hujan pribadi, cuma turun di atas kepala.",
+   "start": 19.266,
+   "speechStart": 19.316,
+   "end": 21.782,
+   "words": [
+    {
+     "word": "Hujan",
+     "start": 19.316,
+     "end": 19.621
+    },
+    {
+     "word": "pribadi,",
+     "start": 19.621,
+     "end": 20.131
+    },
+    {
+     "word": "cuma",
+     "start": 20.131,
+     "end": 20.423
+    },
+    {
+     "word": "turun",
+     "start": 20.423,
+     "end": 20.729
+    },
+    {
+     "word": "di",
+     "start": 20.729,
+     "end": 20.887
+    },
+    {
+     "word": "atas",
+     "start": 20.887,
+     "end": 21.18
+    },
+    {
+     "word": "kepala.",
+     "start": 21.18,
+     "end": 21.732
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Total tagihannya: satu kemarin penuh.",
+   "start": 21.932,
+   "speechStart": 21.982,
+   "end": 24.443,
+   "words": [
+    {
+     "word": "Total",
+     "start": 21.982,
+     "end": 22.331
+    },
+    {
+     "word": "tagihannya:",
+     "start": 22.331,
+     "end": 23.066
+    },
+    {
+     "word": "satu",
+     "start": 23.066,
+     "end": 23.4
+    },
+    {
+     "word": "kemarin",
+     "start": 23.4,
+     "end": 23.902
+    },
+    {
+     "word": "penuh.",
+     "start": 23.902,
+     "end": 24.393
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Gue cek dompet waktu, kemarin gue kosong.",
+   "start": 24.593,
+   "speechStart": 24.643,
+   "end": 27.227,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 24.643,
+     "end": 24.85
+    },
+    {
+     "word": "cek",
+     "start": 24.85,
+     "end": 25.058
+    },
+    {
+     "word": "dompet",
+     "start": 25.058,
+     "end": 25.443
+    },
+    {
+     "word": "waktu,",
+     "start": 25.443,
+     "end": 25.899
+    },
+    {
+     "word": "kemarin",
+     "start": 25.899,
+     "end": 26.433
+    },
+    {
+     "word": "gue",
+     "start": 26.433,
+     "end": 26.64
+    },
+    {
+     "word": "kosong.",
+     "start": 26.64,
+     "end": 27.177
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Besok menunjuk gue, lalu menunjuk hari ini.",
+   "start": 27.377,
+   "speechStart": 27.427,
+   "end": 29.902,
+   "words": [
+    {
+     "word": "Besok",
+     "start": 27.427,
+     "end": 27.73
+    },
+    {
+     "word": "menunjuk",
+     "start": 27.73,
+     "end": 28.179
+    },
+    {
+     "word": "gue,",
+     "start": 28.179,
+     "end": 28.419
+    },
+    {
+     "word": "lalu",
+     "start": 28.419,
+     "end": 28.71
+    },
+    {
+     "word": "menunjuk",
+     "start": 28.71,
+     "end": 29.158
+    },
+    {
+     "word": "hari",
+     "start": 29.158,
+     "end": 29.449
+    },
+    {
+     "word": "ini.",
+     "start": 29.449,
+     "end": 29.852
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Katanya, bayar pakai hari ini juga boleh.",
+   "start": 30.052,
+   "speechStart": 30.102,
+   "end": 32.133,
+   "words": [
+    {
+     "word": "Katanya,",
+     "start": 30.102,
+     "end": 30.52
+    },
+    {
+     "word": "bayar",
+     "start": 30.52,
+     "end": 30.77
+    },
+    {
+     "word": "pakai",
+     "start": 30.77,
+     "end": 31.02
+    },
+    {
+     "word": "hari",
+     "start": 31.02,
+     "end": 31.26
+    },
+    {
+     "word": "ini",
+     "start": 31.26,
+     "end": 31.49
+    },
+    {
+     "word": "juga",
+     "start": 31.49,
+     "end": 31.73
+    },
+    {
+     "word": "boleh.",
+     "start": 31.73,
+     "end": 32.083
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Artinya gue menjalani hari tukang roti itu.",
+   "start": 32.283,
+   "speechStart": 32.333,
+   "end": 34.792,
+   "words": [
+    {
+     "word": "Artinya",
+     "start": 32.333,
+     "end": 32.758
+    },
+    {
+     "word": "gue",
+     "start": 32.758,
+     "end": 32.923
+    },
+    {
+     "word": "menjalani",
+     "start": 32.923,
+     "end": 33.477
+    },
+    {
+     "word": "hari",
+     "start": 33.477,
+     "end": 33.76
+    },
+    {
+     "word": "tukang",
+     "start": 33.76,
+     "end": 34.067
+    },
+    {
+     "word": "roti",
+     "start": 34.067,
+     "end": 34.35
+    },
+    {
+     "word": "itu.",
+     "start": 34.35,
+     "end": 34.742
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Subuh-subuh gue antar roti pakai sepeda raksasa.",
+   "start": 34.942,
+   "speechStart": 34.992,
+   "end": 37.728,
+   "words": [
+    {
+     "word": "Subuh-subuh",
+     "start": 34.992,
+     "end": 35.585
+    },
+    {
+     "word": "gue",
+     "start": 35.585,
+     "end": 35.758
+    },
+    {
+     "word": "antar",
+     "start": 35.758,
+     "end": 36.067
+    },
+    {
+     "word": "roti",
+     "start": 36.067,
+     "end": 36.364
+    },
+    {
+     "word": "pakai",
+     "start": 36.364,
+     "end": 36.673
+    },
+    {
+     "word": "sepeda",
+     "start": 36.673,
+     "end": 37.106
+    },
+    {
+     "word": "raksasa.",
+     "start": 37.106,
+     "end": 37.678
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Sepatunya kebesaran, langkah gue bunyi jedug-jedug.",
+   "start": 37.878,
+   "speechStart": 37.928,
+   "end": 40.81,
+   "words": [
+    {
+     "word": "Sepatunya",
+     "start": 37.928,
+     "end": 38.525
+    },
+    {
+     "word": "kebesaran,",
+     "start": 38.525,
+     "end": 39.195
+    },
+    {
+     "word": "langkah",
+     "start": 39.195,
+     "end": 39.538
+    },
+    {
+     "word": "gue",
+     "start": 39.538,
+     "end": 39.715
+    },
+    {
+     "word": "bunyi",
+     "start": 39.715,
+     "end": 40.033
+    },
+    {
+     "word": "jedug-jedug.",
+     "start": 40.033,
+     "end": 40.76
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Pelanggan manggil gue Pak Roti, gue jawab.",
+   "start": 40.96,
+   "speechStart": 41.01,
+   "end": 43.237,
+   "words": [
+    {
+     "word": "Pelanggan",
+     "start": 41.01,
+     "end": 41.491
+    },
+    {
+     "word": "manggil",
+     "start": 41.491,
+     "end": 41.833
+    },
+    {
+     "word": "gue",
+     "start": 41.833,
+     "end": 42.01
+    },
+    {
+     "word": "Pak",
+     "start": 42.01,
+     "end": 42.187
+    },
+    {
+     "word": "Roti,",
+     "start": 42.187,
+     "end": 42.564
+    },
+    {
+     "word": "gue",
+     "start": 42.564,
+     "end": 42.741
+    },
+    {
+     "word": "jawab.",
+     "start": 42.741,
+     "end": 43.187
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Sementara dia menjalani hari gue di warung.",
+   "start": 43.387,
+   "speechStart": 43.437,
+   "end": 45.734,
+   "words": [
+    {
+     "word": "Sementara",
+     "start": 43.437,
+     "end": 43.978
+    },
+    {
+     "word": "dia",
+     "start": 43.978,
+     "end": 44.139
+    },
+    {
+     "word": "menjalani",
+     "start": 44.139,
+     "end": 44.68
+    },
+    {
+     "word": "hari",
+     "start": 44.68,
+     "end": 44.956
+    },
+    {
+     "word": "gue",
+     "start": 44.956,
+     "end": 45.117
+    },
+    {
+     "word": "di",
+     "start": 45.117,
+     "end": 45.267
+    },
+    {
+     "word": "warung.",
+     "start": 45.267,
+     "end": 45.684
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Duduk santai, pesan teh, pakai nama gue.",
+   "start": 45.884,
+   "speechStart": 45.934,
+   "end": 48.282,
+   "words": [
+    {
+     "word": "Duduk",
+     "start": 45.934,
+     "end": 46.263
+    },
+    {
+     "word": "santai,",
+     "start": 46.263,
+     "end": 46.681
+    },
+    {
+     "word": "pesan",
+     "start": 46.681,
+     "end": 47.009
+    },
+    {
+     "word": "teh,",
+     "start": 47.009,
+     "end": 47.269
+    },
+    {
+     "word": "pakai",
+     "start": 47.269,
+     "end": 47.598
+    },
+    {
+     "word": "nama",
+     "start": 47.598,
+     "end": 47.913
+    },
+    {
+     "word": "gue.",
+     "start": 47.913,
+     "end": 48.232
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "text": "Bu Tini nanya kabar, dia jawab persis.",
+   "start": 48.432,
+   "speechStart": 48.482,
+   "end": 51.068,
+   "words": [
+    {
+     "word": "Bu",
+     "start": 48.482,
+     "end": 48.678
+    },
+    {
+     "word": "Tini",
+     "start": 48.678,
+     "end": 49.04
+    },
+    {
+     "word": "nanya",
+     "start": 49.04,
+     "end": 49.417
+    },
+    {
+     "word": "kabar,",
+     "start": 49.417,
+     "end": 49.882
+    },
+    {
+     "word": "dia",
+     "start": 49.882,
+     "end": 50.093
+    },
+    {
+     "word": "jawab",
+     "start": 50.093,
+     "end": 50.47
+    },
+    {
+     "word": "persis.",
+     "start": 50.47,
+     "end": 51.018
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "text": "Bahkan kucing itu pindah tidur ke pangkuannya.",
+   "start": 51.218,
+   "speechStart": 51.268,
+   "end": 53.641,
+   "words": [
+    {
+     "word": "Bahkan",
+     "start": 51.268,
+     "end": 51.591
+    },
+    {
+     "word": "kucing",
+     "start": 51.591,
+     "end": 51.913
+    },
+    {
+     "word": "itu",
+     "start": 51.913,
+     "end": 52.198
+    },
+    {
+     "word": "pindah",
+     "start": 52.198,
+     "end": 52.521
+    },
+    {
+     "word": "tidur",
+     "start": 52.521,
+     "end": 52.831
+    },
+    {
+     "word": "ke",
+     "start": 52.831,
+     "end": 52.992
+    },
+    {
+     "word": "pangkuannya.",
+     "start": 52.992,
+     "end": 53.591
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "text": "Sore harinya tagihan dinyatakan lunas, struknya sobek.",
+   "start": 53.791,
+   "speechStart": 53.841,
+   "end": 57.108,
+   "words": [
+    {
+     "word": "Sore",
+     "start": 53.841,
+     "end": 54.165
+    },
+    {
+     "word": "harinya",
+     "start": 54.165,
+     "end": 54.651
+    },
+    {
+     "word": "tagihan",
+     "start": 54.651,
+     "end": 55.138
+    },
+    {
+     "word": "dinyatakan",
+     "start": 55.138,
+     "end": 55.787
+    },
+    {
+     "word": "lunas,",
+     "start": 55.787,
+     "end": 56.203
+    },
+    {
+     "word": "struknya",
+     "start": 56.203,
+     "end": 56.582
+    },
+    {
+     "word": "sobek.",
+     "start": 56.582,
+     "end": 57.058
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "text": "Besok kasih kembalian: lusa kecil dalam amplop.",
+   "start": 57.258,
+   "speechStart": 57.308,
+   "end": 60.113,
+   "words": [
+    {
+     "word": "Besok",
+     "start": 57.308,
+     "end": 57.646
+    },
+    {
+     "word": "kasih",
+     "start": 57.646,
+     "end": 57.983
+    },
+    {
+     "word": "kembalian:",
+     "start": 57.983,
+     "end": 58.575
+    },
+    {
+     "word": "lusa",
+     "start": 58.575,
+     "end": 58.899
+    },
+    {
+     "word": "kecil",
+     "start": 58.899,
+     "end": 59.236
+    },
+    {
+     "word": "dalam",
+     "start": 59.236,
+     "end": 59.573
+    },
+    {
+     "word": "amplop.",
+     "start": 59.573,
+     "end": 60.063
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "text": "Gue simpan amplopnya. Belum berani gue buka.",
+   "start": 60.263,
+   "speechStart": 60.313,
+   "end": 62.703,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 60.313,
+     "end": 60.48
+    },
+    {
+     "word": "simpan",
+     "start": 60.48,
+     "end": 60.789
+    },
+    {
+     "word": "amplopnya.",
+     "start": 60.789,
+     "end": 61.365
+    },
+    {
+     "word": "Belum",
+     "start": 61.365,
+     "end": 61.662
+    },
+    {
+     "word": "berani",
+     "start": 61.662,
+     "end": 62.079
+    },
+    {
+     "word": "gue",
+     "start": 62.079,
+     "end": 62.245
+    },
+    {
+     "word": "buka.",
+     "start": 62.245,
+     "end": 62.653
+    }
+   ]
+  }
+ ]
+}
