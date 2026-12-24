@@ -1,0 +1,994 @@
+{
+ "provider": "imported-lines",
+ "voice": "23 per-line files",
+ "duration": 63.793,
+ "lines": [
+  {
+   "index": 0,
+   "text": "Di pasar dekat rumah gue, yang dijual bukan sayur.",
+   "start": 0,
+   "speechStart": 0.05,
+   "end": 3.283,
+   "words": [
+    {
+     "word": "Di",
+     "start": 0.05,
+     "end": 0.248
+    },
+    {
+     "word": "pasar",
+     "start": 0.248,
+     "end": 0.628
+    },
+    {
+     "word": "dekat",
+     "start": 0.628,
+     "end": 1.009
+    },
+    {
+     "word": "rumah",
+     "start": 1.009,
+     "end": 1.39
+    },
+    {
+     "word": "gue,",
+     "start": 1.39,
+     "end": 1.691
+    },
+    {
+     "word": "yang",
+     "start": 1.691,
+     "end": 1.919
+    },
+    {
+     "word": "dijual",
+     "start": 1.919,
+     "end": 2.315
+    },
+    {
+     "word": "bukan",
+     "start": 2.315,
+     "end": 2.696
+    },
+    {
+     "word": "sayur.",
+     "start": 2.696,
+     "end": 3.233
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "text": "Yang dijual di sini hari besok.",
+   "start": 3.433,
+   "speechStart": 3.483,
+   "end": 5.574,
+   "words": [
+    {
+     "word": "Yang",
+     "start": 3.483,
+     "end": 3.706
+    },
+    {
+     "word": "dijual",
+     "start": 3.706,
+     "end": 4.093
+    },
+    {
+     "word": "di",
+     "start": 4.093,
+     "end": 4.286
+    },
+    {
+     "word": "sini",
+     "start": 4.286,
+     "end": 4.643
+    },
+    {
+     "word": "hari",
+     "start": 4.643,
+     "end": 4.999
+    },
+    {
+     "word": "besok.",
+     "start": 4.999,
+     "end": 5.524
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Pagi itu gue cuma mau beli cabai.",
+   "start": 5.724,
+   "speechStart": 5.774,
+   "end": 7.62,
+   "words": [
+    {
+     "word": "Pagi",
+     "start": 5.774,
+     "end": 6.046
+    },
+    {
+     "word": "itu",
+     "start": 6.046,
+     "end": 6.307
+    },
+    {
+     "word": "gue",
+     "start": 6.307,
+     "end": 6.466
+    },
+    {
+     "word": "cuma",
+     "start": 6.466,
+     "end": 6.738
+    },
+    {
+     "word": "mau",
+     "start": 6.738,
+     "end": 6.897
+    },
+    {
+     "word": "beli",
+     "start": 6.897,
+     "end": 7.17
+    },
+    {
+     "word": "cabai.",
+     "start": 7.17,
+     "end": 7.57
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Lapak pertama jualan cuaca besok kemasan plastik.",
+   "start": 7.77,
+   "speechStart": 7.82,
+   "end": 10.497,
+   "words": [
+    {
+     "word": "Lapak",
+     "start": 7.82,
+     "end": 8.132
+    },
+    {
+     "word": "pertama",
+     "start": 8.132,
+     "end": 8.582
+    },
+    {
+     "word": "jualan",
+     "start": 8.582,
+     "end": 8.907
+    },
+    {
+     "word": "cuaca",
+     "start": 8.907,
+     "end": 9.219
+    },
+    {
+     "word": "besok",
+     "start": 9.219,
+     "end": 9.531
+    },
+    {
+     "word": "kemasan",
+     "start": 9.531,
+     "end": 9.981
+    },
+    {
+     "word": "plastik.",
+     "start": 9.981,
+     "end": 10.447
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Isinya awan kecil, katanya besok cerah berawan.",
+   "start": 10.647,
+   "speechStart": 10.697,
+   "end": 13.269,
+   "words": [
+    {
+     "word": "Isinya",
+     "start": 10.697,
+     "end": 11.094
+    },
+    {
+     "word": "awan",
+     "start": 11.094,
+     "end": 11.367
+    },
+    {
+     "word": "kecil,",
+     "start": 11.367,
+     "end": 11.716
+    },
+    {
+     "word": "katanya",
+     "start": 11.716,
+     "end": 12.125
+    },
+    {
+     "word": "besok",
+     "start": 12.125,
+     "end": 12.409
+    },
+    {
+     "word": "cerah",
+     "start": 12.409,
+     "end": 12.693
+    },
+    {
+     "word": "berawan.",
+     "start": 12.693,
+     "end": 13.219
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Lapak sebelah jualan alasan telat untuk besok.",
+   "start": 13.419,
+   "speechStart": 13.469,
+   "end": 16.089,
+   "words": [
+    {
+     "word": "Lapak",
+     "start": 13.469,
+     "end": 13.779
+    },
+    {
+     "word": "sebelah",
+     "start": 13.779,
+     "end": 14.225
+    },
+    {
+     "word": "jualan",
+     "start": 14.225,
+     "end": 14.548
+    },
+    {
+     "word": "alasan",
+     "start": 14.548,
+     "end": 14.982
+    },
+    {
+     "word": "telat",
+     "start": 14.982,
+     "end": 15.291
+    },
+    {
+     "word": "untuk",
+     "start": 15.291,
+     "end": 15.601
+    },
+    {
+     "word": "besok.",
+     "start": 15.601,
+     "end": 16.039
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Ada macet, ada ban bocor, ada ketiduran.",
+   "start": 16.239,
+   "speechStart": 16.289,
+   "end": 18.924,
+   "words": [
+    {
+     "word": "Ada",
+     "start": 16.289,
+     "end": 16.583
+    },
+    {
+     "word": "macet,",
+     "start": 16.583,
+     "end": 16.978
+    },
+    {
+     "word": "ada",
+     "start": 16.978,
+     "end": 17.272
+    },
+    {
+     "word": "ban",
+     "start": 17.272,
+     "end": 17.451
+    },
+    {
+     "word": "bocor,",
+     "start": 17.451,
+     "end": 17.846
+    },
+    {
+     "word": "ada",
+     "start": 17.846,
+     "end": 18.14
+    },
+    {
+     "word": "ketiduran.",
+     "start": 18.14,
+     "end": 18.874
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Ibu-ibu menawar alasan macet pakai kemarin.",
+   "start": 19.074,
+   "speechStart": 19.124,
+   "end": 21.504,
+   "words": [
+    {
+     "word": "Ibu-ibu",
+     "start": 19.124,
+     "end": 19.537
+    },
+    {
+     "word": "menawar",
+     "start": 19.537,
+     "end": 19.949
+    },
+    {
+     "word": "alasan",
+     "start": 19.949,
+     "end": 20.35
+    },
+    {
+     "word": "macet",
+     "start": 20.35,
+     "end": 20.637
+    },
+    {
+     "word": "pakai",
+     "start": 20.637,
+     "end": 20.923
+    },
+    {
+     "word": "kemarin.",
+     "start": 20.923,
+     "end": 21.454
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Kata penjualnya, kemarin yang bagus harganya naik.",
+   "start": 21.654,
+   "speechStart": 21.704,
+   "end": 24.487,
+   "words": [
+    {
+     "word": "Kata",
+     "start": 21.704,
+     "end": 22.022
+    },
+    {
+     "word": "penjualnya,",
+     "start": 22.022,
+     "end": 22.603
+    },
+    {
+     "word": "kemarin",
+     "start": 22.603,
+     "end": 23.08
+    },
+    {
+     "word": "yang",
+     "start": 23.08,
+     "end": 23.279
+    },
+    {
+     "word": "bagus",
+     "start": 23.279,
+     "end": 23.611
+    },
+    {
+     "word": "harganya",
+     "start": 23.611,
+     "end": 24.102
+    },
+    {
+     "word": "naik.",
+     "start": 24.102,
+     "end": 24.437
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Di pojok, janji besok gue bayar dijual toplesan.",
+   "start": 24.637,
+   "speechStart": 24.687,
+   "end": 27.459,
+   "words": [
+    {
+     "word": "Di",
+     "start": 24.687,
+     "end": 24.858
+    },
+    {
+     "word": "pojok,",
+     "start": 24.858,
+     "end": 25.265
+    },
+    {
+     "word": "janji",
+     "start": 25.265,
+     "end": 25.595
+    },
+    {
+     "word": "besok",
+     "start": 25.595,
+     "end": 25.925
+    },
+    {
+     "word": "gue",
+     "start": 25.925,
+     "end": 26.11
+    },
+    {
+     "word": "bayar",
+     "start": 26.11,
+     "end": 26.44
+    },
+    {
+     "word": "dijual",
+     "start": 26.44,
+     "end": 26.784
+    },
+    {
+     "word": "toplesan.",
+     "start": 26.784,
+     "end": 27.409
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Toplesnya bergetar, isinya janji orang kampung sebelah.",
+   "start": 27.609,
+   "speechStart": 27.659,
+   "end": 30.58,
+   "words": [
+    {
+     "word": "Toplesnya",
+     "start": 27.659,
+     "end": 28.115
+    },
+    {
+     "word": "bergetar,",
+     "start": 28.115,
+     "end": 28.629
+    },
+    {
+     "word": "isinya",
+     "start": 28.629,
+     "end": 29.049
+    },
+    {
+     "word": "janji",
+     "start": 29.049,
+     "end": 29.349
+    },
+    {
+     "word": "orang",
+     "start": 29.349,
+     "end": 29.65
+    },
+    {
+     "word": "kampung",
+     "start": 29.65,
+     "end": 29.974
+    },
+    {
+     "word": "sebelah.",
+     "start": 29.974,
+     "end": 30.53
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Ada juga semangat Senin, dijual per botol.",
+   "start": 30.73,
+   "speechStart": 30.78,
+   "end": 33.093,
+   "words": [
+    {
+     "word": "Ada",
+     "start": 30.78,
+     "end": 31.053
+    },
+    {
+     "word": "juga",
+     "start": 31.053,
+     "end": 31.339
+    },
+    {
+     "word": "semangat",
+     "start": 31.339,
+     "end": 31.78
+    },
+    {
+     "word": "Senin,",
+     "start": 31.78,
+     "end": 32.147
+    },
+    {
+     "word": "dijual",
+     "start": 32.147,
+     "end": 32.456
+    },
+    {
+     "word": "per",
+     "start": 32.456,
+     "end": 32.623
+    },
+    {
+     "word": "botol.",
+     "start": 32.623,
+     "end": 33.043
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Gue cium, baunya kopi sama niat olahraga.",
+   "start": 33.243,
+   "speechStart": 33.293,
+   "end": 36.069,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 33.293,
+     "end": 33.505
+    },
+    {
+     "word": "cium,",
+     "start": 33.505,
+     "end": 33.82
+    },
+    {
+     "word": "baunya",
+     "start": 33.82,
+     "end": 34.213
+    },
+    {
+     "word": "kopi",
+     "start": 34.213,
+     "end": 34.577
+    },
+    {
+     "word": "sama",
+     "start": 34.577,
+     "end": 34.94
+    },
+    {
+     "word": "niat",
+     "start": 34.94,
+     "end": 35.167
+    },
+    {
+     "word": "olahraga.",
+     "start": 35.167,
+     "end": 36.019
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Lapak berikutnya jualan tidur siang besok.",
+   "start": 36.219,
+   "speechStart": 36.269,
+   "end": 38.649,
+   "words": [
+    {
+     "word": "Lapak",
+     "start": 36.269,
+     "end": 36.601
+    },
+    {
+     "word": "berikutnya",
+     "start": 36.601,
+     "end": 37.239
+    },
+    {
+     "word": "jualan",
+     "start": 37.239,
+     "end": 37.585
+    },
+    {
+     "word": "tidur",
+     "start": 37.585,
+     "end": 37.917
+    },
+    {
+     "word": "siang",
+     "start": 37.917,
+     "end": 38.13
+    },
+    {
+     "word": "besok.",
+     "start": 38.13,
+     "end": 38.599
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Bantalnya empuk, tapi alarmnya ikut dijual terpisah.",
+   "start": 38.799,
+   "speechStart": 38.849,
+   "end": 42.172,
+   "words": [
+    {
+     "word": "Bantalnya",
+     "start": 38.849,
+     "end": 39.397
+    },
+    {
+     "word": "empuk,",
+     "start": 39.397,
+     "end": 39.84
+    },
+    {
+     "word": "tapi",
+     "start": 39.84,
+     "end": 40.186
+    },
+    {
+     "word": "alarmnya",
+     "start": 40.186,
+     "end": 40.72
+    },
+    {
+     "word": "ikut",
+     "start": 40.72,
+     "end": 41.065
+    },
+    {
+     "word": "dijual",
+     "start": 41.065,
+     "end": 41.44
+    },
+    {
+     "word": "terpisah.",
+     "start": 41.44,
+     "end": 42.122
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Penjual cabai malah menawari gue paket besok.",
+   "start": 42.322,
+   "speechStart": 42.372,
+   "end": 44.998,
+   "words": [
+    {
+     "word": "Penjual",
+     "start": 42.372,
+     "end": 42.725
+    },
+    {
+     "word": "cabai",
+     "start": 42.725,
+     "end": 43.051
+    },
+    {
+     "word": "malah",
+     "start": 43.051,
+     "end": 43.377
+    },
+    {
+     "word": "menawari",
+     "start": 43.377,
+     "end": 43.978
+    },
+    {
+     "word": "gue",
+     "start": 43.978,
+     "end": 44.161
+    },
+    {
+     "word": "paket",
+     "start": 44.161,
+     "end": 44.487
+    },
+    {
+     "word": "besok.",
+     "start": 44.487,
+     "end": 44.948
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Katanya besok yang bagus cepat habis, mas.",
+   "start": 45.148,
+   "speechStart": 45.198,
+   "end": 47.477,
+   "words": [
+    {
+     "word": "Katanya",
+     "start": 45.198,
+     "end": 45.641
+    },
+    {
+     "word": "besok",
+     "start": 45.641,
+     "end": 45.949
+    },
+    {
+     "word": "yang",
+     "start": 45.949,
+     "end": 46.133
+    },
+    {
+     "word": "bagus",
+     "start": 46.133,
+     "end": 46.441
+    },
+    {
+     "word": "cepat",
+     "start": 46.441,
+     "end": 46.749
+    },
+    {
+     "word": "habis,",
+     "start": 46.749,
+     "end": 47.128
+    },
+    {
+     "word": "mas.",
+     "start": 47.128,
+     "end": 47.427
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Gue tanya, cabainya mana, Bu?",
+   "start": 47.627,
+   "speechStart": 47.677,
+   "end": 49.474,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 47.677,
+     "end": 47.858
+    },
+    {
+     "word": "tanya,",
+     "start": 47.858,
+     "end": 48.257
+    },
+    {
+     "word": "cabainya",
+     "start": 48.257,
+     "end": 48.737
+    },
+    {
+     "word": "mana,",
+     "start": 48.737,
+     "end": 49.123
+    },
+    {
+     "word": "Bu?",
+     "start": 49.123,
+     "end": 49.424
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "text": "Dia jawab, cabai besok lebih pedas.",
+   "start": 49.624,
+   "speechStart": 49.674,
+   "end": 52.104,
+   "words": [
+    {
+     "word": "Dia",
+     "start": 49.674,
+     "end": 49.889
+    },
+    {
+     "word": "jawab,",
+     "start": 49.889,
+     "end": 50.361
+    },
+    {
+     "word": "cabai",
+     "start": 50.361,
+     "end": 50.745
+    },
+    {
+     "word": "besok",
+     "start": 50.745,
+     "end": 51.128
+    },
+    {
+     "word": "lebih",
+     "start": 51.128,
+     "end": 51.512
+    },
+    {
+     "word": "pedas.",
+     "start": 51.512,
+     "end": 52.054
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "text": "Akhirnya gue beli besok termurah karena penasaran.",
+   "start": 52.254,
+   "speechStart": 52.304,
+   "end": 54.901,
+   "words": [
+    {
+     "word": "Akhirnya",
+     "start": 52.304,
+     "end": 52.715
+    },
+    {
+     "word": "gue",
+     "start": 52.715,
+     "end": 52.87
+    },
+    {
+     "word": "beli",
+     "start": 52.87,
+     "end": 53.137
+    },
+    {
+     "word": "besok",
+     "start": 53.137,
+     "end": 53.414
+    },
+    {
+     "word": "termurah",
+     "start": 53.414,
+     "end": 53.826
+    },
+    {
+     "word": "karena",
+     "start": 53.826,
+     "end": 54.214
+    },
+    {
+     "word": "penasaran.",
+     "start": 54.214,
+     "end": 54.851
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "text": "Harganya cuma tiga kemarin dan satu janji.",
+   "start": 55.051,
+   "speechStart": 55.101,
+   "end": 57.916,
+   "words": [
+    {
+     "word": "Harganya",
+     "start": 55.101,
+     "end": 55.628
+    },
+    {
+     "word": "cuma",
+     "start": 55.628,
+     "end": 55.969
+    },
+    {
+     "word": "tiga",
+     "start": 55.969,
+     "end": 56.311
+    },
+    {
+     "word": "kemarin",
+     "start": 56.311,
+     "end": 56.823
+    },
+    {
+     "word": "dan",
+     "start": 56.823,
+     "end": 57.023
+    },
+    {
+     "word": "satu",
+     "start": 57.023,
+     "end": 57.364
+    },
+    {
+     "word": "janji.",
+     "start": 57.364,
+     "end": 57.866
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "text": "Kantongnya gue buka pelan-pelan di depan lapak.",
+   "start": 58.066,
+   "speechStart": 58.116,
+   "end": 60.467,
+   "words": [
+    {
+     "word": "Kantongnya",
+     "start": 58.116,
+     "end": 58.569
+    },
+    {
+     "word": "gue",
+     "start": 58.569,
+     "end": 58.732
+    },
+    {
+     "word": "buka",
+     "start": 58.732,
+     "end": 59.01
+    },
+    {
+     "word": "pelan-pelan",
+     "start": 59.01,
+     "end": 59.567
+    },
+    {
+     "word": "di",
+     "start": 59.567,
+     "end": 59.718
+    },
+    {
+     "word": "depan",
+     "start": 59.718,
+     "end": 60.008
+    },
+    {
+     "word": "lapak.",
+     "start": 60.008,
+     "end": 60.417
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "text": "Labelnya: besok yang tidak direncanakan.",
+   "start": 60.617,
+   "speechStart": 60.667,
+   "end": 63.193,
+   "words": [
+    {
+     "word": "Labelnya:",
+     "start": 60.667,
+     "end": 61.276
+    },
+    {
+     "word": "besok",
+     "start": 61.276,
+     "end": 61.632
+    },
+    {
+     "word": "yang",
+     "start": 61.632,
+     "end": 61.845
+    },
+    {
+     "word": "tidak",
+     "start": 61.845,
+     "end": 62.2
+    },
+    {
+     "word": "direncanakan.",
+     "start": 62.2,
+     "end": 63.143
+    }
+   ]
+  }
+ ]
+}
