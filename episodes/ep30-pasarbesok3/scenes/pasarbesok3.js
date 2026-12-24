@@ -423,10 +423,10 @@ export default {
       show(S.besok,-10,0,2.4,16,F(n,['determined','smile','determined'])); gest(S.besok,12)
       wide(-1)
     }else if(k===13){
-      put(S.sepeda,-1+bp*7,0,5.6,0,0.92); S.sepeda.userData.wheels.forEach(w=>w.rotation.z-=0.3)
-      show(S.mamad,-8.6+bp*7,0,4.0,84,F(n,['determined','oh','determined'])); S.mamad.walk(t*7.2,34); breathe(S.mamad,3)
+      put(S.sepeda,0.5+bp*6,0,5.6,0,0.92); S.sepeda.userData.wheels.forEach(w=>w.rotation.z-=0.3)
+      show(S.mamad,-7+bp*6,0,4.0,84,F(n,['determined','oh','determined'])); S.mamad.walk(t*7.2,34); breathe(S.mamad,3)
       show(S.ibu,9.8,0,2.4,-18,F(n,['oh','smile','happy'])); gest(S.ibu,-14)
-      cam([-4+bp*5,7.0,22.5-bp*2],[0,6.0,2],62)
+      cam([-2+bp*4,7.0,22.5-bp*2],[1+bp*2,6.0,2],62)
     }else if(k===14){
       put(S.sepatu,4.4,0,6.2,-10,1.1); S.sepatu.position.y=Math.abs(Math.sin(t*4.6))*0.35
       show(S.mamad,-3.6,0,4.4,16,F(n,['oh','shock','oh'])); point(S.mamad,24)
@@ -440,7 +440,7 @@ export default {
       mid(-1)
     }else if(k===16){
       d.sit(S.roti,-6.5,3.15,-1.4,10,F(n,['smile','happy','smile'])); breathe(S.roti,2); gest(S.roti,8)
-      show(S.tini,-11.2,0,1.6,16,F(n,['smile','oh','happy'])); gest(S.tini,12)
+      show(S.tini,-10.4,0,3.4,16,F(n,['smile','oh','happy'])); gest(S.tini,12)
       put(S.teh,-2.2,0,1.6,0,0.95)
       show(S.budi,5.8,0,3.0,-16,F(n,['oh','smile','oh'])); gest(S.budi,-12)
       cam([-6+bp*2,6.4,19.5-bp*1.8],[-4,5.2,-0.5],60)
@@ -451,14 +451,14 @@ export default {
       cam([-5+bp*1.5,6.0,18-bp*2],[-3.5,5.0,0],58)
     }else if(k===18){
       d.sit(S.roti,-6.5,3.15,-1.4,-18,F(n,['smile','oh','smile'])); breathe(S.roti,2); gest(S.roti,-14)
-      show(S.tini,-12,0,2.2,22,F(n,['oh','smile','happy'])); point(S.tini,26)
+      show(S.tini,-10.6,0,3.6,22,F(n,['oh','smile','happy'])); point(S.tini,26)
       put(S.teh,-1.8,0,1.8,0,0.95)
       show(S.ibu,5.4,0,3.0,-16,F(n,['oh','smile','oh'])); gest(S.ibu,-12)
       wide(-1)
     }else if(k===19){
       d.sit(S.roti,-6.5,3.15,-1.4,10,F(n,['smile','happy','smile'])); breathe(S.roti,2); gest(S.roti,8)
       put(S.kucing,-3.4,3.3,0.6,180,1.1)
-      show(S.tini,-12,0,2.0,18,F(n,['smile','oh','happy'])); gest(S.tini,14)
+      show(S.tini,-10.6,0,3.6,18,F(n,['smile','oh','happy'])); gest(S.tini,14)
       show(S.sinta,4.8,0,3.0,-16,F(n,['oh','smile','happy'])); gest(S.sinta,-12)
       cam([-5+bp*1.5,6.2,19-bp*2],[-3.5,5.2,0],58)
     }else if(k===20){put(S.signLunas,0,16.6,-6)
@@ -468,9 +468,9 @@ export default {
       wide(1)
     }else if(k===21){put(S.signLusa,0,16.6,-6)
       put(S.amplop,0.6,4.6,3.8,-8,1.15); S.amplop.rotation.z=Math.sin(t*2.4)*0.06
-      show(S.besok,6.4,0,2.6,-16,F(n,['smile','determined','smile'])); pointL(S.besok,-24)
-      show(S.mamad,-5.6,0,4.6,16,F(n,['oh','shock','oh'])); point(S.mamad,24)
-      mid(-1)
+      show(S.besok,4.8,0,2.6,-16,F(n,['smile','determined','smile'])); pointL(S.besok,-24)
+      show(S.mamad,-4.2,0,4.6,16,F(n,['oh','shock','oh'])); point(S.mamad,24)
+      cam([-3+bp*1.5,6.6,19-bp*1.8],[0.2,5.8,1],58)
     }else{
       put(S.amplop,2.4,3.4,4.2,-8,1.05)
       show(S.mamad,-2.8,0,4.6,14,F(n,['oh','smirk','smile'])); shrug(S.mamad,12)
