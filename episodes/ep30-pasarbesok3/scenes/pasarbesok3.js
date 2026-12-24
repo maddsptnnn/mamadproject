@@ -424,8 +424,9 @@ export default {
       wide(-1)
     }else if(k===13){
       put(S.sepeda,2.6+bp*4.5,0,3.4,0,0.8); S.sepeda.userData.wheels.forEach(w=>w.rotation.z-=0.3)
-      show(S.mamad,-4.6+bp*4.5,0,7.4,70,F(n,['determined','oh','determined'])); S.mamad.walk(t*7.2,34); breathe(S.mamad,3)
-      show(S.ibu,9.8,0,2.4,-18,F(n,['oh','smile','happy'])); gest(S.ibu,-14)
+      show(S.mamad,-3.8+bp*4.5,0,7.4,35,F(n,['determined','oh','determined'])); S.mamad.walk(t*7.2,34); breathe(S.mamad,3)
+      show(S.sinta,-8.8,0,6.6,14,F(n,['oh','smile','happy'])); gest(S.sinta,12)
+      show(S.ibu,8.8,0,3.2,-14,F(n,['oh','smile','happy'])); gest(S.ibu,-14)
       cam([-1+bp*3,7.0,22.5-bp*2],[1.2+bp*1.8,6.0,2],62)
     }else if(k===14){
       put(S.sepatu,5.4,0,5.6,-30,0.85); S.sepatu.position.y=Math.abs(Math.sin(t*4.6))*0.35
