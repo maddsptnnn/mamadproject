@@ -1,0 +1,495 @@
+{
+ "title": "Balon Tanpa Kata! (Bagian 3)",
+ "format": "vertical",
+ "fps": 30,
+ "captions": false,
+ "mode": "narrator",
+ "render": {
+  "preset": "cpu-vivid"
+ },
+ "voice": {
+  "provider": "import",
+  "language": "id-ID",
+  "align": "none",
+  "paceWpm": [
+   150,
+   165
+  ]
+ },
+ "music": "audio/lofi-beat-loop.mp3",
+ "musicVolume": 0.11,
+ "sound": {
+  "bed": "city",
+  "music": -15
+ },
+ "keys": [
+  "balon",
+  "kosong",
+  "utang",
+  "maaf",
+  "terima",
+  "kasih",
+  "kata",
+  "pulang"
+ ],
+ "caption": {
+  "words": 1,
+  "y": 0.7
+ },
+ "places": [
+  {
+   "name": "jalan kota cerah padat berlapis, warung Bu Tini, pos satpam, langit festival balon kata",
+   "lines": [
+    "1-23"
+   ],
+   "build": "hand",
+   "models": [],
+   "why": "balon kata transparan dan festival balon di langit kota, Visual QC dan referensi zaylento"
+  }
+ ],
+ "beats": [
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "kosong"
+    },
+    {
+     "label": "a2",
+     "word": "rumah"
+    }
+   ],
+   "line": "Balon kosong itu masih di atas rumah gue.",
+   "scene": "katabalon3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "kosong"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "ikuti"
+    },
+    {
+     "label": "a2",
+     "word": "keliling"
+    }
+   ],
+   "line": "Gue ikuti dia keliling kota pagi ini.",
+   "scene": "katabalon3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "utang"
+    },
+    {
+     "label": "a2",
+     "word": "menggelinding"
+    }
+   ],
+   "line": "Balon utang ikut menggelinding di belakang gue.",
+   "scene": "katabalon3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "menggelinding"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "berhenti"
+    },
+    {
+     "label": "a2",
+     "word": "warung"
+    }
+   ],
+   "line": "Balon kosongnya berhenti di warung Bu Tini.",
+   "scene": "katabalon3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "membuka"
+    },
+    {
+     "label": "a2",
+     "word": "menutupnya"
+    }
+   ],
+   "line": "Bu Tini membuka mulut, lalu menutupnya lagi.",
+   "scene": "katabalon3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "terima"
+    },
+    {
+     "label": "a2",
+     "word": "malu"
+    }
+   ],
+   "line": "Dia mau bilang terima kasih, tapi malu.",
+   "scene": "katabalon3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "terima"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "pindah"
+    },
+    {
+     "label": "a2",
+     "word": "satpam"
+    }
+   ],
+   "line": "Balon itu pindah ke pos satpam.",
+   "scene": "katabalon3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "pindah"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "maaf"
+    },
+    {
+     "label": "a2",
+     "word": "nyangkut"
+    }
+   ],
+   "line": "Pak satpam mau minta maaf, katanya nyangkut.",
+   "scene": "katabalon3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "berhenti"
+    },
+    {
+     "label": "a2",
+     "word": "Sinta"
+    }
+   ],
+   "line": "Lalu balonnya berhenti tepat di depan Sinta.",
+   "scene": "katabalon3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menatap"
+    },
+    {
+     "label": "a2",
+     "word": "menahan"
+    }
+   ],
+   "line": "Sinta menatap gue lama, menahan sesuatu.",
+   "scene": "katabalon3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "kata"
+    },
+    {
+     "label": "a2",
+     "word": "diucapkan"
+    }
+   ],
+   "line": "Ternyata itu kata yang belum berani diucapkan.",
+   "scene": "katabalon3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "kata"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "penuh"
+    },
+    {
+     "label": "a2",
+     "word": "kosong"
+    }
+   ],
+   "line": "Kotanya penuh balon kosong yang tak terlihat.",
+   "scene": "katabalon3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "penuh"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "warung"
+    },
+    {
+     "label": "a2",
+     "word": "diam"
+    }
+   ],
+   "line": "Di atas warung, pos, sekolah, semuanya diam.",
+   "scene": "katabalon3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "utang"
+    },
+    {
+     "label": "a2",
+     "word": "berat"
+    }
+   ],
+   "line": "Balon utang di kaki gue makin berat.",
+   "scene": "katabalon3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "berat"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "tahan"
+    },
+    {
+     "label": "a2",
+     "word": "sendiri"
+    }
+   ],
+   "line": "Karena ada kata yang gue tahan sendiri.",
+   "scene": "katabalon3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "bayar"
+    },
+    {
+     "label": "a2",
+     "word": "kerupuk"
+    }
+   ],
+   "line": "Gue bayar kerupuk yang gue ambil diam-diam.",
+   "scene": "katabalon3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "cash",
+     "at": "bayar"
+    },
+    {
+     "sound": "bite_crunch",
+     "at": "kerupuk"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "maaf"
+    },
+    {
+     "label": "a2",
+     "word": "terima"
+    }
+   ],
+   "line": "Lalu gue bilang maaf, dan terima kasih.",
+   "scene": "katabalon3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "maaf"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "muncul"
+    },
+    {
+     "label": "a2",
+     "word": "maaf"
+    }
+   ],
+   "line": "Balon gue muncul besar, hangat, bertuliskan maaf.",
+   "scene": "katabalon3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "muncul"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "tersenyum"
+    },
+    {
+     "label": "a2",
+     "word": "terisi"
+    }
+   ],
+   "line": "Bu Tini tersenyum, balonnya ikut terisi tulisan.",
+   "scene": "katabalon3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "terisi"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "kosong"
+    },
+    {
+     "label": "a2",
+     "word": "bertuliskan"
+    }
+   ],
+   "line": "Satu per satu balon kosong mulai bertuliskan kata.",
+   "scene": "katabalon3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "bertuliskan"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "terbang"
+    },
+    {
+     "label": "a2",
+     "word": "bersama"
+    }
+   ],
+   "line": "Maaf, tolong, terima kasih, semuanya terbang bersama.",
+   "scene": "katabalon3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "crowd_cheer",
+     "at": "terbang"
+    },
+    {
+     "sound": "whoosh",
+     "at": "bersama"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "ringan"
+    },
+    {
+     "label": "a2",
+     "word": "terbang"
+    }
+   ],
+   "line": "Balon utang akhirnya ringan, ikut terbang pergi.",
+   "scene": "katabalon3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "ringan"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "berisik"
+    },
+    {
+     "label": "a2",
+     "word": "pulang"
+    }
+   ],
+   "line": "Kota jadi berisik. Balon kecil menuntun gue pulang.",
+   "scene": "katabalon3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "pulang"
+    }
+   ]
+  }
+ ]
+}
