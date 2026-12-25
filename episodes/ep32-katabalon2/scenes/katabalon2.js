@@ -149,7 +149,7 @@ function balonKata(txt,col,r=2.6,fg='#ffffff'){
   hi.position.set(-r*0.38,r*1.62,r*0.78); hi.scale.y=1.5; g.add(hi)
   const knot=new T.Mesh(new T.ConeGeometry(r*0.22,r*0.4,10),mat(col)); knot.rotation.x=Math.PI; knot.position.y=-r*0.12; g.add(knot)
   const str=new T.Mesh(new T.CylinderGeometry(0.045,0.045,r*1.7,6),mat('#5a6472')); str.position.y=-r*1.05; str.rotation.z=0.08; g.add(str)
-  if(txt){const s=sign(txt,Math.max(3.0,r*1.58),Math.max(0.85,r*0.46),col,fg,Math.round(30*r+24)); s.position.set(0,r*1.18,r*0.92); s.userData.carried=true; g.add(s)}
+  if(txt){const s=sign(txt,Math.max(2.8,r*1.5),Math.max(0.8,r*0.44),col,fg,Math.round(30*r+24),{border:false}); s.position.set(0,r*1.18,r*1.03); s.userData.carried=true; g.add(s)}
   g.userData={carried:true,body:b}; texturize(g); return g
 }
 function ledakan(col='#ef5da8'){
@@ -306,8 +306,8 @@ export default {
       put(S.bPisang[i],x,y,-2.5-(i%3),0,0.92); bob(S.bPisang[i],i,0.25)}}
 
     if(k===0){
-      show(S.sinta,2.4,0,3.2,-14,F(n,['smile','happy','happy'])); gest(S.sinta,-12)
-      put(S.bRahasia,6.0,6.0,2.2,0,0.95); bob(S.bRahasia,1)
+      show(S.sinta,1.6,0,3.2,-14,F(n,['smile','happy','happy'])); gest(S.sinta,-12)
+      put(S.bRahasia,5.2,6.0,2.2,0,0.9); bob(S.bRahasia,1)
       show(S.mamad,-3.6,0,4.6,16,F(n,['oh','shock','scared'])); up(S.mamad,18)
       show(S.tini,-10,0,2.6,18,F(n,['neutral','oh','shock'])); gest(S.tini,14)
       wide(-1)
@@ -317,8 +317,8 @@ export default {
       show(S.mamad,-5.2,0,4.6,16,F(n,['shock','scared','shock'])); up(S.mamad,14)
       show(S.budi,8.8,0,2.8,-16,F(n,['oh','shock','oh'])); gest(S.budi,-12)
       cam([-3+bp*2,7.0,20.5-bp*1.8],[0.5,6.4,0],60)
-    }else if(k===2){put(S.signKeras,0,15.4,-6)
-      put(S.ledak,5.2,10.2,2.0,0,1.45); S.ledak.rotation.z=-t*0.9
+    }else if(k===2){put(S.signKeras,-3.2,15.4,-6,0,0.92)
+      put(S.ledak,5.6,10.0,2.0,0,1.25); S.ledak.rotation.z=-t*0.9
       put(S.bRahasia,-6.4,8.6,1.6,0,0.8); bob(S.bRahasia,2,0.5)
       show(S.mamad,-2.8,0,4.6,14,F(n,['shock','scared','oh'])); shrug(S.mamad,10)
       show(S.sinta,9.6,0,3.0,-16,F(n,['oh','shock','oh'])); gest(S.sinta,-12)
@@ -333,22 +333,22 @@ export default {
       mid(-1)
     }else if(k===4){
       show(S.tini,2.0,0,3.4,-14,F(n,['determined','oh','determined'])); gest(S.tini,-10)
-      put(S.toples,5.8,2.4+bp*1.2,2.6,0,1.0)
+      put(S.toples,5.2,2.2+bp*1.2,2.6,0,1.1)
       show(S.mamad,-4.2,0,4.6,16,F(n,['oh','shock','sad'])); sad(S.mamad,12)
       show(S.sinta,-10.2,0,2.8,18,F(n,['smile','oh','happy'])); gest(S.sinta,14)
       cam([-3+bp*2,6.6,20-bp*1.8],[0.5,5.6,1],60)
     }else if(k===5){
       put(S.bBisik1,-6.8,8.2,2.0,0,1.0); bob(S.bBisik1,1,0.3)
-      put(S.ledak,4.8,9.8,2.2,0,1.05); S.ledak.rotation.z=t*0.8
+      put(S.ledak,3.8,9.6,2.2,0,0.95); S.ledak.rotation.z=t*0.8
       show(S.mamad,-3.0,0,4.6,14,F(n,['oh','shock','oh'])); point(S.mamad,24)
       show(S.sinta,8.8,0,3.0,-16,F(n,['oh','smile','oh'])); gest(S.sinta,-12)
       show(S.budi,-10.4,0,2.8,18,F(n,['neutral','oh','smile'])); gest(S.budi,14)
       wide(-1)
     }else if(k===6){put(S.signBisik,0,15.2,-6)
-      show(S.sinta,-6.4,0,3.6,18,F(n,['smile','oh','smile'])); whisper(S.sinta,20)
+      show(S.sinta,-5.6,0,3.6,18,F(n,['smile','oh','smile'])); whisper(S.sinta,20)
       show(S.budi,0.2,0,4.2,8,F(n,['neutral','oh','smile'])); whisper(S.budi,10)
       show(S.ibu,6.6,0,3.4,-16,F(n,['smile','oh','smile'])); whisper(S.ibu,-14)
-      show(S.mamad,-11.2,0,4.4,16,F(n,['oh','shock','oh'])); gest(S.mamad,12)
+      show(S.mamad,-12.4,0,6.2,16,F(n,['oh','shock','oh'])); gest(S.mamad,12)
       put(S.bBisik1,-6.0,8.6,2.6,0,0.8); bob(S.bBisik1,1,0.22)
       put(S.bBisik2,0.8,9.2,2.8,0,0.8); bob(S.bBisik2,2,0.22)
       put(S.bBisik3,7.0,8.6,2.4,0,0.8); bob(S.bBisik3,3,0.22)
@@ -427,15 +427,15 @@ export default {
       show(S.sinta,10.4,0,5.2,-18,F(n,['oh','smile','happy'])); gest(S.sinta,-14)
       cam([0,7.8,23-bp*2],[0,7.6,-0.5],62)
     }else if(k===18){put(S.signUtang,0,15.4,-6)
-      show(S.tini,2.6,0,3.6,-16,F(n,['determined','oh','determined'])); pointL(S.tini,-26)
-      put(S.bUtang,6.6,6.2,2.4,0,0.9); bob(S.bUtang,1,0.18)
+      show(S.tini,1.8,0,3.6,-16,F(n,['determined','oh','determined'])); pointL(S.tini,-26)
+      put(S.bUtang,5.8,6.0,2.4,0,0.85); bob(S.bUtang,1,0.18)
       show(S.mamad,-4.0,0,5.0,16,F(n,['oh','shock','scared'])); up(S.mamad,14)
       show(S.sinta,-10.4,0,3.2,18,F(n,['oh','smile','oh'])); gest(S.sinta,14)
       wide(-1)
     }else if(k===19){
       put(S.bUtang,4.8-bp*1.5,-0.6,4.6,0,1.05); S.bUtang.rotation.z=-bp*1.4
-      show(S.mamad,-4.6,0,5.2,16,F(n,['oh','shock','scared'])); point(S.mamad,24)
-      show(S.tini,-10.6,0,3.4,18,F(n,['determined','smile','determined'])); gest(S.tini,14)
+      show(S.mamad,-3.2,0,5.6,16,F(n,['oh','shock','scared'])); point(S.mamad,24)
+      show(S.tini,-9.6,0,3.4,18,F(n,['determined','smile','determined'])); gest(S.tini,14)
       show(S.budi,10.8,0,4.4,-18,F(n,['oh','shock','oh'])); gest(S.budi,-14)
       cam([-3+bp*2,6.4,20.5-bp*1.8],[0.5,5.2,1.5],60)
     }else if(k===20){
@@ -457,7 +457,7 @@ export default {
       show(S.mamad,-4.4,0,5.8,16,F(n,['oh','shock','scared'])); point(S.mamad,24)
       show(S.sinta,5.6,0,4.8,-16,F(n,['oh','shock','oh'])); shrug(S.sinta,-12)
       show(S.tini,11.2,0,5.6,-20,F(n,['oh','shock','oh'])); gest(S.tini,-16)
-      if(n>=1){put(S.signKosong,0,15.4,-6); cam([-2+bp*1.5,6.6,22-bp*1.8],[0.2,5.8,0],60)} else wide(-1)
+      if(n>=1){put(S.signKosong,1.2,15.0,-6,0,0.85); cam([-2+bp*1.5,6.6,22-bp*1.8],[0.2,5.8,0],60)} else wide(-1)
     }
     S.all.forEach((c,i)=>{if(c.root.visible&&c.blink)c.blink(((t+i*1.31)%3.7)<0.12)})
     S.mood('day',[0,0,-2])
