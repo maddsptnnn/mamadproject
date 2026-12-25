@@ -379,8 +379,8 @@ export default {
       show(S.ibu,10.6,0,5.6,-18,F(n,['oh','shock','happy'])); gest(S.ibu,-14)
       cam([0,6.8,23.5-bp*2],[0,5.8,0],62)
     }else if(k===11){pasar()
-      const runners=[[S.sinta,-13.5,5.0], [S.budi,-11,7.6],[S.ibu,13,5.2],[S.anak1,10.5,7.8]]
-      runners.forEach(([c,x0,z],i)=>{const dir=x0<0?1:-1; const x=x0+dir*bp*5.2
+      const runners=[[S.sinta,-14,4.2], [S.budi,-10,8.6],[S.ibu,13.5,4.4],[S.anak1,10,8.8]]
+      runners.forEach(([c,x0,z],i)=>{const dir=x0<0?1:-1; const x=x0+dir*bp*4.6
         show(c,x,0,z,dir>0?78:-78,F(n,['oh','happy','determined'])); c.walk(t*9+i*2.2,38); breathe(c,i)})
       show(S.penjual,0.4,0,3.8,-8,F(n,['smile','happy','happy'])); up(S.penjual,-6)
       cam([-2+bp*2,7.4,22.5-bp*2],[0.5,6.4,1],62)
