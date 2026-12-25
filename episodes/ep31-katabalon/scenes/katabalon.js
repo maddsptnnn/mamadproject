@@ -348,9 +348,9 @@ export default {
     }else if(k===15){put(S.signHati,0,16.4,-6)
       balon(S.bPermisi,-5.8,11.4,1.4,3,0.85); balon(S.bHalo,5.8,11.8,1.2,5,0.85)
       show(S.mamad,-3.4,0,4.6,14,F(n,['oh','determined','oh'])); gest(S.mamad,10)
-      show(S.sinta,0.6,0,3.2,-12,F(n,['oh','determined','oh'])); gest(S.sinta,-8)
+      show(S.sinta,1.3,0,3.2,-12,F(n,['oh','determined','oh'])); gest(S.sinta,-8)
       show(S.ibu,-7.2,0,2.2,18,F(n,['oh','smile','oh'])); gest(S.ibu,12)
-      show(S.budi,4.8,0,2.2,-16,F(n,['oh','smile','oh'])); gest(S.budi,-10)
+      show(S.budi,5.9,0,2.2,-16,F(n,['oh','smile','oh'])); gest(S.budi,-10)
       wide(1)
     }else if(k===16){
       show(S.sinta,3.4,0,3.6,-16,F(n,['oh','shock','oh'])); cover(S.sinta,-12)
