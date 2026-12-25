@@ -1,0 +1,1024 @@
+{
+ "provider": "imported-lines",
+ "voice": "23 per-line files",
+ "duration": 65.398,
+ "lines": [
+  {
+   "index": 0,
+   "text": "Sinta tertawa keras membaca balon rahasiaku.",
+   "start": 0,
+   "speechStart": 0.05,
+   "end": 2.44,
+   "words": [
+    {
+     "word": "Sinta",
+     "start": 0.05,
+     "end": 0.336
+    },
+    {
+     "word": "tertawa",
+     "start": 0.336,
+     "end": 0.749
+    },
+    {
+     "word": "keras",
+     "start": 0.749,
+     "end": 1.035
+    },
+    {
+     "word": "membaca",
+     "start": 1.035,
+     "end": 1.448
+    },
+    {
+     "word": "balon",
+     "start": 1.448,
+     "end": 1.734
+    },
+    {
+     "word": "rahasiaku.",
+     "start": 1.734,
+     "end": 2.39
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "text": "Balon rahasia itu meletus keras sekali.",
+   "start": 2.59,
+   "speechStart": 2.64,
+   "end": 4.879,
+   "words": [
+    {
+     "word": "Balon",
+     "start": 2.64,
+     "end": 2.928
+    },
+    {
+     "word": "rahasia",
+     "start": 2.928,
+     "end": 3.342
+    },
+    {
+     "word": "itu",
+     "start": 3.342,
+     "end": 3.607
+    },
+    {
+     "word": "meletus",
+     "start": 3.607,
+     "end": 4.021
+    },
+    {
+     "word": "keras",
+     "start": 4.021,
+     "end": 4.308
+    },
+    {
+     "word": "sekali.",
+     "start": 4.308,
+     "end": 4.829
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Katanya terdengar lagi, jauh lebih keras.",
+   "start": 5.029,
+   "speechStart": 5.079,
+   "end": 7.333,
+   "words": [
+    {
+     "word": "Katanya",
+     "start": 5.079,
+     "end": 5.522
+    },
+    {
+     "word": "terdengar",
+     "start": 5.522,
+     "end": 5.99
+    },
+    {
+     "word": "lagi,",
+     "start": 5.99,
+     "end": 6.357
+    },
+    {
+     "word": "jauh",
+     "start": 6.357,
+     "end": 6.541
+    },
+    {
+     "word": "lebih",
+     "start": 6.541,
+     "end": 6.849
+    },
+    {
+     "word": "keras.",
+     "start": 6.849,
+     "end": 7.283
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Seluruh warung langsung menoleh ke arahku.",
+   "start": 7.483,
+   "speechStart": 7.533,
+   "end": 9.758,
+   "words": [
+    {
+     "word": "Seluruh",
+     "start": 7.533,
+     "end": 7.958
+    },
+    {
+     "word": "warung",
+     "start": 7.958,
+     "end": 8.265
+    },
+    {
+     "word": "langsung",
+     "start": 8.265,
+     "end": 8.596
+    },
+    {
+     "word": "menoleh",
+     "start": 8.596,
+     "end": 9.021
+    },
+    {
+     "word": "ke",
+     "start": 9.021,
+     "end": 9.174
+    },
+    {
+     "word": "arahku.",
+     "start": 9.174,
+     "end": 9.708
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Bu Tini buru-buru menyembunyikan toples kerupuknya.",
+   "start": 9.908,
+   "speechStart": 9.958,
+   "end": 12.421,
+   "words": [
+    {
+     "word": "Bu",
+     "start": 9.958,
+     "end": 10.098
+    },
+    {
+     "word": "Tini",
+     "start": 10.098,
+     "end": 10.356
+    },
+    {
+     "word": "buru-buru",
+     "start": 10.356,
+     "end": 10.861
+    },
+    {
+     "word": "menyembunyikan",
+     "start": 10.861,
+     "end": 11.475
+    },
+    {
+     "word": "toples",
+     "start": 11.475,
+     "end": 11.754
+    },
+    {
+     "word": "kerupuknya.",
+     "start": 11.754,
+     "end": 12.371
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Ternyata balon yang meletus mengulang katanya.",
+   "start": 12.571,
+   "speechStart": 12.621,
+   "end": 14.95,
+   "words": [
+    {
+     "word": "Ternyata",
+     "start": 12.621,
+     "end": 13.048
+    },
+    {
+     "word": "balon",
+     "start": 13.048,
+     "end": 13.337
+    },
+    {
+     "word": "yang",
+     "start": 13.337,
+     "end": 13.51
+    },
+    {
+     "word": "meletus",
+     "start": 13.51,
+     "end": 13.926
+    },
+    {
+     "word": "mengulang",
+     "start": 13.926,
+     "end": 14.366
+    },
+    {
+     "word": "katanya.",
+     "start": 14.366,
+     "end": 14.9
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Sejak itu semua orang mulai berbisik.",
+   "start": 15.1,
+   "speechStart": 15.15,
+   "end": 17.199,
+   "words": [
+    {
+     "word": "Sejak",
+     "start": 15.15,
+     "end": 15.444
+    },
+    {
+     "word": "itu",
+     "start": 15.444,
+     "end": 15.714
+    },
+    {
+     "word": "semua",
+     "start": 15.714,
+     "end": 16.007
+    },
+    {
+     "word": "orang",
+     "start": 16.007,
+     "end": 16.3
+    },
+    {
+     "word": "mulai",
+     "start": 16.3,
+     "end": 16.594
+    },
+    {
+     "word": "berbisik.",
+     "start": 16.594,
+     "end": 17.149
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Balon bisikan melayang mungil di atas kepala.",
+   "start": 17.349,
+   "speechStart": 17.399,
+   "end": 19.749,
+   "words": [
+    {
+     "word": "Balon",
+     "start": 17.399,
+     "end": 17.678
+    },
+    {
+     "word": "bisikan",
+     "start": 17.678,
+     "end": 18.079
+    },
+    {
+     "word": "melayang",
+     "start": 18.079,
+     "end": 18.492
+    },
+    {
+     "word": "mungil",
+     "start": 18.492,
+     "end": 18.782
+    },
+    {
+     "word": "di",
+     "start": 18.782,
+     "end": 18.926
+    },
+    {
+     "word": "atas",
+     "start": 18.926,
+     "end": 19.194
+    },
+    {
+     "word": "kepala.",
+     "start": 19.194,
+     "end": 19.699
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Di pasar, penjual berteriak gratis tanpa berpikir.",
+   "start": 19.899,
+   "speechStart": 19.949,
+   "end": 22.543,
+   "words": [
+    {
+     "word": "Di",
+     "start": 19.949,
+     "end": 20.108
+    },
+    {
+     "word": "pasar,",
+     "start": 20.108,
+     "end": 20.486
+    },
+    {
+     "word": "penjual",
+     "start": 20.486,
+     "end": 20.818
+    },
+    {
+     "word": "berteriak",
+     "start": 20.818,
+     "end": 21.285
+    },
+    {
+     "word": "gratis",
+     "start": 21.285,
+     "end": 21.605
+    },
+    {
+     "word": "tanpa",
+     "start": 21.605,
+     "end": 21.912
+    },
+    {
+     "word": "berpikir.",
+     "start": 21.912,
+     "end": 22.493
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Balon gratisnya raksasa menutupi awning tiga lapak.",
+   "start": 22.693,
+   "speechStart": 22.743,
+   "end": 25.494,
+   "words": [
+    {
+     "word": "Balon",
+     "start": 22.743,
+     "end": 23.036
+    },
+    {
+     "word": "gratisnya",
+     "start": 23.036,
+     "end": 23.482
+    },
+    {
+     "word": "raksasa",
+     "start": 23.482,
+     "end": 23.904
+    },
+    {
+     "word": "menutupi",
+     "start": 23.904,
+     "end": 24.444
+    },
+    {
+     "word": "awning",
+     "start": 24.444,
+     "end": 24.749
+    },
+    {
+     "word": "tiga",
+     "start": 24.749,
+     "end": 25.03
+    },
+    {
+     "word": "lapak.",
+     "start": 25.03,
+     "end": 25.444
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Balon raksasa itu meletus di atas pasar.",
+   "start": 25.644,
+   "speechStart": 25.694,
+   "end": 27.999,
+   "words": [
+    {
+     "word": "Balon",
+     "start": 25.694,
+     "end": 25.987
+    },
+    {
+     "word": "raksasa",
+     "start": 25.987,
+     "end": 26.409
+    },
+    {
+     "word": "itu",
+     "start": 26.409,
+     "end": 26.679
+    },
+    {
+     "word": "meletus",
+     "start": 26.679,
+     "end": 27.102
+    },
+    {
+     "word": "di",
+     "start": 27.102,
+     "end": 27.254
+    },
+    {
+     "word": "atas",
+     "start": 27.254,
+     "end": 27.535
+    },
+    {
+     "word": "pasar.",
+     "start": 27.535,
+     "end": 27.949
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Seluruh pasar langsung berlari ke satu lapak itu.",
+   "start": 28.149,
+   "speechStart": 28.199,
+   "end": 30.767,
+   "words": [
+    {
+     "word": "Seluruh",
+     "start": 28.199,
+     "end": 28.611
+    },
+    {
+     "word": "pasar",
+     "start": 28.611,
+     "end": 28.897
+    },
+    {
+     "word": "langsung",
+     "start": 28.897,
+     "end": 29.217
+    },
+    {
+     "word": "berlari",
+     "start": 29.217,
+     "end": 29.629
+    },
+    {
+     "word": "ke",
+     "start": 29.629,
+     "end": 29.777
+    },
+    {
+     "word": "satu",
+     "start": 29.777,
+     "end": 30.051
+    },
+    {
+     "word": "lapak",
+     "start": 30.051,
+     "end": 30.337
+    },
+    {
+     "word": "itu.",
+     "start": 30.337,
+     "end": 30.717
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Lapak sebelah sepi, penjualnya cuma bisa menonton.",
+   "start": 30.917,
+   "speechStart": 30.967,
+   "end": 33.391,
+   "words": [
+    {
+     "word": "Lapak",
+     "start": 30.967,
+     "end": 31.231
+    },
+    {
+     "word": "sebelah",
+     "start": 31.231,
+     "end": 31.611
+    },
+    {
+     "word": "sepi,",
+     "start": 31.611,
+     "end": 31.925
+    },
+    {
+     "word": "penjualnya",
+     "start": 31.925,
+     "end": 32.336
+    },
+    {
+     "word": "cuma",
+     "start": 32.336,
+     "end": 32.589
+    },
+    {
+     "word": "bisa",
+     "start": 32.589,
+     "end": 32.842
+    },
+    {
+     "word": "menonton.",
+     "start": 32.842,
+     "end": 33.341
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Satpam meniup peluit keras di tengah jalan.",
+   "start": 33.541,
+   "speechStart": 33.591,
+   "end": 35.683,
+   "words": [
+    {
+     "word": "Satpam",
+     "start": 33.591,
+     "end": 33.89
+    },
+    {
+     "word": "meniup",
+     "start": 33.89,
+     "end": 34.19
+    },
+    {
+     "word": "peluit",
+     "start": 34.19,
+     "end": 34.49
+    },
+    {
+     "word": "keras",
+     "start": 34.49,
+     "end": 34.777
+    },
+    {
+     "word": "di",
+     "start": 34.777,
+     "end": 34.927
+    },
+    {
+     "word": "tengah",
+     "start": 34.927,
+     "end": 35.226
+    },
+    {
+     "word": "jalan.",
+     "start": 35.226,
+     "end": 35.633
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Balon yang parkir sembarangan kena surat tilang raksasa.",
+   "start": 35.833,
+   "speechStart": 35.883,
+   "end": 38.744,
+   "words": [
+    {
+     "word": "Balon",
+     "start": 35.883,
+     "end": 36.181
+    },
+    {
+     "word": "yang",
+     "start": 36.181,
+     "end": 36.36
+    },
+    {
+     "word": "parkir",
+     "start": 36.36,
+     "end": 36.671
+    },
+    {
+     "word": "sembarangan",
+     "start": 36.671,
+     "end": 37.245
+    },
+    {
+     "word": "kena",
+     "start": 37.245,
+     "end": 37.531
+    },
+    {
+     "word": "surat",
+     "start": 37.531,
+     "end": 37.83
+    },
+    {
+     "word": "tilang",
+     "start": 37.83,
+     "end": 38.141
+    },
+    {
+     "word": "raksasa.",
+     "start": 38.141,
+     "end": 38.694
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Anak-anak sengaja mengucapkan pisang berulang-ulang sambil tertawa.",
+   "start": 38.894,
+   "speechStart": 38.944,
+   "end": 42.579,
+   "words": [
+    {
+     "word": "Anak-anak",
+     "start": 38.944,
+     "end": 39.532
+    },
+    {
+     "word": "sengaja",
+     "start": 39.532,
+     "end": 39.983
+    },
+    {
+     "word": "mengucapkan",
+     "start": 39.983,
+     "end": 40.584
+    },
+    {
+     "word": "pisang",
+     "start": 40.584,
+     "end": 40.91
+    },
+    {
+     "word": "berulang-ulang",
+     "start": 40.91,
+     "end": 41.624
+    },
+    {
+     "word": "sambil",
+     "start": 41.624,
+     "end": 41.949
+    },
+    {
+     "word": "tertawa.",
+     "start": 41.949,
+     "end": 42.529
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Langit kota penuh balon bertuliskan pisang semua.",
+   "start": 42.729,
+   "speechStart": 42.779,
+   "end": 45.306,
+   "words": [
+    {
+     "word": "Langit",
+     "start": 42.779,
+     "end": 43.086
+    },
+    {
+     "word": "kota",
+     "start": 43.086,
+     "end": 43.37
+    },
+    {
+     "word": "penuh",
+     "start": 43.37,
+     "end": 43.666
+    },
+    {
+     "word": "balon",
+     "start": 43.666,
+     "end": 43.962
+    },
+    {
+     "word": "bertuliskan",
+     "start": 43.962,
+     "end": 44.531
+    },
+    {
+     "word": "pisang",
+     "start": 44.531,
+     "end": 44.838
+    },
+    {
+     "word": "semua.",
+     "start": 44.838,
+     "end": 45.256
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Balon pisang meletus bergantian seperti tepuk tangan raksasa.",
+   "start": 45.456,
+   "speechStart": 45.506,
+   "end": 48.978,
+   "words": [
+    {
+     "word": "Balon",
+     "start": 45.506,
+     "end": 45.836
+    },
+    {
+     "word": "pisang",
+     "start": 45.836,
+     "end": 46.179
+    },
+    {
+     "word": "meletus",
+     "start": 46.179,
+     "end": 46.654
+    },
+    {
+     "word": "bergantian",
+     "start": 46.654,
+     "end": 47.169
+    },
+    {
+     "word": "seperti",
+     "start": 47.169,
+     "end": 47.644
+    },
+    {
+     "word": "tepuk",
+     "start": 47.644,
+     "end": 47.974
+    },
+    {
+     "word": "tangan",
+     "start": 47.974,
+     "end": 48.317
+    },
+    {
+     "word": "raksasa.",
+     "start": 48.317,
+     "end": 48.928
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "text": "Bu Tini menatapku tajam, lalu mengucapkan utang.",
+   "start": 49.128,
+   "speechStart": 49.178,
+   "end": 52.507,
+   "words": [
+    {
+     "word": "Bu",
+     "start": 49.178,
+     "end": 49.369
+    },
+    {
+     "word": "Tini",
+     "start": 49.369,
+     "end": 49.724
+    },
+    {
+     "word": "menatapku",
+     "start": 49.724,
+     "end": 50.418
+    },
+    {
+     "word": "tajam,",
+     "start": 50.418,
+     "end": 50.873
+    },
+    {
+     "word": "lalu",
+     "start": 50.873,
+     "end": 51.227
+    },
+    {
+     "word": "mengucapkan",
+     "start": 51.227,
+     "end": 51.936
+    },
+    {
+     "word": "utang.",
+     "start": 51.936,
+     "end": 52.457
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "text": "Balon utangnya terlalu berat, jatuh menggelinding di tanah.",
+   "start": 52.657,
+   "speechStart": 52.707,
+   "end": 55.877,
+   "words": [
+    {
+     "word": "Balon",
+     "start": 52.707,
+     "end": 53.019
+    },
+    {
+     "word": "utangnya",
+     "start": 53.019,
+     "end": 53.481
+    },
+    {
+     "word": "terlalu",
+     "start": 53.481,
+     "end": 53.93
+    },
+    {
+     "word": "berat,",
+     "start": 53.93,
+     "end": 54.314
+    },
+    {
+     "word": "jatuh",
+     "start": 54.314,
+     "end": 54.626
+    },
+    {
+     "word": "menggelinding",
+     "start": 54.626,
+     "end": 55.225
+    },
+    {
+     "word": "di",
+     "start": 55.225,
+     "end": 55.387
+    },
+    {
+     "word": "tanah.",
+     "start": 55.387,
+     "end": 55.827
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "text": "Balon berat itu mengikutiku ke mana pun pergi.",
+   "start": 56.027,
+   "speechStart": 56.077,
+   "end": 58.715,
+   "words": [
+    {
+     "word": "Balon",
+     "start": 56.077,
+     "end": 56.376
+    },
+    {
+     "word": "berat",
+     "start": 56.376,
+     "end": 56.675
+    },
+    {
+     "word": "itu",
+     "start": 56.675,
+     "end": 56.95
+    },
+    {
+     "word": "mengikutiku",
+     "start": 56.95,
+     "end": 57.633
+    },
+    {
+     "word": "ke",
+     "start": 57.633,
+     "end": 57.788
+    },
+    {
+     "word": "mana",
+     "start": 57.788,
+     "end": 58.075
+    },
+    {
+     "word": "pun",
+     "start": 58.075,
+     "end": 58.242
+    },
+    {
+     "word": "pergi.",
+     "start": 58.242,
+     "end": 58.665
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "text": "Aku berlari, balon utang tetap di belakang.",
+   "start": 58.865,
+   "speechStart": 58.915,
+   "end": 61.388,
+   "words": [
+    {
+     "word": "Aku",
+     "start": 58.915,
+     "end": 59.193
+    },
+    {
+     "word": "berlari,",
+     "start": 59.193,
+     "end": 59.699
+    },
+    {
+     "word": "balon",
+     "start": 59.699,
+     "end": 60.002
+    },
+    {
+     "word": "utang",
+     "start": 60.002,
+     "end": 60.305
+    },
+    {
+     "word": "tetap",
+     "start": 60.305,
+     "end": 60.608
+    },
+    {
+     "word": "di",
+     "start": 60.608,
+     "end": 60.765
+    },
+    {
+     "word": "belakang.",
+     "start": 60.765,
+     "end": 61.338
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "text": "Malamnya balon kosong di atas rumahku, tak ada yang mengaku.",
+   "start": 61.538,
+   "speechStart": 61.588,
+   "end": 64.798,
+   "words": [
+    {
+     "word": "Malamnya",
+     "start": 61.588,
+     "end": 62.03
+    },
+    {
+     "word": "balon",
+     "start": 62.03,
+     "end": 62.328
+    },
+    {
+     "word": "kosong",
+     "start": 62.328,
+     "end": 62.638
+    },
+    {
+     "word": "di",
+     "start": 62.638,
+     "end": 62.792
+    },
+    {
+     "word": "atas",
+     "start": 62.792,
+     "end": 63.078
+    },
+    {
+     "word": "rumahku,",
+     "start": 63.078,
+     "end": 63.577
+    },
+    {
+     "word": "tak",
+     "start": 63.577,
+     "end": 63.743
+    },
+    {
+     "word": "ada",
+     "start": 63.743,
+     "end": 64.017
+    },
+    {
+     "word": "yang",
+     "start": 64.017,
+     "end": 64.196
+    },
+    {
+     "word": "mengaku.",
+     "start": 64.196,
+     "end": 64.748
+    }
+   ]
+  }
+ ]
+}
