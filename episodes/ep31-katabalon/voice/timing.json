@@ -1,0 +1,1019 @@
+{
+ "provider": "imported-lines",
+ "voice": "23 per-line files",
+ "duration": 67.202,
+ "lines": [
+  {
+   "index": 0,
+   "text": "Di kota gue, kata keluar jadi balon.",
+   "start": 0,
+   "speechStart": 0.05,
+   "end": 2.869,
+   "words": [
+    {
+     "word": "Di",
+     "start": 0.05,
+     "end": 0.266
+    },
+    {
+     "word": "kota",
+     "start": 0.266,
+     "end": 0.667
+    },
+    {
+     "word": "gue,",
+     "start": 0.667,
+     "end": 0.997
+    },
+    {
+     "word": "kata",
+     "start": 0.997,
+     "end": 1.397
+    },
+    {
+     "word": "keluar",
+     "start": 1.397,
+     "end": 1.831
+    },
+    {
+     "word": "jadi",
+     "start": 1.831,
+     "end": 2.231
+    },
+    {
+     "word": "balon.",
+     "start": 2.231,
+     "end": 2.819
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "text": "Pagi itu gue bangun, lalu bilang pagi.",
+   "start": 3.019,
+   "speechStart": 3.069,
+   "end": 5.503,
+   "words": [
+    {
+     "word": "Pagi",
+     "start": 3.069,
+     "end": 3.393
+    },
+    {
+     "word": "itu",
+     "start": 3.393,
+     "end": 3.702
+    },
+    {
+     "word": "gue",
+     "start": 3.702,
+     "end": 3.89
+    },
+    {
+     "word": "bangun,",
+     "start": 3.89,
+     "end": 4.318
+    },
+    {
+     "word": "lalu",
+     "start": 4.318,
+     "end": 4.641
+    },
+    {
+     "word": "bilang",
+     "start": 4.641,
+     "end": 4.992
+    },
+    {
+     "word": "pagi.",
+     "start": 4.992,
+     "end": 5.453
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Balon kuning bertuliskan Pagi terbang dari mulut gue.",
+   "start": 5.653,
+   "speechStart": 5.703,
+   "end": 9.324,
+   "words": [
+    {
+     "word": "Balon",
+     "start": 5.703,
+     "end": 6.103
+    },
+    {
+     "word": "kuning",
+     "start": 6.103,
+     "end": 6.519
+    },
+    {
+     "word": "bertuliskan",
+     "start": 6.519,
+     "end": 7.287
+    },
+    {
+     "word": "Pagi",
+     "start": 7.287,
+     "end": 7.671
+    },
+    {
+     "word": "terbang",
+     "start": 7.671,
+     "end": 8.103
+    },
+    {
+     "word": "dari",
+     "start": 8.103,
+     "end": 8.486
+    },
+    {
+     "word": "mulut",
+     "start": 8.486,
+     "end": 8.886
+    },
+    {
+     "word": "gue.",
+     "start": 8.886,
+     "end": 9.274
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Gue kejar balon itu sampai depan warung.",
+   "start": 9.474,
+   "speechStart": 9.524,
+   "end": 11.779,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 9.524,
+     "end": 9.701
+    },
+    {
+     "word": "kejar",
+     "start": 9.701,
+     "end": 10.017
+    },
+    {
+     "word": "balon",
+     "start": 10.017,
+     "end": 10.334
+    },
+    {
+     "word": "itu",
+     "start": 10.334,
+     "end": 10.625
+    },
+    {
+     "word": "sampai",
+     "start": 10.625,
+     "end": 10.954
+    },
+    {
+     "word": "depan",
+     "start": 10.954,
+     "end": 11.27
+    },
+    {
+     "word": "warung.",
+     "start": 11.27,
+     "end": 11.729
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Di warung Bu Tini, gue pesan teh.",
+   "start": 11.929,
+   "speechStart": 11.979,
+   "end": 14.169,
+   "words": [
+    {
+     "word": "Di",
+     "start": 11.979,
+     "end": 12.171
+    },
+    {
+     "word": "warung",
+     "start": 12.171,
+     "end": 12.555
+    },
+    {
+     "word": "Bu",
+     "start": 12.555,
+     "end": 12.746
+    },
+    {
+     "word": "Tini,",
+     "start": 12.746,
+     "end": 13.186
+    },
+    {
+     "word": "gue",
+     "start": 13.186,
+     "end": 13.392
+    },
+    {
+     "word": "pesan",
+     "start": 13.392,
+     "end": 13.761
+    },
+    {
+     "word": "teh.",
+     "start": 13.761,
+     "end": 14.119
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Kata teh jadi balon hijau melayang.",
+   "start": 14.319,
+   "speechStart": 14.369,
+   "end": 16.508,
+   "words": [
+    {
+     "word": "Kata",
+     "start": 14.369,
+     "end": 14.684
+    },
+    {
+     "word": "teh",
+     "start": 14.684,
+     "end": 14.868
+    },
+    {
+     "word": "jadi",
+     "start": 14.868,
+     "end": 15.182
+    },
+    {
+     "word": "balon",
+     "start": 15.182,
+     "end": 15.51
+    },
+    {
+     "word": "hijau",
+     "start": 15.51,
+     "end": 15.838
+    },
+    {
+     "word": "melayang.",
+     "start": 15.838,
+     "end": 16.458
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Pesanan orang-orang memenuhi warung seperti pasar balon.",
+   "start": 16.658,
+   "speechStart": 16.708,
+   "end": 20.083,
+   "words": [
+    {
+     "word": "Pesanan",
+     "start": 16.708,
+     "end": 17.183
+    },
+    {
+     "word": "orang-orang",
+     "start": 17.183,
+     "end": 17.815
+    },
+    {
+     "word": "memenuhi",
+     "start": 17.815,
+     "end": 18.422
+    },
+    {
+     "word": "warung",
+     "start": 18.422,
+     "end": 18.764
+    },
+    {
+     "word": "seperti",
+     "start": 18.764,
+     "end": 19.239
+    },
+    {
+     "word": "pasar",
+     "start": 19.239,
+     "end": 19.568
+    },
+    {
+     "word": "balon.",
+     "start": 19.568,
+     "end": 20.033
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Sinta tertawa melihat balon di kepala gue.",
+   "start": 20.233,
+   "speechStart": 20.283,
+   "end": 22.657,
+   "words": [
+    {
+     "word": "Sinta",
+     "start": 20.283,
+     "end": 20.582
+    },
+    {
+     "word": "tertawa",
+     "start": 20.582,
+     "end": 21.013
+    },
+    {
+     "word": "melihat",
+     "start": 21.013,
+     "end": 21.443
+    },
+    {
+     "word": "balon",
+     "start": 21.443,
+     "end": 21.742
+    },
+    {
+     "word": "di",
+     "start": 21.742,
+     "end": 21.898
+    },
+    {
+     "word": "kepala",
+     "start": 21.898,
+     "end": 22.317
+    },
+    {
+     "word": "gue.",
+     "start": 22.317,
+     "end": 22.607
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Tawanya jadi balon pink besar dan terang.",
+   "start": 22.807,
+   "speechStart": 22.857,
+   "end": 25.361,
+   "words": [
+    {
+     "word": "Tawanya",
+     "start": 22.857,
+     "end": 23.361
+    },
+    {
+     "word": "jadi",
+     "start": 23.361,
+     "end": 23.697
+    },
+    {
+     "word": "balon",
+     "start": 23.697,
+     "end": 24.047
+    },
+    {
+     "word": "pink",
+     "start": 24.047,
+     "end": 24.257
+    },
+    {
+     "word": "besar",
+     "start": 24.257,
+     "end": 24.607
+    },
+    {
+     "word": "dan",
+     "start": 24.607,
+     "end": 24.803
+    },
+    {
+     "word": "terang.",
+     "start": 24.803,
+     "end": 25.311
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Kata jujur besar, terang, dan naik lurus.",
+   "start": 25.511,
+   "speechStart": 25.561,
+   "end": 28.396,
+   "words": [
+    {
+     "word": "Kata",
+     "start": 25.561,
+     "end": 25.941
+    },
+    {
+     "word": "jujur",
+     "start": 25.941,
+     "end": 26.337
+    },
+    {
+     "word": "besar,",
+     "start": 26.337,
+     "end": 26.825
+    },
+    {
+     "word": "terang,",
+     "start": 26.825,
+     "end": 27.328
+    },
+    {
+     "word": "dan",
+     "start": 27.328,
+     "end": 27.55
+    },
+    {
+     "word": "naik",
+     "start": 27.55,
+     "end": 27.788
+    },
+    {
+     "word": "lurus.",
+     "start": 27.788,
+     "end": 28.346
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Kata bohong kecil, keriput, jatuh ke tanah.",
+   "start": 28.546,
+   "speechStart": 28.596,
+   "end": 31.21,
+   "words": [
+    {
+     "word": "Kata",
+     "start": 28.596,
+     "end": 28.911
+    },
+    {
+     "word": "bohong",
+     "start": 28.911,
+     "end": 29.251
+    },
+    {
+     "word": "kecil,",
+     "start": 29.251,
+     "end": 29.654
+    },
+    {
+     "word": "keriput,",
+     "start": 29.654,
+     "end": 30.201
+    },
+    {
+     "word": "jatuh",
+     "start": 30.201,
+     "end": 30.529
+    },
+    {
+     "word": "ke",
+     "start": 30.529,
+     "end": 30.698
+    },
+    {
+     "word": "tanah.",
+     "start": 30.698,
+     "end": 31.16
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Seorang bapak bilang maaf, balonnya hangat keemasan.",
+   "start": 31.36,
+   "speechStart": 31.41,
+   "end": 34.31,
+   "words": [
+    {
+     "word": "Seorang",
+     "start": 31.41,
+     "end": 31.778
+    },
+    {
+     "word": "bapak",
+     "start": 31.778,
+     "end": 32.119
+    },
+    {
+     "word": "bilang",
+     "start": 32.119,
+     "end": 32.474
+    },
+    {
+     "word": "maaf,",
+     "start": 32.474,
+     "end": 32.757
+    },
+    {
+     "word": "balonnya",
+     "start": 32.757,
+     "end": 33.261
+    },
+    {
+     "word": "hangat",
+     "start": 33.261,
+     "end": 33.616
+    },
+    {
+     "word": "keemasan.",
+     "start": 33.616,
+     "end": 34.26
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Ibu-ibu bilang tolong, balonnya sebesar payung warung.",
+   "start": 34.46,
+   "speechStart": 34.51,
+   "end": 37.857,
+   "words": [
+    {
+     "word": "Ibu-ibu",
+     "start": 34.51,
+     "end": 35.028
+    },
+    {
+     "word": "bilang",
+     "start": 35.028,
+     "end": 35.402
+    },
+    {
+     "word": "tolong,",
+     "start": 35.402,
+     "end": 35.86
+    },
+    {
+     "word": "balonnya",
+     "start": 35.86,
+     "end": 36.392
+    },
+    {
+     "word": "sebesar",
+     "start": 36.392,
+     "end": 36.91
+    },
+    {
+     "word": "payung",
+     "start": 36.91,
+     "end": 37.285
+    },
+    {
+     "word": "warung.",
+     "start": 37.285,
+     "end": 37.807
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Pedagang teriak murah, balon raksasa menutupi lapaknya.",
+   "start": 38.007,
+   "speechStart": 38.057,
+   "end": 41.451,
+   "words": [
+    {
+     "word": "Pedagang",
+     "start": 38.057,
+     "end": 38.556
+    },
+    {
+     "word": "teriak",
+     "start": 38.556,
+     "end": 38.906
+    },
+    {
+     "word": "murah,",
+     "start": 38.906,
+     "end": 39.321
+    },
+    {
+     "word": "balon",
+     "start": 39.321,
+     "end": 39.658
+    },
+    {
+     "word": "raksasa",
+     "start": 39.658,
+     "end": 40.143
+    },
+    {
+     "word": "menutupi",
+     "start": 40.143,
+     "end": 40.763
+    },
+    {
+     "word": "lapaknya.",
+     "start": 40.763,
+     "end": 41.401
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Kucing kaget, lalu mengeong jadi balon kecil.",
+   "start": 41.601,
+   "speechStart": 41.651,
+   "end": 44.436,
+   "words": [
+    {
+     "word": "Kucing",
+     "start": 41.651,
+     "end": 42.019
+    },
+    {
+     "word": "kaget,",
+     "start": 42.019,
+     "end": 42.455
+    },
+    {
+     "word": "lalu",
+     "start": 42.455,
+     "end": 42.795
+    },
+    {
+     "word": "mengeong",
+     "start": 42.795,
+     "end": 43.192
+    },
+    {
+     "word": "jadi",
+     "start": 43.192,
+     "end": 43.532
+    },
+    {
+     "word": "balon",
+     "start": 43.532,
+     "end": 43.886
+    },
+    {
+     "word": "kecil.",
+     "start": 43.886,
+     "end": 44.386
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Semua orang mendadak hati-hati memilih kata.",
+   "start": 44.586,
+   "speechStart": 44.636,
+   "end": 47.154,
+   "words": [
+    {
+     "word": "Semua",
+     "start": 44.636,
+     "end": 44.938
+    },
+    {
+     "word": "orang",
+     "start": 44.938,
+     "end": 45.24
+    },
+    {
+     "word": "mendadak",
+     "start": 45.24,
+     "end": 45.687
+    },
+    {
+     "word": "hati-hati",
+     "start": 45.687,
+     "end": 46.255
+    },
+    {
+     "word": "memilih",
+     "start": 46.255,
+     "end": 46.69
+    },
+    {
+     "word": "kata.",
+     "start": 46.69,
+     "end": 47.104
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Ada yang diam, ada yang menutup mulut.",
+   "start": 47.304,
+   "speechStart": 47.354,
+   "end": 49.626,
+   "words": [
+    {
+     "word": "Ada",
+     "start": 47.354,
+     "end": 47.658
+    },
+    {
+     "word": "yang",
+     "start": 47.658,
+     "end": 47.856
+    },
+    {
+     "word": "diam,",
+     "start": 47.856,
+     "end": 48.131
+    },
+    {
+     "word": "ada",
+     "start": 48.131,
+     "end": 48.435
+    },
+    {
+     "word": "yang",
+     "start": 48.435,
+     "end": 48.633
+    },
+    {
+     "word": "menutup",
+     "start": 48.633,
+     "end": 49.109
+    },
+    {
+     "word": "mulut.",
+     "start": 49.109,
+     "end": 49.576
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Gue cuma mau pulang tanpa bicara lagi.",
+   "start": 49.776,
+   "speechStart": 49.826,
+   "end": 52.267,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 49.826,
+     "end": 50.02
+    },
+    {
+     "word": "cuma",
+     "start": 50.02,
+     "end": 50.353
+    },
+    {
+     "word": "mau",
+     "start": 50.353,
+     "end": 50.547
+    },
+    {
+     "word": "pulang",
+     "start": 50.547,
+     "end": 50.908
+    },
+    {
+     "word": "tanpa",
+     "start": 50.908,
+     "end": 51.255
+    },
+    {
+     "word": "bicara",
+     "start": 51.255,
+     "end": 51.741
+    },
+    {
+     "word": "lagi.",
+     "start": 51.741,
+     "end": 52.217
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "text": "Tapi balon Pagi kembali membawa balon lain.",
+   "start": 52.417,
+   "speechStart": 52.467,
+   "end": 54.854,
+   "words": [
+    {
+     "word": "Tapi",
+     "start": 52.467,
+     "end": 52.754
+    },
+    {
+     "word": "balon",
+     "start": 52.754,
+     "end": 53.053
+    },
+    {
+     "word": "Pagi",
+     "start": 53.053,
+     "end": 53.34
+    },
+    {
+     "word": "kembali",
+     "start": 53.34,
+     "end": 53.772
+    },
+    {
+     "word": "membawa",
+     "start": 53.772,
+     "end": 54.203
+    },
+    {
+     "word": "balon",
+     "start": 54.203,
+     "end": 54.502
+    },
+    {
+     "word": "lain.",
+     "start": 54.502,
+     "end": 54.804
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "text": "Tanpa sadar gue membisikkan rahasia kecil gue.",
+   "start": 55.004,
+   "speechStart": 55.054,
+   "end": 57.685,
+   "words": [
+    {
+     "word": "Tanpa",
+     "start": 55.054,
+     "end": 55.381
+    },
+    {
+     "word": "sadar",
+     "start": 55.381,
+     "end": 55.708
+    },
+    {
+     "word": "gue",
+     "start": 55.708,
+     "end": 55.891
+    },
+    {
+     "word": "membisikkan",
+     "start": 55.891,
+     "end": 56.519
+    },
+    {
+     "word": "rahasia",
+     "start": 56.519,
+     "end": 56.99
+    },
+    {
+     "word": "kecil",
+     "start": 56.99,
+     "end": 57.317
+    },
+    {
+     "word": "gue.",
+     "start": 57.317,
+     "end": 57.635
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "text": "Kemarin gue yang menghabiskan kerupuk Bu Tini.",
+   "start": 57.835,
+   "speechStart": 57.885,
+   "end": 60.625,
+   "words": [
+    {
+     "word": "Kemarin",
+     "start": 57.885,
+     "end": 58.378
+    },
+    {
+     "word": "gue",
+     "start": 58.378,
+     "end": 58.57
+    },
+    {
+     "word": "yang",
+     "start": 58.57,
+     "end": 58.776
+    },
+    {
+     "word": "menghabiskan",
+     "start": 58.776,
+     "end": 59.434
+    },
+    {
+     "word": "kerupuk",
+     "start": 59.434,
+     "end": 59.928
+    },
+    {
+     "word": "Bu",
+     "start": 59.928,
+     "end": 60.106
+    },
+    {
+     "word": "Tini.",
+     "start": 60.106,
+     "end": 60.575
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "text": "Balonnya paling terang dan terbang lurus ke Sinta.",
+   "start": 60.775,
+   "speechStart": 60.825,
+   "end": 63.574,
+   "words": [
+    {
+     "word": "Balonnya",
+     "start": 60.825,
+     "end": 61.317
+    },
+    {
+     "word": "paling",
+     "start": 61.317,
+     "end": 61.662
+    },
+    {
+     "word": "terang",
+     "start": 61.662,
+     "end": 62.007
+    },
+    {
+     "word": "dan",
+     "start": 62.007,
+     "end": 62.193
+    },
+    {
+     "word": "terbang",
+     "start": 62.193,
+     "end": 62.552
+    },
+    {
+     "word": "lurus",
+     "start": 62.552,
+     "end": 62.884
+    },
+    {
+     "word": "ke",
+     "start": 62.884,
+     "end": 63.056
+    },
+    {
+     "word": "Sinta.",
+     "start": 63.056,
+     "end": 63.524
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "text": "Balon itu berhenti, lalu Sinta mulai membacanya.",
+   "start": 63.724,
+   "speechStart": 63.774,
+   "end": 66.602,
+   "words": [
+    {
+     "word": "Balon",
+     "start": 63.774,
+     "end": 64.087
+    },
+    {
+     "word": "itu",
+     "start": 64.087,
+     "end": 64.375
+    },
+    {
+     "word": "berhenti,",
+     "start": 64.375,
+     "end": 64.91
+    },
+    {
+     "word": "lalu",
+     "start": 64.91,
+     "end": 65.21
+    },
+    {
+     "word": "Sinta",
+     "start": 65.21,
+     "end": 65.523
+    },
+    {
+     "word": "mulai",
+     "start": 65.523,
+     "end": 65.836
+    },
+    {
+     "word": "membacanya.",
+     "start": 65.836,
+     "end": 66.552
+    }
+   ]
+  }
+ ]
+}
