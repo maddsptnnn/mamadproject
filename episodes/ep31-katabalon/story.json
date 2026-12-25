@@ -1,0 +1,481 @@
+{
+ "title": "Kata Gue Jadi Balon! (Bagian 1)",
+ "format": "vertical",
+ "fps": 30,
+ "captions": false,
+ "mode": "narrator",
+ "render": {
+  "preset": "cpu-vivid"
+ },
+ "voice": {
+  "provider": "import",
+  "language": "id-ID",
+  "align": "none",
+  "paceWpm": [
+   150,
+   165
+  ]
+ },
+ "music": "audio/lofi-beat-loop.mp3",
+ "musicVolume": 0.11,
+ "sound": {
+  "bed": "city",
+  "music": -15
+ },
+ "keys": [
+  "balon",
+  "kata",
+  "jujur",
+  "bohong",
+  "maaf",
+  "tolong",
+  "murah",
+  "rahasia"
+ ],
+ "caption": {
+  "words": 1,
+  "y": 0.7
+ },
+ "places": [
+  {
+   "name": "jalan kota cerah padat, warung Bu Tini, lapak pedagang, balon kata warna-warni melayang",
+   "lines": [
+    "1-23"
+   ],
+   "build": "hand",
+   "models": [],
+   "why": "kata jadi balon, gag per balon kata, Visual QC dan referensi visual zaylento"
+  }
+ ],
+ "beats": [
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "kota"
+    },
+    {
+     "label": "a2",
+     "word": "balon"
+    }
+   ],
+   "line": "Di kota gue, kata keluar jadi balon.",
+   "scene": "katabalon",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "balon"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "bangun"
+    },
+    {
+     "label": "a2",
+     "word": "pagi"
+    }
+   ],
+   "line": "Pagi itu gue bangun, lalu bilang pagi.",
+   "scene": "katabalon",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Balon"
+    },
+    {
+     "label": "a2",
+     "word": "terbang"
+    }
+   ],
+   "line": "Balon kuning bertuliskan Pagi terbang dari mulut gue.",
+   "scene": "katabalon",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "terbang"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "kejar"
+    },
+    {
+     "label": "a2",
+     "word": "warung"
+    }
+   ],
+   "line": "Gue kejar balon itu sampai depan warung.",
+   "scene": "katabalon",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "kejar"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "warung"
+    },
+    {
+     "label": "a2",
+     "word": "teh"
+    }
+   ],
+   "line": "Di warung Bu Tini, gue pesan teh.",
+   "scene": "katabalon",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "teh"
+    },
+    {
+     "label": "a2",
+     "word": "melayang"
+    }
+   ],
+   "line": "Kata teh jadi balon hijau melayang.",
+   "scene": "katabalon",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "melayang"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Pesanan"
+    },
+    {
+     "label": "a2",
+     "word": "balon"
+    }
+   ],
+   "line": "Pesanan orang-orang memenuhi warung seperti pasar balon.",
+   "scene": "katabalon",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Sinta"
+    },
+    {
+     "label": "a2",
+     "word": "tertawa"
+    }
+   ],
+   "line": "Sinta tertawa melihat balon di kepala gue.",
+   "scene": "katabalon",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "group_laugh",
+     "at": "tertawa"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Tawanya"
+    },
+    {
+     "label": "a2",
+     "word": "terang"
+    }
+   ],
+   "line": "Tawanya jadi balon pink besar dan terang.",
+   "scene": "katabalon",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "terang"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "jujur"
+    },
+    {
+     "label": "a2",
+     "word": "lurus"
+    }
+   ],
+   "line": "Kata jujur besar, terang, dan naik lurus.",
+   "scene": "katabalon",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "bohong"
+    },
+    {
+     "label": "a2",
+     "word": "jatuh"
+    }
+   ],
+   "line": "Kata bohong kecil, keriput, jatuh ke tanah.",
+   "scene": "katabalon",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "jatuh"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "maaf"
+    },
+    {
+     "label": "a2",
+     "word": "keemasan"
+    }
+   ],
+   "line": "Seorang bapak bilang maaf, balonnya hangat keemasan.",
+   "scene": "katabalon",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "maaf"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "tolong"
+    },
+    {
+     "label": "a2",
+     "word": "payung"
+    }
+   ],
+   "line": "Ibu-ibu bilang tolong, balonnya sebesar payung warung.",
+   "scene": "katabalon",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "murah"
+    },
+    {
+     "label": "a2",
+     "word": "raksasa"
+    }
+   ],
+   "line": "Pedagang teriak murah, balon raksasa menutupi lapaknya.",
+   "scene": "katabalon",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "murah"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Kucing"
+    },
+    {
+     "label": "a2",
+     "word": "mengeong"
+    }
+   ],
+   "line": "Kucing kaget, lalu mengeong jadi balon kecil.",
+   "scene": "katabalon",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "cat_meow",
+     "at": "mengeong"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "orang"
+    },
+    {
+     "label": "a2",
+     "word": "kata"
+    }
+   ],
+   "line": "Semua orang mendadak hati-hati memilih kata.",
+   "scene": "katabalon",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "diam"
+    },
+    {
+     "label": "a2",
+     "word": "menutup"
+    }
+   ],
+   "line": "Ada yang diam, ada yang menutup mulut.",
+   "scene": "katabalon",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "pulang"
+    },
+    {
+     "label": "a2",
+     "word": "bicara"
+    }
+   ],
+   "line": "Gue cuma mau pulang tanpa bicara lagi.",
+   "scene": "katabalon",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "kembali"
+    },
+    {
+     "label": "a2",
+     "word": "membawa"
+    }
+   ],
+   "line": "Tapi balon Pagi kembali membawa balon lain.",
+   "scene": "katabalon",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "kembali"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "membisikkan"
+    },
+    {
+     "label": "a2",
+     "word": "rahasia"
+    }
+   ],
+   "line": "Tanpa sadar gue membisikkan rahasia kecil gue.",
+   "scene": "katabalon",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Kemarin"
+    },
+    {
+     "label": "a2",
+     "word": "kerupuk"
+    }
+   ],
+   "line": "Kemarin gue yang menghabiskan kerupuk Bu Tini.",
+   "scene": "katabalon",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "bite_crunch",
+     "at": "kerupuk"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "terang"
+    },
+    {
+     "label": "a2",
+     "word": "Sinta"
+    }
+   ],
+   "line": "Balonnya paling terang dan terbang lurus ke Sinta.",
+   "scene": "katabalon",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "terang"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "berhenti"
+    },
+    {
+     "label": "a2",
+     "word": "membacanya"
+    }
+   ],
+   "line": "Balon itu berhenti, lalu Sinta mulai membacanya.",
+   "scene": "katabalon",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "membacanya"
+    }
+   ]
+  }
+ ]
+}
