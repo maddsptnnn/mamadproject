@@ -1,0 +1,1024 @@
+{
+ "provider": "imported-lines",
+ "voice": "23 per-line files",
+ "duration": 65.988,
+ "lines": [
+  {
+   "index": 0,
+   "text": "Balon kosong itu masih di atas rumah gue.",
+   "start": 0,
+   "speechStart": 0.05,
+   "end": 2.497,
+   "words": [
+    {
+     "word": "Balon",
+     "start": 0.05,
+     "end": 0.373
+    },
+    {
+     "word": "kosong",
+     "start": 0.373,
+     "end": 0.71
+    },
+    {
+     "word": "itu",
+     "start": 0.71,
+     "end": 1.007
+    },
+    {
+     "word": "masih",
+     "start": 1.007,
+     "end": 1.331
+    },
+    {
+     "word": "di",
+     "start": 1.331,
+     "end": 1.499
+    },
+    {
+     "word": "atas",
+     "start": 1.499,
+     "end": 1.809
+    },
+    {
+     "word": "rumah",
+     "start": 1.809,
+     "end": 2.133
+    },
+    {
+     "word": "gue.",
+     "start": 2.133,
+     "end": 2.447
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "text": "Gue ikuti dia keliling kota pagi ini.",
+   "start": 2.647,
+   "speechStart": 2.697,
+   "end": 4.737,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 2.697,
+     "end": 2.851
+    },
+    {
+     "word": "ikuti",
+     "start": 2.851,
+     "end": 3.227
+    },
+    {
+     "word": "dia",
+     "start": 3.227,
+     "end": 3.381
+    },
+    {
+     "word": "keliling",
+     "start": 3.381,
+     "end": 3.79
+    },
+    {
+     "word": "kota",
+     "start": 3.79,
+     "end": 4.055
+    },
+    {
+     "word": "pagi",
+     "start": 4.055,
+     "end": 4.32
+    },
+    {
+     "word": "ini.",
+     "start": 4.32,
+     "end": 4.687
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Balon utang ikut menggelinding di belakang gue.",
+   "start": 4.887,
+   "speechStart": 4.937,
+   "end": 7.228,
+   "words": [
+    {
+     "word": "Balon",
+     "start": 4.937,
+     "end": 5.223
+    },
+    {
+     "word": "utang",
+     "start": 5.223,
+     "end": 5.508
+    },
+    {
+     "word": "ikut",
+     "start": 5.508,
+     "end": 5.782
+    },
+    {
+     "word": "menggelinding",
+     "start": 5.782,
+     "end": 6.33
+    },
+    {
+     "word": "di",
+     "start": 6.33,
+     "end": 6.478
+    },
+    {
+     "word": "belakang",
+     "start": 6.478,
+     "end": 6.901
+    },
+    {
+     "word": "gue.",
+     "start": 6.901,
+     "end": 7.178
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Balon kosongnya berhenti di warung Bu Tini.",
+   "start": 7.378,
+   "speechStart": 7.428,
+   "end": 10.003,
+   "words": [
+    {
+     "word": "Balon",
+     "start": 7.428,
+     "end": 7.766
+    },
+    {
+     "word": "kosongnya",
+     "start": 7.766,
+     "end": 8.282
+    },
+    {
+     "word": "berhenti",
+     "start": 8.282,
+     "end": 8.784
+    },
+    {
+     "word": "di",
+     "start": 8.784,
+     "end": 8.96
+    },
+    {
+     "word": "warung",
+     "start": 8.96,
+     "end": 9.312
+    },
+    {
+     "word": "Bu",
+     "start": 9.312,
+     "end": 9.488
+    },
+    {
+     "word": "Tini.",
+     "start": 9.488,
+     "end": 9.953
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Bu Tini membuka mulut, lalu menutupnya lagi.",
+   "start": 10.153,
+   "speechStart": 10.203,
+   "end": 12.714,
+   "words": [
+    {
+     "word": "Bu",
+     "start": 10.203,
+     "end": 10.355
+    },
+    {
+     "word": "Tini",
+     "start": 10.355,
+     "end": 10.636
+    },
+    {
+     "word": "membuka",
+     "start": 10.636,
+     "end": 11.058
+    },
+    {
+     "word": "mulut,",
+     "start": 11.058,
+     "end": 11.418
+    },
+    {
+     "word": "lalu",
+     "start": 11.418,
+     "end": 11.7
+    },
+    {
+     "word": "menutupnya",
+     "start": 11.7,
+     "end": 12.262
+    },
+    {
+     "word": "lagi.",
+     "start": 12.262,
+     "end": 12.664
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Dia mau bilang terima kasih, tapi malu.",
+   "start": 12.864,
+   "speechStart": 12.914,
+   "end": 15.447,
+   "words": [
+    {
+     "word": "Dia",
+     "start": 12.914,
+     "end": 13.109
+    },
+    {
+     "word": "mau",
+     "start": 13.109,
+     "end": 13.304
+    },
+    {
+     "word": "bilang",
+     "start": 13.304,
+     "end": 13.667
+    },
+    {
+     "word": "terima",
+     "start": 13.667,
+     "end": 14.155
+    },
+    {
+     "word": "kasih,",
+     "start": 14.155,
+     "end": 14.584
+    },
+    {
+     "word": "tapi",
+     "start": 14.584,
+     "end": 14.919
+    },
+    {
+     "word": "malu.",
+     "start": 14.919,
+     "end": 15.397
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Balon itu pindah ke pos satpam.",
+   "start": 15.597,
+   "speechStart": 15.647,
+   "end": 17.691,
+   "words": [
+    {
+     "word": "Balon",
+     "start": 15.647,
+     "end": 16.01
+    },
+    {
+     "word": "itu",
+     "start": 16.01,
+     "end": 16.344
+    },
+    {
+     "word": "pindah",
+     "start": 16.344,
+     "end": 16.722
+    },
+    {
+     "word": "ke",
+     "start": 16.722,
+     "end": 16.911
+    },
+    {
+     "word": "pos",
+     "start": 16.911,
+     "end": 17.114
+    },
+    {
+     "word": "satpam.",
+     "start": 17.114,
+     "end": 17.641
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Pak satpam mau minta maaf, katanya nyangkut.",
+   "start": 17.841,
+   "speechStart": 17.891,
+   "end": 20.646,
+   "words": [
+    {
+     "word": "Pak",
+     "start": 17.891,
+     "end": 18.109
+    },
+    {
+     "word": "satpam",
+     "start": 18.109,
+     "end": 18.513
+    },
+    {
+     "word": "mau",
+     "start": 18.513,
+     "end": 18.73
+    },
+    {
+     "word": "minta",
+     "start": 18.73,
+     "end": 19.118
+    },
+    {
+     "word": "maaf,",
+     "start": 19.118,
+     "end": 19.441
+    },
+    {
+     "word": "katanya",
+     "start": 19.441,
+     "end": 20.001
+    },
+    {
+     "word": "nyangkut.",
+     "start": 20.001,
+     "end": 20.596
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Lalu balonnya berhenti tepat di depan Sinta.",
+   "start": 20.796,
+   "speechStart": 20.846,
+   "end": 23.43,
+   "words": [
+    {
+     "word": "Lalu",
+     "start": 20.846,
+     "end": 21.156
+    },
+    {
+     "word": "balonnya",
+     "start": 21.156,
+     "end": 21.634
+    },
+    {
+     "word": "berhenti",
+     "start": 21.634,
+     "end": 22.112
+    },
+    {
+     "word": "tepat",
+     "start": 22.112,
+     "end": 22.434
+    },
+    {
+     "word": "di",
+     "start": 22.434,
+     "end": 22.602
+    },
+    {
+     "word": "depan",
+     "start": 22.602,
+     "end": 22.925
+    },
+    {
+     "word": "Sinta.",
+     "start": 22.925,
+     "end": 23.38
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Sinta menatap gue lama, menahan sesuatu.",
+   "start": 23.58,
+   "speechStart": 23.63,
+   "end": 26.254,
+   "words": [
+    {
+     "word": "Sinta",
+     "start": 23.63,
+     "end": 23.974
+    },
+    {
+     "word": "menatap",
+     "start": 23.974,
+     "end": 24.469
+    },
+    {
+     "word": "gue",
+     "start": 24.469,
+     "end": 24.662
+    },
+    {
+     "word": "lama,",
+     "start": 24.662,
+     "end": 25.071
+    },
+    {
+     "word": "menahan",
+     "start": 25.071,
+     "end": 25.567
+    },
+    {
+     "word": "sesuatu.",
+     "start": 25.567,
+     "end": 26.204
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Ternyata itu kata yang belum berani diucapkan.",
+   "start": 26.404,
+   "speechStart": 26.454,
+   "end": 29.276,
+   "words": [
+    {
+     "word": "Ternyata",
+     "start": 26.454,
+     "end": 26.949
+    },
+    {
+     "word": "itu",
+     "start": 26.949,
+     "end": 27.256
+    },
+    {
+     "word": "kata",
+     "start": 27.256,
+     "end": 27.577
+    },
+    {
+     "word": "yang",
+     "start": 27.577,
+     "end": 27.777
+    },
+    {
+     "word": "belum",
+     "start": 27.777,
+     "end": 28.112
+    },
+    {
+     "word": "berani",
+     "start": 28.112,
+     "end": 28.58
+    },
+    {
+     "word": "diucapkan.",
+     "start": 28.58,
+     "end": 29.226
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Kotanya penuh balon kosong yang tak terlihat.",
+   "start": 29.426,
+   "speechStart": 29.476,
+   "end": 31.955,
+   "words": [
+    {
+     "word": "Kotanya",
+     "start": 29.476,
+     "end": 29.94
+    },
+    {
+     "word": "penuh",
+     "start": 29.94,
+     "end": 30.263
+    },
+    {
+     "word": "balon",
+     "start": 30.263,
+     "end": 30.585
+    },
+    {
+     "word": "kosong",
+     "start": 30.585,
+     "end": 30.921
+    },
+    {
+     "word": "yang",
+     "start": 30.921,
+     "end": 31.114
+    },
+    {
+     "word": "tak",
+     "start": 31.114,
+     "end": 31.295
+    },
+    {
+     "word": "terlihat.",
+     "start": 31.295,
+     "end": 31.905
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Di atas warung, pos, sekolah, semuanya diam.",
+   "start": 32.105,
+   "speechStart": 32.155,
+   "end": 35.415,
+   "words": [
+    {
+     "word": "Di",
+     "start": 32.155,
+     "end": 32.371
+    },
+    {
+     "word": "atas",
+     "start": 32.371,
+     "end": 32.771
+    },
+    {
+     "word": "warung,",
+     "start": 32.771,
+     "end": 33.301
+    },
+    {
+     "word": "pos,",
+     "start": 33.301,
+     "end": 33.63
+    },
+    {
+     "word": "sekolah,",
+     "start": 33.63,
+     "end": 34.327
+    },
+    {
+     "word": "semuanya",
+     "start": 34.327,
+     "end": 34.944
+    },
+    {
+     "word": "diam.",
+     "start": 34.944,
+     "end": 35.365
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Balon utang di kaki gue makin berat.",
+   "start": 35.565,
+   "speechStart": 35.615,
+   "end": 37.819,
+   "words": [
+    {
+     "word": "Balon",
+     "start": 35.615,
+     "end": 35.949
+    },
+    {
+     "word": "utang",
+     "start": 35.949,
+     "end": 36.283
+    },
+    {
+     "word": "di",
+     "start": 36.283,
+     "end": 36.456
+    },
+    {
+     "word": "kaki",
+     "start": 36.456,
+     "end": 36.777
+    },
+    {
+     "word": "gue",
+     "start": 36.777,
+     "end": 36.963
+    },
+    {
+     "word": "makin",
+     "start": 36.963,
+     "end": 37.297
+    },
+    {
+     "word": "berat.",
+     "start": 37.297,
+     "end": 37.769
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Karena ada kata yang gue tahan sendiri.",
+   "start": 37.969,
+   "speechStart": 38.019,
+   "end": 40.423,
+   "words": [
+    {
+     "word": "Karena",
+     "start": 38.019,
+     "end": 38.471
+    },
+    {
+     "word": "ada",
+     "start": 38.471,
+     "end": 38.768
+    },
+    {
+     "word": "kata",
+     "start": 38.768,
+     "end": 39.078
+    },
+    {
+     "word": "yang",
+     "start": 39.078,
+     "end": 39.271
+    },
+    {
+     "word": "gue",
+     "start": 39.271,
+     "end": 39.452
+    },
+    {
+     "word": "tahan",
+     "start": 39.452,
+     "end": 39.775
+    },
+    {
+     "word": "sendiri.",
+     "start": 39.775,
+     "end": 40.373
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Gue bayar kerupuk yang gue ambil diam-diam.",
+   "start": 40.573,
+   "speechStart": 40.623,
+   "end": 43.122,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 40.623,
+     "end": 40.827
+    },
+    {
+     "word": "bayar",
+     "start": 40.827,
+     "end": 41.19
+    },
+    {
+     "word": "kerupuk",
+     "start": 41.19,
+     "end": 41.714
+    },
+    {
+     "word": "yang",
+     "start": 41.714,
+     "end": 41.933
+    },
+    {
+     "word": "gue",
+     "start": 41.933,
+     "end": 42.136
+    },
+    {
+     "word": "ambil",
+     "start": 42.136,
+     "end": 42.5
+    },
+    {
+     "word": "diam-diam.",
+     "start": 42.5,
+     "end": 43.072
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Lalu gue bilang maaf, dan terima kasih.",
+   "start": 43.272,
+   "speechStart": 43.322,
+   "end": 45.656,
+   "words": [
+    {
+     "word": "Lalu",
+     "start": 43.322,
+     "end": 43.646
+    },
+    {
+     "word": "gue",
+     "start": 43.646,
+     "end": 43.835
+    },
+    {
+     "word": "bilang",
+     "start": 43.835,
+     "end": 44.187
+    },
+    {
+     "word": "maaf,",
+     "start": 44.187,
+     "end": 44.467
+    },
+    {
+     "word": "dan",
+     "start": 44.467,
+     "end": 44.656
+    },
+    {
+     "word": "terima",
+     "start": 44.656,
+     "end": 45.129
+    },
+    {
+     "word": "kasih.",
+     "start": 45.129,
+     "end": 45.606
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Balon gue muncul besar, hangat, bertuliskan maaf.",
+   "start": 45.806,
+   "speechStart": 45.856,
+   "end": 49.432,
+   "words": [
+    {
+     "word": "Balon",
+     "start": 45.856,
+     "end": 46.295
+    },
+    {
+     "word": "gue",
+     "start": 46.295,
+     "end": 46.54
+    },
+    {
+     "word": "muncul",
+     "start": 46.54,
+     "end": 46.997
+    },
+    {
+     "word": "besar,",
+     "start": 46.997,
+     "end": 47.537
+    },
+    {
+     "word": "hangat,",
+     "start": 47.537,
+     "end": 48.095
+    },
+    {
+     "word": "bertuliskan",
+     "start": 48.095,
+     "end": 48.938
+    },
+    {
+     "word": "maaf.",
+     "start": 48.938,
+     "end": 49.382
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "text": "Bu Tini tersenyum, balonnya ikut terisi tulisan.",
+   "start": 49.582,
+   "speechStart": 49.632,
+   "end": 52.646,
+   "words": [
+    {
+     "word": "Bu",
+     "start": 49.632,
+     "end": 49.804
+    },
+    {
+     "word": "Tini",
+     "start": 49.804,
+     "end": 50.123
+    },
+    {
+     "word": "tersenyum,",
+     "start": 50.123,
+     "end": 50.705
+    },
+    {
+     "word": "balonnya",
+     "start": 50.705,
+     "end": 51.197
+    },
+    {
+     "word": "ikut",
+     "start": 51.197,
+     "end": 51.516
+    },
+    {
+     "word": "terisi",
+     "start": 51.516,
+     "end": 51.981
+    },
+    {
+     "word": "tulisan.",
+     "start": 51.981,
+     "end": 52.596
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "text": "Satu per satu balon kosong mulai bertuliskan kata.",
+   "start": 52.796,
+   "speechStart": 52.846,
+   "end": 55.542,
+   "words": [
+    {
+     "word": "Satu",
+     "start": 52.846,
+     "end": 53.134
+    },
+    {
+     "word": "per",
+     "start": 53.134,
+     "end": 53.302
+    },
+    {
+     "word": "satu",
+     "start": 53.302,
+     "end": 53.59
+    },
+    {
+     "word": "balon",
+     "start": 53.59,
+     "end": 53.891
+    },
+    {
+     "word": "kosong",
+     "start": 53.891,
+     "end": 54.203
+    },
+    {
+     "word": "mulai",
+     "start": 54.203,
+     "end": 54.503
+    },
+    {
+     "word": "bertuliskan",
+     "start": 54.503,
+     "end": 55.081
+    },
+    {
+     "word": "kata.",
+     "start": 55.081,
+     "end": 55.492
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "text": "Maaf, tolong, terima kasih, semuanya terbang bersama.",
+   "start": 55.692,
+   "speechStart": 55.742,
+   "end": 59.326,
+   "words": [
+    {
+     "word": "Maaf,",
+     "start": 55.742,
+     "end": 56.063
+    },
+    {
+     "word": "tolong,",
+     "start": 56.063,
+     "end": 56.555
+    },
+    {
+     "word": "terima",
+     "start": 56.555,
+     "end": 57.095
+    },
+    {
+     "word": "kasih,",
+     "start": 57.095,
+     "end": 57.571
+    },
+    {
+     "word": "semuanya",
+     "start": 57.571,
+     "end": 58.143
+    },
+    {
+     "word": "terbang",
+     "start": 58.143,
+     "end": 58.561
+    },
+    {
+     "word": "bersama.",
+     "start": 58.561,
+     "end": 59.276
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "text": "Balon utang akhirnya ringan, ikut terbang pergi.",
+   "start": 59.476,
+   "speechStart": 59.526,
+   "end": 62.237,
+   "words": [
+    {
+     "word": "Balon",
+     "start": 59.526,
+     "end": 59.85
+    },
+    {
+     "word": "utang",
+     "start": 59.85,
+     "end": 60.175
+    },
+    {
+     "word": "akhirnya",
+     "start": 60.175,
+     "end": 60.655
+    },
+    {
+     "word": "ringan,",
+     "start": 60.655,
+     "end": 61.067
+    },
+    {
+     "word": "ikut",
+     "start": 61.067,
+     "end": 61.379
+    },
+    {
+     "word": "terbang",
+     "start": 61.379,
+     "end": 61.729
+    },
+    {
+     "word": "pergi.",
+     "start": 61.729,
+     "end": 62.187
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "text": "Kota jadi berisik. Balon kecil menuntun gue pulang.",
+   "start": 62.387,
+   "speechStart": 62.437,
+   "end": 65.388,
+   "words": [
+    {
+     "word": "Kota",
+     "start": 62.437,
+     "end": 62.737
+    },
+    {
+     "word": "jadi",
+     "start": 62.737,
+     "end": 63.038
+    },
+    {
+     "word": "berisik.",
+     "start": 63.038,
+     "end": 63.618
+    },
+    {
+     "word": "Balon",
+     "start": 63.618,
+     "end": 63.931
+    },
+    {
+     "word": "kecil",
+     "start": 63.931,
+     "end": 64.244
+    },
+    {
+     "word": "menuntun",
+     "start": 64.244,
+     "end": 64.708
+    },
+    {
+     "word": "gue",
+     "start": 64.708,
+     "end": 64.883
+    },
+    {
+     "word": "pulang.",
+     "start": 64.883,
+     "end": 65.338
+    }
+   ]
+  }
+ ]
+}
