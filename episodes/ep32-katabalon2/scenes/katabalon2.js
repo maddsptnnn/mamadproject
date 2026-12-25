@@ -307,7 +307,7 @@ export default {
 
     if(k===0){
       show(S.sinta,1.6,0,3.2,-14,F(n,['smile','happy','happy'])); gest(S.sinta,-12)
-      put(S.bRahasia,5.2,6.0,2.2,0,0.9); bob(S.bRahasia,1)
+      put(S.bRahasia,4.6,6.0,2.2,0,0.88); bob(S.bRahasia,1)
       show(S.mamad,-3.6,0,4.6,16,F(n,['oh','shock','scared'])); up(S.mamad,18)
       show(S.tini,-10,0,2.6,18,F(n,['neutral','oh','shock'])); gest(S.tini,14)
       wide(-1)
@@ -363,7 +363,7 @@ export default {
       cam([-3+bp*1.5,7.2,20.5-bp*1.8],[0.5,6.6,1],60)
     }else if(k===8){pasar()
       show(S.penjual,0.4,0,3.6,-8,F(n,['smile','happy','determined'])); up(S.penjual,-6)
-      put(S.bGratis,4.4,7.2,2.4,0,0.66); bob(S.bGratis,1,0.4)
+      put(S.bGratis,3.8,7.2,2.4,0,0.64); bob(S.bGratis,1,0.4)
       show(S.mamad,-6.8,0,5.2,16,F(n,['oh','shock','oh'])); gest(S.mamad,12)
       show(S.ibu,9.8,0,4.4,-16,F(n,['oh','smile','oh'])); gest(S.ibu,-12)
       cam([-3+bp*2,7.2,21.5-bp*1.8],[0.5,6.6,0],62)
