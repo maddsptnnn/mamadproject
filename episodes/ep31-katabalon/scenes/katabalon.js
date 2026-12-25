@@ -318,7 +318,7 @@ export default {
       show(S.mamad,-3.0,0,4.6,16,F(n,['oh','smile','happy'])); up(S.mamad,14)
       wide(1)
     }else if(k===10){put(S.signBohong,0,16.4,-6)
-      balon(S.bBohong,2.9,3.1-bp*0.8,4.4,3,1.4)
+      balon(S.bBohong,2.5,3.1-bp*0.8,4.4,3,1.4)
       show(S.budi,-6.2,0,1.9,18,F(n,['oh','shock','sad'])); shrug(S.budi,12)
       show(S.mamad,-2.8,0,4.6,16,F(n,['oh','shock','oh'])); point(S.mamad,22)
       wide(-1)
@@ -329,7 +329,7 @@ export default {
             wide(1)
     }else if(k===12){
       put(S.lapak,7.4,0,-2.2,-6,0.9)
-      balon(S.bTolong,2.2,11.5+bp*0.6,2.2,4,0.88)
+      balon(S.bTolong,1.9,11.5+bp*0.6,2.2,4,0.88)
       show(S.ibu,-4.6,0,3.4,16,F(n,['oh','determined','smile'])); point(S.ibu,24)
       show(S.mamad,-1.2,0,4.6,12,F(n,['oh','shock','oh'])); up(S.mamad,10)
       wide(-1)
