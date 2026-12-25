@@ -1,0 +1,499 @@
+{
+ "title": "Balon Kata Meletus! (Bagian 2)",
+ "format": "vertical",
+ "fps": 30,
+ "captions": false,
+ "mode": "narrator",
+ "render": {
+  "preset": "cpu-vivid"
+ },
+ "voice": {
+  "provider": "import",
+  "language": "id-ID",
+  "align": "none",
+  "paceWpm": [
+   150,
+   165
+  ]
+ },
+ "music": "audio/lofi-beat-loop.mp3",
+ "musicVolume": 0.11,
+ "sound": {
+  "bed": "city",
+  "music": -15
+ },
+ "keys": [
+  "balon",
+  "meletus",
+  "berbisik",
+  "gratis",
+  "tilang",
+  "pisang",
+  "utang",
+  "kosong"
+ ],
+ "caption": {
+  "words": 1,
+  "y": 0.7
+ },
+ "places": [
+  {
+   "name": "kota dan pasar cerah padat berlapis lapak awning warna-warni balon kata di langit",
+   "lines": [
+    "1-23"
+   ],
+   "build": "hand",
+   "models": [],
+   "why": "balon kata meletus mengulang kata, pasar dan jalan kota, Visual QC dan referensi zaylento"
+  }
+ ],
+ "beats": [
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "tertawa"
+    },
+    {
+     "label": "a2",
+     "word": "rahasiaku"
+    }
+   ],
+   "line": "Sinta tertawa keras membaca balon rahasiaku.",
+   "scene": "katabalon2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "group_laugh",
+     "at": "tertawa"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "meletus"
+    },
+    {
+     "label": "a2",
+     "word": "keras"
+    }
+   ],
+   "line": "Balon rahasia itu meletus keras sekali.",
+   "scene": "katabalon2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "meletus"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "terdengar"
+    },
+    {
+     "label": "a2",
+     "word": "keras"
+    }
+   ],
+   "line": "Katanya terdengar lagi, jauh lebih keras.",
+   "scene": "katabalon2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "keras"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "warung"
+    },
+    {
+     "label": "a2",
+     "word": "menoleh"
+    }
+   ],
+   "line": "Seluruh warung langsung menoleh ke arahku.",
+   "scene": "katabalon2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menyembunyikan"
+    },
+    {
+     "label": "a2",
+     "word": "kerupuknya"
+    }
+   ],
+   "line": "Bu Tini buru-buru menyembunyikan toples kerupuknya.",
+   "scene": "katabalon2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "kerupuknya"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "meletus"
+    },
+    {
+     "label": "a2",
+     "word": "mengulang"
+    }
+   ],
+   "line": "Ternyata balon yang meletus mengulang katanya.",
+   "scene": "katabalon2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "meletus"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "orang"
+    },
+    {
+     "label": "a2",
+     "word": "berbisik"
+    }
+   ],
+   "line": "Sejak itu semua orang mulai berbisik.",
+   "scene": "katabalon2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "bisikan"
+    },
+    {
+     "label": "a2",
+     "word": "mungil"
+    }
+   ],
+   "line": "Balon bisikan melayang mungil di atas kepala.",
+   "scene": "katabalon2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "mungil"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "pasar"
+    },
+    {
+     "label": "a2",
+     "word": "gratis"
+    }
+   ],
+   "line": "Di pasar, penjual berteriak gratis tanpa berpikir.",
+   "scene": "katabalon2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "raksasa"
+    },
+    {
+     "label": "a2",
+     "word": "lapak"
+    }
+   ],
+   "line": "Balon gratisnya raksasa menutupi awning tiga lapak.",
+   "scene": "katabalon2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "raksasa"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "meletus"
+    },
+    {
+     "label": "a2",
+     "word": "pasar"
+    }
+   ],
+   "line": "Balon raksasa itu meletus di atas pasar.",
+   "scene": "katabalon2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "meletus"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "berlari"
+    },
+    {
+     "label": "a2",
+     "word": "lapak"
+    }
+   ],
+   "line": "Seluruh pasar langsung berlari ke satu lapak itu.",
+   "scene": "katabalon2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "crowd_cheer",
+     "at": "berlari"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "sepi"
+    },
+    {
+     "label": "a2",
+     "word": "menonton"
+    }
+   ],
+   "line": "Lapak sebelah sepi, penjualnya cuma bisa menonton.",
+   "scene": "katabalon2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Satpam"
+    },
+    {
+     "label": "a2",
+     "word": "peluit"
+    }
+   ],
+   "line": "Satpam meniup peluit keras di tengah jalan.",
+   "scene": "katabalon2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "police_whistle",
+     "at": "peluit"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "parkir"
+    },
+    {
+     "label": "a2",
+     "word": "tilang"
+    }
+   ],
+   "line": "Balon yang parkir sembarangan kena surat tilang raksasa.",
+   "scene": "katabalon2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "paper",
+     "at": "tilang"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "mengucapkan"
+    },
+    {
+     "label": "a2",
+     "word": "pisang"
+    }
+   ],
+   "line": "Anak-anak sengaja mengucapkan pisang berulang-ulang sambil tertawa.",
+   "scene": "katabalon2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "group_laugh",
+     "at": "tertawa"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Langit"
+    },
+    {
+     "label": "a2",
+     "word": "pisang"
+    }
+   ],
+   "line": "Langit kota penuh balon bertuliskan pisang semua.",
+   "scene": "katabalon2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "pisang"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "meletus"
+    },
+    {
+     "label": "a2",
+     "word": "bergantian"
+    }
+   ],
+   "line": "Balon pisang meletus bergantian seperti tepuk tangan raksasa.",
+   "scene": "katabalon2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "meletus"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menatapku"
+    },
+    {
+     "label": "a2",
+     "word": "utang"
+    }
+   ],
+   "line": "Bu Tini menatapku tajam, lalu mengucapkan utang.",
+   "scene": "katabalon2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "wrong",
+     "at": "utang"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "berat"
+    },
+    {
+     "label": "a2",
+     "word": "menggelinding"
+    }
+   ],
+   "line": "Balon utangnya terlalu berat, jatuh menggelinding di tanah.",
+   "scene": "katabalon2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "jatuh"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "berat"
+    },
+    {
+     "label": "a2",
+     "word": "mengikutiku"
+    }
+   ],
+   "line": "Balon berat itu mengikutiku ke mana pun pergi.",
+   "scene": "katabalon2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "berlari"
+    },
+    {
+     "label": "a2",
+     "word": "belakang"
+    }
+   ],
+   "line": "Aku berlari, balon utang tetap di belakang.",
+   "scene": "katabalon2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "kosong"
+    },
+    {
+     "label": "a2",
+     "word": "mengaku"
+    }
+   ],
+   "line": "Malamnya balon kosong di atas rumahku, tak ada yang mengaku.",
+   "scene": "katabalon2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "kosong"
+    }
+   ]
+  }
+ ]
+}
