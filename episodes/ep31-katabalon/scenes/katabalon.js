@@ -309,8 +309,8 @@ export default {
       mid(1)
     }else if(k===8){
       balon(S.bHaha,4.4,11.0+bp*1.2,2.6,2,1.05)
-      show(S.sinta,-0.4,0,3.6,-14,F(n,['laugh','happy','laugh'])); gest(S.sinta,-8)
-      show(S.mamad,-4.4,0,4.6,16,F(n,['oh','smile','happy'])); point(S.mamad,24)
+      show(S.sinta,0.8,0,3.6,-14,F(n,['laugh','happy','laugh'])); gest(S.sinta,-8)
+      show(S.mamad,-4.8,0,4.6,16,F(n,['oh','smile','happy'])); point(S.mamad,24)
       wide(-1)
     }else if(k===9){put(S.signJujur,0,16.4,-6)
       balon(S.bJujur,4.8,11.2+bp*1.4,2.4,0,1.05)
@@ -354,9 +354,9 @@ export default {
       show(S.budi,4.8,0,2.2,-16,F(n,['oh','smile','oh'])); gest(S.budi,-10)
       wide(1)
     }else if(k===16){
-      show(S.sinta,2.6,0,3.6,-16,F(n,['oh','shock','oh'])); cover(S.sinta,-12)
+      show(S.sinta,3.4,0,3.6,-16,F(n,['oh','shock','oh'])); cover(S.sinta,-12)
       show(S.ibu,-5.8,0,2.4,18,F(n,['oh','shock','oh'])); cover(S.ibu,14)
-      show(S.mamad,-1.6,0,4.6,12,F(n,['oh','determined','oh'])); cover(S.mamad,10)
+      show(S.mamad,-2.2,0,4.6,12,F(n,['oh','determined','oh'])); cover(S.mamad,10)
       balon(S.bTeh,7.0,11.4,1.6,1,0.8)
       mid(-1)
     }else if(k===17){
@@ -374,8 +374,8 @@ export default {
     }else if(k===19){put(S.signRahasia,0,16.4,-6)
       balon(S.bRahasia,0.8,8.6+bp*1.4,3.8,2,0.7)
       show(S.mamad,-3.2,0,4.6,16,F(n,['oh','scared','oh'])); cover(S.mamad,14)
-      show(S.sinta,6.8,0,2.4,-18,F(n,['oh','smile','oh'])); gest(S.sinta,-12)
-      mid(1)
+      show(S.sinta,5.6,0,2.4,-18,F(n,['oh','smile','oh'])); gest(S.sinta,-12)
+      wide(1)
     }else if(k===20){
       put(S.kaleng,5.8,0,3.6,-6,1.0)
       balon(S.bRahasia,0.6,10.4+bp*1.0,3.2,0,0.9)
@@ -383,9 +383,9 @@ export default {
       show(S.tini,-7.0,0,2.0,18,F(n,['oh','shock','determined'])); warn(S.tini,14)
       wide(-1)
     }else if(k===21){
-      balon(S.bRahasia,-0.6+bp*4.4,10.6-bp*1.4,3.4,1,1.0)
-      show(S.mamad,-5.2,0,4.6,18,F(n,['oh','shock','scared'])); point(S.mamad,28)
-      show(S.sinta,6.6,0,3.2,-18,F(n,['oh','smile','oh'])); gest(S.sinta,-12)
+      balon(S.bRahasia,-0.6+bp*3.4,10.6-bp*1.4,3.4,1,1.0)
+      show(S.mamad,-4.2,0,4.6,18,F(n,['oh','shock','scared'])); point(S.mamad,28)
+      show(S.sinta,5.4,0,3.2,-18,F(n,['oh','smile','oh'])); gest(S.sinta,-12)
       wide(1)
     }else{
       balon(S.bRahasia,3.1,8.4,3.8,0,1.0)
