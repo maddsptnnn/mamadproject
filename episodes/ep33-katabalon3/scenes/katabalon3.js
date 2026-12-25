@@ -298,11 +298,11 @@ export default {
       show(S.mamad,0.5+bp*3.5,0,4.8,55,F(n,['oh','determined','oh'])); S.mamad.walk(t*6.8,32); breathe(S.mamad,3)
       put(S.utang,-4.6+bp*3.5,2.25,5.2,0,1.05); S.utang.rotation.z=-bp*5.5
       put(S.kosong,8.6,10.8,1.2,0,1.05); bob(S.kosong,2,0.4)
-      show(S.sinta,-10.5,0,2.6,16,F(n,['oh','smile','happy'])); gest(S.sinta,12)
+      show(S.sinta,-8.8,0,3.4,16,F(n,['oh','smile','happy'])); gest(S.sinta,12)
       cam([-2+bp*2.5,6.6,20.5-bp*1.8],[0.8,6.2,1],60)
     }else if(k===3){
-      put(S.kosong,-11.5,10.9,0.6,0,1.2); bob(S.kosong,0.5,0.35)
-      show(S.tini,-11.5,0,2.8,10,F(n,['oh','shock','oh'])); lookUp(S.tini,6)
+      put(S.kosong,-9.0,10.9,0.6,0,1.2); bob(S.kosong,0.5,0.35)
+      show(S.tini,-9.0,0,3.2,10,F(n,['oh','shock','oh'])); lookUp(S.tini,6)
       show(S.mamad,-3.2,0,4.8,16,F(n,['oh','shock','oh'])); point(S.mamad,-24)
       put(S.utang,2.8,2.25,5.4,0,0.95); S.utang.rotation.z=-0.1
       cam([-6+bp*1.5,6.8,20-bp*1.8],[-5.5,6.8,0],60)
@@ -319,8 +319,8 @@ export default {
       cam([-4+bp*1.5,6.6,19.5-bp*1.8],[-3.5,6.6,0],60)
     }else if(k===6){
       put(S.kosong,-2+bp*13.5,11.4-bp*0.6,0.8,0,1.15); bob(S.kosong,0.8,0.4)
-      show(S.satpam,11.8,0,2.8,-10,F(n,['oh','shock','oh'])); lookUp(S.satpam,-8)
-      show(S.mamad,-6.5+bp*4,0,4.8,55,F(n,['determined','oh','determined'])); S.mamad.walk(t*6.8,32); breathe(S.mamad,3)
+      show(S.satpam,9.8,0,3.0,-10,F(n,['oh','shock','oh'])); lookUp(S.satpam,-8)
+      show(S.mamad,-4.5+bp*4,0,4.8,55,F(n,['determined','oh','determined'])); S.mamad.walk(t*6.8,32); breathe(S.mamad,3)
       put(S.motor,-11.5,0,8.8,0,0.9); S.motor.userData.wheels.forEach(w=>w.rotation.z=-t*3)
       wide(1)
     }else if(k===7){put(S.signMaafGhost,11.8,15.0,-5)
@@ -343,17 +343,17 @@ export default {
       put(S.kosong,0.4,11.4,0.8,0,1.3); bob(S.kosong,0.3,0.4)
       show(S.mamad,-3.8,0,4.8,14,F(n,['oh','shock','determined'])); point(S.mamad,18)
       show(S.sinta,4.6,0,3.4,-14,F(n,['oh','sad','oh'])); shy(S.sinta,-12)
-      show(S.tini,-10.4,0,2.8,16,F(n,['oh','smile','oh'])); gest(S.tini,12)
+      show(S.tini,-8.9,0,3.2,16,F(n,['oh','smile','oh'])); gest(S.tini,12)
       wide(-1)
     }else if(k===11){put(S.signPenuh,0,21.5,-7)
       put(S.banyak,0,0,0)
       show(S.mamad,-2.6,0,5.0,12,F(n,['oh','shock','scared'])); up(S.mamad,10)
       show(S.sinta,4.4,0,3.6,-14,F(n,['oh','shock','oh'])); lookUp(S.sinta,-10)
-      show(S.budi,-9.4,0,3.0,16,F(n,['oh','shock','happy'])); up(S.budi,12)
+      show(S.budi,-8.6,0,3.6,16,F(n,['oh','shock','happy'])); up(S.budi,12)
       sky(-1)
     }else if(k===12){
       put(S.banyak,0,0,0)
-      show(S.tini,-11.5,0,2.8,10,F(n,['oh','sad','oh'])); lookUp(S.tini,6)
+      show(S.tini,-9.0,0,3.2,10,F(n,['oh','sad','oh'])); lookUp(S.tini,6)
       show(S.satpam,11.8,0,2.8,-10,F(n,['oh','sad','oh'])); lookUp(S.satpam,-8)
       show(S.mamad,-1.2,0,5.0,10,F(n,['oh','shock','oh'])); lookUp(S.mamad,6)
       sky(1)
@@ -372,9 +372,9 @@ export default {
       put(S.toples,-6.2,0,1.6,0,1.0)
       put(S.uang,-1.8,3.4,3.6,10,1.0); S.uang.rotation.z=Math.sin(t*2.6)*0.05
       show(S.mamad,2.2,0,4.8,-16,F(n,['determined','oh','smile'])); gest(S.mamad,-16)
-      show(S.tini,-11.6,0,3.2,18,F(n,['oh','shock','smile'])); gest(S.tini,16)
+      show(S.tini,-9.2,0,3.6,18,F(n,['oh','shock','smile'])); gest(S.tini,16)
       put(S.utang,7.8,2.25,5.4,0,0.95); S.utang.rotation.z=-0.1
-      cam([-4+bp*1.5,6.6,20-bp*1.8],[-4,6.2,0.5],60)
+      cam([-1+bp*1.0,7.2,23-bp*1.6],[-3,6.0,0],62)
     }else if(k===16){
       put(S.maaf,-1.6,9.6+bp*1.6,1.2,0,0.55+bp*0.75); bob(S.maaf,0.9,0.3)
       show(S.mamad,2.4,0,4.8,-16,F(n,['determined','oh','smile'])); gest(S.mamad,-14)
@@ -404,7 +404,7 @@ export default {
       put(S.festival,0,bp*1.8,0)
       show(S.mamad,-2.8,0,5.0,12,F(n,['happy','smile','happy'])); up(S.mamad,10)
       show(S.sinta,3.6,0,3.8,-12,F(n,['happy','smile','happy'])); up(S.sinta,-10)
-      show(S.tini,-9.6,0,3.0,16,F(n,['happy','smile','happy'])); gest(S.tini,14)
+      show(S.tini,-8.8,0,3.4,16,F(n,['happy','smile','happy'])); gest(S.tini,14)
       show(S.budi,9.6,0,3.2,-16,F(n,['happy','smile','happy'])); gest(S.budi,-14)
       put(S.angkot,-12.5,0,9.0,0,0.85); S.angkot.userData.wheels.forEach(w=>w.rotation.z=-t*2.2)
       sky(1)
