@@ -105,7 +105,7 @@ function kasur(){
 }
 function kalengKerupuk(){
   const g=new T.Group()
-  const tin=new T.Mesh(new T.CylinderGeometry(2.3,2.3,5.6,22),new T.MeshBasicMaterial({color:'#dff2ff',transparent:true,opacity:0.38}))
+  const tin=new T.Mesh(new T.CylinderGeometry(2.3,2.3,5.6,22),new T.MeshBasicMaterial({color:'#dff2ff',transparent:true,opacity:0.55}))
   tin.position.y=2.8; g.add(tin)
   const lid=new T.Mesh(new T.CylinderGeometry(2.5,2.5,0.6,22),mat('#e8392c')); lid.position.set(2.9,0.35,1.2); lid.rotation.z=0.25; g.add(lid)
   box(g,3.4,1.5,0.2,'#ffffff',0,3.4,2.32); box(g,2.6,0.55,0.22,'#e8392c',0,3.4,2.46)
@@ -258,20 +258,20 @@ export default {
     const mid=(side=1)=>cam([side*(5.8-bp*1.2),6.2-bp*0.4,15.2-bp*1.2],[0.2,5.2,-0.6],58)
 
     if(k===0){put(S.signJudul,0,15.2,-6)
-      balon(S.bPagi,-5.4,10.2,1.5,0,0.9); balon(S.bHalo,5.4,10.6,1.2,2,0.9); balon(S.bKopi,1.2,12.2,0.2,4,0.85)
+      balon(S.bPagi,-4.7,10.0,1.5,0,0.85); balon(S.bHalo,4.8,10.4,1.2,2,0.85); balon(S.bKopi,-0.4,12.6,0.2,4,0.8)
       show(S.mamad,-2.8,0,4.6,14,F(n,['determined','oh','determined'])); gest(S.mamad,10)
       show(S.tini,-5.9,0,1.8,18,F(n,['smile','oh','smile'])); gest(S.tini,12)
       show(S.ibu,6.2,0,2.4,-16,F(n,['neutral','oh','smile'])); gest(S.ibu,-10)
       put(S.kucing,3.4,0,5.6,0,0.9)
       wide(-1)
     }else if(k===1){
-      put(S.kasur,-5.8,0,2.4,6,0.9)
+      put(S.kasur,-4.9,0,2.2,6,0.88)
       show(S.mamad,-0.6,0,4.6,12,F(n,['oh','smile','happy'])); up(S.mamad,8)
       balon(S.bPagi,2.6,7.6+bp*2.4,3.2,1,0.8)
       show(S.sinta,5.6,0,2.2,-16,F(n,['smile','oh','smile'])); gest(S.sinta,-10)
       wide(1)
     }else if(k===2){
-      balon(S.bPagi,3.4,10.4+bp*1.4,2.6,0,1.0)
+      balon(S.bPagi,2.7,10.3+bp*1.3,2.6,0,0.95)
       show(S.mamad,-3.2,0,4.6,16,F(n,['oh','shock','oh'])); point(S.mamad,26)
       show(S.budi,-6.6,0,1.9,18,F(n,['smile','oh','happy'])); gest(S.budi,12)
       wide(-1)
@@ -302,13 +302,13 @@ export default {
       show(S.ibu,-7.2,0,2.2,18,F(n,['oh','smile','happy'])); gest(S.ibu,12)
       wide(-1)
     }else if(k===7){
-      balon(S.bPagi,-3.0,9.9,4.4,1,0.85)
+      balon(S.bPagi,-2.7,9.9,4.4,1,0.82)
       show(S.sinta,2.8,0,3.4,-18,F(n,['smile','laugh','happy'])); gest(S.sinta,-12)
       show(S.mamad,-3.0,0,4.6,14,F(n,['oh','shock','oh'])); shrug(S.mamad,10)
       show(S.tini,-7.0,0,2.0,18,F(n,['smile','oh','happy'])); gest(S.tini,12)
       wide(1)
     }else if(k===8){
-      balon(S.bHaha,3.4,10.6+bp*1.0,2.6,2,0.95)
+      balon(S.bHaha,2.7,10.5+bp*0.9,2.6,2,0.92)
       show(S.sinta,0.8,0,3.6,-14,F(n,['laugh','happy','laugh'])); gest(S.sinta,-8)
       show(S.mamad,-4.8,0,4.6,16,F(n,['oh','smile','happy'])); point(S.mamad,24)
       wide(-1)
@@ -318,7 +318,7 @@ export default {
       show(S.mamad,-3.0,0,4.6,16,F(n,['oh','smile','happy'])); up(S.mamad,14)
       wide(1)
     }else if(k===10){put(S.signBohong,0,16.4,-6)
-      balon(S.bBohong,3.9,2.6-bp*0.7,4.4,3,1.25)
+      balon(S.bBohong,2.9,3.1-bp*0.8,4.4,3,1.4)
       show(S.budi,-6.2,0,1.9,18,F(n,['oh','shock','sad'])); shrug(S.budi,12)
       show(S.mamad,-2.8,0,4.6,16,F(n,['oh','shock','oh'])); point(S.mamad,22)
       wide(-1)
@@ -329,18 +329,18 @@ export default {
             wide(1)
     }else if(k===12){
       put(S.lapak,7.4,0,-2.2,-6,0.9)
-      balon(S.bTolong,2.7,11.6+bp*0.7,2.2,4,0.9)
+      balon(S.bTolong,2.2,11.5+bp*0.6,2.2,4,0.88)
       show(S.ibu,-4.6,0,3.4,16,F(n,['oh','determined','smile'])); point(S.ibu,24)
       show(S.mamad,-1.2,0,4.6,12,F(n,['oh','shock','oh'])); up(S.mamad,10)
       wide(-1)
     }else if(k===13){
       put(S.lapak,5.4,0,-1.2,-4,0.92)
-      balon(S.bMurah,4.1,9.4,3.4,0,0.9)
+      balon(S.bMurah,3.5,9.3,3.4,0,0.88)
       show(S.budi,-5.4,0,2.4,18,F(n,['happy','laugh','happy'])); up(S.budi,16)
       show(S.mamad,-1.8,0,4.6,14,F(n,['oh','shock','oh'])); gest(S.mamad,12)
       wide(1)
     }else if(k===14){
-      balon(S.bMeong,3.7,5.4+bp*1.5,4.6,2,1.0)
+      balon(S.bMeong,3.2,5.6+bp*1.4,4.6,2,1.0)
       put(S.kucing,2.3,0,4.9,-24,1.15)
       show(S.mamad,-3.2,0,4.6,16,F(n,['oh','shock','smile'])); point(S.mamad,24)
       show(S.sinta,-6.8,0,2.2,18,F(n,['oh','smile','happy'])); gest(S.sinta,12)
@@ -365,7 +365,7 @@ export default {
       show(S.tini,-6.2,0,2.0,18,F(n,['smile','oh','smile'])); gest(S.tini,12)
       wide(1)
     }else if(k===18){
-      balon(S.bPagi,6.4-bp*3.8,11.4-bp*1.1,2.6,1,0.9)
+      balon(S.bPagi,5.6-bp*3.4,11.3-bp*1.0,2.6,1,0.88)
       balon(S.bRahasia,3.7-bp*2.2,9.0-bp*0.5,3.4,3,0.55)
       show(S.mamad,-3.0,0,4.6,16,F(n,['oh','shock','oh'])); point(S.mamad,26)
       show(S.sinta,-7.0,0,2.2,18,F(n,['oh','smile','oh'])); gest(S.sinta,12)
@@ -376,7 +376,7 @@ export default {
       show(S.sinta,5.6,0,2.4,-18,F(n,['oh','smile','oh'])); gest(S.sinta,-12)
       wide(1)
     }else if(k===20){
-      put(S.kaleng,4.7,0,3.6,-6,0.95)
+      put(S.kaleng,4.2,0,3.6,-6,1.02)
       balon(S.bRahasia,0.2,10.2+bp*0.9,3.2,0,0.82)
       show(S.mamad,-3.4,0,4.6,16,F(n,['scared','oh','scared'])); shrug(S.mamad,12)
       show(S.tini,-7.0,0,2.0,18,F(n,['oh','shock','determined'])); warn(S.tini,14)
