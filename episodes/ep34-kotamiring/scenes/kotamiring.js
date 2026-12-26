@@ -283,10 +283,10 @@ export default {
   async create({THREE,scene,render}){
     setThree(THREE); await loadFonts()
     await loadModels(['rumah_kampung','house_suburban','pagar_kebun','mailbox','flower_planter'])
-    const w=world({kind:'suburb',theme:'day',seed:3434,clearStage:{x:0,z:0,rx:38,rz:30}})
+    const w=world({kind:'suburb',theme:'day',seed:3333,clearStage:{x:0,z:0,rx:38,rz:30}})
     scene.add(w.root); w.root.visible=false; scene.fog=w.fog
     const S={mood:w.mood,mouth:await loadMouth(),world:w}
-    const L=life(w,{people:0,cars:0,seed:343,stage:[[0,2,16]]}); scene.add(L.root); S.life=L
+    const L=life(w,{people:0,cars:0,seed:333,stage:[[0,2,16]]}); scene.add(L.root); S.life=L
     const C=(o)=>{const c=Classic(o); scene.add(c.root); return c}
     S.mamad=C({name:'mamad',skin:'#c98d5f',top:{kind:'hoodie',color:'#f06423'},pants:{kind:'jeans',color:'#2b3a55',shoes:'#f2f2f2',sole:'#22242c'},hair:{style:'messy',color:'#1d1a1c'},scale:0.95,seed:11})
     S.tini=C({name:'bu-tini',skin:'#d3ab88',top:{kind:'pedagang',color:'#3e9e4f'},pants:{kind:'skirt',color:'#5d3d5e',shoes:'#ffffff'},hair:{style:'bob',color:'#2a1c14'},scale:0.92,seed:61})
