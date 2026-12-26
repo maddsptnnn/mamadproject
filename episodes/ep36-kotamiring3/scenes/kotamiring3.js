@@ -386,34 +386,34 @@ export default {
     const mid=(side=1)=>cam([side*(5.8-bp*1.2),6.2-bp*0.4,16.5-bp*1.4],[0.2,5.2,-0.6],58)
     const sky=(side=1)=>cam([side*(3.5-bp*0.8),6.6,23-bp*1.6],[0,9.2,-2],64)
     const tiltKota=(amt)=>{put(S.kota,0,0,0); S.kota.rotation.z=amt}
-    const miringChar=(c,amt)=>{c.root.rotation.z=amt; c.root.position.y+=-c.root.position.x*Math.tan(amt)}
+    const miringChar=(c,amt)=>{c.root.rotation.z=amt*0.35; c.root.position.y+=0.06}
 
     if(k===0){put(S.signFondasi,-4.5,15.4,-6); tiltKota(-0.055)
-      show(S.mamad,-6.5+bp*3.2,0,5.2,48,F(n,['determined','oh','determined'])); S.mamad.walk(t*6.8,32); breathe(S.mamad,3); miringChar(S.mamad,-0.055)
+      show(S.mamad,-5.4+bp*3.2,0,5.6,48,F(n,['determined','oh','determined'])); S.mamad.walk(t*6.8,32); breathe(S.mamad,3); miringChar(S.mamad,-0.055)
       put(S.kucing,3.8,0,3.8,-14,0.95); S.kucing.rotation.z=-0.055
       show(S.budi,9.2,0,3.2,-16,F(n,['oh','shock','oh'])); gest(S.budi,-12); miringChar(S.budi,-0.055)
-      cam([-4+bp*1.6,6.8,20.5-bp*1.8],[0,6.6,0],60)
+      cam([-4+bp*1.6,6.4,20.5-bp*1.8],[-0.5,5.6,0],60)
     }else if(k===1){put(S.bawah,0,0,0)
       show(S.mamad,-3.2,0,5.4,16,F(n,['oh','shock','scared'])); lookUp(S.mamad,14)
       put(S.kucing,4.6,0,4.0,-18,0.95)
       cam([-3.5+bp*1.5,7.6,21-bp*1.8],[0.5,8.6,-2],62)
     }else if(k===2){put(S.bawah,0,0,0); put(S.signZzz,4.5,16.8,-5)
       put(S.kura,-3.5,-2.2,-7.5,0,0.92); S.kura.rotation.z=Math.sin(t*2.6)*0.012
-      show(S.mamad,-5.2,0,5.6,18,F(n,['oh','shock','scared'])); S.mamad.pose({armL:[128,38],armR:[128,-38],head:[6,16,sway(1,3)],torso:[5,0,0]}); breathe(S.mamad,2)
+      show(S.mamad,-5.2,0,5.6,18,F(n,['oh','shock','scared'])); S.mamad.pose({armL:[128,38],armR:[128,38],head:[6,16,sway(1,3)],torso:[5,0,0]}); breathe(S.mamad,2)
       cam([-4+bp*1.4,7.4,22-bp*1.8],[0,8.2,-2],62)
     }else if(k===3){put(S.bawah,0,0,0); put(S.signKura,0,24.6,-6)
       put(S.kura,0.5,-0.6,-5.5,0,1.0); S.kura.rotation.z=-0.045
-      show(S.mamad,-7.8,0,6.2,20,F(n,['oh','shock','oh'])); point(S.mamad,26)
-      cam([-4.5+bp*1.6,8.6,24.5-bp*1.8],[1,9.4,-2],64)
+      show(S.mamad,-6.4,0,7.0,20,F(n,['oh','shock','oh'])); point(S.mamad,26)
+      cam([-4.5+bp*1.6,7.8,24.5-bp*1.8],[0.5,7.8,-2],64)
     }else if(k===4){put(S.bawah,0,0,0); put(S.signSejak,-1,24.6,-6); put(S.signZzz,13.5,15.5,-3)
       put(S.kura,0.5,-0.6,-5.5,0,1.0); S.kura.rotation.z=-0.045+Math.sin(t*0.9)*0.012
-      show(S.mamad,-8.6,0,6.2,18,F(n,['oh','sad','oh'])); shy(S.mamad,16)
-      cam([3.5-bp*1.4,8.4,24-bp*1.8],[0.5,9.2,-2],64)
+      show(S.mamad,-6.6,0,7.0,18,F(n,['oh','sad','oh'])); shy(S.mamad,16)
+      cam([3.5-bp*1.4,7.8,24-bp*1.8],[0,7.8,-2],64)
     }else if(k===5){put(S.bawah,0,0,0); put(S.signMimpi,-8,23.8,-6)
       put(S.kura,0,-1.0,-5.5,0,1.0); S.kura.rotation.z=-0.085+Math.sin(t*1.7)*0.03
       put(S.mimpi,9.5,17.5,-2.5,0,1.0); S.mimpi.position.y+=Math.sin(t*1.6)*0.35
-      show(S.mamad,-9.2,0,6.2,20,F(n,['oh','shock','smile'])); point(S.mamad,28)
-      cam([-4+bp*1.5,8.8,24.5-bp*1.8],[0.5,9.8,-2],64)
+      show(S.mamad,-6.8,0,7.0,20,F(n,['oh','shock','smile'])); point(S.mamad,28)
+      cam([-4+bp*1.5,8.0,24.5-bp*1.8],[0.5,8.2,-2],64)
     }else if(k===6){const amt=-0.07+Math.sin(t*1.7)*0.045; tiltKota(amt)
       show(S.mamad,-3.6,0,5.2,14,F(n,['oh','shock','scared'])); up(S.mamad,12); miringChar(S.mamad,amt)
       show(S.sinta,3.4,0,3.8,-14,F(n,['oh','shock','oh'])); gest(S.sinta,-12); miringChar(S.sinta,amt)
@@ -427,9 +427,9 @@ export default {
       put(S.motor,-11.8,0,9.0,0,0.88); S.motor.rotation.z=-0.06; S.motor.userData.wheels.forEach(w=>w.rotation.z=-t*3)
       wide(1)
     }else if(k===8){tiltKota(-0.065)
-      put(S.toples,-6.2,0,1.8,0,1.0); S.toples.rotation.z=-0.1
-      show(S.tini,-9.4,0,4.2,20,F(n,['determined','oh','determined']))
-      S.tini.pose({armL:[58+sway(1,4),28],armR:[58-sway(1,4),28],legR:[52,0],head:[10,18,sway(2,3)],torso:[6,0,-6]}); breathe(S.tini,1); miringChar(S.tini,-0.065)
+      put(S.toples,-5.4,0,1.6,0,1.0); S.toples.rotation.z=-0.1
+      show(S.tini,-8.8,0,4.8,20,F(n,['determined','oh','determined']))
+      S.tini.pose({armL:[58+sway(1,4),28],armR:[58-sway(1,4),28],legR:[38,0],head:[10,18,sway(2,3)],torso:[6,0,-6]}); breathe(S.tini,1); miringChar(S.tini,-0.065)
       show(S.mamad,-0.8,0,5.4,-16,F(n,['oh','shock','oh'])); point(S.mamad,-26); miringChar(S.mamad,-0.065)
       cam([-5+bp*1.4,6.8,20.5-bp*1.8],[-4,6.4,0],60)
     }else if(k===9){put(S.signAngin,2.8,15.2,-5); tiltKota(-0.06)
@@ -439,8 +439,8 @@ export default {
       mid(-1)
     }else if(k===10){put(S.bawah,0,0,0); put(S.signZzz,13.5,15.5,-3)
       put(S.kura,1.5,-0.8,-5.5,0,1.0); S.kura.rotation.z=-0.07
-      show(S.mamad,-8.8,0,6.2,20,F(n,['sad','oh','sad'])); shy(S.mamad,18)
-      cam([-4.5+bp*1.5,8.4,24-bp*1.8],[0.5,9.0,-2],64)
+      show(S.mamad,-6.6,0,7.0,20,F(n,['sad','oh','sad'])); shy(S.mamad,18)
+      cam([-4.5+bp*1.5,7.8,24-bp*1.8],[0,7.8,-2],64)
     }else if(k===11){put(S.bawah,0,0,0); put(S.signMie,-5.5,16.4,-5)
       put(S.kura,7.5,-1.6,-7.0,0,0.9); S.kura.rotation.z=-0.06
       put(S.mie,-5.5,0,2.2,0,1.05)
@@ -453,16 +453,16 @@ export default {
       cam([-3.5+bp*1.5,8.2,23.5-bp*1.8],[1.5,9.0,-2],64)
     }else if(k===13){put(S.bawah,0,0,0); put(S.signMata,-6.5,23.6,-6)
       put(S.kura,1.5,-0.7,-4.6,0,1.05); S.kura.rotation.z=-0.04+bp*0.02
-      show(S.mamad,-9.4,0,6.4,22,F(n,['oh','shock','scared'])); up(S.mamad,24)
-      cam([4-bp*1.6,8.6,24-bp*2.0],[2,9.4,-2],64)
+      show(S.mamad,-6.8,0,7.2,22,F(n,['oh','shock','scared'])); up(S.mamad,24)
+      cam([4-bp*1.6,7.8,24-bp*2.0],[1,7.8,-2],64)
     }else if(k===14){put(S.bawah,0,0,0)
       put(S.kura,1.5,-0.7,-4.6,0,1.05); S.kura.rotation.z=-0.02
-      show(S.mamad,-9.4,0,6.4,22,F(n,['oh','shock','smile'])); gest(S.mamad,20)
-      cam([-4+bp*1.5,8.4,23.5-bp*1.8],[1,9.2,-2],64)
+      show(S.mamad,-6.8,0,7.2,22,F(n,['oh','shock','smile'])); gest(S.mamad,20)
+      cam([-4+bp*1.5,7.8,23.5-bp*1.8],[0.5,7.8,-2],64)
     }else if(k===15){put(S.bawah,0,0,0); put(S.signLurus,-7,23.6,-6)
       put(S.kura,0.5,-0.6,-5.2,0,1.02); S.kura.rotation.z=-0.075*(1-bp)
-      show(S.mamad,-9.6,0,6.4,20,F(n,['oh','shock','happy'])); up(S.mamad,18)
-      cam([-4.5+bp*1.6,8.6,24.5-bp*1.8],[0.5,9.6,-2],64)
+      show(S.mamad,-6.8,0,7.2,20,F(n,['oh','shock','happy'])); up(S.mamad,18)
+      cam([-4.5+bp*1.6,7.8,24.5-bp*1.8],[0,8.0,-2],64)
     }else if(k===16){tiltKota(-0.05*(1-bp))
       put(S.rumah,0,0,1.2)
       S.rumah.userData.items.forEach((h,i)=>{h.position.x=h.userData.baseX+(1-bp)*(i-1)*3.4; h.rotation.z=-0.05*(1-bp)})
@@ -478,7 +478,7 @@ export default {
       put(S.angkot,-6.5,0,7.6,0,0.95)
       show(S.budi,2.6,0,4.6,-12,F(n,['happy','smile','happy'])); clap(S.budi,-10)
       show(S.ibu,7.8,0,3.8,-16,F(n,['happy','smile','happy'])); clap(S.ibu,-14)
-      show(S.mamad,-11.8,0,5.4,18,F(n,['oh','smile','happy'])); gest(S.mamad,16)
+      show(S.mamad,-12.8,0,4.4,18,F(n,['oh','smile','happy'])); gest(S.mamad,16)
       wide(1)
     }else if(k===19){tiltKota(0)
       show(S.mamad,-3.4,0,5.4,12,F(n,['oh','smile','happy'])); lookUp(S.mamad,10)
@@ -488,12 +488,12 @@ export default {
       sky(-1)
     }else if(k===20){put(S.bawah,0,0,0); put(S.signMaaf,11.5,17.8,-3)
       put(S.kura,1.0,-0.7,-4.8,0,1.03); S.kura.rotation.z=0
-      show(S.mamad,-9.6,0,6.4,20,F(n,['oh','smile','happy'])); gest(S.mamad,18)
-      cam([3.5-bp*1.4,8.4,23.5-bp*1.8],[1,9.2,-2],64)
+      show(S.mamad,-6.8,0,7.2,20,F(n,['oh','smile','happy'])); gest(S.mamad,18)
+      cam([3.5-bp*1.4,7.8,23.5-bp*1.8],[0.5,7.8,-2],64)
     }else if(k===21){put(S.bawah,0,0,0); put(S.signZzz,13.5,15.5,-3)
       put(S.kura,0.5,-0.6,-5.2,0,1.02); S.kura.rotation.z=Math.sin(t*0.9)*0.008
-      show(S.mamad,-9.6,0,6.4,18,F(n,['oh','smile','oh'])); shy(S.mamad,16)
-      cam([-4+bp*1.5,8.6,24-bp*1.8],[0.5,9.4,-2],64)
+      show(S.mamad,-6.8,0,7.2,18,F(n,['oh','smile','oh'])); shy(S.mamad,16)
+      cam([-4+bp*1.5,7.8,24-bp*1.8],[0,8.0,-2],64)
     }else{put(S.signDengkur,-1,16.2,-5); tiltKota(0)
       show(S.mamad,-2.6,0,5.2,14,F(n,['oh','smirk','smile'])); shrug(S.mamad,12)
       put(S.kucing,-8.2,0,3.8,8,0.95)
