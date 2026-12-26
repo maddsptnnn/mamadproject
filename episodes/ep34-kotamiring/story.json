@@ -1,0 +1,550 @@
+{
+ "title": "Kotaku Miring Sebelah! (Bagian 1)",
+ "format": "vertical",
+ "fps": 30,
+ "captions": false,
+ "mode": "narrator",
+ "render": {
+  "preset": "cpu-vivid"
+ },
+ "voice": {
+  "provider": "import",
+  "language": "id-ID",
+  "align": "none",
+  "paceWpm": [
+   150,
+   165
+  ]
+ },
+ "music": "audio/lofi-beat-loop.mp3",
+ "musicVolume": 0.11,
+ "sound": {
+  "bed": "city",
+  "music": -15
+ },
+ "keys": [
+  "miring",
+  "meluncur",
+  "kotanya",
+  "sepuluh",
+  "derajat",
+  "sungai",
+  "gue"
+ ],
+ "caption": {
+  "words": 1,
+  "y": 0.7
+ },
+ "places": [
+  {
+   "name": "jalan kota cerah padat berlapis yang seluruhnya miring sepuluh derajat, warung Bu Tini, pos satpam, jam menara, pasar jeruk",
+   "lines": [
+    "1-23"
+   ],
+   "build": "hand",
+   "models": [],
+   "why": "seluruh kota miring satu arah sebagai gag visual utama, Visual QC dan referensi zaylento"
+  }
+ ],
+ "beats": [
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "kota"
+    },
+    {
+     "label": "a2",
+     "word": "miring"
+    }
+   ],
+   "line": "Di kota gue, pagi ini semuanya miring.",
+   "scene": "kotamiring",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "miring"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "kameranya"
+    },
+    {
+     "label": "a2",
+     "word": "miring"
+    }
+   ],
+   "line": "Bukan kameranya. Kotanya yang miring sebelah.",
+   "scene": "kotamiring",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "kameranya"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Kopi"
+    },
+    {
+     "label": "a2",
+     "word": "meluncur"
+    }
+   ],
+   "line": "Kopi gue meluncur pelan ke ujung meja.",
+   "scene": "kotamiring",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "meluncur"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Kucing"
+    },
+    {
+     "label": "a2",
+     "word": "tidur"
+    }
+   ],
+   "line": "Kucing gue meluncur, tetap tidur dengan tenang.",
+   "scene": "kotamiring",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "cat_meow",
+     "at": "Kucing"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "angkot"
+    },
+    {
+     "label": "a2",
+     "word": "miring"
+    }
+   ],
+   "line": "Di jalan, angkot parkir miring seperti mau jatuh.",
+   "scene": "kotamiring",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "car_horn",
+     "at": "angkot"
+    },
+    {
+     "sound": "brake_squeal",
+     "at": "jatuh"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Penumpang"
+    },
+    {
+     "label": "a2",
+     "word": "normal"
+    }
+   ],
+   "line": "Penumpang duduk miring, pura-pura itu normal.",
+   "scene": "kotamiring",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "normal"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Warung"
+    },
+    {
+     "label": "a2",
+     "word": "bergeser"
+    }
+   ],
+   "line": "Warung Bu Tini miring, kerupuknya bergeser semua.",
+   "scene": "kotamiring",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "bergeser"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menahan"
+    },
+    {
+     "label": "a2",
+     "word": "kaki"
+    }
+   ],
+   "line": "Bu Tini menahan toples pakai satu kaki.",
+   "scene": "kotamiring",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "kaki"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Bola"
+    },
+    {
+     "label": "a2",
+     "word": "naik"
+    }
+   ],
+   "line": "Bola anak-anak menggelinding naik ke atap rumah.",
+   "scene": "kotamiring",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "naik"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "mengejar"
+    },
+    {
+     "label": "a2",
+     "word": "miring"
+    }
+   ],
+   "line": "Mereka mengejar bola sambil berlari miring.",
+   "scene": "kotamiring",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "mengejar"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Jam"
+    },
+    {
+     "label": "a2",
+     "word": "meluncur"
+    }
+   ],
+   "line": "Jam menara miring, jarumnya meluncur ke angka enam.",
+   "scene": "kotamiring",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "ting",
+     "at": "Jam"
+    },
+    {
+     "sound": "whoosh",
+     "at": "meluncur"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "telat"
+    },
+    {
+     "label": "a2",
+     "word": "salah"
+    }
+   ],
+   "line": "Semua orang telat, tapi jamnya yang salah.",
+   "scene": "kotamiring",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "click",
+     "at": "telat"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Sinta"
+    },
+    {
+     "label": "a2",
+     "word": "gravitasi"
+    }
+   ],
+   "line": "Sinta datang miring, rambutnya melawan gravitasi.",
+   "scene": "kotamiring",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "gravitasi"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "angin"
+    },
+    {
+     "label": "a2",
+     "word": "bawah"
+    }
+   ],
+   "line": "Dia bilang, ini cuma angin. Angin dari bawah?",
+   "scene": "kotamiring",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "bawah"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "jeruk"
+    },
+    {
+     "label": "a2",
+     "word": "antrean"
+    }
+   ],
+   "line": "Di pasar, jeruk menggelinding membentuk antrean sendiri.",
+   "scene": "kotamiring",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "jeruk"
+    },
+    {
+     "sound": "whoosh",
+     "at": "menggelinding"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menimbang"
+    },
+    {
+     "label": "a2",
+     "word": "kabur"
+    }
+   ],
+   "line": "Pedagang menimbang jeruk yang terus kabur.",
+   "scene": "kotamiring",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "kabur"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "peluit"
+    },
+    {
+     "label": "a2",
+     "word": "miring"
+    }
+   ],
+   "line": "Pak satpam meniup peluit, bunyinya ikut miring.",
+   "scene": "kotamiring",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "police_whistle",
+     "at": "peluit"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "lurus"
+    },
+    {
+     "label": "a2",
+     "word": "menjauh"
+    }
+   ],
+   "line": "Gue jalan lurus, kota yang bergerak menjauh.",
+   "scene": "kotamiring",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "menjauh"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "langkah"
+    },
+    {
+     "label": "a2",
+     "word": "bergeser"
+    }
+   ],
+   "line": "Setiap langkah, rumah-rumah bergeser sedikit lagi.",
+   "scene": "kotamiring",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "bergeser"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "papan"
+    },
+    {
+     "label": "a2",
+     "word": "meluncur"
+    }
+   ],
+   "line": "Lalu papan pengumuman kota meluncur ke kaki gue.",
+   "scene": "kotamiring",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "meluncur"
+    },
+    {
+     "sound": "thud_big",
+     "at": "kaki"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "kemiringan"
+    },
+    {
+     "label": "a2",
+     "word": "sepuluh"
+    }
+   ],
+   "line": "Tulisannya: kemiringan kota naik sepuluh derajat.",
+   "scene": "kotamiring",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "sepuluh"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Besok"
+    },
+    {
+     "label": "a2",
+     "word": "sungai"
+    }
+   ],
+   "line": "Besok, seluruh kota bisa meluncur ke sungai.",
+   "scene": "kotamiring",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "fall_whistle",
+     "at": "meluncur"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "meluruskannya"
+    },
+    {
+     "label": "a2",
+     "word": "gue"
+    }
+   ],
+   "line": "Dan yang harus meluruskannya... ternyata gue.",
+   "scene": "kotamiring",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "gue"
+    }
+   ]
+  }
+ ]
+}
