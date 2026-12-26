@@ -1,0 +1,473 @@
+{
+ "title": "Yang Menarik Kota Ternyata... (Bagian 3)",
+ "format": "vertical",
+ "fps": 30,
+ "captions": false,
+ "mode": "narrator",
+ "render": {
+  "preset": "cpu-vivid"
+ },
+ "voice": {
+  "provider": "import",
+  "language": "id-ID",
+  "align": "none",
+  "paceWpm": [
+   150,
+   165
+  ]
+ },
+ "music": "audio/lofi-beat-loop.mp3",
+ "musicVolume": 0.11,
+ "sound": {
+  "bed": "city",
+  "music": -15
+ },
+ "keys": [
+  "kura-kura",
+  "raksasa",
+  "miring",
+  "lurus",
+  "dengkurnya",
+  "mie"
+ ],
+ "caption": {
+  "words": 1,
+  "y": 0.7
+ },
+ "places": [
+  {
+   "name": "fondasi bawah menara jam hangat terang dengan kura-kura raksasa menopang kota, lalu kota cerah padat kembali lurus",
+   "lines": [
+    "1-23"
+   ],
+   "build": "hand",
+   "models": [],
+   "why": "reveal kura-kura raksasa di bawah kota, Visual QC dan referensi zaylento"
+  }
+ ],
+ "beats": [
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "turun"
+    },
+    {
+     "label": "a2",
+     "word": "fondasi"
+    }
+   ],
+   "line": "Gue turun sendiri ke fondasi kota pagi ini.",
+   "scene": "kotamiring3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "bawah"
+    },
+    {
+     "label": "a2",
+     "word": "gelap"
+    }
+   ],
+   "line": "Di bawah menara ada ruang raksasa gelap.",
+   "scene": "kotamiring3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Dengkurnya"
+    },
+    {
+     "label": "a2",
+     "word": "bergetar"
+    }
+   ],
+   "line": "Dengkurnya membuat seluruh kota bergetar pelan.",
+   "scene": "kotamiring3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "bergetar"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "punggung"
+    },
+    {
+     "label": "a2",
+     "word": "raksasa"
+    }
+   ],
+   "line": "Ternyata kota gue dibangun di atas punggung kura-kura raksasa.",
+   "scene": "kotamiring3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "raksasa"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "tidur"
+    },
+    {
+     "label": "a2",
+     "word": "berdiri"
+    }
+   ],
+   "line": "Kura-kura itu tidur sejak kota ini berdiri.",
+   "scene": "kotamiring3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "miring"
+    },
+    {
+     "label": "a2",
+     "word": "berenang"
+    }
+   ],
+   "line": "Dia miring karena sedang bermimpi berenang.",
+   "scene": "kotamiring3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "kayuhan"
+    },
+    {
+     "label": "a2",
+     "word": "bergoyang"
+    }
+   ],
+   "line": "Setiap kayuhan kakinya, kota ikut bergoyang.",
+   "scene": "kotamiring3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "bergoyang"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Warga"
+    },
+    {
+     "label": "a2",
+     "word": "tahu"
+    }
+   ],
+   "line": "Warga di atas tidak tahu apa-apa.",
+   "scene": "kotamiring3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menahan"
+    },
+    {
+     "label": "a2",
+     "word": "kaki"
+    }
+   ],
+   "line": "Bu Tini masih menahan toples pakai kaki.",
+   "scene": "kotamiring3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menyalahkan"
+    },
+    {
+     "label": "a2",
+     "word": "angin"
+    }
+   ],
+   "line": "Sinta masih menyalahkan angin dari bawah.",
+   "scene": "kotamiring3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "angin"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "tega"
+    },
+    {
+     "label": "a2",
+     "word": "teriakan"
+    }
+   ],
+   "line": "Gue tidak tega membangunkannya dengan teriakan.",
+   "scene": "kotamiring3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "masak"
+    },
+    {
+     "label": "a2",
+     "word": "wangi"
+    }
+   ],
+   "line": "Jadi gue masak mie instan paling wangi.",
+   "scene": "kotamiring3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "bite_crunch",
+     "at": "mie"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Uapnya"
+    },
+    {
+     "label": "a2",
+     "word": "bergerak"
+    }
+   ],
+   "line": "Uapnya naik, hidung raksasa itu bergerak.",
+   "scene": "kotamiring3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "Uapnya"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "mata"
+    },
+    {
+     "label": "a2",
+     "word": "lapangan"
+    }
+   ],
+   "line": "Satu mata terbuka, sebesar lapangan bola.",
+   "scene": "kotamiring3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "terbuka"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "melihat"
+    },
+    {
+     "label": "a2",
+     "word": "kotanya"
+    }
+   ],
+   "line": "Dia melihat gue, lalu melihat kotanya.",
+   "scene": "kotamiring3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "punggungnya"
+    },
+    {
+     "label": "a2",
+     "word": "lurus"
+    }
+   ],
+   "line": "Pelan-pelan, punggungnya kembali lurus lagi.",
+   "scene": "kotamiring3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "lurus"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "meluncur"
+    },
+    {
+     "label": "a2",
+     "word": "pulang"
+    }
+   ],
+   "line": "Rumah-rumah meluncur pulang ke tempatnya masing-masing.",
+   "scene": "kotamiring3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "meluncur"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Warung"
+    },
+    {
+     "label": "a2",
+     "word": "berhenti"
+    }
+   ],
+   "line": "Warung Bu Tini berhenti tepat di tempatnya.",
+   "scene": "kotamiring3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "parkir"
+    },
+    {
+     "label": "a2",
+     "word": "tangan"
+    }
+   ],
+   "line": "Angkot parkir lurus, penumpangnya tepuk tangan.",
+   "scene": "kotamiring3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "crowd_cheer",
+     "at": "tangan"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "berdentang"
+    },
+    {
+     "label": "a2",
+     "word": "normal"
+    }
+   ],
+   "line": "Jam menara berdentang, waktunya kembali normal.",
+   "scene": "kotamiring3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "berdentang"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "maaf"
+    },
+    {
+     "label": "a2",
+     "word": "kedipan"
+    }
+   ],
+   "line": "Kura-kura itu minta maaf lewat kedipan mata.",
+   "scene": "kotamiring3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "kedipan"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "tidur"
+    },
+    {
+     "label": "a2",
+     "word": "lurus"
+    }
+   ],
+   "line": "Lalu dia tidur lagi, punggungnya tetap lurus.",
+   "scene": "kotamiring3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "lurus"
+    },
+    {
+     "label": "a2",
+     "word": "dengkurnya"
+    }
+   ],
+   "line": "Kota akhirnya lurus. Tapi tiap malam, gue dengar dengkurnya.",
+   "scene": "kotamiring3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "dengkurnya"
+    }
+   ]
+  }
+ ]
+}
