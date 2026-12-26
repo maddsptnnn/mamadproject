@@ -1,0 +1,979 @@
+{
+ "provider": "imported-lines",
+ "voice": "23 per-line files",
+ "duration": 61.96,
+ "lines": [
+  {
+   "index": 0,
+   "text": "Kemiringan kota naik lagi pagi ini.",
+   "start": 0,
+   "speechStart": 0.05,
+   "end": 2.102,
+   "words": [
+    {
+     "word": "Kemiringan",
+     "start": 0.05,
+     "end": 0.622
+    },
+    {
+     "word": "kota",
+     "start": 0.622,
+     "end": 0.907
+    },
+    {
+     "word": "naik",
+     "start": 0.907,
+     "end": 1.085
+    },
+    {
+     "word": "lagi",
+     "start": 1.085,
+     "end": 1.371
+    },
+    {
+     "word": "pagi",
+     "start": 1.371,
+     "end": 1.656
+    },
+    {
+     "word": "ini.",
+     "start": 1.656,
+     "end": 2.052
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "text": "Rumah gue bergeser tiga meter semalam.",
+   "start": 2.252,
+   "speechStart": 2.302,
+   "end": 4.51,
+   "words": [
+    {
+     "word": "Rumah",
+     "start": 2.302,
+     "end": 2.617
+    },
+    {
+     "word": "gue",
+     "start": 2.617,
+     "end": 2.793
+    },
+    {
+     "word": "bergeser",
+     "start": 2.793,
+     "end": 3.26
+    },
+    {
+     "word": "tiga",
+     "start": 3.26,
+     "end": 3.562
+    },
+    {
+     "word": "meter",
+     "start": 3.562,
+     "end": 3.877
+    },
+    {
+     "word": "semalam.",
+     "start": 3.877,
+     "end": 4.46
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Gue bangun, pintu kamar menghadap warung.",
+   "start": 4.66,
+   "speechStart": 4.71,
+   "end": 6.915,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 4.71,
+     "end": 4.887
+    },
+    {
+     "word": "bangun,",
+     "start": 4.887,
+     "end": 5.29
+    },
+    {
+     "word": "pintu",
+     "start": 5.29,
+     "end": 5.607
+    },
+    {
+     "word": "kamar",
+     "start": 5.607,
+     "end": 5.924
+    },
+    {
+     "word": "menghadap",
+     "start": 5.924,
+     "end": 6.406
+    },
+    {
+     "word": "warung.",
+     "start": 6.406,
+     "end": 6.865
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Bu Tini menyapa dari jendela dapur gue.",
+   "start": 7.065,
+   "speechStart": 7.115,
+   "end": 9.435,
+   "words": [
+    {
+     "word": "Bu",
+     "start": 7.115,
+     "end": 7.277
+    },
+    {
+     "word": "Tini",
+     "start": 7.277,
+     "end": 7.576
+    },
+    {
+     "word": "menyapa",
+     "start": 7.576,
+     "end": 8.024
+    },
+    {
+     "word": "dari",
+     "start": 8.024,
+     "end": 8.323
+    },
+    {
+     "word": "jendela",
+     "start": 8.323,
+     "end": 8.771
+    },
+    {
+     "word": "dapur",
+     "start": 8.771,
+     "end": 9.083
+    },
+    {
+     "word": "gue.",
+     "start": 9.083,
+     "end": 9.385
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Semua orang mengikat rumahnya pakai tali jemuran.",
+   "start": 9.585,
+   "speechStart": 9.635,
+   "end": 12.028,
+   "words": [
+    {
+     "word": "Semua",
+     "start": 9.635,
+     "end": 9.902
+    },
+    {
+     "word": "orang",
+     "start": 9.902,
+     "end": 10.169
+    },
+    {
+     "word": "mengikat",
+     "start": 10.169,
+     "end": 10.565
+    },
+    {
+     "word": "rumahnya",
+     "start": 10.565,
+     "end": 10.96
+    },
+    {
+     "word": "pakai",
+     "start": 10.96,
+     "end": 11.227
+    },
+    {
+     "word": "tali",
+     "start": 11.227,
+     "end": 11.484
+    },
+    {
+     "word": "jemuran.",
+     "start": 11.484,
+     "end": 11.978
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Tali dari rumah ke pohon, pohon ke tiang.",
+   "start": 12.178,
+   "speechStart": 12.228,
+   "end": 14.517,
+   "words": [
+    {
+     "word": "Tali",
+     "start": 12.228,
+     "end": 12.525
+    },
+    {
+     "word": "dari",
+     "start": 12.525,
+     "end": 12.822
+    },
+    {
+     "word": "rumah",
+     "start": 12.822,
+     "end": 13.131
+    },
+    {
+     "word": "ke",
+     "start": 13.131,
+     "end": 13.291
+    },
+    {
+     "word": "pohon,",
+     "start": 13.291,
+     "end": 13.672
+    },
+    {
+     "word": "pohon",
+     "start": 13.672,
+     "end": 13.981
+    },
+    {
+     "word": "ke",
+     "start": 13.981,
+     "end": 14.142
+    },
+    {
+     "word": "tiang.",
+     "start": 14.142,
+     "end": 14.467
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Angkot diikat ke halte, halte ikut meluncur.",
+   "start": 14.667,
+   "speechStart": 14.717,
+   "end": 17.295,
+   "words": [
+    {
+     "word": "Angkot",
+     "start": 14.717,
+     "end": 15.059
+    },
+    {
+     "word": "diikat",
+     "start": 15.059,
+     "end": 15.402
+    },
+    {
+     "word": "ke",
+     "start": 15.402,
+     "end": 15.572
+    },
+    {
+     "word": "halte,",
+     "start": 15.572,
+     "end": 15.978
+    },
+    {
+     "word": "halte",
+     "start": 15.978,
+     "end": 16.307
+    },
+    {
+     "word": "ikut",
+     "start": 16.307,
+     "end": 16.623
+    },
+    {
+     "word": "meluncur.",
+     "start": 16.623,
+     "end": 17.245
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Penumpang tetap naik, pura-pura tidak terjadi apa-apa.",
+   "start": 17.445,
+   "speechStart": 17.495,
+   "end": 20.288,
+   "words": [
+    {
+     "word": "Penumpang",
+     "start": 17.495,
+     "end": 17.934
+    },
+    {
+     "word": "tetap",
+     "start": 17.934,
+     "end": 18.221
+    },
+    {
+     "word": "naik,",
+     "start": 18.221,
+     "end": 18.461
+    },
+    {
+     "word": "pura-pura",
+     "start": 18.461,
+     "end": 19.002
+    },
+    {
+     "word": "tidak",
+     "start": 19.002,
+     "end": 19.29
+    },
+    {
+     "word": "terjadi",
+     "start": 19.29,
+     "end": 19.705
+    },
+    {
+     "word": "apa-apa.",
+     "start": 19.705,
+     "end": 20.238
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Di sekolah, papan tulis meluncur keluar kelas.",
+   "start": 20.438,
+   "speechStart": 20.488,
+   "end": 22.925,
+   "words": [
+    {
+     "word": "Di",
+     "start": 20.488,
+     "end": 20.641
+    },
+    {
+     "word": "sekolah,",
+     "start": 20.641,
+     "end": 21.132
+    },
+    {
+     "word": "papan",
+     "start": 21.132,
+     "end": 21.426
+    },
+    {
+     "word": "tulis",
+     "start": 21.426,
+     "end": 21.72
+    },
+    {
+     "word": "meluncur",
+     "start": 21.72,
+     "end": 22.155
+    },
+    {
+     "word": "keluar",
+     "start": 22.155,
+     "end": 22.461
+    },
+    {
+     "word": "kelas.",
+     "start": 22.461,
+     "end": 22.875
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Murid-murid mengejar pelajaran sambil berlari miring.",
+   "start": 23.075,
+   "speechStart": 23.125,
+   "end": 25.798,
+   "words": [
+    {
+     "word": "Murid-murid",
+     "start": 23.125,
+     "end": 23.672
+    },
+    {
+     "word": "mengejar",
+     "start": 23.672,
+     "end": 24.094
+    },
+    {
+     "word": "pelajaran",
+     "start": 24.094,
+     "end": 24.629
+    },
+    {
+     "word": "sambil",
+     "start": 24.629,
+     "end": 24.925
+    },
+    {
+     "word": "berlari",
+     "start": 24.925,
+     "end": 25.335
+    },
+    {
+     "word": "miring.",
+     "start": 25.335,
+     "end": 25.748
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Sinta mengikat sepedanya ke pagar sekolah.",
+   "start": 25.948,
+   "speechStart": 25.998,
+   "end": 28.208,
+   "words": [
+    {
+     "word": "Sinta",
+     "start": 25.998,
+     "end": 26.277
+    },
+    {
+     "word": "mengikat",
+     "start": 26.277,
+     "end": 26.691
+    },
+    {
+     "word": "sepedanya",
+     "start": 26.691,
+     "end": 27.216
+    },
+    {
+     "word": "ke",
+     "start": 27.216,
+     "end": 27.361
+    },
+    {
+     "word": "pagar",
+     "start": 27.361,
+     "end": 27.641
+    },
+    {
+     "word": "sekolah.",
+     "start": 27.641,
+     "end": 28.158
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Sepedanya meluncur, pagarnya ikut, sekolahnya menyusul.",
+   "start": 28.358,
+   "speechStart": 28.408,
+   "end": 31.773,
+   "words": [
+    {
+     "word": "Sepedanya",
+     "start": 28.408,
+     "end": 29.027
+    },
+    {
+     "word": "meluncur,",
+     "start": 29.027,
+     "end": 29.59
+    },
+    {
+     "word": "pagarnya",
+     "start": 29.59,
+     "end": 30.077
+    },
+    {
+     "word": "ikut,",
+     "start": 30.077,
+     "end": 30.469
+    },
+    {
+     "word": "sekolahnya",
+     "start": 30.469,
+     "end": 31.101
+    },
+    {
+     "word": "menyusul.",
+     "start": 31.101,
+     "end": 31.723
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Pasar mulai menerima kiriman rumah warga.",
+   "start": 31.923,
+   "speechStart": 31.973,
+   "end": 34.315,
+   "words": [
+    {
+     "word": "Pasar",
+     "start": 31.973,
+     "end": 32.271
+    },
+    {
+     "word": "mulai",
+     "start": 32.271,
+     "end": 32.569
+    },
+    {
+     "word": "menerima",
+     "start": 32.569,
+     "end": 33.117
+    },
+    {
+     "word": "kiriman",
+     "start": 33.117,
+     "end": 33.546
+    },
+    {
+     "word": "rumah",
+     "start": 33.546,
+     "end": 33.844
+    },
+    {
+     "word": "warga.",
+     "start": 33.844,
+     "end": 34.265
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Satu rumah berhenti tepat di lapak sayur.",
+   "start": 34.465,
+   "speechStart": 34.515,
+   "end": 36.718,
+   "words": [
+    {
+     "word": "Satu",
+     "start": 34.515,
+     "end": 34.795
+    },
+    {
+     "word": "rumah",
+     "start": 34.795,
+     "end": 35.087
+    },
+    {
+     "word": "berhenti",
+     "start": 35.087,
+     "end": 35.52
+    },
+    {
+     "word": "tepat",
+     "start": 35.52,
+     "end": 35.812
+    },
+    {
+     "word": "di",
+     "start": 35.812,
+     "end": 35.963
+    },
+    {
+     "word": "lapak",
+     "start": 35.963,
+     "end": 36.255
+    },
+    {
+     "word": "sayur.",
+     "start": 36.255,
+     "end": 36.668
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Pemiliknya belanja tanpa keluar dari jendela.",
+   "start": 36.868,
+   "speechStart": 36.918,
+   "end": 39.378,
+   "words": [
+    {
+     "word": "Pemiliknya",
+     "start": 36.918,
+     "end": 37.481
+    },
+    {
+     "word": "belanja",
+     "start": 37.481,
+     "end": 37.904
+    },
+    {
+     "word": "tanpa",
+     "start": 37.904,
+     "end": 38.198
+    },
+    {
+     "word": "keluar",
+     "start": 38.198,
+     "end": 38.503
+    },
+    {
+     "word": "dari",
+     "start": 38.503,
+     "end": 38.784
+    },
+    {
+     "word": "jendela.",
+     "start": 38.784,
+     "end": 39.328
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Pak satpam mengatur lalu lintas rumah meluncur.",
+   "start": 39.528,
+   "speechStart": 39.578,
+   "end": 42.228,
+   "words": [
+    {
+     "word": "Pak",
+     "start": 39.578,
+     "end": 39.76
+    },
+    {
+     "word": "satpam",
+     "start": 39.76,
+     "end": 40.099
+    },
+    {
+     "word": "mengatur",
+     "start": 40.099,
+     "end": 40.582
+    },
+    {
+     "word": "lalu",
+     "start": 40.582,
+     "end": 40.895
+    },
+    {
+     "word": "lintas",
+     "start": 40.895,
+     "end": 41.235
+    },
+    {
+     "word": "rumah",
+     "start": 41.235,
+     "end": 41.561
+    },
+    {
+     "word": "meluncur.",
+     "start": 41.561,
+     "end": 42.178
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Klakson berbunyi dari rumah yang menyalip angkot.",
+   "start": 42.378,
+   "speechStart": 42.428,
+   "end": 44.768,
+   "words": [
+    {
+     "word": "Klakson",
+     "start": 42.428,
+     "end": 42.735
+    },
+    {
+     "word": "berbunyi",
+     "start": 42.735,
+     "end": 43.156
+    },
+    {
+     "word": "dari",
+     "start": 43.156,
+     "end": 43.429
+    },
+    {
+     "word": "rumah",
+     "start": 43.429,
+     "end": 43.713
+    },
+    {
+     "word": "yang",
+     "start": 43.713,
+     "end": 43.884
+    },
+    {
+     "word": "menyalip",
+     "start": 43.884,
+     "end": 44.305
+    },
+    {
+     "word": "angkot.",
+     "start": 44.305,
+     "end": 44.718
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Gue mengikuti bekas gesekan di jalan kota.",
+   "start": 44.918,
+   "speechStart": 44.968,
+   "end": 47.564,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 44.968,
+     "end": 45.151
+    },
+    {
+     "word": "mengikuti",
+     "start": 45.151,
+     "end": 45.767
+    },
+    {
+     "word": "bekas",
+     "start": 45.767,
+     "end": 46.095
+    },
+    {
+     "word": "gesekan",
+     "start": 46.095,
+     "end": 46.567
+    },
+    {
+     "word": "di",
+     "start": 46.567,
+     "end": 46.737
+    },
+    {
+     "word": "jalan",
+     "start": 46.737,
+     "end": 47.065
+    },
+    {
+     "word": "kota.",
+     "start": 47.065,
+     "end": 47.514
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "text": "Bekasnya menuju menara jam yang paling miring.",
+   "start": 47.714,
+   "speechStart": 47.764,
+   "end": 50.355,
+   "words": [
+    {
+     "word": "Bekasnya",
+     "start": 47.764,
+     "end": 48.238
+    },
+    {
+     "word": "menuju",
+     "start": 48.238,
+     "end": 48.687
+    },
+    {
+     "word": "menara",
+     "start": 48.687,
+     "end": 49.135
+    },
+    {
+     "word": "jam",
+     "start": 49.135,
+     "end": 49.315
+    },
+    {
+     "word": "yang",
+     "start": 49.315,
+     "end": 49.507
+    },
+    {
+     "word": "paling",
+     "start": 49.507,
+     "end": 49.84
+    },
+    {
+     "word": "miring.",
+     "start": 49.84,
+     "end": 50.305
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "text": "Di bawah menara, tanahnya retak membentuk panah.",
+   "start": 50.505,
+   "speechStart": 50.555,
+   "end": 53.025,
+   "words": [
+    {
+     "word": "Di",
+     "start": 50.555,
+     "end": 50.702
+    },
+    {
+     "word": "bawah",
+     "start": 50.702,
+     "end": 50.985
+    },
+    {
+     "word": "menara,",
+     "start": 50.985,
+     "end": 51.445
+    },
+    {
+     "word": "tanahnya",
+     "start": 51.445,
+     "end": 51.864
+    },
+    {
+     "word": "retak",
+     "start": 51.864,
+     "end": 52.146
+    },
+    {
+     "word": "membentuk",
+     "start": 52.146,
+     "end": 52.576
+    },
+    {
+     "word": "panah.",
+     "start": 52.576,
+     "end": 52.975
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "text": "Panahnya menunjuk ke bawah, ke fondasi kota.",
+   "start": 53.175,
+   "speechStart": 53.225,
+   "end": 55.583,
+   "words": [
+    {
+     "word": "Panahnya",
+     "start": 53.225,
+     "end": 53.65
+    },
+    {
+     "word": "menunjuk",
+     "start": 53.65,
+     "end": 54.075
+    },
+    {
+     "word": "ke",
+     "start": 54.075,
+     "end": 54.224
+    },
+    {
+     "word": "bawah,",
+     "start": 54.224,
+     "end": 54.577
+    },
+    {
+     "word": "ke",
+     "start": 54.577,
+     "end": 54.726
+    },
+    {
+     "word": "fondasi",
+     "start": 54.726,
+     "end": 55.139
+    },
+    {
+     "word": "kota.",
+     "start": 55.139,
+     "end": 55.533
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "text": "Sesuatu di bawah sana sedang menarik kota.",
+   "start": 55.733,
+   "speechStart": 55.783,
+   "end": 58.371,
+   "words": [
+    {
+     "word": "Sesuatu",
+     "start": 55.783,
+     "end": 56.253
+    },
+    {
+     "word": "di",
+     "start": 56.253,
+     "end": 56.423
+    },
+    {
+     "word": "bawah",
+     "start": 56.423,
+     "end": 56.749
+    },
+    {
+     "word": "sana",
+     "start": 56.749,
+     "end": 57.063
+    },
+    {
+     "word": "sedang",
+     "start": 57.063,
+     "end": 57.403
+    },
+    {
+     "word": "menarik",
+     "start": 57.403,
+     "end": 57.873
+    },
+    {
+     "word": "kota.",
+     "start": 57.873,
+     "end": 58.321
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "text": "Dan bunyinya... seperti orang mendengkur raksasa.",
+   "start": 58.521,
+   "speechStart": 58.571,
+   "end": 61.36,
+   "words": [
+    {
+     "word": "Dan",
+     "start": 58.571,
+     "end": 58.755
+    },
+    {
+     "word": "bunyinya...",
+     "start": 58.755,
+     "end": 59.389
+    },
+    {
+     "word": "seperti",
+     "start": 59.389,
+     "end": 59.862
+    },
+    {
+     "word": "orang",
+     "start": 59.862,
+     "end": 60.19
+    },
+    {
+     "word": "mendengkur",
+     "start": 60.19,
+     "end": 60.703
+    },
+    {
+     "word": "raksasa.",
+     "start": 60.703,
+     "end": 61.31
+    }
+   ]
+  }
+ ]
+}
