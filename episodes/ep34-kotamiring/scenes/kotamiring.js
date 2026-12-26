@@ -480,8 +480,8 @@ export default {
       S.timbangan.userData.beam.rotation.z=TILT+Math.sin(t*3.4)*0.09
       S.timbangan.userData.needle.rotation.z=Math.sin(t*4.2)*0.5
       put(S.jeruk1,1.8+bp*7.5,3.6-bp*2.6+Math.abs(Math.sin(bp*9))*0.5,3.4,0,1.0); S.jeruk1.rotation.z=-bp*9
-      show(S.ibu,-6.0,0,5.8,18,F(n,['determined','oh','scared'])); gest(S.ibu,16); lean(S.ibu)
-      show(S.mamad,2.8,0,5.0,-16,F(n,['oh','shock','smile'])); gest(S.mamad,-12)
+      show(S.ibu,-4.8,0,5.8,18,F(n,['determined','oh','scared'])); gest(S.ibu,16); lean(S.ibu)
+      show(S.mamad,1.8,0,5.2,-16,F(n,['oh','shock','smile'])); gest(S.mamad,-12)
       mid(-1)
     }else if(k===16){put(S.signPeluit,-1.0,15.2,-5); tiltP(S.signPeluit)
       show(S.satpam,1.8,0,4.2,-10,F(n,['determined','oh','determined']))
@@ -519,7 +519,7 @@ export default {
       S.kota.position.x=3.2+bp*2.4; S.kota.rotation.z=-0.03
       put(S.sungai,8.6,0.1,8.8,0,0.85)
       put(S.angkot,1.5+bp*4.2,0.75,5.8,0,0.95); tiltP(S.angkot)
-      show(S.mamad,-5.4,0,5.0,18,F(n,['oh','scared','shock'])); up(S.mamad,14)
+      show(S.mamad,-3.6,0,5.2,18,F(n,['oh','scared','shock'])); up(S.mamad,14)
       show(S.tini,-9.8,0,4.6,16,F(n,['oh','scared','oh'])); balance(S.tini,12); lean(S.tini)
       wide(-1)
     }else{
