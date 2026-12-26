@@ -442,9 +442,9 @@ export default {
     }else if(k===9){
       put(S.rumah,8.4,0.5,-2.2,0,0.9); tiltP(S.rumah)
       put(S.bola,5.2+bp*3.0,7.4+bp*3.0,0.2,0,0.95); S.bola.rotation.z=-bp*8-6
-      show(S.budi,-8.5+bp*8.0,-0.04,7.0,72,F(n,['determined','oh','determined'])); S.budi.walk(t*7.5,40); lean(S.budi)
-      show(S.dodi,-12.0+bp*8.0,-0.04,4.8,72,F(n,['determined','oh','happy'])); S.dodi.walk(t*7.5+2.4,40); lean(S.dodi)
-      show(S.mamad,2.8,0,5.2,-14,F(n,['oh','shock','smile'])); shrug(S.mamad,-10)
+      show(S.budi,-7.4+bp*6.2,-0.04,7.0,72,F(n,['determined','oh','determined'])); S.budi.walk(t*7.5,40); lean(S.budi)
+      show(S.dodi,-7.6+bp*5.2,-0.04,4.6,72,F(n,['determined','oh','happy'])); S.dodi.walk(t*7.5+2.4,40); lean(S.dodi)
+      show(S.mamad,4.2,0,5.2,-14,F(n,['oh','shock','smile'])); shrug(S.mamad,-10)
       wide(1)
     }else if(k===10){put(S.signJam,-1.0,17.4,-4); tiltP(S.signJam)
       show(S.mamad,-3.6,0,4.8,14,F(n,['oh','shock','scared'])); point(S.mamad,18)
@@ -452,9 +452,9 @@ export default {
       show(S.ibu,-9.2,0,3.2,16,F(n,['oh','shock','oh'])); lookUp(S.ibu,12); lean(S.ibu)
       cam([-3+bp*1.5,7.6,22-bp*1.8],[0,9.6,-2],62)
     }else if(k===11){put(S.signTelat,-1.0,15.2,-5.5); tiltP(S.signTelat)
-      show(S.ibu,-9.5+bp*5.0,-0.04,5.4,68,F(n,['scared','oh','scared'])); S.ibu.walk(t*7.2,38); lean(S.ibu)
-      show(S.budi,-3.5+bp*5.0,-0.04,6.4,68,F(n,['oh','scared','oh'])); S.budi.walk(t*7.2+1.8,38); lean(S.budi)
-      show(S.sinta,2.4+bp*4.2,-0.04,4.6,68,F(n,['scared','oh','determined'])); S.sinta.walk(t*7.2+3.4,38); lean(S.sinta)
+      show(S.ibu,-7.2+bp*4.4,-0.04,5.4,68,F(n,['scared','oh','scared'])); S.ibu.walk(t*7.2,38); lean(S.ibu)
+      show(S.budi,-2.2+bp*4.6,-0.04,6.4,68,F(n,['oh','scared','oh'])); S.budi.walk(t*7.2+1.8,38); lean(S.budi)
+      show(S.sinta,3.4+bp*3.6,-0.04,4.6,68,F(n,['scared','oh','determined'])); S.sinta.walk(t*7.2+3.4,38); lean(S.sinta)
       show(S.mamad,10.6,0,5.0,-18,F(n,['oh','shock','smile'])); shrug(S.mamad,-14)
       wide(-1)
     }else if(k===12){
