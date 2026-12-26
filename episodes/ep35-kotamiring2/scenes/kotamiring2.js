@@ -355,7 +355,7 @@ export default {
       put(S.angkot,-5.5+bp*4.5,0,7.6,0,0.95); S.angkot.rotation.z=-0.035; S.angkot.userData.wheels.forEach(w=>w.rotation.z=-t*1.6)
       put(S.halte,4.8+bp*3.6,0,1.4,0,1); S.halte.rotation.z=-0.05
       put(S.taliB,0.4+bp*4.0,6.2,4.2,0,0.9); S.taliB.rotation.z=-0.04
-      show(S.mamad,-6.4,0,4.4,16,F(n,['oh','shock','oh'])); point(S.mamad,22)
+      show(S.mamad,0.6,0,5.0,16,F(n,['oh','shock','oh'])); point(S.mamad,22)
       cam([-3+bp*2,7.0,21-bp*1.6],[0.5,6.0,1],62)
     }else if(k===7){put(S.signNormal,0,15.2,-6)
       put(S.angkot,-2.5+bp*3.0,0,7.8,0,0.95); S.angkot.rotation.z=-0.035; S.angkot.userData.wheels.forEach(w=>w.rotation.z=-t*1.6)
@@ -367,8 +367,8 @@ export default {
     }else if(k===8){
       put(S.papan,-6.5+bp*6.0,0,1.8,0,1.05); S.papan.rotation.z=-0.05
       S.papan.userData.wheels.forEach(w=>w.rotation.z=-t*3.2)
-      show(S.ibu,6.2,0,4.2,-14,F(n,['oh','shock','scared'])); point(S.ibu,-24)
-      show(S.mamad,-6.6,0,4.8,16,F(n,['oh','shock','oh'])); point(S.mamad,22)
+      show(S.ibu,4.4,0,4.2,-14,F(n,['oh','shock','scared'])); point(S.ibu,-24)
+      show(S.mamad,-4.4,0,4.8,16,F(n,['oh','shock','oh'])); point(S.mamad,22)
       cam([-2+bp*2,6.8,20.5-bp*1.8],[0.5,6.2,0.5],60)
     }else if(k===9){
       put(S.papan,4.5+bp*4.5,0,1.6,0,1.0); S.papan.rotation.z=-0.05
@@ -388,7 +388,7 @@ export default {
       S.sepeda.userData.wheels.forEach(w=>w.rotation.z=-t*3.6)
       put(S.pagar,-0.5+bp*5.0,0,1.6,0,1); S.pagar.rotation.z=-0.045
       put(S.rumahC,8.6+bp*2.4,0,-2.2,0,1.15); S.rumahC.rotation.z=-0.05
-      show(S.sinta,-7.2+bp*2.5,0,4.2,40,F(n,['oh','shock','scared'])); S.sinta.walk(t*7.4,34); breathe(S.sinta,2)
+      show(S.sinta,-4.8+bp*2.0,0,4.2,40,F(n,['oh','shock','scared'])); S.sinta.walk(t*7.4,34); breathe(S.sinta,2)
       cam([-2+bp*2,7.0,21.5-bp*1.6],[0.8,6.0,0.5],62)
     }else if(k===12){put(S.signPasar,-1.0,16.2,-5)
       put(S.lapak,7.8,0,-1.0,0,1.05)
@@ -407,8 +407,8 @@ export default {
       put(S.lapak,6.8,0,-0.8,0,1.05)
       put(S.rumahB,-3.8,0,0.4,0,1.12); S.rumahB.rotation.z=-0.04
       show(S.ibu,-2.0,0,4.0,-12,F(n,['smile','happy','smile'])); gest(S.ibu,-10)
-      show(S.tini,2.6,0,4.8,-12,F(n,['oh','smile','happy'])); gest(S.tini,-10)
-      show(S.mamad,-9.8,0,4.8,16,F(n,['oh','shock','smile'])); shrug(S.mamad,14)
+      show(S.tini,3.8,0,4.8,-12,F(n,['oh','smile','happy'])); gest(S.tini,-10)
+      show(S.mamad,-4.8,0,4.8,16,F(n,['oh','shock','smile'])); shrug(S.mamad,14)
       cam([-2+bp*1.5,6.8,20.5-bp*1.8],[0.3,6.2,0.5],60)
     }else if(k===15){put(S.signLalu,0,16.0,-5.5)
       put(S.rumahA,-9.5+bp*4.0,0,0.2,0,0.98); S.rumahA.rotation.z=-0.05
@@ -420,8 +420,8 @@ export default {
     }else if(k===16){
       put(S.rumahB,-4.5+bp*7.5,0,1.2,0,1.05); S.rumahB.rotation.z=-0.05
       put(S.angkot,-1.0+bp*2.2,0,8.2,0,0.92); S.angkot.rotation.z=-0.03; S.angkot.userData.wheels.forEach(w=>w.rotation.z=-t*1.8)
-      show(S.budi,6.8,0,4.4,-16,F(n,['oh','shock','happy'])); point(S.budi,-22)
-      show(S.mamad,-6.8,0,4.8,16,F(n,['oh','shock','oh'])); point(S.mamad,22)
+      show(S.budi,4.6,0,4.4,-16,F(n,['oh','shock','happy'])); point(S.budi,-22)
+      show(S.mamad,-4.6,0,4.8,16,F(n,['oh','shock','oh'])); point(S.mamad,22)
       cam([-2+bp*2.2,7.0,21-bp*1.6],[0.8,6.0,1],62)
     }else if(k===17){
       put(S.bekas,0,0,3.4)
