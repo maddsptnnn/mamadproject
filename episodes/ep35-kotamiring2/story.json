@@ -1,0 +1,528 @@
+{
+ "title": "Kota Meluncur ke Pasar! (Bagian 2)",
+ "format": "vertical",
+ "fps": 30,
+ "captions": false,
+ "mode": "narrator",
+ "render": {
+  "preset": "cpu-vivid"
+ },
+ "voice": {
+  "provider": "import",
+  "language": "id-ID",
+  "align": "none",
+  "paceWpm": [
+   150,
+   165
+  ]
+ },
+ "music": "audio/lofi-beat-loop.mp3",
+ "musicVolume": 0.11,
+ "sound": {
+  "bed": "city",
+  "music": -15
+ },
+ "keys": [
+  "miring",
+  "meluncur",
+  "rumah",
+  "tali",
+  "pasar",
+  "menara",
+  "fondasi"
+ ],
+ "caption": {
+  "words": 1,
+  "y": 0.7
+ },
+ "places": [
+  {
+   "name": "jalan kota cerah padat berlapis miring, rumah meluncur terikat tali jemuran, sekolah, pasar lapak sayur, menara jam miring",
+   "lines": [
+    "1-23"
+   ],
+   "build": "hand",
+   "models": [],
+   "why": "kota makin miring, rumah meluncur ke pasar, Visual QC dan referensi zaylento"
+  }
+ ],
+ "beats": [
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Kemiringan"
+    },
+    {
+     "label": "a2",
+     "word": "naik"
+    }
+   ],
+   "line": "Kemiringan kota naik lagi pagi ini.",
+   "scene": "kotamiring2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "naik"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "bergeser"
+    },
+    {
+     "label": "a2",
+     "word": "tiga"
+    }
+   ],
+   "line": "Rumah gue bergeser tiga meter semalam.",
+   "scene": "kotamiring2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "bergeser"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "bangun"
+    },
+    {
+     "label": "a2",
+     "word": "menghadap"
+    }
+   ],
+   "line": "Gue bangun, pintu kamar menghadap warung.",
+   "scene": "kotamiring2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "bangun"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menyapa"
+    },
+    {
+     "label": "a2",
+     "word": "jendela"
+    }
+   ],
+   "line": "Bu Tini menyapa dari jendela dapur gue.",
+   "scene": "kotamiring2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "menyapa"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "mengikat"
+    },
+    {
+     "label": "a2",
+     "word": "tali"
+    }
+   ],
+   "line": "Semua orang mengikat rumahnya pakai tali jemuran.",
+   "scene": "kotamiring2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "mengikat"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Tali"
+    },
+    {
+     "label": "a2",
+     "word": "pohon"
+    }
+   ],
+   "line": "Tali dari rumah ke pohon, pohon ke tiang.",
+   "scene": "kotamiring2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "diikat"
+    },
+    {
+     "label": "a2",
+     "word": "meluncur"
+    }
+   ],
+   "line": "Angkot diikat ke halte, halte ikut meluncur.",
+   "scene": "kotamiring2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "meluncur"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "naik"
+    },
+    {
+     "label": "a2",
+     "word": "pura-pura"
+    }
+   ],
+   "line": "Penumpang tetap naik, pura-pura tidak terjadi apa-apa.",
+   "scene": "kotamiring2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "naik"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "papan"
+    },
+    {
+     "label": "a2",
+     "word": "meluncur"
+    }
+   ],
+   "line": "Di sekolah, papan tulis meluncur keluar kelas.",
+   "scene": "kotamiring2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "meluncur"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "mengejar"
+    },
+    {
+     "label": "a2",
+     "word": "miring"
+    }
+   ],
+   "line": "Murid-murid mengejar pelajaran sambil berlari miring.",
+   "scene": "kotamiring2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "mengejar"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "mengikat"
+    },
+    {
+     "label": "a2",
+     "word": "pagar"
+    }
+   ],
+   "line": "Sinta mengikat sepedanya ke pagar sekolah.",
+   "scene": "kotamiring2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "mengikat"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "meluncur"
+    },
+    {
+     "label": "a2",
+     "word": "menyusul"
+    }
+   ],
+   "line": "Sepedanya meluncur, pagarnya ikut, sekolahnya menyusul.",
+   "scene": "kotamiring2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "meluncur"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Pasar"
+    },
+    {
+     "label": "a2",
+     "word": "kiriman"
+    }
+   ],
+   "line": "Pasar mulai menerima kiriman rumah warga.",
+   "scene": "kotamiring2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "crowd_cheer",
+     "at": "kiriman"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "berhenti"
+    },
+    {
+     "label": "a2",
+     "word": "lapak"
+    }
+   ],
+   "line": "Satu rumah berhenti tepat di lapak sayur.",
+   "scene": "kotamiring2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "berhenti"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "belanja"
+    },
+    {
+     "label": "a2",
+     "word": "jendela"
+    }
+   ],
+   "line": "Pemiliknya belanja tanpa keluar dari jendela.",
+   "scene": "kotamiring2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "cash",
+     "at": "belanja"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "mengatur"
+    },
+    {
+     "label": "a2",
+     "word": "meluncur"
+    }
+   ],
+   "line": "Pak satpam mengatur lalu lintas rumah meluncur.",
+   "scene": "kotamiring2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "police_whistle",
+     "at": "mengatur"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Klakson"
+    },
+    {
+     "label": "a2",
+     "word": "menyalip"
+    }
+   ],
+   "line": "Klakson berbunyi dari rumah yang menyalip angkot.",
+   "scene": "kotamiring2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "car_horn",
+     "at": "Klakson"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "mengikuti"
+    },
+    {
+     "label": "a2",
+     "word": "gesekan"
+    }
+   ],
+   "line": "Gue mengikuti bekas gesekan di jalan kota.",
+   "scene": "kotamiring2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "mengikuti"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menuju"
+    },
+    {
+     "label": "a2",
+     "word": "miring"
+    }
+   ],
+   "line": "Bekasnya menuju menara jam yang paling miring.",
+   "scene": "kotamiring2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "miring"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "retak"
+    },
+    {
+     "label": "a2",
+     "word": "panah"
+    }
+   ],
+   "line": "Di bawah menara, tanahnya retak membentuk panah.",
+   "scene": "kotamiring2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "retak"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menunjuk"
+    },
+    {
+     "label": "a2",
+     "word": "fondasi"
+    }
+   ],
+   "line": "Panahnya menunjuk ke bawah, ke fondasi kota.",
+   "scene": "kotamiring2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "panah"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "bawah"
+    },
+    {
+     "label": "a2",
+     "word": "menarik"
+    }
+   ],
+   "line": "Sesuatu di bawah sana sedang menarik kota.",
+   "scene": "kotamiring2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "menarik"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "bunyinya"
+    },
+    {
+     "label": "a2",
+     "word": "mendengkur"
+    }
+   ],
+   "line": "Dan bunyinya... seperti orang mendengkur raksasa.",
+   "scene": "kotamiring2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "mendengkur"
+    }
+   ]
+  }
+ ]
+}
