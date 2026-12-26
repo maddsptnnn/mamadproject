@@ -443,7 +443,7 @@ export default {
       put(S.rumah,8.4,0.5,-2.2,0,0.9); tiltP(S.rumah)
       put(S.bola,5.2+bp*3.0,7.4+bp*3.0,0.2,0,0.95); S.bola.rotation.z=-bp*8-6
       show(S.budi,-7.4+bp*6.2,-0.04,7.0,72,F(n,['determined','oh','determined'])); S.budi.walk(t*7.5,40); lean(S.budi)
-      show(S.dodi,-7.6+bp*5.2,-0.04,4.6,72,F(n,['determined','oh','happy'])); S.dodi.walk(t*7.5+2.4,40); lean(S.dodi)
+      show(S.dodi,-6.4+bp*4.6,-0.04,3.6,72,F(n,['determined','oh','happy'])); S.dodi.walk(t*7.5+2.4,40); lean(S.dodi)
       show(S.mamad,4.2,0,5.2,-14,F(n,['oh','shock','smile'])); shrug(S.mamad,-10)
       wide(1)
     }else if(k===10){put(S.signJam,-1.0,17.4,-4); tiltP(S.signJam)
