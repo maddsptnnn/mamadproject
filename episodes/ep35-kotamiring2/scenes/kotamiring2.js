@@ -406,9 +406,9 @@ export default {
     }else if(k===14){
       put(S.lapak,6.8,0,-0.8,0,1.05)
       put(S.rumahB,-3.8,0,0.4,0,1.12); S.rumahB.rotation.z=-0.04
-      show(S.ibu,-2.0,0,4.0,-12,F(n,['smile','happy','smile'])); gest(S.ibu,-10)
+      show(S.ibu,-1.4,0,4.0,-12,F(n,['smile','happy','smile'])); gest(S.ibu,-10)
       show(S.tini,3.8,0,4.8,-12,F(n,['oh','smile','happy'])); gest(S.tini,-10)
-      show(S.mamad,-4.8,0,4.8,16,F(n,['oh','shock','smile'])); shrug(S.mamad,14)
+      show(S.mamad,-5.6,0,5.4,16,F(n,['oh','shock','smile'])); shrug(S.mamad,14)
       cam([-2+bp*1.5,6.8,20.5-bp*1.8],[0.3,6.2,0.5],60)
     }else if(k===15){put(S.signLalu,0,16.0,-5.5)
       put(S.rumahA,-9.5+bp*4.0,0,0.2,0,0.98); S.rumahA.rotation.z=-0.05
