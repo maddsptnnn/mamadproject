@@ -1,0 +1,974 @@
+{
+ "provider": "imported-lines",
+ "voice": "23 per-line files",
+ "duration": 62.324,
+ "lines": [
+  {
+   "index": 0,
+   "text": "Gue turun sendiri ke fondasi kota pagi ini.",
+   "start": 0,
+   "speechStart": 0.05,
+   "end": 2.366,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 0.05,
+     "end": 0.204
+    },
+    {
+     "word": "turun",
+     "start": 0.204,
+     "end": 0.48
+    },
+    {
+     "word": "sendiri",
+     "start": 0.48,
+     "end": 0.878
+    },
+    {
+     "word": "ke",
+     "start": 0.878,
+     "end": 1.021
+    },
+    {
+     "word": "fondasi",
+     "start": 1.021,
+     "end": 1.419
+    },
+    {
+     "word": "kota",
+     "start": 1.419,
+     "end": 1.684
+    },
+    {
+     "word": "pagi",
+     "start": 1.684,
+     "end": 1.949
+    },
+    {
+     "word": "ini.",
+     "start": 1.949,
+     "end": 2.316
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "text": "Di bawah menara ada ruang raksasa gelap.",
+   "start": 2.516,
+   "speechStart": 2.566,
+   "end": 5.045,
+   "words": [
+    {
+     "word": "Di",
+     "start": 2.566,
+     "end": 2.738
+    },
+    {
+     "word": "bawah",
+     "start": 2.738,
+     "end": 3.069
+    },
+    {
+     "word": "menara",
+     "start": 3.069,
+     "end": 3.533
+    },
+    {
+     "word": "ada",
+     "start": 3.533,
+     "end": 3.838
+    },
+    {
+     "word": "ruang",
+     "start": 3.838,
+     "end": 4.05
+    },
+    {
+     "word": "raksasa",
+     "start": 4.05,
+     "end": 4.527
+    },
+    {
+     "word": "gelap.",
+     "start": 4.527,
+     "end": 4.995
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Dengkurnya membuat seluruh kota bergetar pelan.",
+   "start": 5.195,
+   "speechStart": 5.245,
+   "end": 7.615,
+   "words": [
+    {
+     "word": "Dengkurnya",
+     "start": 5.245,
+     "end": 5.701
+    },
+    {
+     "word": "membuat",
+     "start": 5.701,
+     "end": 6.018
+    },
+    {
+     "word": "seluruh",
+     "start": 6.018,
+     "end": 6.439
+    },
+    {
+     "word": "kota",
+     "start": 6.439,
+     "end": 6.719
+    },
+    {
+     "word": "bergetar",
+     "start": 6.719,
+     "end": 7.152
+    },
+    {
+     "word": "pelan.",
+     "start": 7.152,
+     "end": 7.565
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Ternyata kota gue dibangun di atas punggung kura-kura raksasa.",
+   "start": 7.765,
+   "speechStart": 7.815,
+   "end": 11.219,
+   "words": [
+    {
+     "word": "Ternyata",
+     "start": 7.815,
+     "end": 8.274
+    },
+    {
+     "word": "kota",
+     "start": 8.274,
+     "end": 8.572
+    },
+    {
+     "word": "gue",
+     "start": 8.572,
+     "end": 8.746
+    },
+    {
+     "word": "dibangun",
+     "start": 8.746,
+     "end": 9.205
+    },
+    {
+     "word": "di",
+     "start": 9.205,
+     "end": 9.366
+    },
+    {
+     "word": "atas",
+     "start": 9.366,
+     "end": 9.663
+    },
+    {
+     "word": "punggung",
+     "start": 9.663,
+     "end": 10.011
+    },
+    {
+     "word": "kura-kura",
+     "start": 10.011,
+     "end": 10.595
+    },
+    {
+     "word": "raksasa.",
+     "start": 10.595,
+     "end": 11.169
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Kura-kura itu tidur sejak kota ini berdiri.",
+   "start": 11.369,
+   "speechStart": 11.419,
+   "end": 13.7,
+   "words": [
+    {
+     "word": "Kura-kura",
+     "start": 11.419,
+     "end": 11.911
+    },
+    {
+     "word": "itu",
+     "start": 11.911,
+     "end": 12.151
+    },
+    {
+     "word": "tidur",
+     "start": 12.151,
+     "end": 12.413
+    },
+    {
+     "word": "sejak",
+     "start": 12.413,
+     "end": 12.674
+    },
+    {
+     "word": "kota",
+     "start": 12.674,
+     "end": 12.925
+    },
+    {
+     "word": "ini",
+     "start": 12.925,
+     "end": 13.166
+    },
+    {
+     "word": "berdiri.",
+     "start": 13.166,
+     "end": 13.65
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Dia miring karena sedang bermimpi berenang.",
+   "start": 13.85,
+   "speechStart": 13.9,
+   "end": 16.409,
+   "words": [
+    {
+     "word": "Dia",
+     "start": 13.9,
+     "end": 14.086
+    },
+    {
+     "word": "miring",
+     "start": 14.086,
+     "end": 14.431
+    },
+    {
+     "word": "karena",
+     "start": 14.431,
+     "end": 14.895
+    },
+    {
+     "word": "sedang",
+     "start": 14.895,
+     "end": 15.241
+    },
+    {
+     "word": "bermimpi",
+     "start": 15.241,
+     "end": 15.732
+    },
+    {
+     "word": "berenang.",
+     "start": 15.732,
+     "end": 16.359
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Setiap kayuhan kakinya, kota ikut bergoyang.",
+   "start": 16.559,
+   "speechStart": 16.609,
+   "end": 19.188,
+   "words": [
+    {
+     "word": "Setiap",
+     "start": 16.609,
+     "end": 16.938
+    },
+    {
+     "word": "kayuhan",
+     "start": 16.938,
+     "end": 17.393
+    },
+    {
+     "word": "kakinya,",
+     "start": 17.393,
+     "end": 17.921
+    },
+    {
+     "word": "kota",
+     "start": 17.921,
+     "end": 18.224
+    },
+    {
+     "word": "ikut",
+     "start": 18.224,
+     "end": 18.528
+    },
+    {
+     "word": "bergoyang.",
+     "start": 18.528,
+     "end": 19.138
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Warga di atas tidak tahu apa-apa.",
+   "start": 19.338,
+   "speechStart": 19.388,
+   "end": 21.587,
+   "words": [
+    {
+     "word": "Warga",
+     "start": 19.388,
+     "end": 19.73
+    },
+    {
+     "word": "di",
+     "start": 19.73,
+     "end": 19.907
+    },
+    {
+     "word": "atas",
+     "start": 19.907,
+     "end": 20.235
+    },
+    {
+     "word": "tidak",
+     "start": 20.235,
+     "end": 20.577
+    },
+    {
+     "word": "tahu",
+     "start": 20.577,
+     "end": 20.904
+    },
+    {
+     "word": "apa-apa.",
+     "start": 20.904,
+     "end": 21.537
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Bu Tini masih menahan toples pakai kaki.",
+   "start": 21.737,
+   "speechStart": 21.787,
+   "end": 24.017,
+   "words": [
+    {
+     "word": "Bu",
+     "start": 21.787,
+     "end": 21.941
+    },
+    {
+     "word": "Tini",
+     "start": 21.941,
+     "end": 22.227
+    },
+    {
+     "word": "masih",
+     "start": 22.227,
+     "end": 22.524
+    },
+    {
+     "word": "menahan",
+     "start": 22.524,
+     "end": 22.953
+    },
+    {
+     "word": "toples",
+     "start": 22.953,
+     "end": 23.262
+    },
+    {
+     "word": "pakai",
+     "start": 23.262,
+     "end": 23.559
+    },
+    {
+     "word": "kaki.",
+     "start": 23.559,
+     "end": 23.967
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Sinta masih menyalahkan angin dari bawah.",
+   "start": 24.167,
+   "speechStart": 24.217,
+   "end": 26.382,
+   "words": [
+    {
+     "word": "Sinta",
+     "start": 24.217,
+     "end": 24.507
+    },
+    {
+     "word": "masih",
+     "start": 24.507,
+     "end": 24.797
+    },
+    {
+     "word": "menyalahkan",
+     "start": 24.797,
+     "end": 25.354
+    },
+    {
+     "word": "angin",
+     "start": 25.354,
+     "end": 25.644
+    },
+    {
+     "word": "dari",
+     "start": 25.644,
+     "end": 25.922
+    },
+    {
+     "word": "bawah.",
+     "start": 25.922,
+     "end": 26.332
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Gue tidak tega membangunkannya dengan teriakan.",
+   "start": 26.532,
+   "speechStart": 26.582,
+   "end": 29.185,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 26.582,
+     "end": 26.766
+    },
+    {
+     "word": "tidak",
+     "start": 26.766,
+     "end": 27.097
+    },
+    {
+     "word": "tega",
+     "start": 27.097,
+     "end": 27.413
+    },
+    {
+     "word": "membangunkannya",
+     "start": 27.413,
+     "end": 28.167
+    },
+    {
+     "word": "dengan",
+     "start": 28.167,
+     "end": 28.51
+    },
+    {
+     "word": "teriakan.",
+     "start": 28.51,
+     "end": 29.135
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Jadi gue masak mie instan paling wangi.",
+   "start": 29.335,
+   "speechStart": 29.385,
+   "end": 31.668,
+   "words": [
+    {
+     "word": "Jadi",
+     "start": 29.385,
+     "end": 29.711
+    },
+    {
+     "word": "gue",
+     "start": 29.711,
+     "end": 29.901
+    },
+    {
+     "word": "masak",
+     "start": 29.901,
+     "end": 30.241
+    },
+    {
+     "word": "mie",
+     "start": 30.241,
+     "end": 30.431
+    },
+    {
+     "word": "instan",
+     "start": 30.431,
+     "end": 30.785
+    },
+    {
+     "word": "paling",
+     "start": 30.785,
+     "end": 31.139
+    },
+    {
+     "word": "wangi.",
+     "start": 31.139,
+     "end": 31.618
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Uapnya naik, hidung raksasa itu bergerak.",
+   "start": 31.818,
+   "speechStart": 31.868,
+   "end": 34.227,
+   "words": [
+    {
+     "word": "Uapnya",
+     "start": 31.868,
+     "end": 32.203
+    },
+    {
+     "word": "naik,",
+     "start": 32.203,
+     "end": 32.471
+    },
+    {
+     "word": "hidung",
+     "start": 32.471,
+     "end": 32.807
+    },
+    {
+     "word": "raksasa",
+     "start": 32.807,
+     "end": 33.271
+    },
+    {
+     "word": "itu",
+     "start": 33.271,
+     "end": 33.567
+    },
+    {
+     "word": "bergerak.",
+     "start": 33.567,
+     "end": 34.177
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Satu mata terbuka, sebesar lapangan bola.",
+   "start": 34.377,
+   "speechStart": 34.427,
+   "end": 37.023,
+   "words": [
+    {
+     "word": "Satu",
+     "start": 34.427,
+     "end": 34.737
+    },
+    {
+     "word": "mata",
+     "start": 34.737,
+     "end": 35.047
+    },
+    {
+     "word": "terbuka,",
+     "start": 35.047,
+     "end": 35.587
+    },
+    {
+     "word": "sebesar",
+     "start": 35.587,
+     "end": 36.052
+    },
+    {
+     "word": "lapangan",
+     "start": 36.052,
+     "end": 36.531
+    },
+    {
+     "word": "bola.",
+     "start": 36.531,
+     "end": 36.973
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Dia melihat gue, lalu melihat kotanya.",
+   "start": 37.173,
+   "speechStart": 37.223,
+   "end": 39.467,
+   "words": [
+    {
+     "word": "Dia",
+     "start": 37.223,
+     "end": 37.398
+    },
+    {
+     "word": "melihat",
+     "start": 37.398,
+     "end": 37.846
+    },
+    {
+     "word": "gue,",
+     "start": 37.846,
+     "end": 38.093
+    },
+    {
+     "word": "lalu",
+     "start": 38.093,
+     "end": 38.392
+    },
+    {
+     "word": "melihat",
+     "start": 38.392,
+     "end": 38.84
+    },
+    {
+     "word": "kotanya.",
+     "start": 38.84,
+     "end": 39.417
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Pelan-pelan, punggungnya kembali lurus lagi.",
+   "start": 39.617,
+   "speechStart": 39.667,
+   "end": 42.144,
+   "words": [
+    {
+     "word": "Pelan-pelan,",
+     "start": 39.667,
+     "end": 40.352
+    },
+    {
+     "word": "punggungnya",
+     "start": 40.352,
+     "end": 40.858
+    },
+    {
+     "word": "kembali",
+     "start": 40.858,
+     "end": 41.325
+    },
+    {
+     "word": "lurus",
+     "start": 41.325,
+     "end": 41.649
+    },
+    {
+     "word": "lagi.",
+     "start": 41.649,
+     "end": 42.094
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Rumah-rumah meluncur pulang ke tempatnya masing-masing.",
+   "start": 42.294,
+   "speechStart": 42.344,
+   "end": 44.995,
+   "words": [
+    {
+     "word": "Rumah-rumah",
+     "start": 42.344,
+     "end": 42.913
+    },
+    {
+     "word": "meluncur",
+     "start": 42.913,
+     "end": 43.352
+    },
+    {
+     "word": "pulang",
+     "start": 43.352,
+     "end": 43.661
+    },
+    {
+     "word": "ke",
+     "start": 43.661,
+     "end": 43.814
+    },
+    {
+     "word": "tempatnya",
+     "start": 43.814,
+     "end": 44.265
+    },
+    {
+     "word": "masing-masing.",
+     "start": 44.265,
+     "end": 44.945
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Warung Bu Tini berhenti tepat di tempatnya.",
+   "start": 45.145,
+   "speechStart": 45.195,
+   "end": 47.408,
+   "words": [
+    {
+     "word": "Warung",
+     "start": 45.195,
+     "end": 45.497
+    },
+    {
+     "word": "Bu",
+     "start": 45.497,
+     "end": 45.648
+    },
+    {
+     "word": "Tini",
+     "start": 45.648,
+     "end": 45.926
+    },
+    {
+     "word": "berhenti",
+     "start": 45.926,
+     "end": 46.356
+    },
+    {
+     "word": "tepat",
+     "start": 46.356,
+     "end": 46.646
+    },
+    {
+     "word": "di",
+     "start": 46.646,
+     "end": 46.797
+    },
+    {
+     "word": "tempatnya.",
+     "start": 46.797,
+     "end": 47.358
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "text": "Angkot parkir lurus, penumpangnya tepuk tangan.",
+   "start": 47.558,
+   "speechStart": 47.608,
+   "end": 50.169,
+   "words": [
+    {
+     "word": "Angkot",
+     "start": 47.608,
+     "end": 47.948
+    },
+    {
+     "word": "parkir",
+     "start": 47.948,
+     "end": 48.288
+    },
+    {
+     "word": "lurus,",
+     "start": 48.288,
+     "end": 48.69
+    },
+    {
+     "word": "penumpangnya",
+     "start": 48.69,
+     "end": 49.318
+    },
+    {
+     "word": "tepuk",
+     "start": 49.318,
+     "end": 49.645
+    },
+    {
+     "word": "tangan.",
+     "start": 49.645,
+     "end": 50.119
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "text": "Jam menara berdentang, waktunya kembali normal.",
+   "start": 50.319,
+   "speechStart": 50.369,
+   "end": 52.876,
+   "words": [
+    {
+     "word": "Jam",
+     "start": 50.369,
+     "end": 50.539
+    },
+    {
+     "word": "menara",
+     "start": 50.539,
+     "end": 50.964
+    },
+    {
+     "word": "berdentang,",
+     "start": 50.964,
+     "end": 51.497
+    },
+    {
+     "word": "waktunya",
+     "start": 51.497,
+     "end": 51.947
+    },
+    {
+     "word": "kembali",
+     "start": 51.947,
+     "end": 52.385
+    },
+    {
+     "word": "normal.",
+     "start": 52.385,
+     "end": 52.826
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "text": "Kura-kura itu minta maaf lewat kedipan mata.",
+   "start": 53.026,
+   "speechStart": 53.076,
+   "end": 55.385,
+   "words": [
+    {
+     "word": "Kura-kura",
+     "start": 53.076,
+     "end": 53.593
+    },
+    {
+     "word": "itu",
+     "start": 53.593,
+     "end": 53.846
+    },
+    {
+     "word": "minta",
+     "start": 53.846,
+     "end": 54.121
+    },
+    {
+     "word": "maaf",
+     "start": 54.121,
+     "end": 54.286
+    },
+    {
+     "word": "lewat",
+     "start": 54.286,
+     "end": 54.562
+    },
+    {
+     "word": "kedipan",
+     "start": 54.562,
+     "end": 54.958
+    },
+    {
+     "word": "mata.",
+     "start": 54.958,
+     "end": 55.335
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "text": "Lalu dia tidur lagi, punggungnya tetap lurus.",
+   "start": 55.535,
+   "speechStart": 55.585,
+   "end": 57.974,
+   "words": [
+    {
+     "word": "Lalu",
+     "start": 55.585,
+     "end": 55.877
+    },
+    {
+     "word": "dia",
+     "start": 55.877,
+     "end": 56.047
+    },
+    {
+     "word": "tidur",
+     "start": 56.047,
+     "end": 56.352
+    },
+    {
+     "word": "lagi,",
+     "start": 56.352,
+     "end": 56.715
+    },
+    {
+     "word": "punggungnya",
+     "start": 56.715,
+     "end": 57.19
+    },
+    {
+     "word": "tetap",
+     "start": 57.19,
+     "end": 57.494
+    },
+    {
+     "word": "lurus.",
+     "start": 57.494,
+     "end": 57.924
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "text": "Kota akhirnya lurus. Tapi tiap malam, gue dengar dengkurnya.",
+   "start": 58.124,
+   "speechStart": 58.174,
+   "end": 61.724,
+   "words": [
+    {
+     "word": "Kota",
+     "start": 58.174,
+     "end": 58.504
+    },
+    {
+     "word": "akhirnya",
+     "start": 58.504,
+     "end": 59.014
+    },
+    {
+     "word": "lurus.",
+     "start": 59.014,
+     "end": 59.499
+    },
+    {
+     "word": "Tapi",
+     "start": 59.499,
+     "end": 59.829
+    },
+    {
+     "word": "tiap",
+     "start": 59.829,
+     "end": 60.036
+    },
+    {
+     "word": "malam,",
+     "start": 60.036,
+     "end": 60.459
+    },
+    {
+     "word": "gue",
+     "start": 60.459,
+     "end": 60.652
+    },
+    {
+     "word": "dengar",
+     "start": 60.652,
+     "end": 61.01
+    },
+    {
+     "word": "dengkurnya.",
+     "start": 61.01,
+     "end": 61.674
+    }
+   ]
+  }
+ ]
+}
