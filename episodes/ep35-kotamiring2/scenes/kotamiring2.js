@@ -250,8 +250,8 @@ export default {
     S.angkot=angkot(); scene.add(S.angkot)
     S.motor=motor(); scene.add(S.motor)
     S.kucing=kucing(); scene.add(S.kucing)
-    S.rumahA=rumahGeser('#ffe2a8','#b03a2e','RUMAH MAMAD'); scene.add(S.rumahA)
-    S.rumahB=rumahGeser('#a0c8e8','#31556e','RUMAH WARGA'); scene.add(S.rumahB)
+    S.rumahA=rumahGeser('#ffe2a8','#b03a2e','MAMAD'); scene.add(S.rumahA)
+    S.rumahB=rumahGeser('#a0c8e8','#31556e','WARGA'); scene.add(S.rumahB)
     S.rumahC=rumahGeser('#f2d38a','#2e7d4f',null); scene.add(S.rumahC)
     S.taliA=taliJemuran(12); scene.add(S.taliA)
     S.taliB=taliJemuran(10); scene.add(S.taliB)
@@ -355,7 +355,7 @@ export default {
       put(S.angkot,-3.2+bp*3.6,0,6.6,0,0.85); S.angkot.rotation.z=-0.035; S.angkot.userData.wheels.forEach(w=>w.rotation.z=-t*1.6)
       put(S.halte,4.6+bp*2.6,0,1.4,0,0.95); S.halte.rotation.z=-0.05
       put(S.taliB,0.4+bp*4.0,6.2,4.2,0,0.9); S.taliB.rotation.z=-0.04
-      show(S.mamad,-4.7,0,4.6,16,F(n,['oh','shock','oh'])); point(S.mamad,22)
+      show(S.mamad,3.1,0,5.2,-14,F(n,['oh','shock','oh'])); point(S.mamad,-22)
       cam([-3+bp*2,7.0,21-bp*1.6],[0.5,6.0,1],62)
     }else if(k===7){put(S.signNormal,0,15.2,-6)
       put(S.angkot,-4.6+bp*2.4,0,7.0,0,0.85); S.angkot.rotation.z=-0.035; S.angkot.userData.wheels.forEach(w=>w.rotation.z=-t*1.6)
@@ -381,7 +381,6 @@ export default {
       put(S.sepeda,1.4,0,3.2,0,0.9); S.sepeda.rotation.z=-0.05
       put(S.taliB,3.4,4.6,2.2,0,0.62); S.taliB.rotation.z=-0.1
       show(S.sinta,-3.4,0,4.8,16,F(n,['determined','oh','smile'])); pull(S.sinta,14)
-      show(S.mamad,-6.4,0,4.6,16,F(n,['oh','smile','oh'])); gest(S.mamad,14)
       wide(-1)
     }else if(k===11){
       put(S.sepeda,-6.5+bp*5.5,0,5.6,0,1.0); S.sepeda.rotation.z=-0.06
@@ -433,7 +432,7 @@ export default {
       put(S.menara,4.6,0,-4.5,0,0.88); S.menara.rotation.z=-0.13
       put(S.bekas,-3.5,0,3.6,0,0.9)
       show(S.mamad,-3.6,0,5.0,16,F(n,['oh','shock','scared'])); point(S.mamad,24)
-      show(S.sinta,-6.6,0,4.2,16,F(n,['oh','shock','oh'])); lean(S.sinta,14,10)
+      show(S.sinta,-7.8,0,4.2,16,F(n,['oh','shock','oh'])); lean(S.sinta,14,10)
       cam([-3+bp*1.5,7.2,22-bp*1.8],[0.6,7.2,-1],62)
     }else if(k===19){put(S.signPanah,0,15.4,-6)
       put(S.menara,6.8,0,-5.5,0,0.82); S.menara.rotation.z=-0.13
