@@ -360,9 +360,9 @@ export default {
     }else if(k===7){put(S.signNormal,0,15.2,-6)
       put(S.angkot,-4.6+bp*2.4,0,7.0,0,0.85); S.angkot.rotation.z=-0.035; S.angkot.userData.wheels.forEach(w=>w.rotation.z=-t*1.6)
       put(S.halte,6.2+bp*1.8,0,1.2,0,0.92); S.halte.rotation.z=-0.05
-      show(S.ibu,-0.6+bp*1.4,0,4.4,40,F(n,['smile','oh','smile'])); S.ibu.walk(t*6.4,30); breathe(S.ibu,1)
+      show(S.ibu,0.3+bp*1.2,0,4.4,40,F(n,['smile','oh','smile'])); S.ibu.walk(t*6.4,30); breathe(S.ibu,1)
       show(S.budi,3.7,0,4.6,-10,F(n,['smile','oh','happy'])); gest(S.budi,-8)
-      show(S.mamad,-4.9,0,5.4,16,F(n,['oh','shock','oh'])); shrug(S.mamad,14)
+      show(S.mamad,-5.9,0,5.6,16,F(n,['oh','shock','oh'])); shrug(S.mamad,14)
       wide(1)
     }else if(k===8){
       put(S.papan,-6.5+bp*6.0,0,1.8,0,1.05); S.papan.rotation.z=-0.05
