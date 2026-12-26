@@ -472,7 +472,7 @@ export default {
     }else if(k===14){put(S.signAntre,-1.0,16.6,-4.5); tiltP(S.signAntre)
       put(S.lapak,-6.8,0.4,-1.2,0,0.95); tiltP(S.lapak)
       put(S.jeruk,1.5+bp*2.2,0.1,4.6)
-      show(S.ibu,-5.4,0,5.6,10,F(n,['oh','shock','oh'])); balance(S.ibu,8); lean(S.ibu)
+      show(S.ibu,-9.8,0,5.6,10,F(n,['oh','shock','oh'])); balance(S.ibu,8); lean(S.ibu)
       show(S.mamad,6.4,0,5.0,-16,F(n,['oh','shock','smile'])); point(S.mamad,-20)
       cam([-3+bp*1.8,7.0,22-bp*1.8],[0,6.6,0],62)
     }else if(k===15){
