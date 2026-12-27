@@ -1,0 +1,1019 @@
+{
+ "provider": "imported-lines",
+ "voice": "23 per-line files",
+ "duration": 65.44,
+ "lines": [
+  {
+   "index": 0,
+   "text": "Kemarin suara kota telat sepuluh detik, sekarang berjam-jam.",
+   "start": 0,
+   "speechStart": 0.05,
+   "end": 3.363,
+   "words": [
+    {
+     "word": "Kemarin",
+     "start": 0.05,
+     "end": 0.498
+    },
+    {
+     "word": "suara",
+     "start": 0.498,
+     "end": 0.809
+    },
+    {
+     "word": "kota",
+     "start": 0.809,
+     "end": 1.108
+    },
+    {
+     "word": "telat",
+     "start": 1.108,
+     "end": 1.419
+    },
+    {
+     "word": "sepuluh",
+     "start": 1.419,
+     "end": 1.868
+    },
+    {
+     "word": "detik,",
+     "start": 1.868,
+     "end": 2.251
+    },
+    {
+     "word": "sekarang",
+     "start": 2.251,
+     "end": 2.712
+    },
+    {
+     "word": "berjam-jam.",
+     "start": 2.712,
+     "end": 3.313
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "text": "Tengah malam, suara pasar siang tadi baru terdengar.",
+   "start": 3.513,
+   "speechStart": 3.563,
+   "end": 6.17,
+   "words": [
+    {
+     "word": "Tengah",
+     "start": 3.563,
+     "end": 3.867
+    },
+    {
+     "word": "malam,",
+     "start": 3.867,
+     "end": 4.226
+    },
+    {
+     "word": "suara",
+     "start": 4.226,
+     "end": 4.518
+    },
+    {
+     "word": "pasar",
+     "start": 4.518,
+     "end": 4.809
+    },
+    {
+     "word": "siang",
+     "start": 4.809,
+     "end": 4.996
+    },
+    {
+     "word": "tadi",
+     "start": 4.996,
+     "end": 5.276
+    },
+    {
+     "word": "baru",
+     "start": 5.276,
+     "end": 5.556
+    },
+    {
+     "word": "terdengar.",
+     "start": 5.556,
+     "end": 6.12
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Ibu-ibu masih tawar-menawar sayur di jalan kosong.",
+   "start": 6.32,
+   "speechStart": 6.37,
+   "end": 8.907,
+   "words": [
+    {
+     "word": "Ibu-ibu",
+     "start": 6.37,
+     "end": 6.782
+    },
+    {
+     "word": "masih",
+     "start": 6.782,
+     "end": 7.068
+    },
+    {
+     "word": "tawar-menawar",
+     "start": 7.068,
+     "end": 7.721
+    },
+    {
+     "word": "sayur",
+     "start": 7.721,
+     "end": 8.007
+    },
+    {
+     "word": "di",
+     "start": 8.007,
+     "end": 8.155
+    },
+    {
+     "word": "jalan",
+     "start": 8.155,
+     "end": 8.441
+    },
+    {
+     "word": "kosong.",
+     "start": 8.441,
+     "end": 8.857
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Klakson angkot berbunyi keras, angkotnya sudah tidur.",
+   "start": 9.057,
+   "speechStart": 9.107,
+   "end": 11.712,
+   "words": [
+    {
+     "word": "Klakson",
+     "start": 9.107,
+     "end": 9.422
+    },
+    {
+     "word": "angkot",
+     "start": 9.422,
+     "end": 9.725
+    },
+    {
+     "word": "berbunyi",
+     "start": 9.725,
+     "end": 10.157
+    },
+    {
+     "word": "keras,",
+     "start": 10.157,
+     "end": 10.516
+    },
+    {
+     "word": "angkotnya",
+     "start": 10.516,
+     "end": 10.959
+    },
+    {
+     "word": "sudah",
+     "start": 10.959,
+     "end": 11.251
+    },
+    {
+     "word": "tidur.",
+     "start": 11.251,
+     "end": 11.662
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Ayam berkokok bangga untuk pagi kemarin.",
+   "start": 11.862,
+   "speechStart": 11.912,
+   "end": 14.16,
+   "words": [
+    {
+     "word": "Ayam",
+     "start": 11.912,
+     "end": 12.201
+    },
+    {
+     "word": "berkokok",
+     "start": 12.201,
+     "end": 12.648
+    },
+    {
+     "word": "bangga",
+     "start": 12.648,
+     "end": 12.961
+    },
+    {
+     "word": "untuk",
+     "start": 12.961,
+     "end": 13.263
+    },
+    {
+     "word": "pagi",
+     "start": 13.263,
+     "end": 13.552
+    },
+    {
+     "word": "kemarin.",
+     "start": 13.552,
+     "end": 14.11
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Warga keluar rumah, mengucek mata, kebingungan semua.",
+   "start": 14.31,
+   "speechStart": 14.36,
+   "end": 17.412,
+   "words": [
+    {
+     "word": "Warga",
+     "start": 14.36,
+     "end": 14.684
+    },
+    {
+     "word": "keluar",
+     "start": 14.684,
+     "end": 15.02
+    },
+    {
+     "word": "rumah,",
+     "start": 15.02,
+     "end": 15.419
+    },
+    {
+     "word": "mengucek",
+     "start": 15.419,
+     "end": 15.898
+    },
+    {
+     "word": "mata,",
+     "start": 15.898,
+     "end": 16.284
+    },
+    {
+     "word": "kebingungan",
+     "start": 16.284,
+     "end": 16.906
+    },
+    {
+     "word": "semua.",
+     "start": 16.906,
+     "end": 17.362
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Bu Tini tidur lagi pakai penutup telinga.",
+   "start": 17.562,
+   "speechStart": 17.612,
+   "end": 20.008,
+   "words": [
+    {
+     "word": "Bu",
+     "start": 17.612,
+     "end": 17.77
+    },
+    {
+     "word": "Tini",
+     "start": 17.77,
+     "end": 18.061
+    },
+    {
+     "word": "tidur",
+     "start": 18.061,
+     "end": 18.364
+    },
+    {
+     "word": "lagi",
+     "start": 18.364,
+     "end": 18.655
+    },
+    {
+     "word": "pakai",
+     "start": 18.655,
+     "end": 18.959
+    },
+    {
+     "word": "penutup",
+     "start": 18.959,
+     "end": 19.396
+    },
+    {
+     "word": "telinga.",
+     "start": 19.396,
+     "end": 19.958
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Sinta menyumpal telinga dengan dua donat cokelat.",
+   "start": 20.158,
+   "speechStart": 20.208,
+   "end": 22.783,
+   "words": [
+    {
+     "word": "Sinta",
+     "start": 20.208,
+     "end": 20.508
+    },
+    {
+     "word": "menyumpal",
+     "start": 20.508,
+     "end": 20.964
+    },
+    {
+     "word": "telinga",
+     "start": 20.964,
+     "end": 21.397
+    },
+    {
+     "word": "dengan",
+     "start": 21.397,
+     "end": 21.709
+    },
+    {
+     "word": "dua",
+     "start": 21.709,
+     "end": 21.877
+    },
+    {
+     "word": "donat",
+     "start": 21.877,
+     "end": 22.177
+    },
+    {
+     "word": "cokelat.",
+     "start": 22.177,
+     "end": 22.733
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Pak Satpam ronda sambil mengantuk, peluitnya tertidur.",
+   "start": 22.933,
+   "speechStart": 22.983,
+   "end": 26.262,
+   "words": [
+    {
+     "word": "Pak",
+     "start": 22.983,
+     "end": 23.188
+    },
+    {
+     "word": "Satpam",
+     "start": 23.188,
+     "end": 23.569
+    },
+    {
+     "word": "ronda",
+     "start": 23.569,
+     "end": 23.936
+    },
+    {
+     "word": "sambil",
+     "start": 23.936,
+     "end": 24.318
+    },
+    {
+     "word": "mengantuk,",
+     "start": 24.318,
+     "end": 24.96
+    },
+    {
+     "word": "peluitnya",
+     "start": 24.96,
+     "end": 25.518
+    },
+    {
+     "word": "tertidur.",
+     "start": 25.518,
+     "end": 26.212
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Gue mencatat setiap suara yang datang terlambat.",
+   "start": 26.412,
+   "speechStart": 26.462,
+   "end": 29.034,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 26.462,
+     "end": 26.647
+    },
+    {
+     "word": "mencatat",
+     "start": 26.647,
+     "end": 27.135
+    },
+    {
+     "word": "setiap",
+     "start": 27.135,
+     "end": 27.477
+    },
+    {
+     "word": "suara",
+     "start": 27.477,
+     "end": 27.807
+    },
+    {
+     "word": "yang",
+     "start": 27.807,
+     "end": 28.005
+    },
+    {
+     "word": "datang",
+     "start": 28.005,
+     "end": 28.348
+    },
+    {
+     "word": "terlambat.",
+     "start": 28.348,
+     "end": 28.984
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Suara hujan sore tiba saat langit cerah.",
+   "start": 29.184,
+   "speechStart": 29.234,
+   "end": 31.494,
+   "words": [
+    {
+     "word": "Suara",
+     "start": 29.234,
+     "end": 29.551
+    },
+    {
+     "word": "hujan",
+     "start": 29.551,
+     "end": 29.868
+    },
+    {
+     "word": "sore",
+     "start": 29.868,
+     "end": 30.173
+    },
+    {
+     "word": "tiba",
+     "start": 30.173,
+     "end": 30.477
+    },
+    {
+     "word": "saat",
+     "start": 30.477,
+     "end": 30.667
+    },
+    {
+     "word": "langit",
+     "start": 30.667,
+     "end": 30.997
+    },
+    {
+     "word": "cerah.",
+     "start": 30.997,
+     "end": 31.444
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Teriakan gol semalam meledak tiba-tiba di dapur.",
+   "start": 31.644,
+   "speechStart": 31.694,
+   "end": 34.166,
+   "words": [
+    {
+     "word": "Teriakan",
+     "start": 31.694,
+     "end": 32.105
+    },
+    {
+     "word": "gol",
+     "start": 32.105,
+     "end": 32.26
+    },
+    {
+     "word": "semalam",
+     "start": 32.26,
+     "end": 32.659
+    },
+    {
+     "word": "meledak",
+     "start": 32.659,
+     "end": 33.059
+    },
+    {
+     "word": "tiba-tiba",
+     "start": 33.059,
+     "end": 33.58
+    },
+    {
+     "word": "di",
+     "start": 33.58,
+     "end": 33.724
+    },
+    {
+     "word": "dapur.",
+     "start": 33.724,
+     "end": 34.116
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Lalu dentang menara jam terdengar sangat tepat.",
+   "start": 34.316,
+   "speechStart": 34.366,
+   "end": 36.863,
+   "words": [
+    {
+     "word": "Lalu",
+     "start": 34.366,
+     "end": 34.66
+    },
+    {
+     "word": "dentang",
+     "start": 34.66,
+     "end": 34.992
+    },
+    {
+     "word": "menara",
+     "start": 34.992,
+     "end": 35.422
+    },
+    {
+     "word": "jam",
+     "start": 35.422,
+     "end": 35.594
+    },
+    {
+     "word": "terdengar",
+     "start": 35.594,
+     "end": 36.061
+    },
+    {
+     "word": "sangat",
+     "start": 36.061,
+     "end": 36.38
+    },
+    {
+     "word": "tepat.",
+     "start": 36.38,
+     "end": 36.813
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Selalu tepat waktu. Tidak pernah telat sedetik.",
+   "start": 37.013,
+   "speechStart": 37.063,
+   "end": 39.617,
+   "words": [
+    {
+     "word": "Selalu",
+     "start": 37.063,
+     "end": 37.466
+    },
+    {
+     "word": "tepat",
+     "start": 37.466,
+     "end": 37.754
+    },
+    {
+     "word": "waktu.",
+     "start": 37.754,
+     "end": 38.16
+    },
+    {
+     "word": "Tidak",
+     "start": 38.16,
+     "end": 38.447
+    },
+    {
+     "word": "pernah",
+     "start": 38.447,
+     "end": 38.747
+    },
+    {
+     "word": "telat",
+     "start": 38.747,
+     "end": 39.034
+    },
+    {
+     "word": "sedetik.",
+     "start": 39.034,
+     "end": 39.567
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Berarti sumber keterlambatan ada di menara itu.",
+   "start": 39.767,
+   "speechStart": 39.817,
+   "end": 42.306,
+   "words": [
+    {
+     "word": "Berarti",
+     "start": 39.817,
+     "end": 40.21
+    },
+    {
+     "word": "sumber",
+     "start": 40.21,
+     "end": 40.495
+    },
+    {
+     "word": "keterlambatan",
+     "start": 40.495,
+     "end": 41.118
+    },
+    {
+     "word": "ada",
+     "start": 41.118,
+     "end": 41.369
+    },
+    {
+     "word": "di",
+     "start": 41.369,
+     "end": 41.51
+    },
+    {
+     "word": "menara",
+     "start": 41.51,
+     "end": 41.893
+    },
+    {
+     "word": "itu.",
+     "start": 41.893,
+     "end": 42.256
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Gue naik menara jam sendirian tengah malam.",
+   "start": 42.456,
+   "speechStart": 42.506,
+   "end": 44.796,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 42.506,
+     "end": 42.683
+    },
+    {
+     "word": "naik",
+     "start": 42.683,
+     "end": 42.872
+    },
+    {
+     "word": "menara",
+     "start": 42.872,
+     "end": 43.315
+    },
+    {
+     "word": "jam",
+     "start": 43.315,
+     "end": 43.491
+    },
+    {
+     "word": "sendirian",
+     "start": 43.491,
+     "end": 43.972
+    },
+    {
+     "word": "tengah",
+     "start": 43.972,
+     "end": 44.3
+    },
+    {
+     "word": "malam.",
+     "start": 44.3,
+     "end": 44.746
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Tangga kayu berderit, suaranya menyusul belakangan.",
+   "start": 44.946,
+   "speechStart": 44.996,
+   "end": 47.572,
+   "words": [
+    {
+     "word": "Tangga",
+     "start": 44.996,
+     "end": 45.289
+    },
+    {
+     "word": "kayu",
+     "start": 45.289,
+     "end": 45.559
+    },
+    {
+     "word": "berderit,",
+     "start": 45.559,
+     "end": 46.042
+    },
+    {
+     "word": "suaranya",
+     "start": 46.042,
+     "end": 46.459
+    },
+    {
+     "word": "menyusul",
+     "start": 46.459,
+     "end": 46.876
+    },
+    {
+     "word": "belakangan.",
+     "start": 46.876,
+     "end": 47.522
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Setiap langkah gue terdengar dua kali.",
+   "start": 47.722,
+   "speechStart": 47.772,
+   "end": 50.004,
+   "words": [
+    {
+     "word": "Setiap",
+     "start": 47.772,
+     "end": 48.142
+    },
+    {
+     "word": "langkah",
+     "start": 48.142,
+     "end": 48.527
+    },
+    {
+     "word": "gue",
+     "start": 48.527,
+     "end": 48.726
+    },
+    {
+     "word": "terdengar",
+     "start": 48.726,
+     "end": 49.267
+    },
+    {
+     "word": "dua",
+     "start": 49.267,
+     "end": 49.466
+    },
+    {
+     "word": "kali.",
+     "start": 49.466,
+     "end": 49.954
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "text": "Sekali sekarang, sekali lagi menyusul dari bawah.",
+   "start": 50.154,
+   "speechStart": 50.204,
+   "end": 52.666,
+   "words": [
+    {
+     "word": "Sekali",
+     "start": 50.204,
+     "end": 50.566
+    },
+    {
+     "word": "sekarang,",
+     "start": 50.566,
+     "end": 51.009
+    },
+    {
+     "word": "sekali",
+     "start": 51.009,
+     "end": 51.372
+    },
+    {
+     "word": "lagi",
+     "start": 51.372,
+     "end": 51.62
+    },
+    {
+     "word": "menyusul",
+     "start": 51.62,
+     "end": 52.003
+    },
+    {
+     "word": "dari",
+     "start": 52.003,
+     "end": 52.251
+    },
+    {
+     "word": "bawah.",
+     "start": 52.251,
+     "end": 52.616
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "text": "Di puncak, ribuan suara tertahan berputar seperti awan.",
+   "start": 52.816,
+   "speechStart": 52.866,
+   "end": 56.331,
+   "words": [
+    {
+     "word": "Di",
+     "start": 52.866,
+     "end": 53.051
+    },
+    {
+     "word": "puncak,",
+     "start": 53.051,
+     "end": 53.503
+    },
+    {
+     "word": "ribuan",
+     "start": 53.503,
+     "end": 53.873
+    },
+    {
+     "word": "suara",
+     "start": 53.873,
+     "end": 54.229
+    },
+    {
+     "word": "tertahan",
+     "start": 54.229,
+     "end": 54.755
+    },
+    {
+     "word": "berputar",
+     "start": 54.755,
+     "end": 55.282
+    },
+    {
+     "word": "seperti",
+     "start": 55.282,
+     "end": 55.794
+    },
+    {
+     "word": "awan.",
+     "start": 55.794,
+     "end": 56.281
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "text": "Ada tawa, tangis, klakson, dan janji-janji lama.",
+   "start": 56.481,
+   "speechStart": 56.531,
+   "end": 59.738,
+   "words": [
+    {
+     "word": "Ada",
+     "start": 56.531,
+     "end": 56.871
+    },
+    {
+     "word": "tawa,",
+     "start": 56.871,
+     "end": 57.31
+    },
+    {
+     "word": "tangis,",
+     "start": 57.31,
+     "end": 57.78
+    },
+    {
+     "word": "klakson,",
+     "start": 57.78,
+     "end": 58.265
+    },
+    {
+     "word": "dan",
+     "start": 58.265,
+     "end": 58.472
+    },
+    {
+     "word": "janji-janji",
+     "start": 58.472,
+     "end": 59.181
+    },
+    {
+     "word": "lama.",
+     "start": 59.181,
+     "end": 59.688
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "text": "Semuanya menunggu giliran jatuh menimpa kota.",
+   "start": 59.888,
+   "speechStart": 59.938,
+   "end": 62.128,
+   "words": [
+    {
+     "word": "Semuanya",
+     "start": 59.938,
+     "end": 60.324
+    },
+    {
+     "word": "menunggu",
+     "start": 60.324,
+     "end": 60.71
+    },
+    {
+     "word": "giliran",
+     "start": 60.71,
+     "end": 61.085
+    },
+    {
+     "word": "jatuh",
+     "start": 61.085,
+     "end": 61.346
+    },
+    {
+     "word": "menimpa",
+     "start": 61.346,
+     "end": 61.721
+    },
+    {
+     "word": "kota.",
+     "start": 61.721,
+     "end": 62.078
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "text": "Lalu suara gue dari besok memanggil nama gue.",
+   "start": 62.278,
+   "speechStart": 62.328,
+   "end": 64.84,
+   "words": [
+    {
+     "word": "Lalu",
+     "start": 62.328,
+     "end": 62.626
+    },
+    {
+     "word": "suara",
+     "start": 62.626,
+     "end": 62.937
+    },
+    {
+     "word": "gue",
+     "start": 62.937,
+     "end": 63.11
+    },
+    {
+     "word": "dari",
+     "start": 63.11,
+     "end": 63.408
+    },
+    {
+     "word": "besok",
+     "start": 63.408,
+     "end": 63.718
+    },
+    {
+     "word": "memanggil",
+     "start": 63.718,
+     "end": 64.191
+    },
+    {
+     "word": "nama",
+     "start": 64.191,
+     "end": 64.488
+    },
+    {
+     "word": "gue.",
+     "start": 64.488,
+     "end": 64.79
+    }
+   ]
+  }
+ ]
+}
