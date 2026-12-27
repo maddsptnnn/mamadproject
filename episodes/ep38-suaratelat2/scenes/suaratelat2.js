@@ -420,8 +420,8 @@ export default {
     const point=(c,ry)=>{const a=sway(ry,4);c.pose({armL:[14+a,8],armR:[112+sway(1,5),-4],head:[-13+sway(2,2),ry,0],torso:[3,sway(3,3),0]});breathe(c,ry)}
     const shrug=(c,ry)=>{const a=sway(ry,5);c.pose({armL:[62+a,42],armR:[62-a,42],head:[4,ry,sway(1,4)],torso:[2,0,sway(2,2)]});breathe(c,ry)}
     const gest=(c,ry)=>{const a=sway(ry,6);c.pose({armL:[48+a,26],armR:[48-a,26],head:[-4+sway(1,3),ry,sway(2,3)],torso:[2,sway(3,3),0]});breathe(c,ry)}
-    const coverEars=(c,ry)=>{const a=sway(ry,3);c.pose({armL:[132+a,38],armR:[132-a,38],head:[8+sway(1,2),ry,sway(2,3)],torso:[5,0,0]});breathe(c,ry)}
-    const rubEyes=(c,ry)=>{const a=Math.sin(t*7+ry)*10;c.pose({armL:[124+a,30],armR:[124-a,30],head:[12,ry,sway(1,3)],torso:[6,0,0]});breathe(c,ry)}
+    const coverEars=(c,ry)=>{const a=sway(ry,3);c.pose({armL:[132+a,22],armR:[132-a,22],head:[8+sway(1,2),ry,sway(2,3)],torso:[5,0,0]});breathe(c,ry)}
+    const rubEyes=(c,ry)=>{const a=Math.sin(t*7+ry)*10;c.pose({armL:[124+a,16],armR:[124-a,16],head:[12,ry,sway(1,3)],torso:[6,0,0]});breathe(c,ry)}
     const acts=[['Kemarin','berjam-jam'],['Tengah','pasar'],['tawar-menawar','kosong'],['Klakson','tidur'],['Ayam','kemarin'],['Warga','mengucek'],['tidur','telinga'],['menyumpal','donat'],['ronda','mengantuk'],['mencatat','terlambat'],['hujan','cerah'],['gol','dapur'],['dentang','tepat'],['tepat','telat'],['sumber','menara'],['naik','malam'],['berderit','menyusul'],['langkah','kali'],['Sekali','bawah'],['puncak','awan'],['tawa','klakson'],['menunggu','jatuh'],['besok','memanggil']]
     const n=d.cut(acts[k][0],acts[k][1])
     d.actionAt(acts[k][0],'a1x',()=>{}); d.actionAt(acts[k][1],'a2x',()=>{})
@@ -474,10 +474,10 @@ export default {
       show(S.sinta,7.0,0,3.8,-16,F(n,['oh','shock','scared'])); coverEars(S.sinta,-14)
       mid(1)
     }else if(k===5){put(S.kota,0,0,0); put(S.signMalam,0,17.8,-5); put(S.rings2,-8.5,11,1,0,0.9)
-      show(S.mamad,-7.4,0,5.2,16,F(n,['oh','smirk','oh'])); shrug(S.mamad,14)
-      show(S.ibu,-2.2,0,4.2,10,F(n,['oh','shock','oh'])); rubEyes(S.ibu,8)
-      show(S.budi,3.0,0,4.0,-12,F(n,['oh','shock','oh'])); rubEyes(S.budi,-10)
-      show(S.sinta,8.0,0,3.2,-16,F(n,['oh','shock','scared'])); coverEars(S.sinta,-14)
+      show(S.mamad,-8.8,0,5.2,16,F(n,['oh','smirk','oh'])); shrug(S.mamad,14)
+      show(S.ibu,-2.9,0,4.2,10,F(n,['oh','shock','oh'])); rubEyes(S.ibu,8)
+      show(S.budi,3.1,0,4.0,-12,F(n,['oh','shock','oh'])); rubEyes(S.budi,-10)
+      show(S.sinta,8.9,0,3.2,-16,F(n,['oh','shock','scared'])); coverEars(S.sinta,-14)
       wide(1)
     }else if(k===6){put(S.kota,0,0,0); put(S.signTelinga,-3,16.2,-5)
       show(S.tini,-3.4,0,5.0,16,F(n,['oh','smile','happy'])); shy(S.tini,14)
@@ -524,20 +524,20 @@ export default {
       show(S.sinta,5.2,0,4.6,-16,F(n,['oh','shock','oh'])); lookUp(S.sinta,-14)
       cam([-3.5+bp*1.4,8.0,23.5-bp*1.8],[0,10.5,-2],64)
     }else if(k===15){put(S.menara,0,0,0); put(S.signNaik,-6,20.5,-4)
-      const mx=-11+bp*7.5, my=2.45+bp*4.2
-      show(S.mamad,mx,my,3.6,52,F(n,['determined','oh','determined'])); S.mamad.walk(t*5.4,30); breathe(S.mamad,3)
+      const mx=-8.5+bp*6.5, my=3.85+bp*3.7
+      show(S.mamad,mx,my,3.6,52,F(n,['determined','oh','determined'])); S.mamad.standOn=my; S.mamad.walk(t*5.4,30); breathe(S.mamad,3)
       put(S.kucing,-13.5,3.65,5.5,12,0.9)
-      cam([-4+bp*2.0,9.5,24-bp*1.8],[0,10.5,-2],64)
+      cam([-4+bp*2.0,9.0,23-bp*1.8],[-2.5,8.5,-2],64)
     }else if(k===16){put(S.menara,0,0,0); put(S.signSusul,4,21.5,-4); put(S.rings,-6.5,4.6,6.5,0,0.95)
-      show(S.mamad,-1.5+bp*3.2,7.35+bp*1.8,3.6,48,F(n,['oh','shock','oh'])); S.mamad.walk(t*5.0,28); breathe(S.mamad,2)
+      show(S.mamad,-1.5+bp*3.2,7.35+bp*1.8,3.6,48,F(n,['oh','shock','oh'])); S.mamad.standOn=7.35+bp*1.8; S.mamad.walk(t*5.0,28); breathe(S.mamad,2)
       cam([3-bp*1.2,11.5,23-bp*1.8],[0.5,11.5,-2],64)
     }else if(k===17){put(S.menara,0,0,0); put(S.signDua,0,22.5,-4); put(S.rings,4.5,12.5,6.5,0,0.9); put(S.rings2,-3.5,6.8,6.5,0,0.9)
-      show(S.mamad,2.2+bp*3.0,9.45+bp*1.7,3.6,46,F(n,['oh','shock','scared'])); S.mamad.walk(t*5.0,28); breathe(S.mamad,4)
+      show(S.mamad,2.2+bp*3.0,9.45+bp*1.7,3.6,46,F(n,['oh','shock','scared'])); S.mamad.standOn=9.45+bp*1.7; S.mamad.walk(t*5.0,28); breathe(S.mamad,4)
       cam([-3+bp*1.6,12.5,23.5-bp*1.8],[1,12.5,-2],64)
     }else if(k===18){put(S.menara,0,0,0); put(S.signSusul,-5,22.5,-4); put(S.rings2,-1,7.5,6.5,0,1.0)
-      show(S.mamad,6.8+bp*2.4,12.0+bp*1.4,3.6,38,F(n,['oh','shock','oh']))
+      show(S.mamad,4.6+bp*2.2,11.1+bp*1.25,3.6,38,F(n,['oh','shock','oh'])); S.mamad.standOn=11.1+bp*1.25
       S.mamad.pose({armL:[30,14],armR:[86,-6],head:[22,10,sway(1,3)],torso:[8,0,0]}); breathe(S.mamad,1)
-      cam([3.5-bp*1.0,13.5,23-bp*1.8],[1.5,13.0,-2],64)
+      cam([1.5-bp*0.8,13.0,22.5-bp*1.8],[3.2,12.5,-2],64)
     }else if(k===19){put(S.kota,0,-7.5,-6,0,0.82); put(S.platform,-3.2,0,3.5,0,1.0); put(S.awan,2.5,15.5,-3,0,1.05); put(S.signAwan,-4.5,24.6,-5)
       show(S.mamad,-4.4,0,5.2,16,F(n,['oh','shock','scared'])); lookUp(S.mamad,14)
       cam([-3.5+bp*1.4,9.0,25-bp*1.8],[0.5,11.5,-2],66)
@@ -549,7 +549,7 @@ export default {
       cam([-3.5+bp*1.4,9.0,25-bp*1.8],[0,11.0,-2],66)
     }else{put(S.kota,0,-7.5,-6,0,0.82); put(S.platform,-3.6,0,3.5,0,1.0); put(S.awan,3.2,14.6,-3.5,0,1.02); put(S.signBesok,3.2,23.8,-5); put(S.rings,3.2,17.5,2.5,0,1.05)
       show(S.mamad,-5.0,0,5.4,18,F(n,['oh','shock','scared'])); gest(S.mamad,16)
-      show(S.mamad2,3.2,15.6,1.8,-10,F(n,['smile','oh','smile'])); gest(S.mamad2,-8)
+      show(S.mamad2,3.2,15.6,1.8,-10,F(n,['smile','oh','smile'])); S.mamad2.standOn=15.6; gest(S.mamad2,-8)
       if(n>=1)d.closeUp(S.mamad,{side:-14,tight:1.05}); else cam([-2+bp*1.2,9.5,24.5-bp*1.8],[0,11.5,-2],66)
     }
     S.all.forEach((c,i)=>{if(c.root.visible&&c.blink)c.blink(((t+i*1.31)%3.7)<0.12)})
