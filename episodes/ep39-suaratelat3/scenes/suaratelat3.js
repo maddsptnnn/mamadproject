@@ -536,9 +536,9 @@ export default {
       sky(-1)
     }else if(k===20){put(S.menara,0,0,0); put(S.signTidur,3.5,16.8,-5)
       kantongAt(8.6,0.8,0.55,0); S.kantong.scale.y=0.42
-      show(S.penjaga,1.6,0,4.8,14,F(n,['sleepy','content','sleepy']))
+      show(S.penjaga,1.6,0,4.8,14,F(n,['sleep','smile','sleep']))
       S.penjaga.pose({armL:[30+sway(1,2),16],armR:[30-sway(1,2),16],head:[20+sway(1,2),12,sway(2,3)],torso:[10,0,0]}); breathe(S.penjaga,4)
-      show(S.mamad,-4.8,0,5.8,14,F(n,['oh','smile','content'])); shy(S.mamad,12)
+      show(S.mamad,-4.8,0,5.8,14,F(n,['oh','smile','happy'])); shy(S.mamad,12)
       dalam(1)
     }else if(k===21){put(S.kota,0,0,0); put(S.signTelat,-1,16.2,-5)
       show(S.mamad,-3.4,0,5.4,12,F(n,['oh','smirk','oh'])); shrug(S.mamad,10)
