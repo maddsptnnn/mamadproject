@@ -460,8 +460,8 @@ export default {
       cam([-3.5+bp*1.4,7.8,23-bp*1.8],[0.5,8.6,-2],64)
     }else if(k===2){put(S.kota,0,0,0); put(S.crates,0,0,0.8,0,1.0); put(S.ghost,-1,7.5,-6.5,0,0.62); put(S.rings2,6.8,9.5,1.5,0,0.85)
       show(S.ibu,-3.4,0,4.6,22,F(n,['determined','oh','determined'])); gest(S.ibu,24)
-      show(S.sinta,2.0,0,4.4,-20,F(n,['oh','determined','oh'])); gest(S.sinta,-22)
-      show(S.mamad,7.6,0,5.2,-14,F(n,['oh','smirk','oh'])); shrug(S.mamad,-14)
+      show(S.sinta,2.7,0,4.4,-20,F(n,['oh','determined','oh'])); gest(S.sinta,-22)
+      show(S.mamad,8.2,0,5.2,-14,F(n,['oh','smirk','oh'])); shrug(S.mamad,-14)
       mid(-1)
     }else if(k===3){put(S.kota,0,0,0); put(S.signZzz,3.5,12.8,-2); put(S.rings,-3.2,6.8,6.5,0,1.05)
       put(S.angkot,-3.2,0,7.4,0,0.88); S.angkot.rotation.z=Math.sin(t*1.4)*0.012
@@ -493,9 +493,9 @@ export default {
       mid(1)
     }else if(k===8){put(S.kota,0,0,0); put(S.signRonda,-2,16.4,-5); put(S.signZzz,5.5,13.5,-3)
       show(S.satpam,-2.2+bp*3.4,0,4.8,42,F(n,['oh','sad','oh'])); S.satpam.walk(t*4.6,22); sad(S.satpam,18)
-      show(S.mamad,3.4,0,5.4,-14,F(n,['oh','smirk','oh'])); shrug(S.mamad,-12)
+      show(S.mamad,4.8,0,5.4,-14,F(n,['oh','smirk','oh'])); shrug(S.mamad,-12)
       put(S.motor,-10.5,0,8.2,0,0.85)
-      wide(-1)
+      cam([-1+bp*0.8,7.2,23.5-bp*1.6],[0.5,6.0,-1.5],64)
     }else if(k===9){put(S.kota,0,0,0); put(S.signCatat,0,17.2,-5); put(S.rings,6.5,10,2,0,0.95); put(S.rings2,-7,12,1,0,0.85)
       show(S.mamad,-2.4,0,5.4,14,F(n,['determined','oh','determined'])); gest(S.mamad,12)
       put(S.note,0.1,5.1,5.9,-10,0.78); S.note.rotation.z=-0.1
