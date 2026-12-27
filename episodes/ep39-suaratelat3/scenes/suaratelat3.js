@@ -468,7 +468,7 @@ export default {
       kantongAt(5.8,1.2,1.25,0.24)
       show(S.penjaga,-0.8,0,5.0,16,F(n,['shock','scared','shock'])); hug(S.penjaga,18)
       put(S.ayam,-7.2,0,4.6,-18,0.95)
-      show(S.mamad,-3.4,0,7.2,12,F(n,['oh','shock','oh'])); point(S.mamad,24)
+      show(S.mamad,-5.8,0,7.4,12,F(n,['oh','shock','oh'])); point(S.mamad,24)
       dalam(1)
     }else if(k===10){put(S.menara,0,0,0); put(S.signTanpa,-3.5,17.2,-5)
       kantongAt(7.6,1.2,1.05,0.05)
