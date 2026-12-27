@@ -1,0 +1,472 @@
+{
+ "title": "Suara Siang Datang Tengah Malam! (Bagian 2)",
+ "format": "vertical",
+ "fps": 30,
+ "captions": false,
+ "mode": "narrator",
+ "render": {
+  "preset": "cpu-vivid"
+ },
+ "voice": {
+  "provider": "import",
+  "language": "id-ID",
+  "align": "none",
+  "paceWpm": [
+   150,
+   165
+  ]
+ },
+ "music": "audio/lofi-beat-loop.mp3",
+ "musicVolume": 0.11,
+ "sound": {
+  "bed": "city",
+  "music": -15
+ },
+ "keys": [
+  "suara",
+  "telat",
+  "pasar",
+  "tengah",
+  "malam",
+  "menara",
+  "besok"
+ ],
+ "caption": {
+  "words": 1,
+  "y": 0.7
+ },
+ "places": [
+  {
+   "name": "kota malam padat berlapis dengan pasar siang ghost dalam gelembung suara, menara jam, awan ribuan suara tertahan",
+   "lines": [
+    "1-23"
+   ],
+   "build": "hand",
+   "models": [],
+   "why": "eskalasi suara telat berjam-jam, Visual QC malam wajah terang, referensi zaylento"
+  }
+ ],
+ "beats": [
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Kemarin"
+    },
+    {
+     "label": "a2",
+     "word": "berjam-jam"
+    }
+   ],
+   "line": "Kemarin suara kota telat sepuluh detik, sekarang berjam-jam.",
+   "scene": "suaratelat2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Tengah"
+    },
+    {
+     "label": "a2",
+     "word": "pasar"
+    }
+   ],
+   "line": "Tengah malam, suara pasar siang tadi baru terdengar.",
+   "scene": "suaratelat2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "crowd_cheer",
+     "at": "pasar"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "tawar-menawar"
+    },
+    {
+     "label": "a2",
+     "word": "kosong"
+    }
+   ],
+   "line": "Ibu-ibu masih tawar-menawar sayur di jalan kosong.",
+   "scene": "suaratelat2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Klakson"
+    },
+    {
+     "label": "a2",
+     "word": "tidur"
+    }
+   ],
+   "line": "Klakson angkot berbunyi keras, angkotnya sudah tidur.",
+   "scene": "suaratelat2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "car_horn",
+     "at": "Klakson"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Ayam"
+    },
+    {
+     "label": "a2",
+     "word": "kemarin"
+    }
+   ],
+   "line": "Ayam berkokok bangga untuk pagi kemarin.",
+   "scene": "suaratelat2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "alarm",
+     "at": "berkokok"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Warga"
+    },
+    {
+     "label": "a2",
+     "word": "mengucek"
+    }
+   ],
+   "line": "Warga keluar rumah, mengucek mata, kebingungan semua.",
+   "scene": "suaratelat2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "tidur"
+    },
+    {
+     "label": "a2",
+     "word": "telinga"
+    }
+   ],
+   "line": "Bu Tini tidur lagi pakai penutup telinga.",
+   "scene": "suaratelat2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menyumpal"
+    },
+    {
+     "label": "a2",
+     "word": "donat"
+    }
+   ],
+   "line": "Sinta menyumpal telinga dengan dua donat cokelat.",
+   "scene": "suaratelat2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "ronda"
+    },
+    {
+     "label": "a2",
+     "word": "mengantuk"
+    }
+   ],
+   "line": "Pak Satpam ronda sambil mengantuk, peluitnya tertidur.",
+   "scene": "suaratelat2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "police_whistle",
+     "at": "peluitnya"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "mencatat"
+    },
+    {
+     "label": "a2",
+     "word": "terlambat"
+    }
+   ],
+   "line": "Gue mencatat setiap suara yang datang terlambat.",
+   "scene": "suaratelat2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "hujan"
+    },
+    {
+     "label": "a2",
+     "word": "cerah"
+    }
+   ],
+   "line": "Suara hujan sore tiba saat langit cerah.",
+   "scene": "suaratelat2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "rain_patter",
+     "at": "hujan"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "gol"
+    },
+    {
+     "label": "a2",
+     "word": "dapur"
+    }
+   ],
+   "line": "Teriakan gol semalam meledak tiba-tiba di dapur.",
+   "scene": "suaratelat2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "crowd_cheer",
+     "at": "gol"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "dentang"
+    },
+    {
+     "label": "a2",
+     "word": "tepat"
+    }
+   ],
+   "line": "Lalu dentang menara jam terdengar sangat tepat.",
+   "scene": "suaratelat2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "dentang"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "tepat"
+    },
+    {
+     "label": "a2",
+     "word": "telat"
+    }
+   ],
+   "line": "Selalu tepat waktu. Tidak pernah telat sedetik.",
+   "scene": "suaratelat2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "ding",
+     "at": "tepat"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "sumber"
+    },
+    {
+     "label": "a2",
+     "word": "menara"
+    }
+   ],
+   "line": "Berarti sumber keterlambatan ada di menara itu.",
+   "scene": "suaratelat2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "naik"
+    },
+    {
+     "label": "a2",
+     "word": "malam"
+    }
+   ],
+   "line": "Gue naik menara jam sendirian tengah malam.",
+   "scene": "suaratelat2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "berderit"
+    },
+    {
+     "label": "a2",
+     "word": "menyusul"
+    }
+   ],
+   "line": "Tangga kayu berderit, suaranya menyusul belakangan.",
+   "scene": "suaratelat2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "footstep",
+     "at": "berderit"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "langkah"
+    },
+    {
+     "label": "a2",
+     "word": "kali"
+    }
+   ],
+   "line": "Setiap langkah gue terdengar dua kali.",
+   "scene": "suaratelat2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Sekali"
+    },
+    {
+     "label": "a2",
+     "word": "bawah"
+    }
+   ],
+   "line": "Sekali sekarang, sekali lagi menyusul dari bawah.",
+   "scene": "suaratelat2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "puncak"
+    },
+    {
+     "label": "a2",
+     "word": "awan"
+    }
+   ],
+   "line": "Di puncak, ribuan suara tertahan berputar seperti awan.",
+   "scene": "suaratelat2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "awan"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "tawa"
+    },
+    {
+     "label": "a2",
+     "word": "klakson"
+    }
+   ],
+   "line": "Ada tawa, tangis, klakson, dan janji-janji lama.",
+   "scene": "suaratelat2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "group_laugh",
+     "at": "tawa"
+    },
+    {
+     "sound": "car_horn",
+     "at": "klakson"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menunggu"
+    },
+    {
+     "label": "a2",
+     "word": "jatuh"
+    }
+   ],
+   "line": "Semuanya menunggu giliran jatuh menimpa kota.",
+   "scene": "suaratelat2",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "besok"
+    },
+    {
+     "label": "a2",
+     "word": "memanggil"
+    }
+   ],
+   "line": "Lalu suara gue dari besok memanggil nama gue.",
+   "scene": "suaratelat2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "besok"
+    }
+   ]
+  }
+ ]
+}
