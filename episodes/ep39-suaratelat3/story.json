@@ -1,0 +1,465 @@
+{
+ "title": "Yang Menahan Suara Kota Ternyata... (Bagian 3)",
+ "format": "vertical",
+ "fps": 30,
+ "captions": false,
+ "mode": "narrator",
+ "render": {
+  "preset": "cpu-vivid"
+ },
+ "voice": {
+  "provider": "import",
+  "language": "id-ID",
+  "align": "none",
+  "paceWpm": [
+   150,
+   165
+  ]
+ },
+ "music": "audio/lofi-beat-loop.mp3",
+ "musicVolume": 0.11,
+ "sound": {
+  "bed": "city",
+  "music": -15
+ },
+ "keys": [
+  "suara",
+  "telat",
+  "kantong",
+  "penjaga",
+  "sinkron",
+  "berdentang"
+ ],
+ "caption": {
+  "words": 1,
+  "y": 0.7
+ },
+ "places": [
+  {
+   "name": "interior menara jam dengan roda gigi dan kantong suara bercahaya, lalu kota cerah padat sinkron lagi",
+   "lines": [
+    "1-23"
+   ],
+   "build": "hand",
+   "models": [],
+   "why": "reveal penjaga tua penahan suara kota, Visual QC dan referensi zaylento"
+  }
+ ],
+ "beats": [
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "naik"
+    },
+    {
+     "label": "a2",
+     "word": "besok"
+    }
+   ],
+   "line": "Gue naik ke menara jam sebelum suara besok datang.",
+   "scene": "suaratelat3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Ribuan"
+    },
+    {
+     "label": "a2",
+     "word": "berputar"
+    }
+   ],
+   "line": "Ribuan suara kota berputar di atas kepalanya.",
+   "scene": "suaratelat3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "dalam"
+    },
+    {
+     "label": "a2",
+     "word": "berdetak"
+    }
+   ],
+   "line": "Di dalam menara, roda gigi berhenti berdetak.",
+   "scene": "suaratelat3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "penjaga"
+    },
+    {
+     "label": "a2",
+     "word": "kantong"
+    }
+   ],
+   "line": "Ternyata ada penjaga tua memeluk kantong raksasa.",
+   "scene": "suaratelat3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "bercahaya"
+    },
+    {
+     "label": "a2",
+     "word": "meletus"
+    }
+   ],
+   "line": "Kantongnya bercahaya dan bergetar seperti mau meletus.",
+   "scene": "suaratelat3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "bercahaya"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menahan"
+    },
+    {
+     "label": "a2",
+     "word": "kemarin"
+    }
+   ],
+   "line": "Dia menahan suara kota sejak kemarin pagi.",
+   "scene": "suaratelat3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "berisik"
+    },
+    {
+     "label": "a2",
+     "word": "pelan"
+    }
+   ],
+   "line": "Dulu kota ini terlalu berisik, katanya pelan.",
+   "scene": "suaratelat3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "ingin"
+    },
+    {
+     "label": "a2",
+     "word": "tenang"
+    }
+   ],
+   "line": "Dia cuma ingin satu hari yang tenang.",
+   "scene": "suaratelat3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "kantong"
+    },
+    {
+     "label": "a2",
+     "word": "kepenuhan"
+    }
+   ],
+   "line": "Tapi kantong suaranya sekarang kepenuhan sekali.",
+   "scene": "suaratelat3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Klakson"
+    },
+    {
+     "label": "a2",
+     "word": "berebut"
+    }
+   ],
+   "line": "Klakson, tawa, dan kokok ayam berebut keluar.",
+   "scene": "suaratelat3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "car_horn",
+     "at": "Klakson"
+    },
+    {
+     "sound": "group_laugh",
+     "at": "tawa"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "membujuknya"
+    },
+    {
+     "label": "a2",
+     "word": "teriakan"
+    }
+   ],
+   "line": "Gue tidak membujuknya dengan teriakan keras.",
+   "scene": "suaratelat3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "membisikkan"
+    },
+    {
+     "label": "a2",
+     "word": "terima"
+    }
+   ],
+   "line": "Gue cuma membisikkan terima kasih sudah menjaga kota.",
+   "scene": "suaratelat3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "terima"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menatap"
+    },
+    {
+     "label": "a2",
+     "word": "tersenyum"
+    }
+   ],
+   "line": "Penjaga tua itu menatap gue, lalu tersenyum.",
+   "scene": "suaratelat3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "membuka"
+    },
+    {
+     "label": "a2",
+     "word": "pelan-pelan"
+    }
+   ],
+   "line": "Dia membuka kantongnya pelan-pelan, sedikit demi sedikit.",
+   "scene": "suaratelat3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "membuka"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "pertama"
+    },
+    {
+     "label": "a2",
+     "word": "klakson"
+    }
+   ],
+   "line": "Suara pertama pulang ke klakson angkot.",
+   "scene": "suaratelat3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "car_horn",
+     "at": "klakson"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Tawa"
+    },
+    {
+     "label": "a2",
+     "word": "warungnya"
+    }
+   ],
+   "line": "Tawa Bu Tini pulang tepat ke warungnya.",
+   "scene": "suaratelat3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "group_laugh",
+     "at": "Tawa"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Kokok"
+    },
+    {
+     "label": "a2",
+     "word": "terbit"
+    }
+   ],
+   "line": "Kokok ayam pulang tepat saat matahari terbit.",
+   "scene": "suaratelat3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "Kokok"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Peluit"
+    },
+    {
+     "label": "a2",
+     "word": "kembali"
+    }
+   ],
+   "line": "Peluit satpam, bel sepeda, semua kembali.",
+   "scene": "suaratelat3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "police_whistle",
+     "at": "Peluit"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Satu"
+    },
+    {
+     "label": "a2",
+     "word": "sinkron"
+    }
+   ],
+   "line": "Satu per satu, kota mulai sinkron lagi.",
+   "scene": "suaratelat3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "crowd_cheer",
+     "at": "sinkron"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "berdentang"
+    },
+    {
+     "label": "a2",
+     "word": "waktunya"
+    }
+   ],
+   "line": "Jam menara berdentang tepat pada waktunya.",
+   "scene": "suaratelat3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "berdentang"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "tidur"
+    },
+    {
+     "label": "a2",
+     "word": "tenang"
+    }
+   ],
+   "line": "Penjaga tua akhirnya tidur, kota tetap tenang.",
+   "scene": "suaratelat3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "cuma"
+    },
+    {
+     "label": "a2",
+     "word": "telat"
+    }
+   ],
+   "line": "Sekarang cuma satu suara yang masih telat.",
+   "scene": "suaratelat3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "perut"
+    },
+    {
+     "label": "a2",
+     "word": "kenyang"
+    }
+   ],
+   "line": "Suara perut gue datang setelah gue kenyang.",
+   "scene": "suaratelat3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "perut"
+    }
+   ]
+  }
+ ]
+}
