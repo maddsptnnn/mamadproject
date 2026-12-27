@@ -1,0 +1,974 @@
+{
+ "provider": "imported-lines",
+ "voice": "23 per-line files",
+ "duration": 62.133,
+ "lines": [
+  {
+   "index": 0,
+   "text": "Pagi ini, suara kota gue telat sepuluh detik.",
+   "start": 0,
+   "speechStart": 0.05,
+   "end": 2.488,
+   "words": [
+    {
+     "word": "Pagi",
+     "start": 0.05,
+     "end": 0.32
+    },
+    {
+     "word": "ini,",
+     "start": 0.32,
+     "end": 0.644
+    },
+    {
+     "word": "suara",
+     "start": 0.644,
+     "end": 0.926
+    },
+    {
+     "word": "kota",
+     "start": 0.926,
+     "end": 1.196
+    },
+    {
+     "word": "gue",
+     "start": 1.196,
+     "end": 1.353
+    },
+    {
+     "word": "telat",
+     "start": 1.353,
+     "end": 1.635
+    },
+    {
+     "word": "sepuluh",
+     "start": 1.635,
+     "end": 2.04
+    },
+    {
+     "word": "detik.",
+     "start": 2.04,
+     "end": 2.438
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "text": "Angkot lewat jauh, klaksonnya baru bunyi belakangan.",
+   "start": 2.638,
+   "speechStart": 2.688,
+   "end": 5.277,
+   "words": [
+    {
+     "word": "Angkot",
+     "start": 2.688,
+     "end": 2.992
+    },
+    {
+     "word": "lewat",
+     "start": 2.992,
+     "end": 3.284
+    },
+    {
+     "word": "jauh,",
+     "start": 3.284,
+     "end": 3.527
+    },
+    {
+     "word": "klaksonnya",
+     "start": 3.527,
+     "end": 3.984
+    },
+    {
+     "word": "baru",
+     "start": 3.984,
+     "end": 4.264
+    },
+    {
+     "word": "bunyi",
+     "start": 4.264,
+     "end": 4.557
+    },
+    {
+     "word": "belakangan.",
+     "start": 4.557,
+     "end": 5.227
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Gue menoleh, jalannya sudah kosong melompong.",
+   "start": 5.427,
+   "speechStart": 5.477,
+   "end": 7.73,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 5.477,
+     "end": 5.637
+    },
+    {
+     "word": "menoleh,",
+     "start": 5.637,
+     "end": 6.117
+    },
+    {
+     "word": "jalannya",
+     "start": 6.117,
+     "end": 6.541
+    },
+    {
+     "word": "sudah",
+     "start": 6.541,
+     "end": 6.828
+    },
+    {
+     "word": "kosong",
+     "start": 6.828,
+     "end": 7.126
+    },
+    {
+     "word": "melompong.",
+     "start": 7.126,
+     "end": 7.68
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Di warung, gue cerita lelucon paling lucu.",
+   "start": 7.88,
+   "speechStart": 7.93,
+   "end": 10.379,
+   "words": [
+    {
+     "word": "Di",
+     "start": 7.93,
+     "end": 8.094
+    },
+    {
+     "word": "warung,",
+     "start": 8.094,
+     "end": 8.495
+    },
+    {
+     "word": "gue",
+     "start": 8.495,
+     "end": 8.672
+    },
+    {
+     "word": "cerita",
+     "start": 8.672,
+     "end": 9.114
+    },
+    {
+     "word": "lelucon",
+     "start": 9.114,
+     "end": 9.568
+    },
+    {
+     "word": "paling",
+     "start": 9.568,
+     "end": 9.897
+    },
+    {
+     "word": "lucu.",
+     "start": 9.897,
+     "end": 10.329
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Bu Tini diam, lalu tertawa keras sendirian.",
+   "start": 10.529,
+   "speechStart": 10.579,
+   "end": 13.24,
+   "words": [
+    {
+     "word": "Bu",
+     "start": 10.579,
+     "end": 10.757
+    },
+    {
+     "word": "Tini",
+     "start": 10.757,
+     "end": 11.084
+    },
+    {
+     "word": "diam,",
+     "start": 11.084,
+     "end": 11.368
+    },
+    {
+     "word": "lalu",
+     "start": 11.368,
+     "end": 11.696
+    },
+    {
+     "word": "tertawa",
+     "start": 11.696,
+     "end": 12.188
+    },
+    {
+     "word": "keras",
+     "start": 12.188,
+     "end": 12.53
+    },
+    {
+     "word": "sendirian.",
+     "start": 12.53,
+     "end": 13.19
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Padahal gue sudah ganti topik sejak tadi.",
+   "start": 13.39,
+   "speechStart": 13.44,
+   "end": 15.561,
+   "words": [
+    {
+     "word": "Padahal",
+     "start": 13.44,
+     "end": 13.845
+    },
+    {
+     "word": "gue",
+     "start": 13.845,
+     "end": 14.002
+    },
+    {
+     "word": "sudah",
+     "start": 14.002,
+     "end": 14.283
+    },
+    {
+     "word": "ganti",
+     "start": 14.283,
+     "end": 14.564
+    },
+    {
+     "word": "topik",
+     "start": 14.564,
+     "end": 14.845
+    },
+    {
+     "word": "sejak",
+     "start": 14.845,
+     "end": 15.126
+    },
+    {
+     "word": "tadi.",
+     "start": 15.126,
+     "end": 15.511
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Kilat menyambar di atas tanpa suara.",
+   "start": 15.711,
+   "speechStart": 15.761,
+   "end": 17.949,
+   "words": [
+    {
+     "word": "Kilat",
+     "start": 15.761,
+     "end": 16.095
+    },
+    {
+     "word": "menyambar",
+     "start": 16.095,
+     "end": 16.602
+    },
+    {
+     "word": "di",
+     "start": 16.602,
+     "end": 16.775
+    },
+    {
+     "word": "atas",
+     "start": 16.775,
+     "end": 17.095
+    },
+    {
+     "word": "tanpa",
+     "start": 17.095,
+     "end": 17.429
+    },
+    {
+     "word": "suara.",
+     "start": 17.429,
+     "end": 17.899
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Sepuluh detik kemudian, guntur datang mengagetkan semua.",
+   "start": 18.099,
+   "speechStart": 18.149,
+   "end": 21.439,
+   "words": [
+    {
+     "word": "Sepuluh",
+     "start": 18.149,
+     "end": 18.637
+    },
+    {
+     "word": "detik",
+     "start": 18.637,
+     "end": 18.976
+    },
+    {
+     "word": "kemudian,",
+     "start": 18.976,
+     "end": 19.556
+    },
+    {
+     "word": "guntur",
+     "start": 19.556,
+     "end": 19.908
+    },
+    {
+     "word": "datang",
+     "start": 19.908,
+     "end": 20.261
+    },
+    {
+     "word": "mengagetkan",
+     "start": 20.261,
+     "end": 20.911
+    },
+    {
+     "word": "semua.",
+     "start": 20.911,
+     "end": 21.389
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Sinta menjerit, jeritannya menyusul belakangan.",
+   "start": 21.589,
+   "speechStart": 21.639,
+   "end": 24.334,
+   "words": [
+    {
+     "word": "Sinta",
+     "start": 21.639,
+     "end": 21.954
+    },
+    {
+     "word": "menjerit,",
+     "start": 21.954,
+     "end": 22.493
+    },
+    {
+     "word": "jeritannya",
+     "start": 22.493,
+     "end": 23.097
+    },
+    {
+     "word": "menyusul",
+     "start": 23.097,
+     "end": 23.563
+    },
+    {
+     "word": "belakangan.",
+     "start": 23.563,
+     "end": 24.284
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Dia kaget dua kali oleh petir sama.",
+   "start": 24.484,
+   "speechStart": 24.534,
+   "end": 26.82,
+   "words": [
+    {
+     "word": "Dia",
+     "start": 24.534,
+     "end": 24.729
+    },
+    {
+     "word": "kaget",
+     "start": 24.729,
+     "end": 25.078
+    },
+    {
+     "word": "dua",
+     "start": 25.078,
+     "end": 25.273
+    },
+    {
+     "word": "kali",
+     "start": 25.273,
+     "end": 25.608
+    },
+    {
+     "word": "oleh",
+     "start": 25.608,
+     "end": 25.943
+    },
+    {
+     "word": "petir",
+     "start": 25.943,
+     "end": 26.291
+    },
+    {
+     "word": "sama.",
+     "start": 26.291,
+     "end": 26.77
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Seorang bapak terpeleset di trotoar warung.",
+   "start": 26.97,
+   "speechStart": 27.02,
+   "end": 29.358,
+   "words": [
+    {
+     "word": "Seorang",
+     "start": 27.02,
+     "end": 27.37
+    },
+    {
+     "word": "bapak",
+     "start": 27.37,
+     "end": 27.694
+    },
+    {
+     "word": "terpeleset",
+     "start": 27.694,
+     "end": 28.318
+    },
+    {
+     "word": "di",
+     "start": 28.318,
+     "end": 28.486
+    },
+    {
+     "word": "trotoar",
+     "start": 28.486,
+     "end": 28.837
+    },
+    {
+     "word": "warung.",
+     "start": 28.837,
+     "end": 29.308
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Gue teriak awas sekeras-kerasnya dari seberang.",
+   "start": 29.508,
+   "speechStart": 29.558,
+   "end": 31.981,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 29.558,
+     "end": 29.722
+    },
+    {
+     "word": "teriak",
+     "start": 29.722,
+     "end": 30.029
+    },
+    {
+     "word": "awas",
+     "start": 30.029,
+     "end": 30.312
+    },
+    {
+     "word": "sekeras-kerasnya",
+     "start": 30.312,
+     "end": 31.09
+    },
+    {
+     "word": "dari",
+     "start": 31.09,
+     "end": 31.373
+    },
+    {
+     "word": "seberang.",
+     "start": 31.373,
+     "end": 31.931
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Suaranya sampai setelah dia bangun tersenyum.",
+   "start": 32.131,
+   "speechStart": 32.181,
+   "end": 34.596,
+   "words": [
+    {
+     "word": "Suaranya",
+     "start": 32.181,
+     "end": 32.648
+    },
+    {
+     "word": "sampai",
+     "start": 32.648,
+     "end": 32.976
+    },
+    {
+     "word": "setelah",
+     "start": 32.976,
+     "end": 33.431
+    },
+    {
+     "word": "dia",
+     "start": 33.431,
+     "end": 33.607
+    },
+    {
+     "word": "bangun",
+     "start": 33.607,
+     "end": 33.936
+    },
+    {
+     "word": "tersenyum.",
+     "start": 33.936,
+     "end": 34.546
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Dia bilang makasih ke udara kosong.",
+   "start": 34.746,
+   "speechStart": 34.796,
+   "end": 37.025,
+   "words": [
+    {
+     "word": "Dia",
+     "start": 34.796,
+     "end": 34.987
+    },
+    {
+     "word": "bilang",
+     "start": 34.987,
+     "end": 35.343
+    },
+    {
+     "word": "makasih",
+     "start": 35.343,
+     "end": 35.836
+    },
+    {
+     "word": "ke",
+     "start": 35.836,
+     "end": 36.013
+    },
+    {
+     "word": "udara",
+     "start": 36.013,
+     "end": 36.479
+    },
+    {
+     "word": "kosong.",
+     "start": 36.479,
+     "end": 36.975
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Penjual keliling lewat memukul mangkuknya keras-keras.",
+   "start": 37.175,
+   "speechStart": 37.225,
+   "end": 39.815,
+   "words": [
+    {
+     "word": "Penjual",
+     "start": 37.225,
+     "end": 37.535
+    },
+    {
+     "word": "keliling",
+     "start": 37.535,
+     "end": 37.96
+    },
+    {
+     "word": "lewat",
+     "start": 37.96,
+     "end": 38.247
+    },
+    {
+     "word": "memukul",
+     "start": 38.247,
+     "end": 38.66
+    },
+    {
+     "word": "mangkuknya",
+     "start": 38.66,
+     "end": 39.108
+    },
+    {
+     "word": "keras-keras.",
+     "start": 39.108,
+     "end": 39.765
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Bunyinya tertinggal di gang sebelumnya, jauh sekali.",
+   "start": 39.965,
+   "speechStart": 40.015,
+   "end": 42.701,
+   "words": [
+    {
+     "word": "Bunyinya",
+     "start": 40.015,
+     "end": 40.464
+    },
+    {
+     "word": "tertinggal",
+     "start": 40.464,
+     "end": 40.938
+    },
+    {
+     "word": "di",
+     "start": 40.938,
+     "end": 41.096
+    },
+    {
+     "word": "gang",
+     "start": 41.096,
+     "end": 41.278
+    },
+    {
+     "word": "sebelumnya,",
+     "start": 41.278,
+     "end": 41.919
+    },
+    {
+     "word": "jauh",
+     "start": 41.919,
+     "end": 42.101
+    },
+    {
+     "word": "sekali.",
+     "start": 42.101,
+     "end": 42.651
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Warga keluar mencari penjual yang sudah pergi.",
+   "start": 42.851,
+   "speechStart": 42.901,
+   "end": 45.113,
+   "words": [
+    {
+     "word": "Warga",
+     "start": 42.901,
+     "end": 43.186
+    },
+    {
+     "word": "keluar",
+     "start": 43.186,
+     "end": 43.484
+    },
+    {
+     "word": "mencari",
+     "start": 43.484,
+     "end": 43.895
+    },
+    {
+     "word": "penjual",
+     "start": 43.895,
+     "end": 44.204
+    },
+    {
+     "word": "yang",
+     "start": 44.204,
+     "end": 44.375
+    },
+    {
+     "word": "sudah",
+     "start": 44.375,
+     "end": 44.66
+    },
+    {
+     "word": "pergi.",
+     "start": 44.66,
+     "end": 45.063
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Jam menara berdentang untuk jam sudah lewat.",
+   "start": 45.263,
+   "speechStart": 45.313,
+   "end": 47.822,
+   "words": [
+    {
+     "word": "Jam",
+     "start": 45.313,
+     "end": 45.497
+    },
+    {
+     "word": "menara",
+     "start": 45.497,
+     "end": 45.956
+    },
+    {
+     "word": "berdentang",
+     "start": 45.956,
+     "end": 46.469
+    },
+    {
+     "word": "untuk",
+     "start": 46.469,
+     "end": 46.797
+    },
+    {
+     "word": "jam",
+     "start": 46.797,
+     "end": 46.981
+    },
+    {
+     "word": "sudah",
+     "start": 46.981,
+     "end": 47.309
+    },
+    {
+     "word": "lewat.",
+     "start": 47.309,
+     "end": 47.772
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "text": "Pak satpam meniup peluit, motornya hilang duluan.",
+   "start": 47.972,
+   "speechStart": 48.022,
+   "end": 50.592,
+   "words": [
+    {
+     "word": "Pak",
+     "start": 48.022,
+     "end": 48.201
+    },
+    {
+     "word": "satpam",
+     "start": 48.201,
+     "end": 48.533
+    },
+    {
+     "word": "meniup",
+     "start": 48.533,
+     "end": 48.866
+    },
+    {
+     "word": "peluit,",
+     "start": 48.866,
+     "end": 49.272
+    },
+    {
+     "word": "motornya",
+     "start": 49.272,
+     "end": 49.746
+    },
+    {
+     "word": "hilang",
+     "start": 49.746,
+     "end": 50.078
+    },
+    {
+     "word": "duluan.",
+     "start": 50.078,
+     "end": 50.542
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "text": "Semua mulai bicara pakai bahasa isyarat.",
+   "start": 50.742,
+   "speechStart": 50.792,
+   "end": 53.171,
+   "words": [
+    {
+     "word": "Semua",
+     "start": 50.792,
+     "end": 51.097
+    },
+    {
+     "word": "mulai",
+     "start": 51.097,
+     "end": 51.401
+    },
+    {
+     "word": "bicara",
+     "start": 51.401,
+     "end": 51.827
+    },
+    {
+     "word": "pakai",
+     "start": 51.827,
+     "end": 52.132
+    },
+    {
+     "word": "bahasa",
+     "start": 52.132,
+     "end": 52.558
+    },
+    {
+     "word": "isyarat.",
+     "start": 52.558,
+     "end": 53.121
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "text": "Gue pulang, kota sunyi penuh suara tertunda.",
+   "start": 53.321,
+   "speechStart": 53.371,
+   "end": 55.885,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 53.371,
+     "end": 53.551
+    },
+    {
+     "word": "pulang,",
+     "start": 53.551,
+     "end": 53.959
+    },
+    {
+     "word": "kota",
+     "start": 53.959,
+     "end": 54.266
+    },
+    {
+     "word": "sunyi",
+     "start": 54.266,
+     "end": 54.587
+    },
+    {
+     "word": "penuh",
+     "start": 54.587,
+     "end": 54.907
+    },
+    {
+     "word": "suara",
+     "start": 54.907,
+     "end": 55.228
+    },
+    {
+     "word": "tertunda.",
+     "start": 55.228,
+     "end": 55.835
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "text": "Malamnya, suara gue datang dari kemarin sore.",
+   "start": 56.035,
+   "speechStart": 56.085,
+   "end": 58.761,
+   "words": [
+    {
+     "word": "Malamnya,",
+     "start": 56.085,
+     "end": 56.641
+    },
+    {
+     "word": "suara",
+     "start": 56.641,
+     "end": 56.966
+    },
+    {
+     "word": "gue",
+     "start": 56.966,
+     "end": 57.148
+    },
+    {
+     "word": "datang",
+     "start": 57.148,
+     "end": 57.486
+    },
+    {
+     "word": "dari",
+     "start": 57.486,
+     "end": 57.798
+    },
+    {
+     "word": "kemarin",
+     "start": 57.798,
+     "end": 58.266
+    },
+    {
+     "word": "sore.",
+     "start": 58.266,
+     "end": 58.711
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "text": "Dia membisikkan sesuatu yang belum gue ucapkan.",
+   "start": 58.911,
+   "speechStart": 58.961,
+   "end": 61.533,
+   "words": [
+    {
+     "word": "Dia",
+     "start": 58.961,
+     "end": 59.139
+    },
+    {
+     "word": "membisikkan",
+     "start": 59.139,
+     "end": 59.75
+    },
+    {
+     "word": "sesuatu",
+     "start": 59.75,
+     "end": 60.208
+    },
+    {
+     "word": "yang",
+     "start": 60.208,
+     "end": 60.399
+    },
+    {
+     "word": "belum",
+     "start": 60.399,
+     "end": 60.717
+    },
+    {
+     "word": "gue",
+     "start": 60.717,
+     "end": 60.895
+    },
+    {
+     "word": "ucapkan.",
+     "start": 60.895,
+     "end": 61.483
+    }
+   ]
+  }
+ ]
+}
