@@ -1,0 +1,504 @@
+{
+ "title": "Suara Kotaku Telat 10 Detik! (Bagian 1)",
+ "format": "vertical",
+ "fps": 30,
+ "captions": false,
+ "mode": "narrator",
+ "render": {
+  "preset": "cpu-vivid"
+ },
+ "voice": {
+  "provider": "import",
+  "language": "id-ID",
+  "align": "none",
+  "paceWpm": [
+   150,
+   165
+  ]
+ },
+ "music": "audio/lofi-beat-loop.mp3",
+ "musicVolume": 0.11,
+ "sound": {
+  "bed": "city",
+  "music": -15
+ },
+ "keys": [
+  "telat",
+  "klaksonnya",
+  "tertawa",
+  "guntur",
+  "awas",
+  "peluit",
+  "membisikkan"
+ ],
+ "caption": {
+  "words": 1,
+  "y": 0.7
+ },
+ "places": [
+  {
+   "name": "kota cerah padat berlapis dengan warung Bu Tini, menara jam, pos satpam, angkot dan gelombang suara tertunda",
+   "lines": [
+    "1-23"
+   ],
+   "build": "hand",
+   "models": [],
+   "why": "arc Kota yang Suaranya Telat, Visual QC dan referensi zaylento"
+  }
+ ],
+ "beats": [
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "suara"
+    },
+    {
+     "label": "a2",
+     "word": "telat"
+    }
+   ],
+   "line": "Pagi ini, suara kota gue telat sepuluh detik.",
+   "scene": "suaratelat",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "telat"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Angkot"
+    },
+    {
+     "label": "a2",
+     "word": "klaksonnya"
+    }
+   ],
+   "line": "Angkot lewat jauh, klaksonnya baru bunyi belakangan.",
+   "scene": "suaratelat",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "car_horn",
+     "at": "klaksonnya"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menoleh"
+    },
+    {
+     "label": "a2",
+     "word": "kosong"
+    }
+   ],
+   "line": "Gue menoleh, jalannya sudah kosong melompong.",
+   "scene": "suaratelat",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "warung"
+    },
+    {
+     "label": "a2",
+     "word": "lelucon"
+    }
+   ],
+   "line": "Di warung, gue cerita lelucon paling lucu.",
+   "scene": "suaratelat",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "diam"
+    },
+    {
+     "label": "a2",
+     "word": "tertawa"
+    }
+   ],
+   "line": "Bu Tini diam, lalu tertawa keras sendirian.",
+   "scene": "suaratelat",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "group_laugh",
+     "at": "tertawa"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "ganti"
+    },
+    {
+     "label": "a2",
+     "word": "topik"
+    }
+   ],
+   "line": "Padahal gue sudah ganti topik sejak tadi.",
+   "scene": "suaratelat",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "laugh_small",
+     "at": "topik"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Kilat"
+    },
+    {
+     "label": "a2",
+     "word": "tanpa"
+    }
+   ],
+   "line": "Kilat menyambar di atas tanpa suara.",
+   "scene": "suaratelat",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "static",
+     "at": "Kilat"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "guntur"
+    },
+    {
+     "label": "a2",
+     "word": "mengagetkan"
+    }
+   ],
+   "line": "Sepuluh detik kemudian, guntur datang mengagetkan semua.",
+   "scene": "suaratelat",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "guntur"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menjerit"
+    },
+    {
+     "label": "a2",
+     "word": "menyusul"
+    }
+   ],
+   "line": "Sinta menjerit, jeritannya menyusul belakangan.",
+   "scene": "suaratelat",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "fall_whistle",
+     "at": "menyusul"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "kaget"
+    },
+    {
+     "label": "a2",
+     "word": "petir"
+    }
+   ],
+   "line": "Dia kaget dua kali oleh petir sama.",
+   "scene": "suaratelat",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "kaget"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "terpeleset"
+    },
+    {
+     "label": "a2",
+     "word": "trotoar"
+    }
+   ],
+   "line": "Seorang bapak terpeleset di trotoar warung.",
+   "scene": "suaratelat",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "fall_whistle",
+     "at": "terpeleset"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "teriak"
+    },
+    {
+     "label": "a2",
+     "word": "awas"
+    }
+   ],
+   "line": "Gue teriak awas sekeras-kerasnya dari seberang.",
+   "scene": "suaratelat",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Suaranya"
+    },
+    {
+     "label": "a2",
+     "word": "tersenyum"
+    }
+   ],
+   "line": "Suaranya sampai setelah dia bangun tersenyum.",
+   "scene": "suaratelat",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "Suaranya"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "makasih"
+    },
+    {
+     "label": "a2",
+     "word": "kosong"
+    }
+   ],
+   "line": "Dia bilang makasih ke udara kosong.",
+   "scene": "suaratelat",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Penjual"
+    },
+    {
+     "label": "a2",
+     "word": "memukul"
+    }
+   ],
+   "line": "Penjual keliling lewat memukul mangkuknya keras-keras.",
+   "scene": "suaratelat",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "ding",
+     "at": "memukul"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Bunyinya"
+    },
+    {
+     "label": "a2",
+     "word": "tertinggal"
+    }
+   ],
+   "line": "Bunyinya tertinggal di gang sebelumnya, jauh sekali.",
+   "scene": "suaratelat",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "ding",
+     "at": "Bunyinya"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Warga"
+    },
+    {
+     "label": "a2",
+     "word": "mencari"
+    }
+   ],
+   "line": "Warga keluar mencari penjual yang sudah pergi.",
+   "scene": "suaratelat",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "berdentang"
+    },
+    {
+     "label": "a2",
+     "word": "lewat"
+    }
+   ],
+   "line": "Jam menara berdentang untuk jam sudah lewat.",
+   "scene": "suaratelat",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "ding",
+     "at": "berdentang"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "meniup"
+    },
+    {
+     "label": "a2",
+     "word": "peluit"
+    }
+   ],
+   "line": "Pak satpam meniup peluit, motornya hilang duluan.",
+   "scene": "suaratelat",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "police_whistle",
+     "at": "peluit"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "bicara"
+    },
+    {
+     "label": "a2",
+     "word": "isyarat"
+    }
+   ],
+   "line": "Semua mulai bicara pakai bahasa isyarat.",
+   "scene": "suaratelat",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "isyarat"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "pulang"
+    },
+    {
+     "label": "a2",
+     "word": "sunyi"
+    }
+   ],
+   "line": "Gue pulang, kota sunyi penuh suara tertunda.",
+   "scene": "suaratelat",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "pulang"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Malamnya"
+    },
+    {
+     "label": "a2",
+     "word": "kemarin"
+    }
+   ],
+   "line": "Malamnya, suara gue datang dari kemarin sore.",
+   "scene": "suaratelat",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "static",
+     "at": "suara"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "membisikkan"
+    },
+    {
+     "label": "a2",
+     "word": "belum"
+    }
+   ],
+   "line": "Dia membisikkan sesuatu yang belum gue ucapkan.",
+   "scene": "suaratelat",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "heartbeat",
+     "at": "membisikkan"
+    }
+   ]
+  }
+ ]
+}
