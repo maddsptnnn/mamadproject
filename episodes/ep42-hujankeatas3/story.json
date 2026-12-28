@@ -1,0 +1,497 @@
+{
+ "title": "Yang Membalik Hujan Ternyata... (Bagian 3)",
+ "format": "vertical",
+ "fps": 30,
+ "captions": false,
+ "mode": "narrator",
+ "render": {
+  "preset": "cpu-vivid"
+ },
+ "voice": {
+  "provider": "import",
+  "language": "id-ID",
+  "align": "none",
+  "paceWpm": [
+   150,
+   165
+  ]
+ },
+ "music": "audio/lofi-beat-loop.mp3",
+ "musicVolume": 0.11,
+ "sound": {
+  "bed": "city",
+  "music": -15
+ },
+ "keys": [
+  "hujan",
+  "payung",
+  "terbalik",
+  "selokan",
+  "danau",
+  "mampet"
+ ],
+ "caption": {
+  "words": 1,
+  "y": 0.7
+ },
+ "places": [
+  {
+   "name": "kota terbalik di balik danau langit dengan payung raksasa, lalu kota bawah membersihkan selokan",
+   "lines": [
+    "1-23"
+   ],
+   "build": "hand",
+   "models": [],
+   "why": "reveal tukang reparasi payung, Visual QC dan referensi zaylento"
+  }
+ ],
+ "beats": [
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "naik"
+    },
+    {
+     "label": "a2",
+     "word": "danau"
+    }
+   ],
+   "line": "Gue naik menembus permukaan danau langit itu.",
+   "scene": "hujankeatas3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "menembus"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "baliknya"
+    },
+    {
+     "label": "a2",
+     "word": "terbalik"
+    }
+   ],
+   "line": "Di baliknya ada kota sama persis, terbalik.",
+   "scene": "hujankeatas3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "terbalik"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "jalan"
+    },
+    {
+     "label": "a2",
+     "word": "langit-langit"
+    }
+   ],
+   "line": "Warganya jalan santai di langit-langit jalan.",
+   "scene": "hujankeatas3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "melambai"
+    },
+    {
+     "label": "a2",
+     "word": "atap"
+    }
+   ],
+   "line": "Mamad yang lain melambai dari bawah atap.",
+   "scene": "hujankeatas3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "payung"
+    },
+    {
+     "label": "a2",
+     "word": "raksasa"
+    }
+   ],
+   "line": "Di tengah kota berdiri payung raksasa terbalik.",
+   "scene": "hujankeatas3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "payung"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menampung"
+    },
+    {
+     "label": "a2",
+     "word": "hujan"
+    }
+   ],
+   "line": "Payung itu menampung semua hujan kota gue.",
+   "scene": "hujankeatas3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "rain_patter",
+     "at": "hujan"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "duduk"
+    },
+    {
+     "label": "a2",
+     "word": "tukang"
+    }
+   ],
+   "line": "Di bawahnya duduk tukang reparasi payung tua.",
+   "scene": "hujankeatas3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "membalik"
+    },
+    {
+     "label": "a2",
+     "word": "kemarin"
+    }
+   ],
+   "line": "Dia yang membalik payungnya kemarin pagi.",
+   "scene": "hujankeatas3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "membalik"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "selokan"
+    },
+    {
+     "label": "a2",
+     "word": "mampet"
+    }
+   ],
+   "line": "Alasannya sederhana, selokan kota gue mampet.",
+   "scene": "hujankeatas3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "mampet"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "membuang"
+    },
+    {
+     "label": "a2",
+     "word": "sampah"
+    }
+   ],
+   "line": "Warga bawah selalu membuang sampah ke selokan.",
+   "scene": "hujankeatas3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "sampah"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "merasakan"
+    },
+    {
+     "label": "a2",
+     "word": "terbalik"
+    }
+   ],
+   "line": "Jadi dia ingin kami merasakan hujan terbalik.",
+   "scene": "hujankeatas3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "rain_patter",
+     "at": "hujan"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "marah"
+    },
+    {
+     "label": "a2",
+     "word": "mengangguk"
+    }
+   ],
+   "line": "Gue tidak marah, gue cuma mengangguk pelan.",
+   "scene": "hujankeatas3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "turun"
+    },
+    {
+     "label": "a2",
+     "word": "membersihkan"
+    }
+   ],
+   "line": "Gue turun lagi, lalu mengajak warga membersihkan.",
+   "scene": "hujankeatas3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "turun"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menyapu"
+    },
+    {
+     "label": "a2",
+     "word": "mengangkat"
+    }
+   ],
+   "line": "Bu Tini menyapu, Sinta mengangkat kantong sampah.",
+   "scene": "hujankeatas3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menyemprot"
+    },
+    {
+     "label": "a2",
+     "word": "mengalir"
+    }
+   ],
+   "line": "Pak Satpam menyemprot selokan sampai airnya mengalir.",
+   "scene": "hujankeatas3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "police_whistle",
+     "at": "Satpam"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "terangkat"
+    },
+    {
+     "label": "a2",
+     "word": "lega"
+    }
+   ],
+   "line": "Sampah terakhir terangkat, selokan akhirnya bernapas lega.",
+   "scene": "hujankeatas3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "lega"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "tersenyum"
+    },
+    {
+     "label": "a2",
+     "word": "membalik"
+    }
+   ],
+   "line": "Tukang payung tersenyum, lalu membalik payungnya pelan-pelan.",
+   "scene": "hujankeatas3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "membalik"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "berhenti"
+    },
+    {
+     "label": "a2",
+     "word": "normal"
+    }
+   ],
+   "line": "Hujan berhenti naik, lalu turun normal lagi.",
+   "scene": "hujankeatas3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "rain_patter",
+     "at": "Hujan"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Ikan-ikan"
+    },
+    {
+     "label": "a2",
+     "word": "sungai"
+    }
+   ],
+   "line": "Ikan-ikan danau langit pulang berenang ke sungai.",
+   "scene": "hujankeatas3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "Ikan-ikan"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menyusut"
+    },
+    {
+     "label": "a2",
+     "word": "awan"
+    }
+   ],
+   "line": "Danau di langit menyusut jadi awan biasa.",
+   "scene": "hujankeatas3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "menyusut"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "melambai"
+    },
+    {
+     "label": "a2",
+     "word": "hilang"
+    }
+   ],
+   "line": "Kota atas melambai, lalu hilang tertutup awan.",
+   "scene": "hujankeatas3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "hilang"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "cuma"
+    },
+    {
+     "label": "a2",
+     "word": "atas"
+    }
+   ],
+   "line": "Sekarang cuma satu yang masih jatuh ke atas.",
+   "scene": "hujankeatas3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Keringat"
+    },
+    {
+     "label": "a2",
+     "word": "mampet"
+    }
+   ],
+   "line": "Keringat gue, tiap melihat selokan mulai mampet.",
+   "scene": "hujankeatas3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "Keringat"
+    }
+   ]
+  }
+ ]
+}
