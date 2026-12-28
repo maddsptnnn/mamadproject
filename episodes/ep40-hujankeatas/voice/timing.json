@@ -1,0 +1,1019 @@
+{
+ "provider": "imported-lines",
+ "voice": "23 per-line files",
+ "duration": 65.41,
+ "lines": [
+  {
+   "index": 0,
+   "text": "Pagi ini hujan di kota gue jatuh ke atas.",
+   "start": 0,
+   "speechStart": 0.05,
+   "end": 2.768,
+   "words": [
+    {
+     "word": "Pagi",
+     "start": 0.05,
+     "end": 0.378
+    },
+    {
+     "word": "ini",
+     "start": 0.378,
+     "end": 0.692
+    },
+    {
+     "word": "hujan",
+     "start": 0.692,
+     "end": 1.034
+    },
+    {
+     "word": "di",
+     "start": 1.034,
+     "end": 1.211
+    },
+    {
+     "word": "kota",
+     "start": 1.211,
+     "end": 1.539
+    },
+    {
+     "word": "gue",
+     "start": 1.539,
+     "end": 1.731
+    },
+    {
+     "word": "jatuh",
+     "start": 1.731,
+     "end": 2.072
+    },
+    {
+     "word": "ke",
+     "start": 2.072,
+     "end": 2.25
+    },
+    {
+     "word": "atas.",
+     "start": 2.25,
+     "end": 2.718
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "text": "Tetesnya naik dari jalan, bukan turun dari langit.",
+   "start": 2.918,
+   "speechStart": 2.968,
+   "end": 5.783,
+   "words": [
+    {
+     "word": "Tetesnya",
+     "start": 2.968,
+     "end": 3.44
+    },
+    {
+     "word": "naik",
+     "start": 3.44,
+     "end": 3.631
+    },
+    {
+     "word": "dari",
+     "start": 3.631,
+     "end": 3.936
+    },
+    {
+     "word": "jalan,",
+     "start": 3.936,
+     "end": 4.328
+    },
+    {
+     "word": "bukan",
+     "start": 4.328,
+     "end": 4.647
+    },
+    {
+     "word": "turun",
+     "start": 4.647,
+     "end": 4.965
+    },
+    {
+     "word": "dari",
+     "start": 4.965,
+     "end": 5.271
+    },
+    {
+     "word": "langit.",
+     "start": 5.271,
+     "end": 5.733
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Genangan di aspal ikut melayang pelan-pelan.",
+   "start": 5.933,
+   "speechStart": 5.983,
+   "end": 8.609,
+   "words": [
+    {
+     "word": "Genangan",
+     "start": 5.983,
+     "end": 6.476
+    },
+    {
+     "word": "di",
+     "start": 6.476,
+     "end": 6.649
+    },
+    {
+     "word": "aspal",
+     "start": 6.649,
+     "end": 6.982
+    },
+    {
+     "word": "ikut",
+     "start": 6.982,
+     "end": 7.302
+    },
+    {
+     "word": "melayang",
+     "start": 7.302,
+     "end": 7.795
+    },
+    {
+     "word": "pelan-pelan.",
+     "start": 7.795,
+     "end": 8.559
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Payung warga terbalik menampung hujan dari bawah.",
+   "start": 8.759,
+   "speechStart": 8.809,
+   "end": 11.321,
+   "words": [
+    {
+     "word": "Payung",
+     "start": 8.809,
+     "end": 9.113
+    },
+    {
+     "word": "warga",
+     "start": 9.113,
+     "end": 9.406
+    },
+    {
+     "word": "terbalik",
+     "start": 9.406,
+     "end": 9.839
+    },
+    {
+     "word": "menampung",
+     "start": 9.839,
+     "end": 10.284
+    },
+    {
+     "word": "hujan",
+     "start": 10.284,
+     "end": 10.577
+    },
+    {
+     "word": "dari",
+     "start": 10.577,
+     "end": 10.858
+    },
+    {
+     "word": "bawah.",
+     "start": 10.858,
+     "end": 11.271
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Bu Tini menjemur baju, basahnya dari bawah.",
+   "start": 11.471,
+   "speechStart": 11.521,
+   "end": 14.166,
+   "words": [
+    {
+     "word": "Bu",
+     "start": 11.521,
+     "end": 11.689
+    },
+    {
+     "word": "Tini",
+     "start": 11.689,
+     "end": 12.001
+    },
+    {
+     "word": "menjemur",
+     "start": 12.001,
+     "end": 12.481
+    },
+    {
+     "word": "baju,",
+     "start": 12.481,
+     "end": 12.867
+    },
+    {
+     "word": "basahnya",
+     "start": 12.867,
+     "end": 13.347
+    },
+    {
+     "word": "dari",
+     "start": 13.347,
+     "end": 13.658
+    },
+    {
+     "word": "bawah.",
+     "start": 13.658,
+     "end": 14.116
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Angkot lewat, cipratannya naik ke kaca toko.",
+   "start": 14.316,
+   "speechStart": 14.366,
+   "end": 16.992,
+   "words": [
+    {
+     "word": "Angkot",
+     "start": 14.366,
+     "end": 14.717
+    },
+    {
+     "word": "lewat,",
+     "start": 14.717,
+     "end": 15.132
+    },
+    {
+     "word": "cipratannya",
+     "start": 15.132,
+     "end": 15.779
+    },
+    {
+     "word": "naik",
+     "start": 15.779,
+     "end": 15.981
+    },
+    {
+     "word": "ke",
+     "start": 15.981,
+     "end": 16.156
+    },
+    {
+     "word": "kaca",
+     "start": 16.156,
+     "end": 16.48
+    },
+    {
+     "word": "toko.",
+     "start": 16.48,
+     "end": 16.942
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Sinta main perahu kertas di genangan langit.",
+   "start": 17.142,
+   "speechStart": 17.192,
+   "end": 19.787,
+   "words": [
+    {
+     "word": "Sinta",
+     "start": 17.192,
+     "end": 17.532
+    },
+    {
+     "word": "main",
+     "start": 17.532,
+     "end": 17.735
+    },
+    {
+     "word": "perahu",
+     "start": 17.735,
+     "end": 18.211
+    },
+    {
+     "word": "kertas",
+     "start": 18.211,
+     "end": 18.565
+    },
+    {
+     "word": "di",
+     "start": 18.565,
+     "end": 18.741
+    },
+    {
+     "word": "genangan",
+     "start": 18.741,
+     "end": 19.244
+    },
+    {
+     "word": "langit.",
+     "start": 19.244,
+     "end": 19.737
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Ikan kecil berenang di atas kepala kami.",
+   "start": 19.937,
+   "speechStart": 19.987,
+   "end": 22.274,
+   "words": [
+    {
+     "word": "Ikan",
+     "start": 19.987,
+     "end": 20.266
+    },
+    {
+     "word": "kecil",
+     "start": 20.266,
+     "end": 20.557
+    },
+    {
+     "word": "berenang",
+     "start": 20.557,
+     "end": 20.988
+    },
+    {
+     "word": "di",
+     "start": 20.988,
+     "end": 21.139
+    },
+    {
+     "word": "atas",
+     "start": 21.139,
+     "end": 21.418
+    },
+    {
+     "word": "kepala",
+     "start": 21.418,
+     "end": 21.825
+    },
+    {
+     "word": "kami.",
+     "start": 21.825,
+     "end": 22.224
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Pak Satpam meniup peluit ke tetes yang naik.",
+   "start": 22.424,
+   "speechStart": 22.474,
+   "end": 25.174,
+   "words": [
+    {
+     "word": "Pak",
+     "start": 22.474,
+     "end": 22.692
+    },
+    {
+     "word": "Satpam",
+     "start": 22.692,
+     "end": 23.097
+    },
+    {
+     "word": "meniup",
+     "start": 23.097,
+     "end": 23.502
+    },
+    {
+     "word": "peluit",
+     "start": 23.502,
+     "end": 23.906
+    },
+    {
+     "word": "ke",
+     "start": 23.906,
+     "end": 24.108
+    },
+    {
+     "word": "tetes",
+     "start": 24.108,
+     "end": 24.497
+    },
+    {
+     "word": "yang",
+     "start": 24.497,
+     "end": 24.731
+    },
+    {
+     "word": "naik.",
+     "start": 24.731,
+     "end": 25.124
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Tetesnya berhenti sebentar, lalu naik lagi.",
+   "start": 25.324,
+   "speechStart": 25.374,
+   "end": 27.984,
+   "words": [
+    {
+     "word": "Tetesnya",
+     "start": 25.374,
+     "end": 25.873
+    },
+    {
+     "word": "berhenti",
+     "start": 25.873,
+     "end": 26.371
+    },
+    {
+     "word": "sebentar,",
+     "start": 26.371,
+     "end": 26.948
+    },
+    {
+     "word": "lalu",
+     "start": 26.948,
+     "end": 27.271
+    },
+    {
+     "word": "naik",
+     "start": 27.271,
+     "end": 27.473
+    },
+    {
+     "word": "lagi.",
+     "start": 27.473,
+     "end": 27.934
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Gue pegang payung, bagian bawahnya yang basah.",
+   "start": 28.134,
+   "speechStart": 28.184,
+   "end": 30.921,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 28.184,
+     "end": 28.387
+    },
+    {
+     "word": "pegang",
+     "start": 28.387,
+     "end": 28.765
+    },
+    {
+     "word": "payung,",
+     "start": 28.765,
+     "end": 29.226
+    },
+    {
+     "word": "bagian",
+     "start": 29.226,
+     "end": 29.604
+    },
+    {
+     "word": "bawahnya",
+     "start": 29.604,
+     "end": 30.141
+    },
+    {
+     "word": "yang",
+     "start": 30.141,
+     "end": 30.358
+    },
+    {
+     "word": "basah.",
+     "start": 30.358,
+     "end": 30.871
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Kaos kaki gue basah, sepatunya tetap kering.",
+   "start": 31.071,
+   "speechStart": 31.121,
+   "end": 33.647,
+   "words": [
+    {
+     "word": "Kaos",
+     "start": 31.121,
+     "end": 31.314
+    },
+    {
+     "word": "kaki",
+     "start": 31.314,
+     "end": 31.623
+    },
+    {
+     "word": "gue",
+     "start": 31.623,
+     "end": 31.804
+    },
+    {
+     "word": "basah,",
+     "start": 31.804,
+     "end": 32.201
+    },
+    {
+     "word": "sepatunya",
+     "start": 32.201,
+     "end": 32.807
+    },
+    {
+     "word": "tetap",
+     "start": 32.807,
+     "end": 33.129
+    },
+    {
+     "word": "kering.",
+     "start": 33.129,
+     "end": 33.597
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Awan di atas makin tipis dan bingung.",
+   "start": 33.797,
+   "speechStart": 33.847,
+   "end": 36.45,
+   "words": [
+    {
+     "word": "Awan",
+     "start": 33.847,
+     "end": 34.225
+    },
+    {
+     "word": "di",
+     "start": 34.225,
+     "end": 34.429
+    },
+    {
+     "word": "atas",
+     "start": 34.429,
+     "end": 34.806
+    },
+    {
+     "word": "makin",
+     "start": 34.806,
+     "end": 35.2
+    },
+    {
+     "word": "tipis",
+     "start": 35.2,
+     "end": 35.593
+    },
+    {
+     "word": "dan",
+     "start": 35.593,
+     "end": 35.813
+    },
+    {
+     "word": "bingung.",
+     "start": 35.813,
+     "end": 36.4
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Hujan kota kami pindah jadi danau di langit.",
+   "start": 36.6,
+   "speechStart": 36.65,
+   "end": 39.18,
+   "words": [
+    {
+     "word": "Hujan",
+     "start": 36.65,
+     "end": 36.964
+    },
+    {
+     "word": "kota",
+     "start": 36.964,
+     "end": 37.266
+    },
+    {
+     "word": "kami",
+     "start": 37.266,
+     "end": 37.567
+    },
+    {
+     "word": "pindah",
+     "start": 37.567,
+     "end": 37.894
+    },
+    {
+     "word": "jadi",
+     "start": 37.894,
+     "end": 38.196
+    },
+    {
+     "word": "danau",
+     "start": 38.196,
+     "end": 38.51
+    },
+    {
+     "word": "di",
+     "start": 38.51,
+     "end": 38.673
+    },
+    {
+     "word": "langit.",
+     "start": 38.673,
+     "end": 39.13
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Perahu kertas Sinta berlayar makin jauh.",
+   "start": 39.33,
+   "speechStart": 39.38,
+   "end": 42.121,
+   "words": [
+    {
+     "word": "Perahu",
+     "start": 39.38,
+     "end": 39.923
+    },
+    {
+     "word": "kertas",
+     "start": 39.923,
+     "end": 40.327
+    },
+    {
+     "word": "Sinta",
+     "start": 40.327,
+     "end": 40.715
+    },
+    {
+     "word": "berlayar",
+     "start": 40.715,
+     "end": 41.29
+    },
+    {
+     "word": "makin",
+     "start": 41.29,
+     "end": 41.679
+    },
+    {
+     "word": "jauh.",
+     "start": 41.679,
+     "end": 42.071
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Ikan kecil tadi membawa daun seperti payung.",
+   "start": 42.271,
+   "speechStart": 42.321,
+   "end": 44.899,
+   "words": [
+    {
+     "word": "Ikan",
+     "start": 42.321,
+     "end": 42.63
+    },
+    {
+     "word": "kecil",
+     "start": 42.63,
+     "end": 42.952
+    },
+    {
+     "word": "tadi",
+     "start": 42.952,
+     "end": 43.261
+    },
+    {
+     "word": "membawa",
+     "start": 43.261,
+     "end": 43.725
+    },
+    {
+     "word": "daun",
+     "start": 43.725,
+     "end": 43.918
+    },
+    {
+     "word": "seperti",
+     "start": 43.918,
+     "end": 44.382
+    },
+    {
+     "word": "payung.",
+     "start": 44.382,
+     "end": 44.849
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Bu Tini mengangkat jemuran, bajunya sudah kering.",
+   "start": 45.049,
+   "speechStart": 45.099,
+   "end": 47.766,
+   "words": [
+    {
+     "word": "Bu",
+     "start": 45.099,
+     "end": 45.257
+    },
+    {
+     "word": "Tini",
+     "start": 45.257,
+     "end": 45.549
+    },
+    {
+     "word": "mengangkat",
+     "start": 45.549,
+     "end": 46.024
+    },
+    {
+     "word": "jemuran,",
+     "start": 46.024,
+     "end": 46.532
+    },
+    {
+     "word": "bajunya",
+     "start": 46.532,
+     "end": 46.971
+    },
+    {
+     "word": "sudah",
+     "start": 46.971,
+     "end": 47.275
+    },
+    {
+     "word": "kering.",
+     "start": 47.275,
+     "end": 47.716
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Angkot berhenti, sopirnya menatap danau di atas.",
+   "start": 47.916,
+   "speechStart": 47.966,
+   "end": 50.925,
+   "words": [
+    {
+     "word": "Angkot",
+     "start": 47.966,
+     "end": 48.32
+    },
+    {
+     "word": "berhenti,",
+     "start": 48.32,
+     "end": 48.901
+    },
+    {
+     "word": "sopirnya",
+     "start": 48.901,
+     "end": 49.404
+    },
+    {
+     "word": "menatap",
+     "start": 49.404,
+     "end": 49.894
+    },
+    {
+     "word": "danau",
+     "start": 49.894,
+     "end": 50.233
+    },
+    {
+     "word": "di",
+     "start": 50.233,
+     "end": 50.41
+    },
+    {
+     "word": "atas.",
+     "start": 50.41,
+     "end": 50.875
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "text": "Semua warga menengadah, tak ada yang berlari.",
+   "start": 51.075,
+   "speechStart": 51.125,
+   "end": 53.863,
+   "words": [
+    {
+     "word": "Semua",
+     "start": 51.125,
+     "end": 51.46
+    },
+    {
+     "word": "warga",
+     "start": 51.46,
+     "end": 51.794
+    },
+    {
+     "word": "menengadah,",
+     "start": 51.794,
+     "end": 52.5
+    },
+    {
+     "word": "tak",
+     "start": 52.5,
+     "end": 52.686
+    },
+    {
+     "word": "ada",
+     "start": 52.686,
+     "end": 52.994
+    },
+    {
+     "word": "yang",
+     "start": 52.994,
+     "end": 53.194
+    },
+    {
+     "word": "berlari.",
+     "start": 53.194,
+     "end": 53.813
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "text": "Danau langit bergetar seperti ada yang berenang.",
+   "start": 54.013,
+   "speechStart": 54.063,
+   "end": 56.941,
+   "words": [
+    {
+     "word": "Danau",
+     "start": 54.063,
+     "end": 54.401
+    },
+    {
+     "word": "langit",
+     "start": 54.401,
+     "end": 54.752
+    },
+    {
+     "word": "bergetar",
+     "start": 54.752,
+     "end": 55.252
+    },
+    {
+     "word": "seperti",
+     "start": 55.252,
+     "end": 55.739
+    },
+    {
+     "word": "ada",
+     "start": 55.739,
+     "end": 56.049
+    },
+    {
+     "word": "yang",
+     "start": 56.049,
+     "end": 56.252
+    },
+    {
+     "word": "berenang.",
+     "start": 56.252,
+     "end": 56.891
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "text": "Lalu permukaan airnya diketuk dari atas.",
+   "start": 57.091,
+   "speechStart": 57.141,
+   "end": 59.485,
+   "words": [
+    {
+     "word": "Lalu",
+     "start": 57.141,
+     "end": 57.443
+    },
+    {
+     "word": "permukaan",
+     "start": 57.443,
+     "end": 57.922
+    },
+    {
+     "word": "airnya",
+     "start": 57.922,
+     "end": 58.249
+    },
+    {
+     "word": "diketuk",
+     "start": 58.249,
+     "end": 58.702
+    },
+    {
+     "word": "dari",
+     "start": 58.702,
+     "end": 59.004
+    },
+    {
+     "word": "atas.",
+     "start": 59.004,
+     "end": 59.435
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "text": "Seseorang memanggil nama gue dari balik danau.",
+   "start": 59.635,
+   "speechStart": 59.685,
+   "end": 62.216,
+   "words": [
+    {
+     "word": "Seseorang",
+     "start": 59.685,
+     "end": 60.161
+    },
+    {
+     "word": "memanggil",
+     "start": 60.161,
+     "end": 60.637
+    },
+    {
+     "word": "nama",
+     "start": 60.637,
+     "end": 60.937
+    },
+    {
+     "word": "gue",
+     "start": 60.937,
+     "end": 61.112
+    },
+    {
+     "word": "dari",
+     "start": 61.112,
+     "end": 61.412
+    },
+    {
+     "word": "balik",
+     "start": 61.412,
+     "end": 61.725
+    },
+    {
+     "word": "danau.",
+     "start": 61.725,
+     "end": 62.166
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "text": "Dan suaranya persis suara gue sendiri.",
+   "start": 62.366,
+   "speechStart": 62.416,
+   "end": 64.81,
+   "words": [
+    {
+     "word": "Dan",
+     "start": 62.416,
+     "end": 62.618
+    },
+    {
+     "word": "suaranya",
+     "start": 62.618,
+     "end": 63.153
+    },
+    {
+     "word": "persis",
+     "start": 63.153,
+     "end": 63.528
+    },
+    {
+     "word": "suara",
+     "start": 63.528,
+     "end": 63.89
+    },
+    {
+     "word": "gue",
+     "start": 63.89,
+     "end": 64.092
+    },
+    {
+     "word": "sendiri.",
+     "start": 64.092,
+     "end": 64.76
+    }
+   ]
+  }
+ ]
+}
