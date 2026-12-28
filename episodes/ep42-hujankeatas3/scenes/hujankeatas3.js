@@ -397,13 +397,13 @@ export default {
     const mid=(side=1)=>cam([side*(5.8-bp*1.2),6.2-bp*0.4,16.5-bp*1.4],[0.2,5.2,-0.6],58)
     const sky=(side=1)=>cam([side*(3.5-bp*0.8),7.2,24-bp*1.6],[0,10.5,-2],66)
     const kotaAtas=(s=0.8,y=40)=>{put(S.kotaAtas,0,y,-11,0,s); S.kotaAtas.rotation.z=Math.PI}
-    const terbalik=(c,x,y,z,ry,face)=>{show(c,x,y,z,ry,face); c.root.rotation.z=Math.PI}
+    const terbalik=(c,x,y,z,ry,face)=>{show(c,x,y,z,ry,face); c.root.rotation.z=Math.PI; c.airborne=true; c.touching=true}
     const payungAt=(x,z,s=1,flip=0)=>{put(S.payung,x,17.5*s,z,0,s)
       S.payung.userData.canopy.rotation.x=flip*Math.PI
       S.payung.userData.water.visible=flip<0.4}
 
     if(k===0){put(S.kota,0,0,0); put(S.signDanau,-3,15.6,-5); put(S.danau,0,20.5,-5,0,1.05); put(S.hujan,0,0,3)
-      show(S.mamad,-4.6,2.5+bp*8.5,5.6,14,F(n,['determined','oh','shock'])); up(S.mamad,12)
+      show(S.mamad,-4.6,2.5+bp*8.5,5.6,14,F(n,['determined','oh','shock'])); up(S.mamad,12); S.mamad.airborne=true
       show(S.sinta,5.4,0,4.0,-14,F(n,['oh','shock','oh'])); point(S.sinta,-22)
       put(S.kucing,9.6,0,3.6,-14,0.95)
       sky(-1)
@@ -460,7 +460,7 @@ export default {
       show(S.tukang,1.6,0,4.4,14,F(n,['oh','shock','smile'])); shy(S.tukang,12)
       wide(-1)
     }else if(k===12){put(S.kota,0,0,0); put(S.signTurun,-3,16.0,-4); put(S.danau,0,20.5,-5,0,0.95); put(S.hujan,0,0,3)
-      show(S.mamad,-3.6,10.5-bp*9.0,5.6,14,F(n,['determined','oh','smile'])); up(S.mamad,12)
+      show(S.mamad,-3.6,10.5-bp*9.0,5.6,14,F(n,['determined','oh','smile'])); up(S.mamad,12); S.mamad.airborne=true
       show(S.tini,3.6,0,4.2,-14,F(n,['oh','shock','happy'])); wave(S.tini,-12)
       show(S.satpam,8.4,0,3.0,-16,F(n,['oh','smile','happy'])); gest(S.satpam,-14)
       sky(1)
@@ -499,8 +499,8 @@ export default {
     }else if(k===18){put(S.kota,0,0,0); put(S.signIkanPulang,0,16.0,-4); put(S.sungai,0,0,9.4); put(S.danau,0,20.5,-6,0,0.75)
       put(S.ikan1,-6+bp*7,15.5-bp*12.5,6.4,-18,1.15); S.ikan1.rotation.z=-0.5+bp*0.4; S.ikan1.userData.tail.rotation.y=Math.sin(t*9)*0.45
       put(S.ikan2,5-bp*4,17-bp*13.5,7.6,165,1.0); S.ikan2.rotation.z=0.5-bp*0.4; S.ikan2.userData.tail.rotation.y=Math.sin(t*9+2)*0.45
-      show(S.mamad,-6.8,0,4.8,16,F(n,['oh','smile','happy'])); wave(S.mamad,14)
-      sky(1)
+      show(S.mamad,-4.2,0,6.4,16,F(n,['oh','smile','happy'])); wave(S.mamad,14)
+      cam([3.5-bp*0.8,7.6,23-bp*1.6],[-1,8.2,-1],64)
     }else if(k===19){put(S.kota,0,0,0); put(S.signJadiAwan,-3,16.0,-4)
       put(S.danau,2.5,20-bp*1.5,-5,0,0.95-bp*0.55)
       put(S.awan,2.5,20.5,-6.5,0,0.55+bp*0.5)
