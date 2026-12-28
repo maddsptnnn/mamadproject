@@ -1,0 +1,455 @@
+{
+ "title": "Hujan di Kotaku Jatuh ke Atas! (Bagian 1)",
+ "format": "vertical",
+ "fps": 30,
+ "captions": false,
+ "mode": "narrator",
+ "render": {
+  "preset": "cpu-vivid"
+ },
+ "voice": {
+  "provider": "import",
+  "language": "id-ID",
+  "align": "none",
+  "paceWpm": [
+   150,
+   165
+  ]
+ },
+ "music": "audio/lofi-beat-loop.mp3",
+ "musicVolume": 0.11,
+ "sound": {
+  "bed": "rain",
+  "music": -15
+ },
+ "keys": [
+  "hujan",
+  "atas",
+  "genangan",
+  "danau",
+  "langit",
+  "diketuk"
+ ],
+ "caption": {
+  "words": 1,
+  "y": 0.7
+ },
+ "places": [
+  {
+   "name": "jalan kota cerah padat dengan hujan naik dan danau melayang di langit",
+   "lines": [
+    "1-23"
+   ],
+   "build": "hand",
+   "models": [],
+   "why": "hujan jatuh ke atas dan danau langit, Visual QC dan referensi zaylento"
+  }
+ ],
+ "beats": [
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "hujan"
+    },
+    {
+     "label": "a2",
+     "word": "atas"
+    }
+   ],
+   "line": "Pagi ini hujan di kota gue jatuh ke atas.",
+   "scene": "hujankeatas",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "rain_patter",
+     "at": "hujan"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "naik"
+    },
+    {
+     "label": "a2",
+     "word": "langit"
+    }
+   ],
+   "line": "Tetesnya naik dari jalan, bukan turun dari langit.",
+   "scene": "hujankeatas",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Genangan"
+    },
+    {
+     "label": "a2",
+     "word": "melayang"
+    }
+   ],
+   "line": "Genangan di aspal ikut melayang pelan-pelan.",
+   "scene": "hujankeatas",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "rain_patter",
+     "at": "Genangan"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "terbalik"
+    },
+    {
+     "label": "a2",
+     "word": "bawah"
+    }
+   ],
+   "line": "Payung warga terbalik menampung hujan dari bawah.",
+   "scene": "hujankeatas",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menjemur"
+    },
+    {
+     "label": "a2",
+     "word": "bawah"
+    }
+   ],
+   "line": "Bu Tini menjemur baju, basahnya dari bawah.",
+   "scene": "hujankeatas",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Angkot"
+    },
+    {
+     "label": "a2",
+     "word": "naik"
+    }
+   ],
+   "line": "Angkot lewat, cipratannya naik ke kaca toko.",
+   "scene": "hujankeatas",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "car_horn",
+     "at": "Angkot"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "perahu"
+    },
+    {
+     "label": "a2",
+     "word": "langit"
+    }
+   ],
+   "line": "Sinta main perahu kertas di genangan langit.",
+   "scene": "hujankeatas",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "perahu"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Ikan"
+    },
+    {
+     "label": "a2",
+     "word": "kepala"
+    }
+   ],
+   "line": "Ikan kecil berenang di atas kepala kami.",
+   "scene": "hujankeatas",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "peluit"
+    },
+    {
+     "label": "a2",
+     "word": "naik"
+    }
+   ],
+   "line": "Pak Satpam meniup peluit ke tetes yang naik.",
+   "scene": "hujankeatas",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "police_whistle",
+     "at": "peluit"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "berhenti"
+    },
+    {
+     "label": "a2",
+     "word": "lagi"
+    }
+   ],
+   "line": "Tetesnya berhenti sebentar, lalu naik lagi.",
+   "scene": "hujankeatas",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "payung"
+    },
+    {
+     "label": "a2",
+     "word": "basah"
+    }
+   ],
+   "line": "Gue pegang payung, bagian bawahnya yang basah.",
+   "scene": "hujankeatas",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "basah"
+    },
+    {
+     "label": "a2",
+     "word": "kering"
+    }
+   ],
+   "line": "Kaos kaki gue basah, sepatunya tetap kering.",
+   "scene": "hujankeatas",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Awan"
+    },
+    {
+     "label": "a2",
+     "word": "bingung"
+    }
+   ],
+   "line": "Awan di atas makin tipis dan bingung.",
+   "scene": "hujankeatas",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "danau"
+    },
+    {
+     "label": "a2",
+     "word": "langit"
+    }
+   ],
+   "line": "Hujan kota kami pindah jadi danau di langit.",
+   "scene": "hujankeatas",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "rain_patter",
+     "at": "danau"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "berlayar"
+    },
+    {
+     "label": "a2",
+     "word": "jauh"
+    }
+   ],
+   "line": "Perahu kertas Sinta berlayar makin jauh.",
+   "scene": "hujankeatas",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "daun"
+    },
+    {
+     "label": "a2",
+     "word": "payung"
+    }
+   ],
+   "line": "Ikan kecil tadi membawa daun seperti payung.",
+   "scene": "hujankeatas",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "mengangkat"
+    },
+    {
+     "label": "a2",
+     "word": "kering"
+    }
+   ],
+   "line": "Bu Tini mengangkat jemuran, bajunya sudah kering.",
+   "scene": "hujankeatas",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "berhenti"
+    },
+    {
+     "label": "a2",
+     "word": "menatap"
+    }
+   ],
+   "line": "Angkot berhenti, sopirnya menatap danau di atas.",
+   "scene": "hujankeatas",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "brake_squeal",
+     "at": "berhenti"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menengadah"
+    },
+    {
+     "label": "a2",
+     "word": "berlari"
+    }
+   ],
+   "line": "Semua warga menengadah, tak ada yang berlari.",
+   "scene": "hujankeatas",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "bergetar"
+    },
+    {
+     "label": "a2",
+     "word": "berenang"
+    }
+   ],
+   "line": "Danau langit bergetar seperti ada yang berenang.",
+   "scene": "hujankeatas",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "diketuk"
+    },
+    {
+     "label": "a2",
+     "word": "atas"
+    }
+   ],
+   "line": "Lalu permukaan airnya diketuk dari atas.",
+   "scene": "hujankeatas",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "diketuk"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "memanggil"
+    },
+    {
+     "label": "a2",
+     "word": "danau"
+    }
+   ],
+   "line": "Seseorang memanggil nama gue dari balik danau.",
+   "scene": "hujankeatas",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "memanggil"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "suaranya"
+    },
+    {
+     "label": "a2",
+     "word": "sendiri"
+    }
+   ],
+   "line": "Dan suaranya persis suara gue sendiri.",
+   "scene": "hujankeatas",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "suaranya"
+    }
+   ]
+  }
+ ]
+}
