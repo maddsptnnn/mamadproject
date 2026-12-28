@@ -137,20 +137,20 @@ function ikan(col='#f28c28',s=1){
 // ---------- DANAU LANGIT: slab air transparan + ikan + gelembung ----------
 function danauLangit(){
   const g=new T.Group()
-  const water=new T.Mesh(new T.CylinderGeometry(16.5,15.2,3.4,44),
+  const water=new T.Mesh(new T.CylinderGeometry(16.5,15.2,4.9,44),
     new T.MeshBasicMaterial({color:'#35b6e8',transparent:true,opacity:0.42}))
   water.scale.z=0.52; g.add(water)
-  const deep=new T.Mesh(new T.CylinderGeometry(14.6,13.6,2.2,40),
+  const deep=new T.Mesh(new T.CylinderGeometry(14.6,13.6,3.4,40),
     new T.MeshBasicMaterial({color:'#1478b8',transparent:true,opacity:0.34}))
   deep.scale.z=0.5; deep.position.y=-0.35; g.add(deep)
   const rim=new T.Mesh(new T.TorusGeometry(16.1,0.42,10,52),
     new T.MeshBasicMaterial({color:'#bfefff',transparent:true,opacity:0.9}))
-  rim.rotation.x=Math.PI/2; rim.scale.set(1,0.52,1); rim.position.y=1.68; g.add(rim)
-  const rim2=rim.clone(); rim2.position.y=-1.68; rim2.material=new T.MeshBasicMaterial({color:'#7fd8ff',transparent:true,opacity:0.85}); g.add(rim2)
+  rim.rotation.x=Math.PI/2; rim.scale.set(1,0.52,1); rim.position.y=2.42; g.add(rim)
+  const rim2=rim.clone(); rim2.position.y=-2.42; rim2.material=new T.MeshBasicMaterial({color:'#7fd8ff',transparent:true,opacity:0.85}); g.add(rim2)
   const ripples=[]
   for(let i=0;i<5;i++){const r=new T.Mesh(new T.TorusGeometry(3.2+i*2.7,0.13,8,44),
       new T.MeshBasicMaterial({color:'#ffffff',transparent:true,opacity:0.55-i*0.07}))
-    r.rotation.x=Math.PI/2; r.scale.set(1,0.52,1); r.position.y=-1.78; r.userData.ph=i*1.3; g.add(r); ripples.push(r)}
+    r.rotation.x=Math.PI/2; r.scale.set(1,0.52,1); r.position.y=-2.55; r.userData.ph=i*1.3; g.add(r); ripples.push(r)}
   const bubbles=[]
   for(let i=0;i<26;i++){const b=new T.Mesh(new T.SphereGeometry(0.28+((i*23)%30)/55,10,8),
       new T.MeshBasicMaterial({color:'#eaf9ff',transparent:true,opacity:0.75}))
@@ -159,7 +159,7 @@ function danauLangit(){
   const drops=[]
   for(let i=0;i<18;i++){const d=new T.Mesh(new T.SphereGeometry(0.34,10,8),
       new T.MeshBasicMaterial({color:'#7fd8ff',transparent:true,opacity:0.9}))
-    d.scale.y=1.7; d.userData={x:-14+i*1.65,ph:i*0.61}; d.position.y=-2.6; g.add(d); drops.push(d)}
+    d.scale.y=1.7; d.userData={x:-14+i*1.65,ph:i*0.61}; d.position.y=-3.3; g.add(d); drops.push(d)}
   // retakan permukaan (muncul beat 17-19)
   const cracks=new T.Group()
   const crackPts=[[0,0],[3.4,0.8],[6.2,0.2],[9.4,1.2],[12.6,0.6]]
@@ -176,8 +176,8 @@ function danauLangit(){
 function sekolahIkan(){
   const g=new T.Group(); const fish=[]
   const cols=['#f28c28','#ef5da8','#ffd94a','#57d977','#3d8bfd','#ff7a5c','#b388ff','#2ee6c8']
-  for(let i=0;i<15;i++){const f=ikan(cols[i%8],0.62+((i*29)%45)/70)
-    f.userData.home={x:-12.5+((i*53)%250)/10,y:-0.9+((i*37)%19)/10,z:1.2+((i*41)%30)/10,ph:i*1.37,dir:i%3===0?-1:1,sp:0.55+((i*19)%40)/70}
+  for(let i=0;i<15;i++){const f=ikan(cols[i%8],0.95+((i*29)%50)/75)
+    f.userData.home={x:-12.5+((i*53)%250)/10,y:-1.35+((i*37)%28)/10,z:2.4+((i*41)%22)/10,ph:i*1.37,dir:i%3===0?-1:1,sp:0.55+((i*19)%40)/70}
     g.add(f); fish.push(f)}
   g.userData={carried:true,fish}; return g
 }
@@ -361,9 +361,9 @@ export default {
     const put=(p,x,y,z,ry=0,s=1)=>{p.visible=true;p.position.set(x,y,z);p.rotation.y=D(ry);p.scale.setScalar(s)}
     const sway=(ph,amp=1)=>Math.sin(t*2.1+ph)*amp
     const breathe=(c,ph=0)=>{c.root.position.y+=0.035+Math.sin(t*1.9+ph)*0.035}
-    const up=(c,ry)=>{const a=sway(ry,4);c.pose({armL:[118+a,22],armR:[118-a,22],head:[-16+sway(1,2),ry,sway(2,2)],torso:[-3,sway(3,2),0]});breathe(c,ry)}
-    const lookUp=(c,ry)=>{const a=sway(ry,4);c.pose({armL:[30+a,16],armR:[30-a,16],head:[-20+sway(1,2),ry,sway(2,2)],torso:[-4,sway(3,2),0]});breathe(c,ry)}
-    const point=(c,ry)=>{const a=sway(ry,4);c.pose({armL:[14+a,8],armR:[112+sway(1,5),4],head:[-13+sway(2,2),ry,0],torso:[3,sway(3,3),0]});breathe(c,ry)}
+    const up=(c,ry)=>{const a=sway(ry,4);c.pose({armL:[118+a,22],armR:[118-a,22],head:[-10+sway(1,2),ry,sway(2,2)],torso:[-3,sway(3,2),0]});breathe(c,ry)}
+    const lookUp=(c,ry)=>{const a=sway(ry,4);c.pose({armL:[30+a,16],armR:[30-a,16],head:[-12+sway(1,2),ry,sway(2,2)],torso:[-4,sway(3,2),0]});breathe(c,ry)}
+    const point=(c,ry)=>{const a=sway(ry,4);c.pose({armL:[14+a,8],armR:[112+sway(1,5),4],head:[-8+sway(2,2),ry,0],torso:[3,sway(3,3),0]});breathe(c,ry)}
     const shrug=(c,ry)=>{const a=sway(ry,5);c.pose({armL:[62+a,42],armR:[62-a,42],head:[4,ry,sway(1,4)],torso:[2,0,sway(2,2)]});breathe(c,ry)}
     const gest=(c,ry)=>{const a=sway(ry,6);c.pose({armL:[48+a,26],armR:[48-a,26],head:[-4+sway(1,3),ry,sway(2,3)],torso:[2,sway(3,3),0]});breathe(c,ry)}
     const clap=(c,ry)=>{const a=Math.sin(t*9+ry)*16;c.pose({armL:[86+a,20],armR:[86-a,20],head:[-8+sway(1,2),ry,0],torso:[2,0,0]});breathe(c,ry)}
@@ -380,24 +380,24 @@ export default {
     S.kucing.userData.tail.rotation.z=0.7+Math.sin(t*4.2)*0.22
     // danau langit hidup: gelembung naik, riak, tetes menggantung di bawah
     const shake=(k===16||k===17)?0.16:(k===18?0.07:0)
-    const danauY=15.2+Math.sin(t*0.9)*0.22
+    const danauY=13.6+Math.sin(t*0.9)*0.2
     const danauAt=(x=0,z=-3.5,s=1)=>{put(S.danau,x+Math.sin(t*24)*shake,danauY,z,0,s)
       S.danau.rotation.z=Math.sin(t*0.7)*0.012+Math.sin(t*20)*shake*0.05
       put(S.sekolah,x+Math.sin(t*24)*shake,danauY,z,0,s); S.sekolah.rotation.z=S.danau.rotation.z}
     const DN=S.danau.userData
     DN.cracks.visible=(k>=16&&k<=19)
     DN.bubbles.forEach(b=>{const u=(t*0.14*b.userData.sp+b.userData.ph)%1
-      b.position.set(b.userData.x,-1.5+u*3.0,b.userData.z); b.scale.setScalar(0.7+u*0.7)})
+      b.position.set(b.userData.x,-2.1+u*4.2,b.userData.z); b.scale.setScalar(0.7+u*0.7)})
     DN.ripples.forEach(r=>{const u=(t*0.35+r.userData.ph)%1
       r.scale.set(0.75+u*0.45,(0.75+u*0.45)*0.52,1); r.material.opacity=0.5*(1-u)})
     DN.drops.forEach(dr=>{const u=(t*0.5+dr.userData.ph)%1
-      dr.position.set(dr.userData.x,-2.3-u*1.5,2.8); dr.scale.set(1,1.5+u*0.9,1); dr.material.opacity=0.9*(1-u*0.55)})
+      dr.position.set(dr.userData.x,-3.0-u*1.5,2.8); dr.scale.set(1,1.5+u*0.9,1); dr.material.opacity=0.9*(1-u*0.55)})
     DN.water.material.opacity=0.4+Math.sin(t*2.2)*0.05
     // ikan berenang: meluncur bolak-balik + ekor bergoyang
     const fishMode=(k===9||k===15)?'baris':(k===18||k===19?'tatap':'renang')
     S.sekolah.userData.fish.forEach((f,i)=>{const h=f.userData.home
-      if(fishMode==='baris'){f.position.set(-11+i*1.55,-0.55+Math.sin(t*3+i)*0.14,2.6); f.rotation.y=0}
-      else if(fishMode==='tatap'){f.position.set(-11+i*1.55,-0.8+Math.sin(t*2.4+i*1.2)*0.18,3.1); f.rotation.y=D(-38)}
+      if(fishMode==='baris'){f.position.set(-11+i*1.55,-0.7+Math.sin(t*3+i)*0.14,3.4); f.rotation.y=0}
+      else if(fishMode==='tatap'){f.position.set(-11+i*1.55,-0.9+Math.sin(t*2.4+i*1.2)*0.18,3.8); f.rotation.y=D(-38)}
       else{const xx=h.x+Math.sin(t*h.sp+h.ph)*3.4*h.dir
         f.position.set(xx,h.y+Math.sin(t*2.6+h.ph)*0.3,h.z)
         f.rotation.y=(Math.cos(t*h.sp+h.ph)*h.dir>=0)?0:Math.PI}
@@ -412,49 +412,49 @@ export default {
       dr.position.set(dr.userData.x,1+u*12.5,dr.userData.z); dr.rotation.z=0.12})
     S.tangga.userData.flag.rotation.y=Math.sin(t*4)*0.3
     S.tanggaKecil.userData.flag.rotation.y=Math.sin(t*4+2)*0.3
-    const wide=(side=1)=>cam([side*(4.0-bp*0.9),7.8-bp*0.4,21.5-bp*1.6],[side*bp*0.4,8.2,-2],64)
-    const sky=(side=1)=>cam([side*(3.4-bp*0.8),7.2,23-bp*1.6],[0,9.6,-2],66)
-    const mid=(side=1)=>cam([side*(5.4-bp*1.1),6.4-bp*0.3,17-bp*1.3],[0.2,6.8,-0.6],60)
+    const wide=(side=1)=>cam([side*(3.6-bp*0.8),7.6-bp*0.4,23.5-bp*1.6],[side*bp*0.4,7.8,-2],68)
+    const sky=(side=1)=>cam([side*(3.2-bp*0.8),7.4,25-bp*1.6],[0,8.8,-2],68)
+    const mid=(side=1)=>cam([side*(4.6-bp*1.0),6.6-bp*0.3,19-bp*1.3],[0.2,7.0,-0.6],64)
     const raised=(c,x,y,z,ry,face)=>{show(c,x,y,z,ry,face); c.airborne=true}
 
-    if(k===0){put(S.kota,0,0,0); danauAt(); put(S.signDanau,-6.5,11.2,-4)
+    if(k===0){put(S.kota,0,0,0); danauAt(); put(S.signDanau,-2.0,10.0,-4)
       show(S.mamad,-4.6,0,6.2,14,F(n,['oh','shock','oh'])); lookUp(S.mamad,12)
       show(S.sinta,1.4,0,4.6,-12,F(n,['oh','shock','oh'])); point(S.sinta,-22)
       show(S.ibu,7.2,0,3.0,-16,F(n,['oh','scared','oh'])); gest(S.ibu,-14)
       put(S.kucing,-9.6,0,4.6,10,0.95)
       sky(1)
-    }else if(k===1){put(S.kota,0,0,0); danauAt(); put(S.signIkan,6.8,11.2,-4)
+    }else if(k===1){put(S.kota,0,0,0); danauAt(); put(S.signIkan,2.0,10.0,-4)
       show(S.mamad,-5.2,0,6.0,14,F(n,['oh','smile','oh'])); lookUp(S.mamad,12)
       show(S.sinta,0.4,0,4.8,-12,F(n,['happy','oh','happy'])); up(S.sinta,-10)
       show(S.tini,6.4,0,3.4,-14,F(n,['oh','laugh','happy'])); clap(S.tini,-12)
       sky(-1)
     }else if(k===2){put(S.kota,0,0,0); danauAt()
-      put(S.ikanBesar,-1.2,13.6+Math.sin(t*2.6)*0.3,1.8,-24,1.25)
-      put(S.signMenatap,-7.4,10.6,-3)
+      put(S.ikanBesar,-1.2,12.2+Math.sin(t*2.6)*0.3,2.6,-24,1.3)
+      put(S.signMenatap,-2.0,10.0,-4)
       show(S.mamad,-3.4,0,6.4,16,F(n,['oh','shock','scared'])); lookUp(S.mamad,14)
       show(S.sinta,3.4,0,4.8,-14,F(n,['oh','shock','oh'])); point(S.sinta,-24)
       mid(1)
-    }else if(k===3){put(S.kota,0,0,0); danauAt(); put(S.signMancing,2.5,11.0,-4)
-      raised(S.nelayan,-14.8,7.15,-3.2,20,F(n,['determined','oh','determined']))
+    }else if(k===3){put(S.kota,0,0,0); danauAt(); put(S.signMancing,2.0,10.0,-4)
+      put(S.tanggaKecil,-7.4,0,0.6,0,0.92); raised(S.nelayan,-7.4,8.9,1.4,20,F(n,['determined','oh','determined']))
       S.nelayan.pose({armL:[96+sway(1,4),14],armR:[128+sway(2,4),10],head:[-18,20,sway(2,2)],torso:[-4,0,0]}); breathe(S.nelayan,2)
-      put(S.pancing,-13.2,7.15,-2.4,-8,0.92)
+      put(S.pancing,-5.9,8.9,1.8,-8,0.85)
       show(S.tini,-8.6,0,4.4,16,F(n,['oh','smile','happy'])); gest(S.tini,14)
       show(S.mamad,-2.2,0,6.2,12,F(n,['oh','shock','oh'])); lookUp(S.mamad,10)
       wide(-1)
-    }else if(k===4){put(S.kota,0,0,0); danauAt(); put(S.signNyambar,3.5,11.0,-4)
-      raised(S.nelayan,-14.8,7.15,-3.2,20,F(n,['oh','shock','happy']))
+    }else if(k===4){put(S.kota,0,0,0); danauAt(); put(S.signNyambar,2.0,10.0,-4)
+      put(S.tanggaKecil,-7.4,0,0.6,0,0.92); raised(S.nelayan,-7.4,8.9,1.4,20,F(n,['oh','shock','happy']))
       S.nelayan.pose({armL:[110+sway(1,5),16],armR:[142+sway(2,5),12],head:[-20,20,sway(2,2)],torso:[-6,0,0]}); breathe(S.nelayan,2)
-      put(S.pancing,-13.2,7.15,-2.4,-8,0.92)
-      put(S.ikanBesar,-10.6,12.4+bp*1.6,0.6,-30,1.05)
+      put(S.pancing,-5.9,8.9,1.8,-8,0.85)
+      put(S.ikanBesar,-4.2,11.2+bp*1.4,2.2,-30,1.1)
       show(S.mamad,-3.0,0,6.2,14,F(n,['oh','shock','happy'])); point(S.mamad,24)
       show(S.sinta,3.2,0,4.6,-14,F(n,['oh','laugh','happy'])); clap(S.sinta,-12)
       wide(1)
     }else if(k===5){put(S.kota,0,0,0); danauAt()
-      show(S.tini,-5.6,0,5.6,16,F(n,['laugh','happy','laugh']))
+      show(S.tini,-3.9,0,5.8,16,F(n,['laugh','happy','laugh']))
       S.tini.pose({armL:[128+sway(1,5),24],armR:[128-sway(1,5),24],head:[-12,14,sway(2,3)],torso:[-3,0,sway(3,2)]}); breathe(S.tini,1)
-      put(S.ember,-5.6,5.6+Math.sin(t*3)*0.18,6.6,0,0.95)
-      show(S.mamad,0.6,0,6.2,-12,F(n,['oh','laugh','happy'])); gest(S.mamad,-10)
-      show(S.nelayan,6.6,0,4.2,-16,F(n,['happy','laugh','happy'])); clap(S.nelayan,-14)
+      put(S.ember,-3.9,5.15+Math.sin(t*3)*0.16,6.7,0,0.78)
+      show(S.mamad,1.2,0,6.2,-12,F(n,['oh','laugh','happy'])); gest(S.mamad,-10)
+      show(S.nelayan,5.9,0,4.6,-16,F(n,['happy','laugh','happy'])); clap(S.nelayan,-14)
       mid(-1)
     }else if(k===6){put(S.kota,0,0,0); danauAt()
       put(S.tanggaKecil,5.6,0,1.8,0,1)
@@ -464,20 +464,20 @@ export default {
       show(S.mamad,-3.8,0,6.2,14,F(n,['oh','shock','oh'])); lookUp(S.mamad,12)
       show(S.ibu,10.6,0,4.4,-16,F(n,['oh','scared','oh'])); gest(S.ibu,-14)
       wide(1)
-    }else if(k===7){put(S.kota,0,0,0); danauAt(); put(S.signBasah,-5.5,11.0,-4)
+    }else if(k===7){put(S.kota,0,0,0); danauAt(); put(S.signBasah,-2.0,10.0,-4)
       put(S.tanggaKecil,5.6,0,1.8,0,1); put(S.hujan,0,0,0)
       raised(S.sinta,5.6,8.6,2.6,-14,F(n,['oh','shock','scared']))
       S.sinta.pose({armL:[86+sway(1,5),30],armR:[86-sway(1,5),30],head:[14,-12,sway(2,3)],torso:[6,0,0]}); breathe(S.sinta,3)
       show(S.mamad,-3.6,0,6.2,14,F(n,['oh','shock','oh'])); point(S.mamad,24)
       wide(-1)
-    }else if(k===8){put(S.kota,0,0,0); danauAt(); put(S.signPelampung,-5.5,11.0,-4)
+    }else if(k===8){put(S.kota,0,0,0); danauAt(); put(S.signPelampung,-2.0,10.0,-4)
       put(S.angkot,-1.5+bp*3.2,0,7.6,0,0.92); S.angkot.userData.wheels.forEach(w=>w.rotation.z=-t*2.6)
-      put(S.pelampung,-1.5+bp*3.2,4.85+Math.sin(t*3.2)*0.14,7.6,0,0.95)
+      put(S.pelampung,-1.5+bp*3.2,4.95+Math.sin(t*3.2)*0.14,7.6,0,0.68)
       show(S.mamad,-6.6,0,5.6,18,F(n,['oh','shock','happy'])); point(S.mamad,26)
       show(S.sinta,6.0,0,5.0,-16,F(n,['oh','laugh','happy'])); clap(S.sinta,-14)
       wide(1)
-    }else if(k===9){put(S.kota,0,0,0); danauAt(); put(S.signMinggir,5.5,11.0,-4)
-      put(S.angkot,1.8,0,7.6,0,0.92); put(S.pelampung,1.8,4.85,7.6,0,0.95)
+    }else if(k===9){put(S.kota,0,0,0); danauAt(); put(S.signMinggir,2.0,10.0,-4)
+      put(S.angkot,1.8,0,7.6,0,0.92); put(S.pelampung,1.8,4.95,7.6,0,0.68)
       show(S.satpam,-6.2,0,4.8,16,F(n,['oh','determined','oh'])); point(S.satpam,24)
       show(S.mamad,-10.6,0,7.2,18,F(n,['oh','shock','happy'])); gest(S.mamad,16)
       wide(-1)
@@ -488,43 +488,43 @@ export default {
       show(S.mamad,0.8,0,6.4,-12,F(n,['oh','shock','oh'])); lookUp(S.mamad,-10)
       show(S.sinta,6.0,0,4.6,-14,F(n,['oh','shock','oh'])); point(S.sinta,-24)
       sky(1)
-    }else if(k===11){put(S.kota,0,0,0); danauAt(); put(S.signPayung,5.5,11.0,-4); put(S.hujan,0,0,0)
+    }else if(k===11){put(S.kota,0,0,0); danauAt(); put(S.signPayung,2.0,10.0,-4); put(S.hujan,0,0,0)
       put(S.payungMerah,-2.4+bp*3.5,6.2+bp*6.8,4.2,16,0.95); S.payungMerah.rotation.z=0.4+Math.sin(t*3.4)*0.16
       show(S.mamad,-3.6,0,6.4,14,F(n,['oh','sad','oh'])); wave(S.mamad,12)
       show(S.sinta,3.6,0,4.8,-14,F(n,['oh','laugh','happy'])); clap(S.sinta,-12)
       sky(-1)
-    }else if(k===12){put(S.kota,0,0,0); danauAt(); put(S.signPerahu,-5.5,10.4,-4)
-      put(S.perahu,1.5+Math.sin(t*0.8)*1.6,11.4+Math.sin(t*1.7)*0.22,2.2,0,0.88)
+    }else if(k===12){put(S.kota,0,0,0); danauAt(); put(S.signPerahu,-2.0,10.0,-4)
+      put(S.perahu,1.2+Math.sin(t*0.8)*1.4,9.7+Math.sin(t*1.7)*0.22,2.2,0,0.85)
       S.perahu.rotation.z=Math.PI+Math.sin(t*1.5)*0.045
       show(S.mamad,-4.6,0,6.4,14,F(n,['oh','shock','oh'])); point(S.mamad,24)
       show(S.ibu,5.6,0,5.2,-16,F(n,['oh','shock','scared'])); gest(S.ibu,-14)
       wide(1)
     }else if(k===13){put(S.kota,0,0,0); danauAt()
-      put(S.perahu,0.5,11.6+Math.sin(t*1.7)*0.22,2.2,0,0.92); S.perahu.rotation.z=Math.PI+Math.sin(t*1.5)*0.05
-      raised(S.penumpang,0.5,8.15,3.4,-10,F(n,['scared','shock','scared']))
+      put(S.perahu,0.5,9.9+Math.sin(t*1.7)*0.22,2.2,0,0.88); S.perahu.rotation.z=Math.PI+Math.sin(t*1.5)*0.05
+      raised(S.penumpang,0.5,6.55,3.4,-10,F(n,['scared','shock','scared']))
       S.penumpang.root.rotation.z=Math.PI
       S.penumpang.pose({armL:[158+sway(1,4),12],armR:[158-sway(1,4),12],head:[8,-10,sway(2,3)],torso:[4,0,0]})
       show(S.mamad,-6.0,0,6.2,16,F(n,['oh','shock','oh'])); lookUp(S.mamad,14)
       show(S.sinta,6.2,0,4.6,-14,F(n,['oh','scared','oh'])); gest(S.sinta,-12)
       wide(-1)
-    }else if(k===14){put(S.kota,0,0,0); danauAt(); put(S.signLalu,0,10.8,-4)
+    }else if(k===14){put(S.kota,0,0,0); danauAt(); put(S.signLalu,0.0,10.0,-4)
       show(S.satpam,-3.2,0,6.2,14,F(n,['determined','oh','determined']))
       S.satpam.pose({armL:[118+Math.sin(t*6)*20,26],armR:[52-Math.sin(t*6)*20,26],head:[-14,12,sway(2,2)],torso:[2,0,0]}); breathe(S.satpam,2)
       show(S.mamad,3.4,0,5.4,-14,F(n,['oh','smile','happy'])); gest(S.mamad,-12)
       show(S.sinta,8.6,0,3.8,-16,F(n,['oh','laugh','happy'])); clap(S.sinta,-14)
       mid(1)
     }else if(k===15){put(S.kota,0,0,0); danauAt()
-      put(S.ikanBesar,-7.8,14.6+Math.sin(t*2.4)*0.2,3.2,0,1.3)
+      put(S.ikanBesar,-6.4,12.9+Math.sin(t*2.4)*0.2,3.6,0,1.35)
       show(S.satpam,-3.4,0,6.0,14,F(n,['determined','oh','happy'])); point(S.satpam,22)
       show(S.mamad,2.8,0,6.2,-12,F(n,['oh','shock','happy'])); gest(S.mamad,-10)
       show(S.tini,8.2,0,4.2,-16,F(n,['oh','laugh','happy'])); clap(S.tini,-14)
       wide(-1)
-    }else if(k===16){put(S.kota,0,0,0); danauAt(); put(S.signRetak,0,10.6,-4)
+    }else if(k===16){put(S.kota,0,0,0); danauAt(); put(S.signRetak,0.0,10.0,-4)
       show(S.mamad,-4.8,0,6.2,14,F(n,['shock','scared','shock'])); up(S.mamad,12)
       show(S.sinta,0.8,0,5.0,-12,F(n,['shock','scared','shock'])); up(S.sinta,-10)
       show(S.satpam,6.2,0,3.8,-16,F(n,['shock','scared','shock'])); gest(S.satpam,-14)
       sky(1)
-    }else if(k===17){put(S.kota,0,0,0); danauAt(0,-3.5,1.06); put(S.signTumpah,-6.0,10.4,-4)
+    }else if(k===17){put(S.kota,0,0,0); danauAt(0,-3.5,1.06); put(S.signTumpah,-2.0,10.0,-4)
       show(S.mamad,-4.6,0,6.4,14,F(n,['scared','shock','scared'])); up(S.mamad,12)
       show(S.ibu,1.2,0,5.0,-12,F(n,['scared','shock','scared'])); up(S.ibu,-10)
       show(S.tini,6.8,0,3.8,-16,F(n,['scared','shock','scared'])); gest(S.tini,-14)
@@ -538,35 +538,35 @@ export default {
       wide(1)
     }else if(k===19){put(S.kota,0,0,0); danauAt()
       put(S.tangga,4.8,0,2.0,0,1)
-      raised(S.mamad,4.8,8.2+bp*4.6,2.9,-14,F(n,['determined','oh','determined']))
+      raised(S.mamad,4.8,7.6+bp*3.9,2.9,-14,F(n,['determined','oh','determined']))
       S.mamad.pose({armL:[140+sway(1,5),16],armR:[104-sway(1,5),16],head:[-20,-12,sway(2,2)],torso:[-5,0,0]}); breathe(S.mamad,2)
       show(S.sinta,-3.4,0,6.0,14,F(n,['oh','shock','oh'])); lookUp(S.sinta,12)
       show(S.satpam,10.4,0,4.4,-16,F(n,['oh','shock','oh'])); gest(S.satpam,-14)
-      cam([6.5-bp*1.2,9.5+bp*1.5,21-bp*1.8],[1.5,10.5,-1],64)
+      cam([6.0-bp*1.2,9.0+bp*1.2,23-bp*1.8],[1.2,9.8,-1],66)
     }else if(k===20){put(S.kota,0,0,0); danauAt(0,-3.5,0.92)
-      put(S.kotaBalik,0,16.8,-6.5,0,0.92)
-      put(S.tangga,4.8,0,2.0,0,1); put(S.signSama,-6.2,10.8,-4)
-      raised(S.mamad,4.8,13.1,2.9,-14,F(n,['oh','shock','oh']))
+      put(S.kotaBalik,0,15.4,-6.5,0,0.92)
+      put(S.tangga,4.8,0,2.0,0,1); put(S.signSama,-2.0,10.0,-4)
+      raised(S.mamad,4.8,11.7,2.9,-14,F(n,['oh','shock','oh']))
       S.mamad.pose({armL:[96+sway(1,4),20],armR:[150+sway(2,4),14],head:[-22,-12,sway(2,2)],torso:[-5,0,0]}); breathe(S.mamad,2)
       show(S.sinta,-4.2,0,6.0,14,F(n,['oh','shock','oh'])); point(S.sinta,24)
-      cam([-3.5+bp*1.0,10.5,23-bp*1.6],[0.5,12.5,-2],66)
+      cam([-3.2+bp*1.0,10.0,25-bp*1.6],[0.5,11.6,-2],68)
     }else if(k===21){put(S.kota,0,0,0); danauAt(0,-3.5,0.88)
-      put(S.kotaBalik,0,16.4,-5.5,0,1.0); put(S.signBalik,0,9.9,-3)
+      put(S.kotaBalik,0,15.0,-5.5,0,0.98); put(S.signBalik,0.0,10.0,-4)
       put(S.tangga,6.2,0,2.0,0,0.92)
-      raised(S.mamad,6.2,12.2,2.9,-16,F(n,['oh','shock','scared']))
+      raised(S.mamad,6.2,11.4,2.9,-16,F(n,['oh','shock','scared']))
       S.mamad.pose({armL:[86+sway(1,4),26],armR:[132+sway(2,4),14],head:[-20,-14,sway(2,2)],torso:[-4,0,0]}); breathe(S.mamad,2)
       show(S.sinta,-3.8,0,6.4,14,F(n,['oh','shock','oh'])); point(S.sinta,24)
-      cam([3.2-bp*0.9,9.6,24-bp*1.6],[0.4,11.2,-2],66)
+      cam([3.0-bp*0.9,9.8,25-bp*1.6],[0.4,11.6,-2],68)
     }else{put(S.kota,0,0,0); danauAt(0,-3.5,0.88)
-      put(S.kotaBalik,0,16.4,-5.5,0,1.0); put(S.signLambai,-6.4,9.9,-3)
+      put(S.kotaBalik,0,15.0,-5.5,0,0.98); put(S.signLambai,-2.0,10.0,-4)
       put(S.tangga,6.2,0,2.0,0,0.92)
-      raised(S.mamad,6.2,12.2,2.9,-16,F(n,['oh','shock','happy']))
+      raised(S.mamad,6.2,11.4,2.9,-16,F(n,['oh','shock','happy']))
       S.mamad.pose({armL:[86+sway(1,4),26],armR:[132+sway(2,4),14],head:[-20,-14,sway(2,2)],torso:[-4,0,0]}); breathe(S.mamad,2)
-      raised(S.mamad2,0.2,19.6,1.6,8,F(n,['happy','smile','happy']))
+      raised(S.mamad2,-2.9,18.7,1.8,8,F(n,['happy','smile','happy']))
       S.mamad2.root.rotation.z=Math.PI
       S.mamad2.pose({armL:[16+sway(1,3),10],armR:[158+Math.sin(t*7)*26,18],head:[10,8,sway(2,3)],torso:[2,0,0]})
       show(S.sinta,-5.6,0,6.0,14,F(n,['oh','shock','happy'])); point(S.sinta,24)
-      if(n>=1)cam([2.2,11.5,20.5],[1.2,13.8,-1],62); else cam([3.8,10.2,23.5],[0,12.2,-2],66)
+      if(n>=1)cam([1.8,11.2,23],[0.6,12.6,-1],66); else cam([3.0,9.8,25],[0.4,11.6,-2],68)
     }
     S.all.forEach((c,i)=>{if(c.root.visible&&c.blink)c.blink(((t+i*1.31)%3.7)<0.12)})
     S.mood('day',[0,0,-2])
