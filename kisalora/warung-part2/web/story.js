@@ -116,7 +116,7 @@ const N = {
       foc: [1.9, 1.35, -10.3], ap: 0.0008, sh: [1.4, 0, -10.5], light: SIANG2, world: dunia(s),
       act: [rig(s, PAKTUA, bicara(poseP, 'PAK TUA', s, 'stern'), [2.05, 0, -10.05], 0.98),
         rig(s, MAMAD, poseM, [1.0, 0, -8.8]), ...pelanggan(s), ...daunJatuh(s),
-        ...kartu('TULISAN BAPAK', s, T['07'] + 1.0, [1.35, 2.2, -8.6], 0.38, 138)] }; },
+        ...kartu('TULISAN BAPAK', s, T['07'] + 1.0, [1.25, 2.2, -8.6], 0.32, 138)] }; },
   // 8A salinannya cuma satu: Mamad menatap buku biru di meja Ibu
   '8A': (f, l, s) => { const poseM = { expr: 'oh', facing: -0.5, look: -0.8, nd: 14, headTilt: 8, tR: [640, 660, 1, 150, 640], tL: [396, 712, 0, 98, 640] };
     return { cam: K(s, [[B['8A'], cam([1.85, 1.95, 0.1], [-0.45, 1.25, -7.2], 46, -1)], [B['9A'], cam([1.7, 1.9, -0.8], [-0.5, 1.22, -7.2], 45, 0.5), 'lin']]),
@@ -221,7 +221,7 @@ const N = {
         rig(s, RUDI, { expr: 'curiga', facing: -0.4, look: -0.7, nd: 10, tR: [640, 660, 1, 160, 700], tL: [380, 700, 1, 145, 650] }, [0.95, 0, -8.6], 1.05),
         rig(s, PAKTUA, PAK_DIAM, [2.05, 0, -10.05], 0.98),
         ...pelanggan(s), ...daunJatuh(s),
-        ...(u > 0.02 ? [X('fxBersambung', {}, [0.55, 2.5, -5.2], 0.5 * Math.min(u, 1.1), { order: 7 })] : [])] }; },
+        ...(u > 0.02 ? [X('fxBersambung', {}, [0.45, 2.5, -5.2], 0.42 * Math.min(u, 1.1), { order: 7 })] : [])] }; },
 };
 const LAIN = {
   THUMB: () => ({ cam: cam([-0.15, 1.85, 2.6], [-0.1, 1.32, -8.5], 46, -1), foc: [0.1, 1.2, -6], ap: 0.0007, hand: 0, sh: [0, 0, -7.5], light: ISTIMEWA, world: dunia(2),
