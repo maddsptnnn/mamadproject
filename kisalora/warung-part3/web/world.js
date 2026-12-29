@@ -128,6 +128,22 @@ export function bangun(scene) {
   gab(ph);
   add(pl(0.72, 0.6), papan('SOTO 12RB', 640, 520, '#8a4a2c', '#fff3d6', 120, { tepi: '#f2c98a' }), 0, 1.02, 0.03, ph);
 
+
+  // poster lomba kuliner kota di tiang gang depan warung Ibu (ditanam sejak awal cerita)
+  const poster = G(-2.18, 0, -4.7); poster.rotation.y = 0.34;
+  add(cy(0.035, 0.04, 2.3, 10), kayuTua, 0, 1.15, -0.04, poster);
+  add(bx(0.94, 1.24, 0.04, 1.2), kayuTua, 0, 1.62, 0, poster);
+  gab(poster);
+  add(pl(0.86, 1.16), new THREE.MeshStandardMaterial({ roughness: 0.7, map: cv(640, 860, (g) => {
+    g.fillStyle = '#fff3d6'; g.fillRect(0, 0, 640, 860);
+    g.strokeStyle = '#c9342c'; g.lineWidth = 16; g.strokeRect(20, 20, 600, 820);
+    g.textAlign = 'center'; g.fillStyle = '#c9342c'; g.font = '118px Lilita';
+    g.fillText('LOMBA', 320, 168); g.fillText('KULINER', 320, 292); g.fillText('KOTA', 320, 416);
+    g.fillStyle = '#2456a8'; g.font = '84px Lilita'; g.fillText('BESOK!', 320, 548);
+    g.fillStyle = '#f2b83a'; g.beginPath(); g.arc(320, 668, 62, 0, 7); g.fill();
+    g.fillStyle = '#8a4a2c'; g.font = '76px Lilita'; g.fillText('1', 320, 694);
+    tanda(g, 320, 806, 27, '#8a6a4a', 470); }) }), 0, 1.62, 0.03, poster);
+
   // jemuran + kabel melintasi gang (hidup, latar)
   const jm = G(-2.6, 0, -12.5);
   for (const s of [-1, 1]) add(cy(0.03, 0.035, 2.1, 10), kayuTua, s * 1.1, 1.05, 0, jm);
