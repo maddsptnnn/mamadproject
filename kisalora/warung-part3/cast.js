@@ -147,11 +147,13 @@ HOOK.halamanCap = (p, x, y, s, o) => {
 };
 /** HP berdering: nama PAK BRAM besar di layar. */
 HOOK.hpBram = (p, x, y, s, o) => {
-  p.poly(rrect(x - 58, y - 175, x + 58, y + 35, 16), "#22242c", 10);
-  p.poly(rrect(x - 48, y - 163, x + 48, y + 23, 10), "#2b3550", 0);
+  p.poly(rrect(x - 72, y - 215, x + 72, y + 42, 18), "#22242c", 10);
+  p.poly(rrect(x - 60, y - 201, x + 60, y + 28, 12), "#2b3550", 0);
   p.ell(x, y - 118, 27, 27, "#8a97b8", 5);
-  txt(p, "PAK", x, y - 72, 34, "#ffffff", 0, 0); txt(p, "BRAM", x, y - 40, 34, "#ffd92e", 0, 0);
+  txt(p, "PAK", x, y - 88, 42, "#ffffff", 0, 0); txt(p, "BRAM", x, y - 48, 42, "#ffd92e", 0, 0);
   p.ell(x, y + 2, 15, 15, "#3f9f5a", 5);
+  for (const s of [-1, 1]) for (let i = 0; i < 2; i++)
+    p.stroke(curve([x + s * (66 + i * 16), y - 150], [x + s * (82 + i * 16), y - 110], [x + s * (66 + i * 16), y - 70], 8), 6, "#ffd92e");
   txt(p, "KISALORA", x, y + 26, 14, "rgba(255,255,255,.75)", 0, 0);
 };
 /** HP merekam: titik merah REC + buku biru di layar. */
@@ -181,4 +183,13 @@ HOOK.kertasLomba = (p, x, y, s, o) => {
   txt(p, "KOTA", x, y - 76, 42, "#c9342c", 0, 0);
   p.ell(x, y - 30, 24, 24, "#f2b83a", 6); txt(p, "1", x, y - 30, 30, "#8a4a2c", 0, 0);
   txt(p, "KISALORA", x, y + 22, 16, "rgba(90,60,40,.75)", 0, 0);
+};
+
+/** Amplop modal/utang dari Pak Bram di tangan Rudi. */
+HOOK.amplopUtang = (p, x, y, s, o) => {
+  p.poly(rrect(x - 92, y - 120, x + 92, y + 28, 10), "#f6e3b8", 9);
+  p.poly([[x - 92, y - 120], [x + 92, y - 120], [x, y - 34]], "#e8cf96", 7);
+  txt(p, "MODAL", x, y - 58, 34, "#8a4a2c", 0, 0);
+  txt(p, "PAK BRAM", x, y - 16, 30, "#c9342c", 0, 0);
+  txt(p, "KISALORA", x, y + 18, 15, "rgba(90,60,40,.75)", 0, 0);
 };
