@@ -351,13 +351,13 @@ export default {
     S.confetti.userData.bits.forEach(b=>{const u=b.userData
       b.position.set(u.x+Math.sin(t*1.4+u.ph)*0.8,20-((u.ph+t*u.sp)%19),u.z)
       b.rotation.set(t*2.2+u.rot,t*1.7+u.rot,u.rot)})
-    const wide=(side=1)=>cam([side*(4.2-bp*1.0),7.4-bp*0.5,21.5-bp*1.6],[side*bp*0.5,5.6,-1.5],62)
-    const mid=(side=1)=>cam([side*(5.8-bp*1.2),6.2-bp*0.4,16.5-bp*1.4],[0.2,5.2,-0.6],58)
+    const wide=(side=1)=>cam([side*2.2-bp*0.6*side,7.4-bp*0.5,22-bp*1.6],[-0.8,5.8,-1.5],62)
+    const mid=(side=1)=>cam([side*2.6-bp*0.8*side,6.6-bp*0.4,18-bp*1.4],[-0.6,5.6,-0.6],58)
     const sky=(side=1)=>cam([side*(3.5-bp*0.8),7.2,24-bp*1.6],[0,10.5,-2],66)
-    const inCam=(side=1)=>cam([side*2.0-bp*0.6*side,6.9-bp*0.3,19-bp*1.3],[0,6.4,-2],60)
+    const inCam=(side=1)=>cam([side*1.2-bp*0.5*side-1.2,7.0-bp*0.3,21-bp*1.3],[-1.6,6.6,-2],60)
     const interior=(s1,s2,s3)=>{put(S.interior,0,0,0)
       put(S.gear1,-8.6,12.6,-5.6,0,1.0); put(S.gear2,8.8,13.8,-5.6,0,1.0); put(S.gear3,13.6,8.4,-5.4,0,1.0)
-      if(s1)put(s1,-3.5,13.7,-4.5,0,0.92); if(s2)put(s2,4.5,13.7,-4.5,0,0.92); if(s3)put(s3,0,14.0,-4.5,0,0.95)}
+      if(s1)put(s1,-1.2,13.7,-4.5,0,0.92); if(s2)put(s2,4.5,13.7,-4.5,0,0.92); if(s3)put(s3,0,14.0,-4.5,0,0.95)}
 
     if(k===0){put(S.kota,0,0,0); put(S.signJangan,-2.5,15.2,-5,0,0.92); put(S.pintu,2.2,0,-1.2,0,1.05)
       S.pintu.userData.door.rotation.y=-bp*1.85
@@ -475,10 +475,10 @@ export default {
       show(S.sinta,6.8,0,4.2,-14,F(n,['oh','smile','happy'])); wave(S.sinta,-12)
       put(S.kucing,-9.6,0,4.0,8,0.95)
       wide(-1)
-    }else{put(S.kota,0,0,0); put(S.signBaju,-0.5,13.4,-5); put(S.confetti,0,0,4.5)
+    }else{put(S.kota,0,0,0); put(S.signBaju,0.8,13.4,-5,0,0.9); put(S.confetti,0,0,4.5)
       show(S.mamad,-1.8,0,5.6,14,F(n,['oh','smirk','happy']))
       S.mamad.pose({armL:[58+sway(1,4),34],armR:[58-sway(1,4),34],head:[-8,12,sway(2,3)],torso:[4,0,0]}); breathe(S.mamad,2)
-      put(S.topi,-1.8,8.15,5.6,0,1.05); S.topi.rotation.z=0.14
+      put(S.topi,-1.8,6.95,5.6,0,0.82); S.topi.rotation.z=0.14
       show(S.sinta,4.6,0,4.2,-16,F(n,['smile','laugh','happy'])); gest(S.sinta,-12)
       show(S.penjaga,9.2,0,3.6,-18,F(n,['happy','laugh','happy'])); clap(S.penjaga,-16)
       mid(-1)
