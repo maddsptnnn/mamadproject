@@ -1,0 +1,483 @@
+{
+ "title": "Yang Memutar Jam Kota Ternyata... (Bagian 3)",
+ "format": "vertical",
+ "fps": 30,
+ "captions": false,
+ "mode": "narrator",
+ "render": {
+  "preset": "cpu-vivid"
+ },
+ "voice": {
+  "provider": "import",
+  "language": "id-ID",
+  "align": "none",
+  "paceWpm": [
+   150,
+   165
+  ]
+ },
+ "music": "audio/lofi-beat-loop.mp3",
+ "musicVolume": 0.11,
+ "sound": {
+  "bed": "city",
+  "music": -15
+ },
+ "keys": [
+  "jam",
+  "engkol",
+  "penjaga",
+  "kepagian",
+  "kembang",
+  "kalender"
+ ],
+ "caption": {
+  "words": 1,
+  "y": 0.7
+ },
+ "places": [
+  {
+   "name": "interior menara jam dengan roda gigi dan engkol, lalu plaza kota hitung mundur kembang api",
+   "lines": [
+    "1-23"
+   ],
+   "build": "hand",
+   "models": [],
+   "why": "reveal penjaga jam, Visual QC dan referensi zaylento"
+  }
+ ],
+ "beats": [
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "buka"
+    },
+    {
+     "label": "a2",
+     "word": "pintu"
+    }
+   ],
+   "line": "Gue buka pintu kecil berlabel jangan diputar.",
+   "scene": "tahunbaru3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "buka"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menara"
+    },
+    {
+     "label": "a2",
+     "word": "gigi"
+    }
+   ],
+   "line": "Di dalam menara, roda gigi raksasa berputar.",
+   "scene": "tahunbaru3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "click",
+     "at": "gigi"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "tengahnya"
+    },
+    {
+     "label": "a2",
+     "word": "penjaga"
+    }
+   ],
+   "line": "Di tengahnya ada penjaga jam yang tua.",
+   "scene": "tahunbaru3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "memutar"
+    },
+    {
+     "label": "a2",
+     "word": "engkol"
+    }
+   ],
+   "line": "Dia memutar jarum kota pakai engkol besar.",
+   "scene": "tahunbaru3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "click",
+     "at": "engkol"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "engkol"
+    },
+    {
+     "label": "a2",
+     "word": "mundur"
+    }
+   ],
+   "line": "Setiap engkol berputar, jam kota mundur.",
+   "scene": "tahunbaru3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "mundur"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "tanya"
+    },
+    {
+     "label": "a2",
+     "word": "kepagian"
+    }
+   ],
+   "line": "Gue tanya, kenapa tahun baru datang kepagian?",
+   "scene": "tahunbaru3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "kepagian"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "berhenti"
+    },
+    {
+     "label": "a2",
+     "word": "malu"
+    }
+   ],
+   "line": "Dia berhenti, lalu menunduk karena malu.",
+   "scene": "tahunbaru3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "tahun"
+    },
+    {
+     "label": "a2",
+     "word": "ketiduran"
+    }
+   ],
+   "line": "Tiap tahun dia selalu ketiduran duluan.",
+   "scene": "tahunbaru3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "tengah"
+    },
+    {
+     "label": "a2",
+     "word": "ngorok"
+    }
+   ],
+   "line": "Sebelum tengah malam, dia sudah ngorok keras.",
+   "scene": "tahunbaru3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "ngorok"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "pernah"
+    },
+    {
+     "label": "a2",
+     "word": "mundur"
+    }
+   ],
+   "line": "Jadi dia tidak pernah ikut hitung mundur.",
+   "scene": "tahunbaru3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "mundur"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "memutar"
+    },
+    {
+     "label": "a2",
+     "word": "awal"
+    }
+   ],
+   "line": "Tahun ini dia memutar jam lebih awal.",
+   "scene": "tahunbaru3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "merayakan"
+    },
+    {
+     "label": "a2",
+     "word": "kota"
+    }
+   ],
+   "line": "Supaya bisa merayakan bersama seluruh kota ini.",
+   "scene": "tahunbaru3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "marah"
+    },
+    {
+     "label": "a2",
+     "word": "mengangguk"
+    }
+   ],
+   "line": "Gue tidak marah, gue cuma mengangguk pelan.",
+   "scene": "tahunbaru3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "ajak"
+    },
+    {
+     "label": "a2",
+     "word": "plaza"
+    }
+   ],
+   "line": "Gue ajak dia turun ke plaza kota.",
+   "scene": "tahunbaru3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Warga"
+    },
+    {
+     "label": "a2",
+     "word": "kembang"
+    }
+   ],
+   "line": "Warga menunggu sambil membawa kembang api besar.",
+   "scene": "tahunbaru3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "kembang"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Tini"
+    },
+    {
+     "label": "a2",
+     "word": "melingkar"
+    }
+   ],
+   "line": "Bu Tini, Sinta, semua berdiri melingkar rapi.",
+   "scene": "tahunbaru3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "hitung"
+    },
+    {
+     "label": "a2",
+     "word": "khusus"
+    }
+   ],
+   "line": "Kami hitung mundur sungguhan khusus untuk dia.",
+   "scene": "tahunbaru3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "police_whistle",
+     "at": "hitung"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "satu"
+    },
+    {
+     "label": "a2",
+     "word": "meledak"
+    }
+   ],
+   "line": "Tiga, dua, satu, kembang api meledak keras!",
+   "scene": "tahunbaru3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "meledak"
+    },
+    {
+     "sound": "sparkle_pop",
+     "at": "api"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menangis"
+    },
+    {
+     "label": "a2",
+     "word": "tertawa"
+    }
+   ],
+   "line": "Penjaga jam menangis sambil tertawa bahagia sekali.",
+   "scene": "tahunbaru3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "group_laugh",
+     "at": "tertawa"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "memutar"
+    },
+    {
+     "label": "a2",
+     "word": "kembali"
+    }
+   ],
+   "line": "Dia memutar engkol kembali pelan-pelan sekali.",
+   "scene": "tahunbaru3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "click",
+     "at": "engkol"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Kalender"
+    },
+    {
+     "label": "a2",
+     "word": "tiga"
+    }
+   ],
+   "line": "Kalender kota kembali tanggal tiga puluh satu.",
+   "scene": "tahunbaru3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "Kalender"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menunggu"
+    },
+    {
+     "label": "a2",
+     "word": "nanti"
+    }
+   ],
+   "line": "Kota menunggu tahun baru beneran malam nanti.",
+   "scene": "tahunbaru3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "kepagian"
+    },
+    {
+     "label": "a2",
+     "word": "baju"
+    }
+   ],
+   "line": "Sekarang cuma gue kepagian, baju tahun baru sejak pagi.",
+   "scene": "tahunbaru3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "kepagian"
+    }
+   ]
+  }
+ ]
+}
