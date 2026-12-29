@@ -13,10 +13,10 @@ const TR = { '2A': ['W', 1, 0], '6A': ['Z'], '12A': ['Z'], '17A': ['Z'] };
 // cahaya hangat + mutu istimewa di shot kunci: sinar (udara bercahaya), pendar (bloom),
 // licin (pantulan planar lantai), env (pantulan lingkungan). Mesin: bayangan directional
 // PCFSoft, AO sudut, fog jarak, normal map + roughness di tekstur dunia.
-const CAHAYA = { ...PAGI, az: 128, el: 34, ex: 0.93, sat: 1.12, kx: 0.78, bay: 12, top: '#2f8fd8', hor: '#ffdfae', fog: '#f2dfc6', fogD: 0.0085, cov: 0.16, awS: '#d8e4ee' };
+const CAHAYA = { ...PAGI, az: 58, kartu: 1.25, el: 34, ex: 0.93, sat: 1.12, kx: 0.78, bay: 12, top: '#2f8fd8', hor: '#ffdfae', fog: '#f2dfc6', fogD: 0.0085, cov: 0.16, awS: '#d8e4ee' };
 const ISTIMEWA = { ...CAHAYA, mutu: { sinar: 0.7, pendar: 0.8, licin: 0.35, env: 1.0 } };
-const SIANG2 = { ...CAHAYA, ...SIANG, az: 128, kx: 0.64, sat: 1.1, top: '#2f8fd8', hor: '#ffe9c4' };
-const SORE2 = { ...CAHAYA, ...SORE, az: 132, el: 30, ex: 1.02, kx: 0.88, sat: 1.08, mutu: { sinar: 0.8, pendar: 0.9, licin: 0.3, env: 1.0 } };
+const SIANG2 = { ...CAHAYA, ...SIANG, az: 58, kartu: 1.25, kx: 0.64, sat: 1.1, top: '#2f8fd8', hor: '#ffe9c4' };
+const SORE2 = { ...CAHAYA, ...SORE, az: 62, kartu: 1.3, el: 30, ex: 1.02, kx: 0.88, sat: 1.08, mutu: { sinar: 0.8, pendar: 0.9, licin: 0.3, env: 1.0 } };
 
 const MAMAD = { cloth: '#e8a91c', pant: '#2e3448', skin: '#d99a6c', hat: 'none', h1: 'topiBis', hb: 'topiBisB', topi: '#22355e', lidah: '#182747', hair: '#2a2230', bx: 'kaosMamad', lengan: 'pendek', mid: 'panjangKets', ks: ['#f7f4ee', '#ffffff', '#22355e'], seed: 3 };
 const IBU = { cloth: '#c65a3a', pant: '#4a2f2a', skin: '#e2a878', hat: 'none', h0: 'sanggulRendah', h1: 'rambut', hb: 'rambutB', rb: 'J', hair: '#6a574c', bx: 'blusIbu', apron: '#f6ead2', mid: 'batikRok', seed: 5 };
@@ -116,7 +116,7 @@ const N = {
       foc: [1.9, 1.35, -10.3], ap: 0.0008, sh: [1.4, 0, -10.5], light: SIANG2, world: dunia(s),
       act: [rig(s, PAKTUA, bicara(poseP, 'PAK TUA', s, 'stern'), [2.05, 0, -10.05], 0.98),
         rig(s, MAMAD, poseM, [1.0, 0, -8.8]), ...pelanggan(s), ...daunJatuh(s),
-        ...kartu('TULISAN BAPAK', s, T['07'] + 1.0, [0.45, 2.32, -8.2], 0.55, 138)] }; },
+        ...kartu('TULISAN BAPAK', s, T['07'] + 1.0, [0.75, 2.3, -8.4], 0.5, 138)] }; },
   // 8A salinannya cuma satu: Mamad menatap buku biru di meja Ibu
   '8A': (f, l, s) => { const poseM = { expr: 'oh', facing: -0.5, look: -0.8, nd: 14, headTilt: 8, tR: [640, 660, 1, 150, 640], tL: [396, 712, 0, 98, 640] };
     return { cam: K(s, [[B['8A'], cam([1.85, 1.95, 0.1], [-0.45, 1.25, -7.2], 46, -1)], [B['9A'], cam([1.7, 1.9, -0.8], [-0.5, 1.22, -7.2], 45, 0.5), 'lin']]),
@@ -221,7 +221,7 @@ const N = {
         rig(s, RUDI, { expr: 'curiga', facing: -0.4, look: -0.7, nd: 10, tR: [640, 660, 1, 160, 700], tL: [380, 700, 1, 145, 650] }, [0.95, 0, -8.6], 1.05),
         rig(s, PAKTUA, PAK_DIAM, [2.05, 0, -10.05], 0.98),
         ...pelanggan(s), ...daunJatuh(s),
-        ...(u > 0.02 ? [X('fxBersambung', {}, [0.05, 2.7, -5.4], 0.8 * Math.min(u, 1.1), { order: 7 })] : [])] }; },
+        ...(u > 0.02 ? [X('fxBersambung', {}, [0.35, 2.7, -5.6], 0.75 * Math.min(u, 1.1), { order: 7 })] : [])] }; },
 };
 const LAIN = {
   THUMB: () => ({ cam: cam([-0.15, 1.85, 2.6], [-0.1, 1.32, -8.5], 46, -1), foc: [0.1, 1.2, -6], ap: 0.0007, hand: 0, sh: [0, 0, -7.5], light: ISTIMEWA, world: dunia(2),
