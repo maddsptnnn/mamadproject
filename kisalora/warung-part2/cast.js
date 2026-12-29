@@ -91,7 +91,7 @@ export const fxKartu = (p, o = {}) => {
 export const fxBersambung = (p, o = {}) => {
   withT(p, 500, 500, -2, 1, 1, () => {
     p.poly(rrect(60, 330, 940, 670, 50), "#ffd92e", 24);
-    txt(p, "BERSAMBUNG", 500, 478, 148, "#14101c", 0, 0);
+    txt(p, "BERSAMBUNG", 500, 478, 130, "#14101c", 0, 0);
     txt(p, "PART 3 SEGERA", 500, 600, 62, "#c9342c", 0, 0);
     txt(p, "KISALORA ANIMATION", 500, 700, 32, "rgba(20,16,28,.65)", 0, 0);
   });
