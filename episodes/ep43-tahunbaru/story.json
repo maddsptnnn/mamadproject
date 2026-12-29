@@ -1,0 +1,507 @@
+{
+ "title": "Tahun Baru di Kotaku Datang Kepagian! (Bagian 1)",
+ "format": "vertical",
+ "fps": 30,
+ "captions": false,
+ "mode": "narrator",
+ "render": {
+  "preset": "cpu-vivid"
+ },
+ "voice": {
+  "provider": "import",
+  "language": "id-ID",
+  "align": "none",
+  "paceWpm": [
+   150,
+   165
+  ]
+ },
+ "music": "audio/lofi-beat-loop.mp3",
+ "musicVolume": 0.11,
+ "sound": {
+  "bed": "city",
+  "music": -15
+ },
+ "keys": [
+  "tahun",
+  "baru",
+  "kepagian",
+  "kalender",
+  "menara",
+  "mundur"
+ ],
+ "caption": {
+  "words": 1,
+  "y": 0.7
+ },
+ "places": [
+  {
+   "name": "kota cerah padat merayakan tahun baru di pagi 31 Desember, jam menara, warung, angkot berspanduk",
+   "lines": [
+    "1-23"
+   ],
+   "build": "hand",
+   "models": [],
+   "why": "arc Tahun Baru Datang Kepagian, Visual QC dan referensi zaylento"
+  }
+ ],
+ "beats": [
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "tahun"
+    },
+    {
+     "label": "a2",
+     "word": "kepagian"
+    }
+   ],
+   "line": "Di kota gue, tahun baru datang kepagian.",
+   "scene": "tahunbaru",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "kepagian"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Pagi"
+    },
+    {
+     "label": "a2",
+     "word": "Desember"
+    }
+   ],
+   "line": "Pagi ini masih tanggal tiga puluh satu Desember.",
+   "scene": "tahunbaru",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "kembang"
+    },
+    {
+     "label": "a2",
+     "word": "meledak"
+    }
+   ],
+   "line": "Tapi kembang api meledak di langit pagi.",
+   "scene": "tahunbaru",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "meledak"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Confetti"
+    },
+    {
+     "label": "a2",
+     "word": "menutupi"
+    }
+   ],
+   "line": "Confetti jatuh menutupi jalan depan rumah gue.",
+   "scene": "tahunbaru",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "Confetti"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "bersorak"
+    },
+    {
+     "label": "a2",
+     "word": "tertawa"
+    }
+   ],
+   "line": "Warga bersorak selamat tahun baru sambil tertawa.",
+   "scene": "tahunbaru",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "group_laugh",
+     "at": "tertawa"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Kalender"
+    },
+    {
+     "label": "a2",
+     "word": "Januari"
+    }
+   ],
+   "line": "Kalender dinding gue sudah menunjukkan satu Januari.",
+   "scene": "tahunbaru",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "Januari"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "kemarin"
+    },
+    {
+     "label": "a2",
+     "word": "menggantinya"
+    }
+   ],
+   "line": "Padahal kemarin gue belum sempat menggantinya.",
+   "scene": "tahunbaru",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "berdentang"
+    },
+    {
+     "label": "a2",
+     "word": "malam"
+    }
+   ],
+   "line": "Jam menara berdentang lewat tengah malam.",
+   "scene": "tahunbaru",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "berdentang"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "matahari"
+    },
+    {
+     "label": "a2",
+     "word": "terang"
+    }
+   ],
+   "line": "Padahal matahari bersinar terang di atas kota.",
+   "scene": "tahunbaru",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "terang"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "cek"
+    },
+    {
+     "label": "a2",
+     "word": "berubah"
+    }
+   ],
+   "line": "Gue cek HP, tanggalnya berubah sendiri.",
+   "scene": "tahunbaru",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "berubah"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "berkedip"
+    },
+    {
+     "label": "a2",
+     "word": "berganti"
+    }
+   ],
+   "line": "Setiap gue berkedip, tahunnya ikut berganti.",
+   "scene": "tahunbaru",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "berganti"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "kedip"
+    },
+    {
+     "label": "a2",
+     "word": "setahun"
+    }
+   ],
+   "line": "Sekali kedip, kalender HP maju setahun.",
+   "scene": "tahunbaru",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "setahun"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "melotot"
+    },
+    {
+     "label": "a2",
+     "word": "berhenti"
+    }
+   ],
+   "line": "Gue melotot, HP itu langsung berhenti berubah.",
+   "scene": "tahunbaru",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "warung"
+    },
+    {
+     "label": "a2",
+     "word": "depan"
+    }
+   ],
+   "line": "Di warung, Bu Tini menjual sisa tahun depan.",
+   "scene": "tahunbaru",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "depan"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Nasi"
+    },
+    {
+     "label": "a2",
+     "word": "besok"
+    }
+   ],
+   "line": "Nasi kemarin katanya sudah jadi menu besok.",
+   "scene": "tahunbaru",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Angkot"
+    },
+    {
+     "label": "a2",
+     "word": "spanduk"
+    }
+   ],
+   "line": "Angkot lewat memasang spanduk tahun baru raksasa.",
+   "scene": "tahunbaru",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "lewat"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "klakson"
+    },
+    {
+     "label": "a2",
+     "word": "malam"
+    }
+   ],
+   "line": "Sopirnya membunyikan klakson seperti malam pergantian tahun.",
+   "scene": "tahunbaru",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "car_horn",
+     "at": "klakson"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "meniup"
+    },
+    {
+     "label": "a2",
+     "word": "terompet"
+    }
+   ],
+   "line": "Anak-anak meniup terompet di bawah matahari.",
+   "scene": "tahunbaru",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "police_whistle",
+     "at": "terompet"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menghitung"
+    },
+    {
+     "label": "a2",
+     "word": "sepuluh"
+    }
+   ],
+   "line": "Pak Satpam menghitung mundur dari sepuluh.",
+   "scene": "tahunbaru",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "police_whistle",
+     "at": "Satpam"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "berteriak"
+    },
+    {
+     "label": "a2",
+     "word": "nol"
+    }
+   ],
+   "line": "Semua orang berteriak saat hitungan mencapai nol.",
+   "scene": "tahunbaru",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "group_laugh",
+     "at": "berteriak"
+    },
+    {
+     "sound": "thud_big",
+     "at": "nol"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "malam"
+    },
+    {
+     "label": "a2",
+     "word": "cerah"
+    }
+   ],
+   "line": "Tapi tidak ada malam, cuma pagi cerah.",
+   "scene": "tahunbaru",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "berdentang"
+    },
+    {
+     "label": "a2",
+     "word": "lagi"
+    }
+   ],
+   "line": "Lalu jam menara berdentang sekali lagi.",
+   "scene": "tahunbaru",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "berdentang"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "berputar"
+    },
+    {
+     "label": "a2",
+     "word": "dalam"
+    }
+   ],
+   "line": "Jarumnya berputar mundur, seseorang memutarnya dari dalam.",
+   "scene": "tahunbaru",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "mundur"
+    }
+   ]
+  }
+ ]
+}
