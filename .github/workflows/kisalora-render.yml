@@ -1,0 +1,74 @@
+name: kisalora-render
+
+# Render frame film kisalora (Warung Sebelah) di GitHub Actions.
+# File film kita ada di kisalora/warung-part1/; mesin render diambil dari
+# repo asal kisalora saat run (tidak disimpan di repo ini).
+
+on:
+  workflow_dispatch:
+    inputs:
+      shards:
+        description: 'JSON array rentang frame, misal ["600-659"]'
+        required: true
+        default: '["600-659"]'
+      ukuran:
+        description: 'penuh (1080x1920) atau setengah (540x960)'
+        required: true
+        default: 'penuh'
+      jendela:
+        description: 'Chrome bersamaan per shard'
+        required: true
+        default: '4'
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: ${{ fromJSON(inputs.shards) }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Cek alat
+        run: |
+          node --version
+          ffmpeg -version | head -1 || echo "ffmpeg tidak ada"
+          which google-chrome google-chrome-stable chromium chromium-browser || true
+          google-chrome --version || chromium --version || true
+          nproc; free -h | head -2
+
+      - name: Ambil mesin kisalora dari repo asal
+        run: |
+          git clone --filter=blob:none https://github.com/fxrnands/kisalora-animation.git kisalora-src
+          cd kisalora-src && git checkout 57ed62e6bb9685331dea3fb638de1725f9162bac && git log -1 --oneline
+
+      - name: Rakit proyek
+        run: |
+          SKILL=kisalora-src/plugins/animation-2-5d/skills/animation-2-5d
+          mkdir -p proj/tools
+          cp -r $SKILL/assets/web proj/web
+          cp -r $SKILL/assets/library proj/library
+          cp $SKILL/scripts/render.mjs $SKILL/scripts/build.mjs proj/tools/
+          cp kisalora/warung-part1/cast.js kisalora/warung-part1/film.json kisalora/warung-part1/project.json proj/
+          cp kisalora/warung-part1/web/story.js kisalora/warung-part1/web/world.js kisalora/warung-part1/web/subs.json kisalora/warung-part1/web/vo-data.js proj/web/
+          cd proj && node tools/build.mjs
+
+      - name: Render frame ${{ matrix.shard }} ukuran ${{ inputs.ukuran }}
+        run: |
+          cd proj
+          START=$(date +%s)
+          node tools/render.mjs --cek "${{ matrix.shard }}" --ukuran "${{ inputs.ukuran }}" --ke frame --jendela "${{ inputs.jendela }}"
+          END=$(date +%s)
+          echo "RENDER_SECONDS=$((END-START))"
+          ls frame | wc -l
+          ls -la frame | head -5
+          du -sh frame
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: frames-${{ matrix.shard }}
+          path: proj/frame/*.jpg
+          retention-days: 3
+          if-no-files-found: error
