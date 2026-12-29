@@ -81,7 +81,7 @@ const N = {
       [T['03'] + 2.0, { expr: 'stern', facing: 0.15, look: 0.3, nf: 3, tR: [745, 440, 1, 178, 560], tL: [380, 700, 1, 145, 650] }, 0.5],
       [B['4A'] - 0.25, { expr: 'ramah', facing: -0.15, look: -0.3, nd: 6, tR: [650, 640, 1, 165, 690], tL: [380, 700, 1, 145, 650] }, 0.6]]);
     poseR.tR = [q(poseR.tR[0] + 18 * w, 0), poseR.tR[1], 1, poseR.tR[3], poseR.tR[4]];
-    return { cam: K(s, [[B['3A'], cam([0.55, 1.88, -7.6], [1.35, 1.35, -12.3], 46, 1)], [B['4A'], cam([0.65, 1.84, -8.3], [1.36, 1.34, -12.3], 45, -0.5), 'lin']]),
+    return { cam: K(s, [[B['3A'], cam([0.35, 2.0, -4.8], [1.35, 1.35, -12.3], 46, 1)], [B['4A'], cam([0.45, 1.96, -5.6], [1.36, 1.34, -12.3], 45, -0.5), 'lin']]),
       foc: [1.36, 1.35, -12.4], ap: 0.0007, sh: [1, 0, -11], light: CAHAYA, world: dunia(s),
       act: [rig(s, RUDI, bicara(poseR, 'RUDI', s, 'ramah'), [1.36, 0, -12.72], 1.05), ...pelanggan(s, 1), ...daunJatuh(s)] }; },
   // 4A komentar menyerang Ibu: Mamad marah, Ibu tetap menyendok di latar
@@ -102,7 +102,7 @@ const N = {
   // 6A Pak Tua masih menatap menu
   '6A': (f, l, s) => { const poseP = { expr: 'curiga', facing: 0.45, look: 0.75, nd: 3, headTilt: -5, tR: [612, 700, 1, 130, 655], tL: [360, 660, 1, 150, 640], hr: 'tongkat' };
     const poseM = { expr: 'curiga', facing: 0.6, look: 0.9, nd: 6, headTilt: 4, tR: [604, 712, 0, 98, 640], tL: [396, 712, 0, 98, 640] };
-    return { cam: K(s, [[B['6A'], cam([0.55, 1.92, -6.2], [1.95, 1.35, -10.8], 46, 1)], [B['7A'], cam([0.65, 1.88, -6.9], [1.98, 1.35, -10.8], 45, -0.5), 'lin']]),
+    return { cam: K(s, [[B['6A'], cam([0.35, 2.02, -4.2], [1.95, 1.35, -10.8], 46, 1)], [B['7A'], cam([0.45, 1.98, -5.0], [1.98, 1.35, -10.8], 45, -0.5), 'lin']]),
       foc: [2.0, 1.35, -10.4], ap: 0.0007, sh: [1.2, 0, -10.5], light: SIANG2, world: dunia(s),
       act: [rig(s, MAMAD, bicara(poseM, 'MAMAD', s), [0.75, 0, -8.8]),
         rig(s, PAKTUA, poseP, [2.05, 0, -10.05], 0.98), rig(s, RUDI, RUDI_DIAM, [1.36, 0, -12.72], 1.05),
@@ -112,7 +112,7 @@ const N = {
       [B['8A'] - 0.3, { expr: 'santai', facing: -0.45, look: -0.75, nd: 12, headTilt: 6, tR: [612, 700, 1, 130, 655], tL: [396, 712, 0, 98, 640], hr: 'tongkat' }, 0.8]]);
     const poseM = pz(s, [[B['7A'], { expr: 'curiga', facing: 0.6, look: 0.9, nd: 6, headTilt: 4, tR: [604, 712, 0, 98, 640], tL: [396, 712, 0, 98, 640] }],
       [T['07'] + 1.2, { expr: 'oh', facing: 0.55, look: 0.85, headTilt: -4, tR: [640, 640, 1, 150, 635], tL: [396, 712, 0, 98, 640] }, 0.5]]);
-    return { cam: K(s, [[B['7A'], cam([0.6, 1.92, -6.6], [1.85, 1.35, -10.6], 46, -1)], [B['8A'], cam([0.7, 1.88, -7.3], [1.88, 1.35, -10.6], 45, 0.5), 'lin']]),
+    return { cam: K(s, [[B['7A'], cam([0.4, 2.02, -4.6], [1.85, 1.35, -10.6], 46, -1)], [B['8A'], cam([0.5, 1.98, -5.4], [1.88, 1.35, -10.6], 45, 0.5), 'lin']]),
       foc: [1.9, 1.35, -10.3], ap: 0.0008, sh: [1.4, 0, -10.5], light: SIANG2, world: dunia(s),
       act: [rig(s, PAKTUA, bicara(poseP, 'PAK TUA', s, 'stern'), [2.05, 0, -10.05], 0.98),
         rig(s, MAMAD, poseM, [0.75, 0, -8.8]), ...pelanggan(s), ...daunJatuh(s),
@@ -221,7 +221,7 @@ const N = {
         rig(s, RUDI, { expr: 'curiga', facing: -0.4, look: -0.7, nd: 10, tR: [640, 660, 1, 160, 700], tL: [380, 700, 1, 145, 650] }, [0.95, 0, -8.6], 1.05),
         rig(s, PAKTUA, PAK_DIAM, [2.05, 0, -10.05], 0.98),
         ...pelanggan(s), ...daunJatuh(s),
-        ...(u > 0.02 ? [X('fxBersambung', {}, [-0.35, 2.55, -6.8], 0.85 * Math.min(u, 1.1), { order: 7 })] : [])] }; },
+        ...(u > 0.02 ? [X('fxBersambung', {}, [-0.2, 2.7, -5.4], 0.8 * Math.min(u, 1.1), { order: 7 })] : [])] }; },
 };
 const LAIN = {
   THUMB: () => ({ cam: cam([-0.15, 1.85, 2.6], [-0.1, 1.32, -8.5], 46, -1), foc: [0.1, 1.2, -6], ap: 0.0007, hand: 0, sh: [0, 0, -7.5], light: ISTIMEWA, world: dunia(2),
