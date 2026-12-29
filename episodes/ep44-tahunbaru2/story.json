@@ -1,0 +1,532 @@
+{
+ "title": "Resolusi Kotaku Langsung Ditagih! (Bagian 2)",
+ "format": "vertical",
+ "fps": 30,
+ "captions": false,
+ "mode": "narrator",
+ "render": {
+  "preset": "cpu-vivid"
+ },
+ "voice": {
+  "provider": "import",
+  "language": "id-ID",
+  "align": "none",
+  "paceWpm": [
+   150,
+   165
+  ]
+ },
+ "music": "audio/lofi-beat-loop.mp3",
+ "musicVolume": 0.11,
+ "sound": {
+  "bed": "city",
+  "music": -15
+ },
+ "keys": [
+  "resolusi",
+  "treadmill",
+  "matahari",
+  "berani",
+  "pintu"
+ ],
+ "caption": {
+  "words": 1,
+  "y": 0.7
+ },
+ "places": [
+  {
+   "name": "kota cerah tahun baru kepagian, resolusi ditagih treadmill warung matahari panggung plaza menara jam",
+   "lines": [
+    "1-23"
+   ],
+   "build": "hand",
+   "models": [],
+   "why": "eskalasi resolusi beda lokasi, Visual QC dan referensi zaylento"
+  }
+ ],
+ "beats": [
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "kepagian"
+    },
+    {
+     "label": "a2",
+     "word": "ditagih"
+    }
+   ],
+   "line": "Tahun baru datang kepagian, resolusi langsung ditagih.",
+   "scene": "tahunbaru2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "ditagih"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Kalender"
+    },
+    {
+     "label": "a2",
+     "word": "Januari"
+    }
+   ],
+   "line": "Kalender kota sudah berubah jadi satu Januari.",
+   "scene": "tahunbaru2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "Januari"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "kemarin"
+    },
+    {
+     "label": "a2",
+     "word": "Desember"
+    }
+   ],
+   "line": "Padahal kemarin masih tiga puluh satu Desember.",
+   "scene": "tahunbaru2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "Desember"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "mundur"
+    },
+    {
+     "label": "a2",
+     "word": "maju"
+    }
+   ],
+   "line": "Jam menara mundur, tapi tanggalnya tetap maju.",
+   "scene": "tahunbaru2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "tick",
+     "at": "mundur"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "olahraga"
+    },
+    {
+     "label": "a2",
+     "word": "treadmill"
+    }
+   ],
+   "line": "Yang resolusinya olahraga langsung dikejar treadmill kota.",
+   "scene": "tahunbaru2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "treadmill"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "lari"
+    },
+    {
+     "label": "a2",
+     "word": "gorengan"
+    }
+   ],
+   "line": "Pak Budi lari keliling pasar membawa gorengan.",
+   "scene": "tahunbaru2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "bite_crunch",
+     "at": "gorengan"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "berhenti"
+    },
+    {
+     "label": "a2",
+     "word": "berkeringat"
+    }
+   ],
+   "line": "Treadmill itu tidak berhenti sebelum dia berkeringat.",
+   "scene": "tahunbaru2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "brake_squeal",
+     "at": "berhenti"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "ngutang"
+    },
+    {
+     "label": "a2",
+     "word": "warung"
+    }
+   ],
+   "line": "Yang mau berhenti ngutang ditagih semua warung.",
+   "scene": "tahunbaru2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "police_whistle",
+     "at": "ditagih"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "buku"
+    },
+    {
+     "label": "a2",
+     "word": "bantal"
+    }
+   ],
+   "line": "Bu Tini membawa buku utang setebal bantal.",
+   "scene": "tahunbaru2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "bantal"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Struk"
+    },
+    {
+     "label": "a2",
+     "word": "jalan"
+    }
+   ],
+   "line": "Struk warung sebelah membentang sepanjang jalan kota.",
+   "scene": "tahunbaru2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "membentang"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "bangun"
+    },
+    {
+     "label": "a2",
+     "word": "matahari"
+    }
+   ],
+   "line": "Yang mau bangun pagi dibangunkan matahari langsung.",
+   "scene": "tahunbaru2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "matahari"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "nongkrong"
+    },
+    {
+     "label": "a2",
+     "word": "mengetuk"
+    }
+   ],
+   "line": "Matahari nongkrong di jendela sambil mengetuk kaca.",
+   "scene": "tahunbaru2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "click",
+     "at": "mengetuk"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "membuka"
+    },
+    {
+     "label": "a2",
+     "word": "silau"
+    }
+   ],
+   "line": "Sinta membuka mata, langsung silau oleh janjinya.",
+   "scene": "tahunbaru2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "silau"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "hemat"
+    },
+    {
+     "label": "a2",
+     "word": "mengunci"
+    }
+   ],
+   "line": "Resolusi hemat membuat dompet mengunci dirinya sendiri.",
+   "scene": "tahunbaru2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "click",
+     "at": "mengunci"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "diet"
+    },
+    {
+     "label": "a2",
+     "word": "berkurang"
+    }
+   ],
+   "line": "Resolusi diet membuat nasi berkurang dari piring.",
+   "scene": "tahunbaru2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "berkurang"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Buku"
+    },
+    {
+     "label": "a2",
+     "word": "mengejar"
+    }
+   ],
+   "line": "Buku pelajaran mengejar pemiliknya ke mana-mana terus.",
+   "scene": "tahunbaru2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "mengejar"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menoleh"
+    },
+    {
+     "label": "a2",
+     "word": "gue"
+    }
+   ],
+   "line": "Lalu seluruh kota menoleh pelan ke gue.",
+   "scene": "tahunbaru2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "menoleh"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Resolusi"
+    },
+    {
+     "label": "a2",
+     "word": "berani"
+    }
+   ],
+   "line": "Resolusi gue cuma satu, lebih berani.",
+   "scene": "tahunbaru2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "berani"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Panggung"
+    },
+    {
+     "label": "a2",
+     "word": "muncul"
+    }
+   ],
+   "line": "Panggung plaza tiba-tiba muncul di depan gue.",
+   "scene": "tahunbaru2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "muncul"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "mendorong"
+    },
+    {
+     "label": "a2",
+     "word": "mikrofon"
+    }
+   ],
+   "line": "Warga mendorong gue naik, mikrofon menyala sendiri.",
+   "scene": "tahunbaru2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "menyala"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "gemetar"
+    },
+    {
+     "label": "a2",
+     "word": "kamera"
+    }
+   ],
+   "line": "Gue gemetar, semua kamera menghadap wajah gue.",
+   "scene": "tahunbaru2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "camera",
+     "at": "kamera"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "kabur"
+    },
+    {
+     "label": "a2",
+     "word": "menara"
+    }
+   ],
+   "line": "Gue kabur naik menara jam mencari tombolnya.",
+   "scene": "tahunbaru2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "kabur"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Pintu"
+    },
+    {
+     "label": "a2",
+     "word": "mundur"
+    }
+   ],
+   "line": "Pintu kecil bergetar, jangan diputar, ada hitungan mundur.",
+   "scene": "tahunbaru2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "tick",
+     "at": "mundur"
+    }
+   ]
+  }
+ ]
+}
