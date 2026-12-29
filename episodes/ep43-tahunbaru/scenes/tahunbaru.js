@@ -387,7 +387,7 @@ export default {
     }else if(k===15){put(S.kota,0,0,0); put(S.signSpanduk,0,16.0,-4)
       const ax=-6.5+bp*10; put(S.angkot,ax,0,7.6,0,0.92); put(S.spanduk,ax,7.6,7.6,0,0.72)
       show(S.budi,ax-1.5,2.2,8.6,8,F(n,['happy','smile','happy'])); wave(S.budi,6); S.budi.airborne=true
-      show(S.mamad,7.4,0,4.8,-16,F(n,['oh','shock','oh'])); point(S.mamad,-22)
+      show(S.mamad,4.8,0,5.6,-16,F(n,['oh','shock','oh'])); point(S.mamad,-22)
       wide(1)
     }else if(k===16){put(S.kota,0,0,0); put(S.signKlakson,0,16.0,-4)
       put(S.angkot,1.5,0,7.4,0,0.95); put(S.spanduk,1.5,7.8,7.4,0,0.75)
