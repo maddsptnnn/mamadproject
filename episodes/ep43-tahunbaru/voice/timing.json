@@ -1,0 +1,989 @@
+{
+ "provider": "imported-lines",
+ "voice": "23 per-line files",
+ "duration": 63.197,
+ "lines": [
+  {
+   "index": 0,
+   "text": "Di kota gue, tahun baru datang kepagian.",
+   "start": 0,
+   "speechStart": 0.05,
+   "end": 2.406,
+   "words": [
+    {
+     "word": "Di",
+     "start": 0.05,
+     "end": 0.217
+    },
+    {
+     "word": "kota",
+     "start": 0.217,
+     "end": 0.526
+    },
+    {
+     "word": "gue,",
+     "start": 0.526,
+     "end": 0.781
+    },
+    {
+     "word": "tahun",
+     "start": 0.781,
+     "end": 1.103
+    },
+    {
+     "word": "baru",
+     "start": 1.103,
+     "end": 1.412
+    },
+    {
+     "word": "datang",
+     "start": 1.412,
+     "end": 1.747
+    },
+    {
+     "word": "kepagian.",
+     "start": 1.747,
+     "end": 2.356
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "text": "Pagi ini masih tanggal tiga puluh satu Desember.",
+   "start": 2.556,
+   "speechStart": 2.606,
+   "end": 4.927,
+   "words": [
+    {
+     "word": "Pagi",
+     "start": 2.606,
+     "end": 2.854
+    },
+    {
+     "word": "ini",
+     "start": 2.854,
+     "end": 3.092
+    },
+    {
+     "word": "masih",
+     "start": 3.092,
+     "end": 3.351
+    },
+    {
+     "word": "tanggal",
+     "start": 3.351,
+     "end": 3.631
+    },
+    {
+     "word": "tiga",
+     "start": 3.631,
+     "end": 3.88
+    },
+    {
+     "word": "puluh",
+     "start": 3.88,
+     "end": 4.139
+    },
+    {
+     "word": "satu",
+     "start": 4.139,
+     "end": 4.387
+    },
+    {
+     "word": "Desember.",
+     "start": 4.387,
+     "end": 4.877
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Tapi kembang api meledak di langit pagi.",
+   "start": 5.077,
+   "speechStart": 5.127,
+   "end": 7.35,
+   "words": [
+    {
+     "word": "Tapi",
+     "start": 5.127,
+     "end": 5.412
+    },
+    {
+     "word": "kembang",
+     "start": 5.412,
+     "end": 5.732
+    },
+    {
+     "word": "api",
+     "start": 5.732,
+     "end": 6.005
+    },
+    {
+     "word": "meledak",
+     "start": 6.005,
+     "end": 6.432
+    },
+    {
+     "word": "di",
+     "start": 6.432,
+     "end": 6.585
+    },
+    {
+     "word": "langit",
+     "start": 6.585,
+     "end": 6.894
+    },
+    {
+     "word": "pagi.",
+     "start": 6.894,
+     "end": 7.3
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Confetti jatuh menutupi jalan depan rumah gue.",
+   "start": 7.5,
+   "speechStart": 7.55,
+   "end": 10.184,
+   "words": [
+    {
+     "word": "Confetti",
+     "start": 7.55,
+     "end": 8.012
+    },
+    {
+     "word": "jatuh",
+     "start": 8.012,
+     "end": 8.323
+    },
+    {
+     "word": "menutupi",
+     "start": 8.323,
+     "end": 8.897
+    },
+    {
+     "word": "jalan",
+     "start": 8.897,
+     "end": 9.208
+    },
+    {
+     "word": "depan",
+     "start": 9.208,
+     "end": 9.52
+    },
+    {
+     "word": "rumah",
+     "start": 9.52,
+     "end": 9.832
+    },
+    {
+     "word": "gue.",
+     "start": 9.832,
+     "end": 10.134
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Warga bersorak selamat tahun baru sambil tertawa.",
+   "start": 10.334,
+   "speechStart": 10.384,
+   "end": 13.148,
+   "words": [
+    {
+     "word": "Warga",
+     "start": 10.384,
+     "end": 10.693
+    },
+    {
+     "word": "bersorak",
+     "start": 10.693,
+     "end": 11.151
+    },
+    {
+     "word": "selamat",
+     "start": 11.151,
+     "end": 11.597
+    },
+    {
+     "word": "tahun",
+     "start": 11.597,
+     "end": 11.906
+    },
+    {
+     "word": "baru",
+     "start": 11.906,
+     "end": 12.203
+    },
+    {
+     "word": "sambil",
+     "start": 12.203,
+     "end": 12.525
+    },
+    {
+     "word": "tertawa.",
+     "start": 12.525,
+     "end": 13.098
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Kalender dinding gue sudah menunjukkan satu Januari.",
+   "start": 13.298,
+   "speechStart": 13.348,
+   "end": 15.951,
+   "words": [
+    {
+     "word": "Kalender",
+     "start": 13.348,
+     "end": 13.775
+    },
+    {
+     "word": "dinding",
+     "start": 13.775,
+     "end": 14.086
+    },
+    {
+     "word": "gue",
+     "start": 14.086,
+     "end": 14.248
+    },
+    {
+     "word": "sudah",
+     "start": 14.248,
+     "end": 14.536
+    },
+    {
+     "word": "menunjukkan",
+     "start": 14.536,
+     "end": 15.09
+    },
+    {
+     "word": "satu",
+     "start": 15.09,
+     "end": 15.367
+    },
+    {
+     "word": "Januari.",
+     "start": 15.367,
+     "end": 15.901
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Padahal kemarin gue belum sempat menggantinya.",
+   "start": 16.101,
+   "speechStart": 16.151,
+   "end": 18.415,
+   "words": [
+    {
+     "word": "Padahal",
+     "start": 16.151,
+     "end": 16.561
+    },
+    {
+     "word": "kemarin",
+     "start": 16.561,
+     "end": 16.971
+    },
+    {
+     "word": "gue",
+     "start": 16.971,
+     "end": 17.131
+    },
+    {
+     "word": "belum",
+     "start": 17.131,
+     "end": 17.415
+    },
+    {
+     "word": "sempat",
+     "start": 17.415,
+     "end": 17.712
+    },
+    {
+     "word": "menggantinya.",
+     "start": 17.712,
+     "end": 18.365
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Jam menara berdentang lewat tengah malam.",
+   "start": 18.565,
+   "speechStart": 18.615,
+   "end": 21.038,
+   "words": [
+    {
+     "word": "Jam",
+     "start": 18.615,
+     "end": 18.805
+    },
+    {
+     "word": "menara",
+     "start": 18.805,
+     "end": 19.282
+    },
+    {
+     "word": "berdentang",
+     "start": 19.282,
+     "end": 19.813
+    },
+    {
+     "word": "lewat",
+     "start": 19.813,
+     "end": 20.153
+    },
+    {
+     "word": "tengah",
+     "start": 20.153,
+     "end": 20.508
+    },
+    {
+     "word": "malam.",
+     "start": 20.508,
+     "end": 20.988
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Padahal matahari bersinar terang di atas kota.",
+   "start": 21.188,
+   "speechStart": 21.238,
+   "end": 23.53,
+   "words": [
+    {
+     "word": "Padahal",
+     "start": 21.238,
+     "end": 21.611
+    },
+    {
+     "word": "matahari",
+     "start": 21.611,
+     "end": 22.088
+    },
+    {
+     "word": "bersinar",
+     "start": 22.088,
+     "end": 22.472
+    },
+    {
+     "word": "terang",
+     "start": 22.472,
+     "end": 22.742
+    },
+    {
+     "word": "di",
+     "start": 22.742,
+     "end": 22.876
+    },
+    {
+     "word": "atas",
+     "start": 22.876,
+     "end": 23.125
+    },
+    {
+     "word": "kota.",
+     "start": 23.125,
+     "end": 23.48
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Gue cek HP, tanggalnya berubah sendiri.",
+   "start": 23.68,
+   "speechStart": 23.73,
+   "end": 25.979,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 23.73,
+     "end": 23.913
+    },
+    {
+     "word": "cek",
+     "start": 23.913,
+     "end": 24.096
+    },
+    {
+     "word": "HP,",
+     "start": 24.096,
+     "end": 24.342
+    },
+    {
+     "word": "tanggalnya",
+     "start": 24.342,
+     "end": 24.852
+    },
+    {
+     "word": "berubah",
+     "start": 24.852,
+     "end": 25.324
+    },
+    {
+     "word": "sendiri.",
+     "start": 25.324,
+     "end": 25.929
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Setiap gue berkedip, tahunnya ikut berganti.",
+   "start": 26.129,
+   "speechStart": 26.179,
+   "end": 28.53,
+   "words": [
+    {
+     "word": "Setiap",
+     "start": 26.179,
+     "end": 26.492
+    },
+    {
+     "word": "gue",
+     "start": 26.492,
+     "end": 26.661
+    },
+    {
+     "word": "berkedip,",
+     "start": 26.661,
+     "end": 27.176
+    },
+    {
+     "word": "tahunnya",
+     "start": 27.176,
+     "end": 27.622
+    },
+    {
+     "word": "ikut",
+     "start": 27.622,
+     "end": 27.91
+    },
+    {
+     "word": "berganti.",
+     "start": 27.91,
+     "end": 28.48
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Sekali kedip, kalender HP maju setahun.",
+   "start": 28.68,
+   "speechStart": 28.73,
+   "end": 31.341,
+   "words": [
+    {
+     "word": "Sekali",
+     "start": 28.73,
+     "end": 29.212
+    },
+    {
+     "word": "kedip,",
+     "start": 29.212,
+     "end": 29.635
+    },
+    {
+     "word": "kalender",
+     "start": 29.635,
+     "end": 30.145
+    },
+    {
+     "word": "HP",
+     "start": 30.145,
+     "end": 30.323
+    },
+    {
+     "word": "maju",
+     "start": 30.323,
+     "end": 30.654
+    },
+    {
+     "word": "setahun.",
+     "start": 30.654,
+     "end": 31.291
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Gue melotot, HP itu langsung berhenti berubah.",
+   "start": 31.491,
+   "speechStart": 31.541,
+   "end": 34.207,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 31.541,
+     "end": 31.721
+    },
+    {
+     "word": "melotot,",
+     "start": 31.721,
+     "end": 32.259
+    },
+    {
+     "word": "HP",
+     "start": 32.259,
+     "end": 32.426
+    },
+    {
+     "word": "itu",
+     "start": 32.426,
+     "end": 32.722
+    },
+    {
+     "word": "langsung",
+     "start": 32.722,
+     "end": 33.084
+    },
+    {
+     "word": "berhenti",
+     "start": 33.084,
+     "end": 33.56
+    },
+    {
+     "word": "berubah.",
+     "start": 33.56,
+     "end": 34.157
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Di warung, Bu Tini menjual sisa tahun depan.",
+   "start": 34.357,
+   "speechStart": 34.407,
+   "end": 37.059,
+   "words": [
+    {
+     "word": "Di",
+     "start": 34.407,
+     "end": 34.582
+    },
+    {
+     "word": "warung,",
+     "start": 34.582,
+     "end": 35.01
+    },
+    {
+     "word": "Bu",
+     "start": 35.01,
+     "end": 35.185
+    },
+    {
+     "word": "Tini",
+     "start": 35.185,
+     "end": 35.509
+    },
+    {
+     "word": "menjual",
+     "start": 35.509,
+     "end": 35.873
+    },
+    {
+     "word": "sisa",
+     "start": 35.873,
+     "end": 36.196
+    },
+    {
+     "word": "tahun",
+     "start": 36.196,
+     "end": 36.533
+    },
+    {
+     "word": "depan.",
+     "start": 36.533,
+     "end": 37.009
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Nasi kemarin katanya sudah jadi menu besok.",
+   "start": 37.209,
+   "speechStart": 37.259,
+   "end": 39.759,
+   "words": [
+    {
+     "word": "Nasi",
+     "start": 37.259,
+     "end": 37.546
+    },
+    {
+     "word": "kemarin",
+     "start": 37.546,
+     "end": 37.978
+    },
+    {
+     "word": "katanya",
+     "start": 37.978,
+     "end": 38.41
+    },
+    {
+     "word": "sudah",
+     "start": 38.41,
+     "end": 38.71
+    },
+    {
+     "word": "jadi",
+     "start": 38.71,
+     "end": 38.998
+    },
+    {
+     "word": "menu",
+     "start": 38.998,
+     "end": 39.285
+    },
+    {
+     "word": "besok.",
+     "start": 39.285,
+     "end": 39.709
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Angkot lewat memasang spanduk tahun baru raksasa.",
+   "start": 39.909,
+   "speechStart": 39.959,
+   "end": 42.669,
+   "words": [
+    {
+     "word": "Angkot",
+     "start": 39.959,
+     "end": 40.288
+    },
+    {
+     "word": "lewat",
+     "start": 40.288,
+     "end": 40.604
+    },
+    {
+     "word": "memasang",
+     "start": 40.604,
+     "end": 41.072
+    },
+    {
+     "word": "spanduk",
+     "start": 41.072,
+     "end": 41.414
+    },
+    {
+     "word": "tahun",
+     "start": 41.414,
+     "end": 41.73
+    },
+    {
+     "word": "baru",
+     "start": 41.73,
+     "end": 42.034
+    },
+    {
+     "word": "raksasa.",
+     "start": 42.034,
+     "end": 42.619
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Sopirnya membunyikan klakson seperti malam pergantian tahun.",
+   "start": 42.819,
+   "speechStart": 42.869,
+   "end": 46.172,
+   "words": [
+    {
+     "word": "Sopirnya",
+     "start": 42.869,
+     "end": 43.356
+    },
+    {
+     "word": "membunyikan",
+     "start": 43.356,
+     "end": 43.987
+    },
+    {
+     "word": "klakson",
+     "start": 43.987,
+     "end": 44.343
+    },
+    {
+     "word": "seperti",
+     "start": 44.343,
+     "end": 44.816
+    },
+    {
+     "word": "malam",
+     "start": 44.816,
+     "end": 45.145
+    },
+    {
+     "word": "pergantian",
+     "start": 45.145,
+     "end": 45.658
+    },
+    {
+     "word": "tahun.",
+     "start": 45.658,
+     "end": 46.122
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Anak-anak meniup terompet di bawah matahari.",
+   "start": 46.322,
+   "speechStart": 46.372,
+   "end": 48.6,
+   "words": [
+    {
+     "word": "Anak-anak",
+     "start": 46.372,
+     "end": 46.873
+    },
+    {
+     "word": "meniup",
+     "start": 46.873,
+     "end": 47.15
+    },
+    {
+     "word": "terompet",
+     "start": 47.15,
+     "end": 47.545
+    },
+    {
+     "word": "di",
+     "start": 47.545,
+     "end": 47.683
+    },
+    {
+     "word": "bawah",
+     "start": 47.683,
+     "end": 47.95
+    },
+    {
+     "word": "matahari.",
+     "start": 47.95,
+     "end": 48.55
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "text": "Pak Satpam menghitung mundur dari sepuluh.",
+   "start": 48.75,
+   "speechStart": 48.8,
+   "end": 50.955,
+   "words": [
+    {
+     "word": "Pak",
+     "start": 48.8,
+     "end": 48.968
+    },
+    {
+     "word": "Satpam",
+     "start": 48.968,
+     "end": 49.28
+    },
+    {
+     "word": "menghitung",
+     "start": 49.28,
+     "end": 49.749
+    },
+    {
+     "word": "mundur",
+     "start": 49.749,
+     "end": 50.062
+    },
+    {
+     "word": "dari",
+     "start": 50.062,
+     "end": 50.35
+    },
+    {
+     "word": "sepuluh.",
+     "start": 50.35,
+     "end": 50.905
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "text": "Semua orang berteriak saat hitungan mencapai nol.",
+   "start": 51.105,
+   "speechStart": 51.155,
+   "end": 53.758,
+   "words": [
+    {
+     "word": "Semua",
+     "start": 51.155,
+     "end": 51.472
+    },
+    {
+     "word": "orang",
+     "start": 51.472,
+     "end": 51.789
+    },
+    {
+     "word": "berteriak",
+     "start": 51.789,
+     "end": 52.271
+    },
+    {
+     "word": "saat",
+     "start": 52.271,
+     "end": 52.461
+    },
+    {
+     "word": "hitungan",
+     "start": 52.461,
+     "end": 52.931
+    },
+    {
+     "word": "mencapai",
+     "start": 52.931,
+     "end": 53.4
+    },
+    {
+     "word": "nol.",
+     "start": 53.4,
+     "end": 53.708
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "text": "Tapi tidak ada malam, cuma pagi cerah.",
+   "start": 53.908,
+   "speechStart": 53.958,
+   "end": 56.433,
+   "words": [
+    {
+     "word": "Tapi",
+     "start": 53.958,
+     "end": 54.27
+    },
+    {
+     "word": "tidak",
+     "start": 54.27,
+     "end": 54.596
+    },
+    {
+     "word": "ada",
+     "start": 54.596,
+     "end": 54.896
+    },
+    {
+     "word": "malam,",
+     "start": 54.896,
+     "end": 55.297
+    },
+    {
+     "word": "cuma",
+     "start": 55.297,
+     "end": 55.61
+    },
+    {
+     "word": "pagi",
+     "start": 55.61,
+     "end": 55.923
+    },
+    {
+     "word": "cerah.",
+     "start": 55.923,
+     "end": 56.383
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "text": "Lalu jam menara berdentang sekali lagi.",
+   "start": 56.583,
+   "speechStart": 56.633,
+   "end": 59.077,
+   "words": [
+    {
+     "word": "Lalu",
+     "start": 56.633,
+     "end": 56.95
+    },
+    {
+     "word": "jam",
+     "start": 56.95,
+     "end": 57.135
+    },
+    {
+     "word": "menara",
+     "start": 57.135,
+     "end": 57.597
+    },
+    {
+     "word": "berdentang",
+     "start": 57.597,
+     "end": 58.112
+    },
+    {
+     "word": "sekali",
+     "start": 58.112,
+     "end": 58.574
+    },
+    {
+     "word": "lagi.",
+     "start": 58.574,
+     "end": 59.027
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "text": "Jarumnya berputar mundur, seseorang memutarnya dari dalam.",
+   "start": 59.227,
+   "speechStart": 59.277,
+   "end": 62.597,
+   "words": [
+    {
+     "word": "Jarumnya",
+     "start": 59.277,
+     "end": 59.759
+    },
+    {
+     "word": "berputar",
+     "start": 59.759,
+     "end": 60.241
+    },
+    {
+     "word": "mundur,",
+     "start": 60.241,
+     "end": 60.655
+    },
+    {
+     "word": "seseorang",
+     "start": 60.655,
+     "end": 61.15
+    },
+    {
+     "word": "memutarnya",
+     "start": 61.15,
+     "end": 61.775
+    },
+    {
+     "word": "dari",
+     "start": 61.775,
+     "end": 62.088
+    },
+    {
+     "word": "dalam.",
+     "start": 62.088,
+     "end": 62.547
+    }
+   ]
+  }
+ ]
+}
