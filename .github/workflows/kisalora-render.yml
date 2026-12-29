@@ -1,7 +1,7 @@
 name: kisalora-render
 
 # Render frame film kisalora (Warung Sebelah) di GitHub Actions.
-# File film kita ada di kisalora/warung-part1/; mesin render diambil dari
+# File film kita ada di kisalora/${{ inputs.proyek }}/; mesin render diambil dari
 # repo asal kisalora saat run (tidak disimpan di repo ini).
 
 on:
@@ -19,6 +19,10 @@ on:
         description: 'Chrome bersamaan per shard'
         required: true
         default: '4'
+      proyek:
+        description: 'Folder film di kisalora/, misal warung-part1 atau warung-part2'
+        required: true
+        default: 'warung-part1'
 
 jobs:
   render:
@@ -51,8 +55,8 @@ jobs:
           cp -r $SKILL/assets/web proj/web
           cp -r $SKILL/assets/library proj/library
           cp $SKILL/scripts/render.mjs $SKILL/scripts/build.mjs proj/tools/
-          cp kisalora/warung-part1/cast.js kisalora/warung-part1/film.json kisalora/warung-part1/project.json proj/
-          cp kisalora/warung-part1/web/story.js kisalora/warung-part1/web/world.js kisalora/warung-part1/web/subs.json kisalora/warung-part1/web/vo-data.js proj/web/
+          cp kisalora/${{ inputs.proyek }}/cast.js kisalora/${{ inputs.proyek }}/film.json kisalora/${{ inputs.proyek }}/project.json proj/
+          cp kisalora/${{ inputs.proyek }}/web/story.js kisalora/${{ inputs.proyek }}/web/world.js kisalora/${{ inputs.proyek }}/web/subs.json kisalora/${{ inputs.proyek }}/web/vo-data.js proj/web/
           cd proj && node tools/build.mjs
 
       - name: Render frame ${{ matrix.shard }} ukuran ${{ inputs.ukuran }}
