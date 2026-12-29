@@ -564,7 +564,7 @@ export default {
       put(S.matahari,9.6,10.8,-3.4,0,0.95)
       show(S.sinta,-4.2,0,5.6,18,F(n,['shock','scared','oh']))
       S.sinta.pose({armL:[104+sway(1,4),34],armR:[104-sway(1,4),34],head:[16,18,sway(2,3)],torso:[10,0,0]}); breathe(S.sinta,2)
-      show(S.mamad,1.2,0,6.2,14,F(n,['oh','smirk','happy'])); gest(S.mamad,12)
+      show(S.mamad,3.6,0,6.4,14,F(n,['oh','smirk','happy'])); gest(S.mamad,12)
       cam([-3.6+bp*0.8,7.6,22-bp*1.5],[0,8.2,-2],63)
     }else if(k===13){put(S.kota,0,0,0); put(S.signHemat,-3.5,15.6,-4)
       put(S.dompet,4.6,0.4,4.6,-10,1.05)
