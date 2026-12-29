@@ -414,7 +414,7 @@ export default {
     }else if(k===11){interior(S.signBersama); put(S.confetti,0,0,4.5)
       show(S.penjaga,2.9,0,5.0,12,F(n,['smile','happy','laugh'])); up(S.penjaga,10)
       show(S.mamad,-4.2,0,5.8,14,F(n,['oh','smile','happy'])); gest(S.mamad,12)
-      show(S.sinta,7.2,0,4.2,-14,F(n,['happy','smile','happy'])); clap(S.sinta,-12)
+      show(S.sinta,8.6,0,4.0,-14,F(n,['happy','smile','happy'])); clap(S.sinta,-12)
       inCam(1)
     }else if(k===12){interior(S.signNggakMarah); put(S.engkol,6.4,0,1.2,0,0.95)
       show(S.mamad,-4.2,0,5.8,16,F(n,['oh','smile','happy']))
