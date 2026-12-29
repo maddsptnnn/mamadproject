@@ -1,0 +1,104 @@
+// cast.js: gambar khusus Warung Sebelah (adaptasi sheet terkunci ke gaya kartun garis tebal Kisalora).
+// Mamad: topi navy, kaos mustard, celana gelap, sneakers putih. Ibu Lastri: sanggul rendah uban,
+// blus terracotta motif, apron cream (bawaan mesin), rok batik gelap.
+
+/** Kaos mustard Mamad: saku dada + garis bawah, tanpa tulisan. */
+HOOK.kaosMamad = (p, x, o) => {
+  if (!o.back) { p.poly(rrect(x + 34, 596, x + 78, 644, 7), mul(o.cloth, [0.8, 0.72, 0.62]), 6); p.stroke([[x + 34, 612], [x + 78, 612]], 4, mul(o.cloth, [0.62, 0.56, 0.58])); }
+  p.poly([[x - 104, 742], [x + 104, 742], [x + 104, 762], [x - 104, 762]], mul(o.cloth, [0.72, 0.64, 0.6]), 0);
+  krah(p, x, o, mul(o.cloth, [0.66, 0.6, 0.66]));
+};
+/** Blus terracotta Ibu: motif bunga kecil cream (apron cream digambar mesin di atasnya). */
+HOOK.blusIbu = (p, x, o) => {
+  for (let i = 0; i < 7; i++) for (let k = 0; k < 5; k++) {
+    const a = x - 84 + i * 28 + (k % 2) * 14, b = 556 + k * 46;
+    for (let n = 0; n < 4; n++) p.ell(a + 5 * Math.cos(n * 1.57), b + 5 * Math.sin(n * 1.57), 3.6, 3.6, "rgba(255,236,205,.6)", 0);
+    p.ell(a, b, 2.4, 2.4, "rgba(255,214,140,.8)", 0);
+  }
+  krah(p, x, o, mul(o.cloth, [0.66, 0.58, 0.62]));
+};
+/** Sanggul rendah di tengkuk (h0, di balik kepala) dengan helai uban. */
+HOOK.sanggulRendah = (p, x, hc, o) => {
+  const C = o.hair || "#57463e", q = ellPts(x, hc + 108, 62, 46);
+  p.gradFill(q, C, mul(C, [0.6, 0.58, 0.66]), DEF_LIGHT);
+  p.clip(q, () => { for (const [a, b, c, d] of [[-46, 84, 30, 128], [-30, 76, 44, 116], [-52, 102, 18, 140], [8, 74, 52, 104]])
+    p.stroke(curve([x + a, hc + b], [x + (a + c) / 2, hc + (b + d) / 2 - 14], [x + c, hc + d], 8), 5, "rgba(216,210,200,.75)"); });
+  p.poly([...q, q[0]], null, 11);
+  p.ell(x + 40, hc + 82, 9, 9, "#ffd23a", 5);
+};
+/** Rok batik gelap Ibu sampai mata kaki + sandal; menggantikan kaki (mid). */
+HOOK.batikRok = (p, x, o) => {
+  const q = [[x - 96, 700], [x + 96, 700], ...curve([x + 104, 790], [x + 112, 870], [x + 104, 934], 8),
+             ...curve([x + 52, 946], [x - 52, 946], [x - 104, 934], 8), ...curve([x - 112, 870], [x - 104, 790], [x - 96, 700], 6)];
+  p.gradFill(q, "#4a2f2a", "#33201e", DEF_LIGHT);
+  p.clip(q, () => {
+    for (let i = 0; i < 6; i++) for (let k = 0; k < 5; k++) {
+      const a = x - 82 + i * 33 + (k % 2) * 16, b = 736 + k * 46;
+      p.ell(a, b, 7, 10, "rgba(232,196,140,.55)", 0); p.ell(a, b, 3, 4.5, "rgba(255,240,210,.7)", 0);
+    }
+    for (const a of [-64, 0, 64]) p.stroke(curve([x + a, 706], [x + a * 1.12, 830], [x + a * 1.08, 940], 8), 5, "rgba(20,12,12,.5)");
+  });
+  p.poly([...q, q[0]], null, 11);
+  p.poly([[x - 98, 696], [x + 98, 696], [x + 98, 722], [x - 98, 722]], "#5c3a30", 8);
+  for (const s of [-1, 1]) { p.ell(x + s * 46, 958, 34, 15, "#8a5a34", 8); p.stroke([[x + s * 46 - 14, 950], [x + s * 46, 940], [x + s * 46 + 14, 950]], 6, "#6a4226"); }
+};
+/** Ekspresi: marah menunjuk (alis turun, mulut tegas), tenang Ibu. */
+FACE.marah = { eye: ["dot", "dot"], brow: [7, -7], mouth: "teeth" };
+FACE.tenang = { eye: ["lid", "lid"], brow: [-3, -3], mouth: "smile" };
+for (const n of ["marah", "tenang"]) FACE[n + "_"] = { ...FACE[n], mouth: "-" };
+
+/** Sendok sayur Ibu: gagang turun ke panci, mangkuk sendok di bawah tangan. */
+HOOK.sendokSayur = (p, x, y, s, o) => {
+  p.stroke([[x + 8, y - 6], [x - 52, y + 66]], 19); p.stroke([[x + 8, y - 6], [x - 52, y + 66]], 8, "#c9d3e6");
+  p.ell(x - 66, y + 82, 27, 19, "#d7dee9", 8); p.ell(x - 66, y + 78, 19, 11, "#f2b83a", 0);
+};
+
+/** Rompi cokelat Pak Tua di atas kemeja biru muda. */
+HOOK.rompiTua = (p, x, o) => {
+  if (!o.back) {
+    for (const s of [-1, 1]) p.poly([[x + s * 108, 556], [x + s * 30, 556], [x + s * 44, 762], [x + s * 108, 762]], "#7a5230", 9);
+    p.poly([[x - 108, 742], [x + 108, 742], [x + 108, 762], [x - 108, 762]], "#654226", 0);
+    for (const y of [620, 676]) p.ell(x - 52, y, 7, 7, "#e8c898", 4);
+  } else p.poly([[x - 108, 556], [x + 108, 556], [x + 108, 762], [x - 108, 762]], "#7a5230", 9);
+};
+/** Tongkat kayu Pak Tua, gagang melengkung di titik tangan. */
+HOOK.tongkat = (p, x, y, s, o) => {
+  p.stroke(curve([x - 6 * s, y + 6], [x - 34 * s, y - 44], [x + 16 * s, y - 52], 10), 20);
+  p.stroke(curve([x - 6 * s, y + 6], [x - 34 * s, y - 44], [x + 16 * s, y - 52], 10), 9, "#a9743f");
+  p.stroke([[x, y], [x + 26 * s, y + 300]], 20); p.stroke([[x, y], [x + 26 * s, y + 300]], 9, "#a9743f");
+  p.ell(x + 27 * s, y + 304, 13, 9, "#6a4226", 6);
+};
+/** Mangkuk soto di tangan: kuah kuning, telur, daun bawang, uap kecil. */
+HOOK.mangkukSoto = (p, x, y, s, o) => {
+  const q = [...curve([x - 92, y - 18], [x - 78, y + 58], [x, y + 66], 8), ...curve([x, y + 66], [x + 78, y + 58], [x + 92, y - 18], 8)];
+  p.gradFill(q, "#fffaf0", "#e4d8c2", DEF_LIGHT); p.poly([...q, q[0]], null, 11);
+  p.ell(x, y - 18, 92, 24, "#f2b83a", 10);
+  p.ell(x - 34, y - 24, 26, 13, "#fff6e0", 6); p.ell(x - 34, y - 25, 11, 7, "#f5a623", 0);
+  for (const [a, b] of [[18, -30], [44, -18], [2, -12], [62, -28]]) p.ell(x + a, y + b, 7, 4, "#3f9f5a", 0);
+  p.stroke([[x + 30, y - 30], [x + 86, y - 92]], 13); p.stroke([[x + 30, y - 30], [x + 86, y - 92]], 6, "#c9d3e6");
+  for (const a of [-38, 6]) p.stroke(curve([x + a, y - 52], [x + a - 14, y - 86], [x + a + 4, y - 116], 8), 7, "rgba(255,255,255,.75)");
+};
+/** Kartu kata kunci serial: papan krem, teks besar, tanda lisensi kecil. */
+export const fxKartu = (p, o = {}) => {
+  withT(p, 500, 500, o.r ?? -2, 1, 1, () => {
+    p.poly(rrect(90, 356, 910, 644, 46), o.bg || "#fff3d6", 20);
+    p.poly(rrect(122, 388, 878, 612, 32), null, 10);
+    txt(p, o.t || "", 500, 486, o.z || 168, o.c || "#c9342c", 0, 0);
+    txt(p, "KISALORA ANIMATION", 500, 578, 34, "rgba(90,60,40,.75)", 0, 0);
+  });
+};
+/** Kartu BERSAMBUNG kuning besar. */
+export const fxBersambung = (p, o = {}) => {
+  withT(p, 500, 500, -2, 1, 1, () => {
+    p.poly(rrect(60, 330, 940, 670, 50), "#ffd92e", 24);
+    txt(p, "BERSAMBUNG", 500, 478, 196, "#14101c", 0, 0);
+    txt(p, "PART 2 SEGERA", 500, 600, 72, "#c9342c", 0, 0);
+    txt(p, "KISALORA ANIMATION", 500, 700, 32, "rgba(20,16,28,.65)", 0, 0);
+  });
+};
+FACE.curiga = { eye: ["slit", "slit"], brow: [6, 6], mouth: "dash" };
+FACE.curiga_ = { ...FACE.curiga, mouth: "-" };
+FACE.terkejut = { eye: ["shock", "shock"], brow: [-9, -9], mouth: "O" };
+FACE.terkejut_ = { ...FACE.terkejut, mouth: "-" };
+for (const n of ["ramah", "oh", "bingung", "santai", "stern", "kepo", "kagum", "fokus", "neutral"])
+  if (FACE[n] && !FACE[n + "_"]) FACE[n + "_"] = { ...FACE[n], mouth: "-" };
