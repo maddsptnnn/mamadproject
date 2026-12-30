@@ -378,10 +378,10 @@ export default {
     S.spark.userData.bits.forEach(s=>{const u=s.userData; s.position.set(Math.cos(u.a+t*1.6)*u.r,Math.sin(u.a*1.3+t*2.1)*1.9+Math.sin(t*3+u.ph)*0.4,0); s.scale.setScalar(0.75+0.5*Math.sin(t*6+u.ph))})
     S.jejak.userData.prints.forEach((p,i)=>{p.material.opacity=0.62+0.38*Math.sin(t*4.5-i*0.85)})
     for(const p of [S.pintu1,S.pintu2,S.pintu3,S.pintuRumah]){p.userData.door.rotation.y=0;p.userData.glow.material.opacity=0.9;p.userData.smear.material.opacity=0.55+Math.sin(t*5)*0.3}
-    const wide=(side=1)=>cam([side*2.2-bp*0.6*side,7.4-bp*0.5,22-bp*1.6],[-0.8,5.8,-1.5],62)
-    const mid=(side=1)=>cam([side*2.6-bp*0.8*side,6.6-bp*0.4,18-bp*1.4],[-0.6,5.6,-0.6],58)
-    const sky=(side=1)=>cam([side*(3.5-bp*0.8),7.2,24-bp*1.6],[0,10.5,-2],66)
-    const inCam=(side=1)=>cam([side*1.2-bp*0.5*side-1.2,7.0-bp*0.3,21-bp*1.3],[-1.6,6.6,-2],60)
+    const wide=(side=1)=>cam([side*2.2-bp*0.6*side,6.8-bp*0.4,23-bp*1.4],[-0.8,4.6,-1.5],64)
+    const mid=(side=1)=>cam([side*2.6-bp*0.8*side,6.2-bp*0.3,19-bp*1.2],[-0.6,4.4,-0.6],60)
+    const sky=(side=1)=>cam([side*(3.5-bp*0.8),6.6,25-bp*1.4],[0,6.0,-2],68)
+    const inCam=(side=1)=>cam([side*1.2-bp*0.5*side-1.2,6.4-bp*0.3,22-bp*1.2],[-1.6,4.8,-2],62)
     const signTop=(s,x=0,y=15.4)=>put(s,x,y,-4.6,0,0.94)
 
     if(k===0){put(S.kamar,0,0,0); signTop(S.s1,-1,16.4); put(S.pintu1,2.6,0,-1.6,0,1.08)
@@ -403,7 +403,7 @@ export default {
       put(S.pintu3,11.8,0,-0.6,-10,0.95); S.pintu3.userData.door.rotation.y=-1.2+bp*0.4
       show(S.mamad,-5.6,0,6.4,16,F(n,['oh','shock','oh'])); gest(S.mamad,14)
       show(S.sinta,6.2,0,5.8,-16,F(n,['oh','shock','oh'])); shrug(S.sinta,-14)
-      show(S.budi,-12.4,0,4.6,20,F(n,['oh','shock','oh'])); point(S.budi,24)
+      show(S.budi,-10.4,0,6.2,20,F(n,['oh','shock','oh'])); point(S.budi,24)
       sky(-1)
     }else if(k===3){put(S.kota,0,0,0); signTop(S.s4,3,15.6); put(S.pintu2,8.2,0,-0.4,0,1.02)
       S.pintu2.userData.door.rotation.y=-0.3-bp*1.35
@@ -417,7 +417,7 @@ export default {
       S.satpam.pose({armL:[132+sway(1,6),30],armR:[132-sway(1,6),30],head:[-18,-12,sway(2,4)],torso:[-6,0,0]}); S.satpam.airborne=true; S.satpam.touching=true
       put(S.sikat,-1.5+bp*7.5,7.2+Math.sin(bp*Math.PI)*3.4,5.4,30,1.05); S.sikat.rotation.z=t*5.5
       show(S.mamad,-5.2,0,6.4,16,F(n,['oh','shock','smirk'])); point(S.mamad,24)
-      show(S.sinta,-11.4,0,4.4,18,F(n,['oh','laugh','happy'])); gest(S.sinta,16)
+      show(S.sinta,-10.6,0,6.0,18,F(n,['oh','laugh','happy'])); gest(S.sinta,16)
       wide(-1)
     }else if(k===5){put(S.dapur,0,0,0); signTop(S.s6,0,16.6); put(S.pintu3,3.2,0,-1.6,0,1.05)
       S.pintu3.userData.door.rotation.y=-0.25-bp*1.5
@@ -435,14 +435,14 @@ export default {
       S.pintu1.userData.door.rotation.y=-0.3-bp*1.45
       put(S.angkot,8.6,0,1.6,-8,0.88)
       show(S.sopir,3.8,0,5.6,-14,F(n,['oh','shock','oh'])); point(S.sopir,-22)
-      show(S.guru,-10.2,0,4.4,18,F(n,['oh','shock','oh'])); gest(S.guru,16)
+      show(S.guru,-9.8,0,6.4,18,F(n,['oh','shock','oh'])); gest(S.guru,16)
       inCam(-1)
     }else if(k===8){put(S.kelas,0,0,0); signTop(S.s9,0,16.8); put(S.pintu1,-11.8,0,-1.6,10,0.92)
       S.pintu1.userData.door.rotation.y=-1.6
       show(S.budi,-4.4,0,6.2,14,F(n,['oh','smile','happy'])); gest(S.budi,12)
       show(S.ibu,2.4,0,5.6,-12,F(n,['oh','smile','happy'])); wave(S.ibu,-10)
       show(S.sinta,8.8,0,5.0,-16,F(n,['happy','laugh','happy'])); clap(S.sinta,-14)
-      show(S.guru,-10.6,0,3.6,18,F(n,['smile','happy','smile'])); clap(S.guru,16)
+      show(S.guru,-9.6,0,6.2,18,F(n,['smile','happy','smile'])); clap(S.guru,16)
       wide(1)
     }else if(k===9){put(S.kota,0,0,0); signTop(S.s10,-3,15.8); put(S.angkot,-6.8,0,1.2,0,0.98)
       show(S.sopir,-1.2,0,6.0,14,F(n,['determined','oh','smile']))
@@ -456,8 +456,8 @@ export default {
       show(S.mamad,-6.2,0,6.4,18,F(n,['oh','shock','smile'])); gest(S.mamad,16)
       show(S.tini,0.2,0,5.6,-8,F(n,['oh','smile','happy'])); wave(S.tini,-6)
       show(S.sinta,6.8,0,6.0,-18,F(n,['oh','smile','happy'])); wave(S.sinta,-16)
-      show(S.budi,-12.0,0,4.4,20,F(n,['oh','smile','happy'])); gest(S.budi,18)
-      show(S.ibu,12.2,0,4.4,-20,F(n,['smile','happy','smile'])); gest(S.ibu,-18)
+      show(S.budi,-10.8,0,6.4,20,F(n,['oh','smile','happy'])); gest(S.budi,18)
+      show(S.ibu,10.8,0,6.4,-20,F(n,['smile','happy','smile'])); gest(S.ibu,-18)
       sky(1)
     }else if(k===11){put(S.kota,0,0,0); signTop(S.s12,0,15.8); put(S.pintu1,0.4,0,-1.8,0,1.0)
       S.pintu1.userData.door.rotation.y=-1.45
@@ -465,7 +465,7 @@ export default {
       put(S.piring1,-3.1+bp*2.6,3.5+Math.sin(bp*Math.PI)*0.9,7.3,0,0.95)
       show(S.ibu,4.6,0,6.0,-18,F(n,['oh','smile','happy'])); hold(S.ibu,-16)
       put(S.piring2,2.9-bp*2.6,3.5+Math.sin(bp*Math.PI)*0.9,7.3,0,0.95)
-      show(S.mamad,-11.0,0,4.6,20,F(n,['oh','smile','happy'])); gest(S.mamad,18)
+      show(S.mamad,-10.6,0,6.4,20,F(n,['oh','smile','happy'])); gest(S.mamad,18)
       mid(1)
     }else if(k===12){put(S.kota,0,0,0); signTop(S.s13,-2,15.6); put(S.pintu2,3.4,0,-0.8,0,1.18)
       S.pintu2.userData.door.rotation.y=-0.55
@@ -478,7 +478,7 @@ export default {
       S.pintu2.userData.door.rotation.y=-0.32
       put(S.spark,6.9,6.6,2.6,0,1.15)
       show(S.mamad,-4.6,0,6.4,18,F(n,['oh','shock','determined'])); point(S.mamad,26)
-      show(S.tini,-11.2,0,4.4,20,F(n,['oh','shock','oh'])); gest(S.tini,18)
+      show(S.tini,-10.6,0,6.2,20,F(n,['oh','shock','oh'])); gest(S.tini,18)
       mid(1)
     }else if(k===14){put(S.kota,0,0,0); signTop(S.s15,0,16.0); put(S.jejak,0,0,4.6)
       put(S.pintu2,-14.6,0,-0.8,12,0.92); S.pintu2.userData.door.rotation.y=-1.2
@@ -488,7 +488,7 @@ export default {
       wide(1)
     }else if(k===15){put(S.kota,0,0,0); signTop(S.s16,0,16.0); put(S.jejak,0,0,3.8)
       show(S.mamad,-7.5+bp*5.5,Math.abs(Math.sin(t*6.5))*0.22,7.0,22,F(n,['determined','oh','determined'])); gest(S.mamad,20); S.mamad.airborne=true; S.mamad.touching=true
-      show(S.tini,-12.6+bp*4.2,Math.abs(Math.sin(t*6.5+2))*0.22,5.4,20,F(n,['oh','smile','oh'])); gest(S.tini,18); S.tini.airborne=true; S.tini.touching=true
+      show(S.tini,-11.8+bp*4.2,Math.abs(Math.sin(t*6.5+2))*0.22,5.4,20,F(n,['oh','smile','oh'])); gest(S.tini,18); S.tini.airborne=true; S.tini.touching=true
       show(S.sinta,7.8-bp*2.2,Math.abs(Math.sin(t*6.5+4))*0.22,5.8,-18,F(n,['oh','smile','oh'])); gest(S.sinta,-16); S.sinta.airborne=true; S.sinta.touching=true
       put(S.kucing,12.4,0,4.2,-14,0.95)
       wide(-1)
@@ -497,13 +497,13 @@ export default {
       put(S.jejak,-2,0,4.2,0,0.85)
       show(S.mamad,-6.2,0,6.6,18,F(n,['oh','shock','shock'])); point(S.mamad,26)
       show(S.tini,8.6,0,5.2,-18,F(n,['oh','shock','oh'])); gest(S.tini,-16)
-      show(S.sinta,-12.2,0,4.6,20,F(n,['oh','shock','oh'])); shrug(S.sinta,18)
+      show(S.sinta,-10.8,0,6.2,20,F(n,['oh','shock','oh'])); shrug(S.sinta,18)
       sky(-1)
     }else if(k===17){put(S.kota,0,0,0); signTop(S.s18,0,17.2); put(S.pintuRumah,0.6,0,-0.8,0,1.3)
       S.pintuRumah.userData.door.rotation.y=-0.05
       show(S.mamad,-7.2,0,6.6,18,F(n,['oh','shock','oh'])); shrug(S.mamad,16)
       show(S.sinta,8.2,0,5.6,-18,F(n,['oh','shock','oh'])); gest(S.sinta,-16)
-      show(S.budi,13.4,0,4.2,-20,F(n,['oh','oh','shock'])); point(S.budi,-26)
+      show(S.budi,11.2,0,6.0,-20,F(n,['oh','oh','shock'])); point(S.budi,-26)
       put(S.kucing,-12.6,0,4.4,10,0.95)
       sky(1)
     }else if(k===18){put(S.kota,0,0,0); signTop(S.s19,0,16.8); put(S.pintuRumah,4.6,0,-0.6,0,1.18)
@@ -524,8 +524,8 @@ export default {
       S.pintuRumah.userData.glow.material.opacity=0.7+Math.sin(t*6)*0.25
       show(S.mamad,-6.6,0,6.6,16,F(n,['shock','oh','shock'])); shrug(S.mamad,14)
       show(S.tini,7.6,0,5.6,-16,F(n,['shock','oh','shock'])); gest(S.tini,-14)
-      show(S.sinta,-12.4,0,4.8,20,F(n,['oh','shock','oh'])); gest(S.sinta,18)
-      show(S.budi,13.2,0,4.6,-20,F(n,['oh','shock','oh'])); shrug(S.budi,-18)
+      show(S.sinta,-10.8,0,6.4,20,F(n,['oh','shock','oh'])); gest(S.sinta,18)
+      show(S.budi,11.2,0,6.2,-20,F(n,['oh','shock','oh'])); shrug(S.budi,-18)
       put(S.kucing,3.8,0,6.8,-8,1.0)
       sky(1)
     }else if(k===21){put(S.kota,0,0,0); signTop(S.s22,0,17.0); put(S.pintuRumah,0.4,0,-0.6,0,1.32)
@@ -542,7 +542,7 @@ export default {
       S.pintuRumah.userData.glow.material.opacity=0.65+bp*0.35
       put(S.knock,5.2,6.6,2.6,0,1.05)
       show(S.mamad,-4.8,0,6.8,18,F(n,['oh','shock','scared'])); point(S.mamad,26)
-      show(S.sinta,-11.6,0,5.0,20,F(n,['oh','shock','scared'])); gest(S.sinta,18)
+      show(S.sinta,-10.6,0,6.2,20,F(n,['oh','shock','scared'])); gest(S.sinta,18)
       show(S.tini,10.6,0,4.8,-18,F(n,['shock','oh','scared'])); shrug(S.tini,-16)
       put(S.kucing,-8.2,0,7.4,8,0.95)
       mid(1)
