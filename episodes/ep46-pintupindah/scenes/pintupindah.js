@@ -440,7 +440,7 @@ export default {
       show(S.budi,-3.6,0,6.2,14,F(n,['oh','smile','happy'])); clap(S.budi,14)
       show(S.ibu,1.6,0,5.6,-12,F(n,['oh','smile','happy'])); wave(S.ibu,-10)
       show(S.sinta,6.6,0,5.8,-16,F(n,['happy','laugh','happy'])); wave(S.sinta,-14)
-      show(S.guru,-7.4,0,6.6,18,F(n,['smile','happy','smile'])); clap(S.guru,16)
+      show(S.guru,-8.8,0,6.8,18,F(n,['smile','happy','smile'])); clap(S.guru,16)
       wide(1)
     }else if(k===9){put(S.kota,0,0,0); signTop(S.s10,-3,15.8); put(S.angkot,-5.4,0,1.2,0,0.98)
       show(S.sopir,-1.2,0,6.0,14,F(n,['determined','oh','smile']))
