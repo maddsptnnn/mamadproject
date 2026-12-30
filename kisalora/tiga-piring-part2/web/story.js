@@ -70,8 +70,8 @@ const N = {
     const poseA = pz(s, [[t0, duduk(raih(poseArman('fokus', 0.45)))],
       [t0 + 1.2, duduk(pegang(poseArman('fokus', 0.35), 'fotoLama')), 0.55],
       [t0 + 2.6, duduk(pegang(poseArman('curiga', 0.2), 'fotoBalik')), 0.55]]);
-    return { cam: K(s, [[t0, cam([-0.85, 1.62, -2.9], [1.55, 1.05, -4.5], 50, 0)],
-        [B['1C'], cam([-0.7, 1.58, -3.05], [1.55, 1.05, -4.5], 49, 0), 'lin']]),
+    return { cam: K(s, [[t0, cam([-0.85, 1.62, -2.9], [1.3, 1.05, -4.5], 50, 0)],
+        [B['1C'], cam([-0.7, 1.58, -3.05], [1.3, 1.05, -4.5], 49, 0), 'lin']]),
       foc: [2.0, 1.05, -4.45], ap: 0.0007, sh: [1.9, 0, -4.4], light: MALAM_R,
       world: dunia(s, MEJA, { cctv: 0.97, cctvZoom: 0.55 }),
       act: [rig(s, ARMAN, poseA, [1.88, -0.085, -4.37], 1.05)] }; },
@@ -80,8 +80,8 @@ const N = {
     const poseA = pz(s, [[t0, duduk(pegang(poseArman('curiga', 0.15), 'fotoBalik'))],
       [t0 + 1.8, duduk({ ...pegang(poseArman('curiga', -0.35), 'fotoBalik'), nd: 6 }), 0.6],
       [B['2A'] - 1.4, duduk({ ...pegang(poseArman('terkejut_', 0.05), 'fotoBalik'), nd: 4, cr: 10 }), 0.6]]);
-    return { cam: K(s, [[t0, cam([-0.95, 1.6, -2.7], [1.5, 1.08, -4.55], 50, 0)],
-        [B['2A'], cam([-0.8, 1.56, -2.85], [1.5, 1.08, -4.55], 49, 0), 'lin']]),
+    return { cam: K(s, [[t0, cam([-0.95, 1.6, -2.7], [1.25, 1.08, -4.55], 50, 0)],
+        [B['2A'], cam([-0.8, 1.56, -2.85], [1.25, 1.08, -4.55], 49, 0), 'lin']]),
       foc: [1.95, 1.08, -4.45], ap: 0.0007, sh: [1.9, 0, -4.4], light: MALAM_R,
       world: dunia(s, MEJA, { cctv: 0.97, cctvZoom: 0.35 }),
       act: [rig(s, ARMAN, poseA, [1.88, -0.085, -4.37], 1.05),
@@ -293,8 +293,8 @@ const N = {
   '6B': (f, l, s) => { const t0 = B['6B'];
     const poseA = pz(s, [[t0, { ...pegang(poseArman('curiga', 0.0), 'kertasJanji'), nd: 9 }],
       [B['6C'] - 1.0, { ...pegang(poseArman('terkejut_', -0.05), 'kertasJanji'), nd: 4, cr: 10 }, 0.6]]);
-    return { cam: K(s, [[t0, cam([-0.75, 1.6, -5.45], [0.55, 1.12, -7.6], 49, 0)],
-        [B['6C'], cam([-0.65, 1.57, -5.6], [0.55, 1.12, -7.6], 48, 0), 'lin']]),
+    return { cam: K(s, [[t0, cam([-0.75, 1.6, -5.45], [0.3, 1.12, -7.6], 49, 0)],
+        [B['6C'], cam([-0.65, 1.57, -5.6], [0.3, 1.12, -7.6], 48, 0), 'lin']]),
       foc: [0.95, 1.12, -7.6], ap: 0.0007, sh: [0.92, 0, -7.6], light: MALAM_R,
       world: dunia(s, { ...MEJA, ...KOTAK, kursiK1: { p: [-0.15, 0, -7.45], r: [0, Math.PI, 0], s: 1 },
         kursiK2: { p: [2.06, 0, -8.55], r: [0, -Math.PI / 2 + 0.12, 0], s: 1 },
