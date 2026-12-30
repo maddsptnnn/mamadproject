@@ -304,7 +304,14 @@ export function bangun(scene) {
   add(bx(0.3, 0.42, 0.55, 1.2, 0.02), gelap, 0.62, 0.42, -0.02, mc);            // CPU
   gab(mc);
 
-  // kamera CCTV kecil di sudut ruang makan
+  // dekorasi kecil penyamar kamera tersembunyi di sudut tinggi ruang makan
+  { const g = G(-2.82, 2.34, -10.42);
+    add(bx(0.42, 0.05, 0.3, 1), kayuTua, 0, 0, 0, g);
+    add(cy(0.09, 0.07, 0.14, 16), S('', '#b85a3a', 0.7), -0.12, 0.1, 0.02, g);
+    for (let i = 0; i < 6; i++) add(sp(0.09, 12), S('plester', i % 2 ? '#3f7a44' : '#4f8a4c', 0.95), -0.12 + Math.cos(i) * 0.09, 0.24 + (i % 3) * 0.07, 0.02 + Math.sin(i) * 0.07, g);
+    add(bx(0.16, 0.22, 0.05, 1), S('', '#8a6a4a', 0.7), 0.13, 0.14, -0.04, g, [0, 0.2, 0]);
+    gab(g); }
+  // kamera CCTV kecil tersembunyi di sudut tinggi dekat langit-langit, di balik dekorasi
   const cc = pr('kameraCCTV');
   add(bx(0.17, 0.14, 0.26, 1.2, 0.02), gelap, 0, 0, 0, cc);
   add(cy(0.05, 0.06, 0.08, 20), S('', '#101820', 0.25), 0, 0, 0.16, cc, [Math.PI / 2, 0, 0]);
@@ -361,8 +368,17 @@ export function bangun(scene) {
   add(cy(0.044, 0.04, 0.1, 20), S('', '#7ab8e8', 0.2, { tr: 0.65 }), 0, 0.055, 0, ga);
   gab(ga);
 
-  // sofa ruang keluarga foreground kanan + tanaman (tidak menutup tokoh: di tepi)
-  { const g = G(2.85, 0, -5.1); g.rotation.y = -0.5; const c = S('plester', '#5a6a8a', 0.95);
+  // partisi rak buku: memisahkan sudut monitor (foreground kanan) dari ruang makan,
+  // supaya Arman menonton rekaman di ruang terpisah dan Rina hanya ada di layar.
+  { const g = G(2.25, 0, -6.18);
+    add(bx(2.5, 2.24, 0.1, 1.3, 0.02), kayuTua, 0, 1.12, 0, g);
+    for (let r = 0; r < 4; r++) { add(bx(2.34, 0.05, 0.3, 1), kayu, 0, 0.32 + r * 0.52, 0.12, g);
+      for (let i = 0; i < 9; i++) add(bx(0.09, 0.34, 0.2, 1), S('', ['#8a4a52', '#4a6a8a', '#c9a23a', '#5f7a6e', '#7a5a9a'][ (i + r) % 5 ], 0.8), -1.0 + i * 0.24, 0.52 + r * 0.52, 0.12, g, [0, 0, i === 8 ? 0.16 : 0]); }
+    add(pl(0.62, 0.44), papan('KELUARGA', 640, 460, '#fffaf0', '#7a4a6a', 84), -0.72, 2.02, 0.07, g);
+    gab(g); }
+
+  // sofa ruang keluarga foreground kiri + tanaman (tidak menutup tokoh: di tepi)
+  { const g = G(-2.05, 0, -4.15); g.rotation.y = 0.42; const c = S('plester', '#5a6a8a', 0.95);
     add(bx(1.7, 0.28, 0.78, 1.4, 0.06), c, 0, 0.22, 0, g);
     add(bx(1.7, 0.6, 0.2, 1.4, 0.07), c, 0, 0.6, -0.32, g, [-0.1, 0, 0]);
     for (const s of [-1, 1]) add(bx(0.2, 0.48, 0.78, 1.4, 0.07), c, s * 0.85, 0.36, 0, g);
