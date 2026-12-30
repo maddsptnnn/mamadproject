@@ -523,8 +523,8 @@ export default {
       inCam(1)
     }else if(k===4){put(S.warung,0,0,0); signTop(S.s4)
       put(S.kerupuk,-0.8,0,7.5,0,1.05); put(S.kucing,-0.8,3.2,7.5,168,1.12)
-      show(S.mamad,-4.5,0,6.2,16,F(n,['oh','smile','laugh'])); gest(S.mamad,14)
-      show(S.tini,5.0,0,5.2,-16,F(n,['oh','laugh','happy'])); clap(S.tini,-14)
+      show(S.mamad,-3.9,0,6.2,16,F(n,['oh','smile','laugh'])); gest(S.mamad,14)
+      show(S.tini,4.4,0,5.2,-16,F(n,['oh','laugh','happy'])); clap(S.tini,-14)
       mid(-1)
     }else if(k===5){put(S.kantor,0,0,0); signTop(S.s5)
       put(S.pintu2,2.4,0,1.4,0,1.02); S.pintu2.userData.door.rotation.y=-bp*1.75
