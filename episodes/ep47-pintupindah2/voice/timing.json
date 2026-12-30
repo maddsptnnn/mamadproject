@@ -1,0 +1,1009 @@
+{
+ "provider": "imported-lines",
+ "voice": "23 per-line files",
+ "duration": 64.621,
+ "lines": [
+  {
+   "index": 0,
+   "text": "Kemarin pintu kota cuma geser satu tempat.",
+   "start": 0,
+   "speechStart": 0.05,
+   "end": 2.623,
+   "words": [
+    {
+     "word": "Kemarin",
+     "start": 0.05,
+     "end": 0.518
+    },
+    {
+     "word": "pintu",
+     "start": 0.518,
+     "end": 0.842
+    },
+    {
+     "word": "kota",
+     "start": 0.842,
+     "end": 1.154
+    },
+    {
+     "word": "cuma",
+     "start": 1.154,
+     "end": 1.466
+    },
+    {
+     "word": "geser",
+     "start": 1.466,
+     "end": 1.79
+    },
+    {
+     "word": "satu",
+     "start": 1.79,
+     "end": 2.102
+    },
+    {
+     "word": "tempat.",
+     "start": 2.102,
+     "end": 2.573
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "text": "Hari ini pintunya mulai jalan-jalan sendiri.",
+   "start": 2.773,
+   "speechStart": 2.823,
+   "end": 5.39,
+   "words": [
+    {
+     "word": "Hari",
+     "start": 2.823,
+     "end": 3.12
+    },
+    {
+     "word": "ini",
+     "start": 3.12,
+     "end": 3.405
+    },
+    {
+     "word": "pintunya",
+     "start": 3.405,
+     "end": 3.863
+    },
+    {
+     "word": "mulai",
+     "start": 3.863,
+     "end": 4.173
+    },
+    {
+     "word": "jalan-jalan",
+     "start": 4.173,
+     "end": 4.767
+    },
+    {
+     "word": "sendiri.",
+     "start": 4.767,
+     "end": 5.34
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Pagi ini pintu kulkas warung membuka perpustakaan.",
+   "start": 5.54,
+   "speechStart": 5.59,
+   "end": 8.37,
+   "words": [
+    {
+     "word": "Pagi",
+     "start": 5.59,
+     "end": 5.892
+    },
+    {
+     "word": "ini",
+     "start": 5.892,
+     "end": 6.18
+    },
+    {
+     "word": "pintu",
+     "start": 6.18,
+     "end": 6.494
+    },
+    {
+     "word": "kulkas",
+     "start": 6.494,
+     "end": 6.821
+    },
+    {
+     "word": "warung",
+     "start": 6.821,
+     "end": 7.148
+    },
+    {
+     "word": "membuka",
+     "start": 7.148,
+     "end": 7.6
+    },
+    {
+     "word": "perpustakaan.",
+     "start": 7.6,
+     "end": 8.32
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Bu Tini mengambil susu di antara rak buku.",
+   "start": 8.52,
+   "speechStart": 8.57,
+   "end": 10.941,
+   "words": [
+    {
+     "word": "Bu",
+     "start": 8.57,
+     "end": 8.724
+    },
+    {
+     "word": "Tini",
+     "start": 8.724,
+     "end": 9.01
+    },
+    {
+     "word": "mengambil",
+     "start": 9.01,
+     "end": 9.462
+    },
+    {
+     "word": "susu",
+     "start": 9.462,
+     "end": 9.747
+    },
+    {
+     "word": "di",
+     "start": 9.747,
+     "end": 9.901
+    },
+    {
+     "word": "antara",
+     "start": 9.901,
+     "end": 10.317
+    },
+    {
+     "word": "rak",
+     "start": 10.317,
+     "end": 10.484
+    },
+    {
+     "word": "buku.",
+     "start": 10.484,
+     "end": 10.891
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Kucing perpustakaan tidur di atas tumpukan kerupuk.",
+   "start": 11.091,
+   "speechStart": 11.141,
+   "end": 14.448,
+   "words": [
+    {
+     "word": "Kucing",
+     "start": 11.141,
+     "end": 11.527
+    },
+    {
+     "word": "perpustakaan",
+     "start": 11.527,
+     "end": 12.241
+    },
+    {
+     "word": "tidur",
+     "start": 12.241,
+     "end": 12.612
+    },
+    {
+     "word": "di",
+     "start": 12.612,
+     "end": 12.805
+    },
+    {
+     "word": "atas",
+     "start": 12.805,
+     "end": 13.161
+    },
+    {
+     "word": "tumpukan",
+     "start": 13.161,
+     "end": 13.711
+    },
+    {
+     "word": "kerupuk.",
+     "start": 13.711,
+     "end": 14.398
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Pintu kantor membuka langsung ke kolam renang.",
+   "start": 14.598,
+   "speechStart": 14.648,
+   "end": 16.951,
+   "words": [
+    {
+     "word": "Pintu",
+     "start": 14.648,
+     "end": 14.946
+    },
+    {
+     "word": "kantor",
+     "start": 14.946,
+     "end": 15.255
+    },
+    {
+     "word": "membuka",
+     "start": 15.255,
+     "end": 15.684
+    },
+    {
+     "word": "langsung",
+     "start": 15.684,
+     "end": 16.017
+    },
+    {
+     "word": "ke",
+     "start": 16.017,
+     "end": 16.172
+    },
+    {
+     "word": "kolam",
+     "start": 16.172,
+     "end": 16.469
+    },
+    {
+     "word": "renang.",
+     "start": 16.469,
+     "end": 16.901
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Pegawai keluar membawa berkas yang basah kuyup.",
+   "start": 17.101,
+   "speechStart": 17.151,
+   "end": 19.755,
+   "words": [
+    {
+     "word": "Pegawai",
+     "start": 17.151,
+     "end": 17.612
+    },
+    {
+     "word": "keluar",
+     "start": 17.612,
+     "end": 17.946
+    },
+    {
+     "word": "membawa",
+     "start": 17.946,
+     "end": 18.407
+    },
+    {
+     "word": "berkas",
+     "start": 18.407,
+     "end": 18.741
+    },
+    {
+     "word": "yang",
+     "start": 18.741,
+     "end": 18.933
+    },
+    {
+     "word": "basah",
+     "start": 18.933,
+     "end": 19.253
+    },
+    {
+     "word": "kuyup.",
+     "start": 19.253,
+     "end": 19.705
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Satu pegawai masih memakai pelampung bebek kuning.",
+   "start": 19.905,
+   "speechStart": 19.955,
+   "end": 22.517,
+   "words": [
+    {
+     "word": "Satu",
+     "start": 19.955,
+     "end": 20.229
+    },
+    {
+     "word": "pegawai",
+     "start": 20.229,
+     "end": 20.639
+    },
+    {
+     "word": "masih",
+     "start": 20.639,
+     "end": 20.924
+    },
+    {
+     "word": "memakai",
+     "start": 20.924,
+     "end": 21.335
+    },
+    {
+     "word": "pelampung",
+     "start": 21.335,
+     "end": 21.769
+    },
+    {
+     "word": "bebek",
+     "start": 21.769,
+     "end": 22.054
+    },
+    {
+     "word": "kuning.",
+     "start": 22.054,
+     "end": 22.467
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Pintu bus membuka di atap gedung tinggi.",
+   "start": 22.667,
+   "speechStart": 22.717,
+   "end": 24.883,
+   "words": [
+    {
+     "word": "Pintu",
+     "start": 22.717,
+     "end": 23.021
+    },
+    {
+     "word": "bus",
+     "start": 23.021,
+     "end": 23.191
+    },
+    {
+     "word": "membuka",
+     "start": 23.191,
+     "end": 23.628
+    },
+    {
+     "word": "di",
+     "start": 23.628,
+     "end": 23.785
+    },
+    {
+     "word": "atap",
+     "start": 23.785,
+     "end": 24.076
+    },
+    {
+     "word": "gedung",
+     "start": 24.076,
+     "end": 24.392
+    },
+    {
+     "word": "tinggi.",
+     "start": 24.392,
+     "end": 24.833
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Penumpang turun sambil memegang tiket dan payung.",
+   "start": 25.033,
+   "speechStart": 25.083,
+   "end": 27.527,
+   "words": [
+    {
+     "word": "Penumpang",
+     "start": 25.083,
+     "end": 25.535
+    },
+    {
+     "word": "turun",
+     "start": 25.535,
+     "end": 25.832
+    },
+    {
+     "word": "sambil",
+     "start": 25.832,
+     "end": 26.141
+    },
+    {
+     "word": "memegang",
+     "start": 26.141,
+     "end": 26.582
+    },
+    {
+     "word": "tiket",
+     "start": 26.582,
+     "end": 26.879
+    },
+    {
+     "word": "dan",
+     "start": 26.879,
+     "end": 27.045
+    },
+    {
+     "word": "payung.",
+     "start": 27.045,
+     "end": 27.477
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Warga antre membawa peta pintu kota.",
+   "start": 27.677,
+   "speechStart": 27.727,
+   "end": 29.865,
+   "words": [
+    {
+     "word": "Warga",
+     "start": 27.727,
+     "end": 28.035
+    },
+    {
+     "word": "antre",
+     "start": 28.035,
+     "end": 28.344
+    },
+    {
+     "word": "membawa",
+     "start": 28.344,
+     "end": 28.788
+    },
+    {
+     "word": "peta",
+     "start": 28.788,
+     "end": 29.084
+    },
+    {
+     "word": "pintu",
+     "start": 29.084,
+     "end": 29.392
+    },
+    {
+     "word": "kota.",
+     "start": 29.392,
+     "end": 29.815
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Peta itu berubah sendiri setiap satu jam.",
+   "start": 30.015,
+   "speechStart": 30.065,
+   "end": 32.292,
+   "words": [
+    {
+     "word": "Peta",
+     "start": 30.065,
+     "end": 30.336
+    },
+    {
+     "word": "itu",
+     "start": 30.336,
+     "end": 30.594
+    },
+    {
+     "word": "berubah",
+     "start": 30.594,
+     "end": 31
+    },
+    {
+     "word": "sendiri",
+     "start": 31,
+     "end": 31.406
+    },
+    {
+     "word": "setiap",
+     "start": 31.406,
+     "end": 31.699
+    },
+    {
+     "word": "satu",
+     "start": 31.699,
+     "end": 31.969
+    },
+    {
+     "word": "jam.",
+     "start": 31.969,
+     "end": 32.242
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Gue jadi petugas pengatur pintu dadakan kota.",
+   "start": 32.442,
+   "speechStart": 32.492,
+   "end": 35.139,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 32.492,
+     "end": 32.669
+    },
+    {
+     "word": "jadi",
+     "start": 32.669,
+     "end": 32.97
+    },
+    {
+     "word": "petugas",
+     "start": 32.97,
+     "end": 33.424
+    },
+    {
+     "word": "pengatur",
+     "start": 33.424,
+     "end": 33.89
+    },
+    {
+     "word": "pintu",
+     "start": 33.89,
+     "end": 34.204
+    },
+    {
+     "word": "dadakan",
+     "start": 34.204,
+     "end": 34.657
+    },
+    {
+     "word": "kota.",
+     "start": 34.657,
+     "end": 35.089
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Gue meniup peluit sambil mengangkat papan petunjuk.",
+   "start": 35.289,
+   "speechStart": 35.339,
+   "end": 37.93,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 35.339,
+     "end": 35.514
+    },
+    {
+     "word": "meniup",
+     "start": 35.514,
+     "end": 35.839
+    },
+    {
+     "word": "peluit",
+     "start": 35.839,
+     "end": 36.164
+    },
+    {
+     "word": "sambil",
+     "start": 36.164,
+     "end": 36.489
+    },
+    {
+     "word": "mengangkat",
+     "start": 36.489,
+     "end": 36.977
+    },
+    {
+     "word": "papan",
+     "start": 36.977,
+     "end": 37.289
+    },
+    {
+     "word": "petunjuk.",
+     "start": 37.289,
+     "end": 37.88
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Papan petunjuk harus gue ganti terus-menerus.",
+   "start": 38.08,
+   "speechStart": 38.13,
+   "end": 40.827,
+   "words": [
+    {
+     "word": "Papan",
+     "start": 38.13,
+     "end": 38.474
+    },
+    {
+     "word": "petunjuk",
+     "start": 38.474,
+     "end": 38.984
+    },
+    {
+     "word": "harus",
+     "start": 38.984,
+     "end": 39.328
+    },
+    {
+     "word": "gue",
+     "start": 39.328,
+     "end": 39.521
+    },
+    {
+     "word": "ganti",
+     "start": 39.521,
+     "end": 39.865
+    },
+    {
+     "word": "terus-menerus.",
+     "start": 39.865,
+     "end": 40.777
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Anak sekolah masuk pintu gerbang, keluar dapur.",
+   "start": 40.977,
+   "speechStart": 41.027,
+   "end": 43.538,
+   "words": [
+    {
+     "word": "Anak",
+     "start": 41.027,
+     "end": 41.317
+    },
+    {
+     "word": "sekolah",
+     "start": 41.317,
+     "end": 41.751
+    },
+    {
+     "word": "masuk",
+     "start": 41.751,
+     "end": 42.052
+    },
+    {
+     "word": "pintu",
+     "start": 42.052,
+     "end": 42.354
+    },
+    {
+     "word": "gerbang,",
+     "start": 42.354,
+     "end": 42.749
+    },
+    {
+     "word": "keluar",
+     "start": 42.749,
+     "end": 43.063
+    },
+    {
+     "word": "dapur.",
+     "start": 43.063,
+     "end": 43.488
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Ibu-ibu membuka pintu pasar, sampai di pantai.",
+   "start": 43.688,
+   "speechStart": 43.738,
+   "end": 46.557,
+   "words": [
+    {
+     "word": "Ibu-ibu",
+     "start": 43.738,
+     "end": 44.229
+    },
+    {
+     "word": "membuka",
+     "start": 44.229,
+     "end": 44.72
+    },
+    {
+     "word": "pintu",
+     "start": 44.72,
+     "end": 45.061
+    },
+    {
+     "word": "pasar,",
+     "start": 45.061,
+     "end": 45.481
+    },
+    {
+     "word": "sampai",
+     "start": 45.481,
+     "end": 45.835
+    },
+    {
+     "word": "di",
+     "start": 45.835,
+     "end": 46.012
+    },
+    {
+     "word": "pantai.",
+     "start": 46.012,
+     "end": 46.507
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Malamnya gue mengikuti jejak cat emas berkilau.",
+   "start": 46.707,
+   "speechStart": 46.757,
+   "end": 49.392,
+   "words": [
+    {
+     "word": "Malamnya",
+     "start": 46.757,
+     "end": 47.216
+    },
+    {
+     "word": "gue",
+     "start": 47.216,
+     "end": 47.39
+    },
+    {
+     "word": "mengikuti",
+     "start": 47.39,
+     "end": 47.973
+    },
+    {
+     "word": "jejak",
+     "start": 47.973,
+     "end": 48.283
+    },
+    {
+     "word": "cat",
+     "start": 48.283,
+     "end": 48.457
+    },
+    {
+     "word": "emas",
+     "start": 48.457,
+     "end": 48.755
+    },
+    {
+     "word": "berkilau.",
+     "start": 48.755,
+     "end": 49.342
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "text": "Suara engsel berderit dari gang sempit gelap.",
+   "start": 49.542,
+   "speechStart": 49.592,
+   "end": 52.137,
+   "words": [
+    {
+     "word": "Suara",
+     "start": 49.592,
+     "end": 49.923
+    },
+    {
+     "word": "engsel",
+     "start": 49.923,
+     "end": 50.268
+    },
+    {
+     "word": "berderit",
+     "start": 50.268,
+     "end": 50.758
+    },
+    {
+     "word": "dari",
+     "start": 50.758,
+     "end": 51.076
+    },
+    {
+     "word": "gang",
+     "start": 51.076,
+     "end": 51.275
+    },
+    {
+     "word": "sempit",
+     "start": 51.275,
+     "end": 51.62
+    },
+    {
+     "word": "gelap.",
+     "start": 51.62,
+     "end": 52.087
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "text": "Jejak berhenti di depan bengkel kunci tua.",
+   "start": 52.287,
+   "speechStart": 52.337,
+   "end": 54.725,
+   "words": [
+    {
+     "word": "Jejak",
+     "start": 52.337,
+     "end": 52.669
+    },
+    {
+     "word": "berhenti",
+     "start": 52.669,
+     "end": 53.16
+    },
+    {
+     "word": "di",
+     "start": 53.16,
+     "end": 53.332
+    },
+    {
+     "word": "depan",
+     "start": 53.332,
+     "end": 53.663
+    },
+    {
+     "word": "bengkel",
+     "start": 53.663,
+     "end": 54.022
+    },
+    {
+     "word": "kunci",
+     "start": 54.022,
+     "end": 54.353
+    },
+    {
+     "word": "tua.",
+     "start": 54.353,
+     "end": 54.675
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "text": "Bengkel itu sudah tutup sepuluh tahun lalu.",
+   "start": 54.875,
+   "speechStart": 54.925,
+   "end": 57.412,
+   "words": [
+    {
+     "word": "Bengkel",
+     "start": 54.925,
+     "end": 55.262
+    },
+    {
+     "word": "itu",
+     "start": 55.262,
+     "end": 55.549
+    },
+    {
+     "word": "sudah",
+     "start": 55.549,
+     "end": 55.861
+    },
+    {
+     "word": "tutup",
+     "start": 55.861,
+     "end": 56.173
+    },
+    {
+     "word": "sepuluh",
+     "start": 56.173,
+     "end": 56.623
+    },
+    {
+     "word": "tahun",
+     "start": 56.623,
+     "end": 56.935
+    },
+    {
+     "word": "lalu.",
+     "start": 56.935,
+     "end": 57.362
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "text": "Dari dalam terdengar ratusan kunci berdenting keras.",
+   "start": 57.562,
+   "speechStart": 57.612,
+   "end": 60.489,
+   "words": [
+    {
+     "word": "Dari",
+     "start": 57.612,
+     "end": 57.917
+    },
+    {
+     "word": "dalam",
+     "start": 57.917,
+     "end": 58.235
+    },
+    {
+     "word": "terdengar",
+     "start": 58.235,
+     "end": 58.719
+    },
+    {
+     "word": "ratusan",
+     "start": 58.719,
+     "end": 59.176
+    },
+    {
+     "word": "kunci",
+     "start": 59.176,
+     "end": 59.494
+    },
+    {
+     "word": "berdenting",
+     "start": 59.494,
+     "end": 59.99
+    },
+    {
+     "word": "keras.",
+     "start": 59.99,
+     "end": 60.439
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "text": "Pintu kecil berlabel Pintu Terakhir terbuka sendiri.",
+   "start": 60.639,
+   "speechStart": 60.689,
+   "end": 64.021,
+   "words": [
+    {
+     "word": "Pintu",
+     "start": 60.689,
+     "end": 61.044
+    },
+    {
+     "word": "kecil",
+     "start": 61.044,
+     "end": 61.398
+    },
+    {
+     "word": "berlabel",
+     "start": 61.398,
+     "end": 61.924
+    },
+    {
+     "word": "Pintu",
+     "start": 61.924,
+     "end": 62.278
+    },
+    {
+     "word": "Terakhir",
+     "start": 62.278,
+     "end": 62.803
+    },
+    {
+     "word": "terbuka",
+     "start": 62.803,
+     "end": 63.314
+    },
+    {
+     "word": "sendiri.",
+     "start": 63.314,
+     "end": 63.971
+    }
+   ]
+  }
+ ]
+}
