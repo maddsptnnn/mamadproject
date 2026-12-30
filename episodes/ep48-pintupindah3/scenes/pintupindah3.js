@@ -388,9 +388,9 @@ export default {
       show(S.mamad,-3.6,0,6.0,16,F(n,['oh','shock','oh'])); gest(S.mamad,14)
       inCam(1)
     }else if(k===4){interior(S.signEmas); put(S.pintu,5.4,0,0.8,0,1.05); S.pintu.userData.door.rotation.y=-0.18
-      put(S.spark,7.6,5.2,2.6,0,0.95); put(S.cat,1.8,0,3.4,0,1.05)
-      show(S.pakkunci,-1.6,0,5.6,16,F(n,['smile','happy','smile'])); polish(S.pakkunci,14)
-      show(S.mamad,-4.8,0,6.2,14,F(n,['oh','shock','oh'])); lookUp(S.mamad,12)
+      put(S.spark,7.6,5.2,2.6,0,0.95); put(S.cat,3.6,0,3.2,0,1.0)
+      show(S.pakkunci,1.8,0,5.6,16,F(n,['smile','happy','smile'])); polish(S.pakkunci,14)
+      show(S.mamad,-5.4,0,6.2,14,F(n,['oh','shock','oh'])); lookUp(S.mamad,12)
       inCam(-1)
     }else if(k===5){interior(S.signKenapa)
       show(S.mamad,-3.6,0,6.0,16,F(n,['oh','determined','oh'])); point(S.mamad,24)
@@ -436,8 +436,8 @@ export default {
     }else if(k===13){put(S.kota,0,0,0); put(S.signSaling,0,15.6,-4)
       put(S.pintu,-5.4,0,0.4,10,0.9); S.pintu.userData.door.rotation.y=-0.4-bp*0.7
       put(S.pintu2,5.4,0,0.4,-10,0.9); S.pintu2.userData.door.rotation.y=-0.4-bp*0.7
-      show(S.tini,-9.6,0,5.4,20,F(n,['oh','smile','happy'])); knock(S.tini,18,0)
-      show(S.sinta,9.6,0,5.4,-20,F(n,['oh','smile','happy'])); knock(S.sinta,-18,2.4)
+      show(S.tini,-8.4,0,5.4,20,F(n,['oh','smile','happy'])); knock(S.tini,18,0)
+      show(S.sinta,8.4,0,5.4,-20,F(n,['oh','smile','happy'])); knock(S.sinta,-18,2.4)
       show(S.mamad,0,0,7.2,8,F(n,['oh','smile','happy'])); gest(S.mamad,6)
       sky(-1)
     }else if(k===14){interior(S.signNggakMarah)
@@ -456,7 +456,7 @@ export default {
       put(S.makanan,-4.4,3.0,7.0,0,0.68)
       show(S.sinta,1.6,0,5.4,-12,F(n,['happy','laugh','happy'])); carry(S.sinta,-10)
       put(S.kue,1.6,2.95,6.8,0,0.6)
-      show(S.mamad,7.4,0,6.4,-16,F(n,['oh','smile','happy'])); gest(S.mamad,-14)
+      show(S.mamad,6.9,0,6.4,-16,F(n,['oh','smile','happy'])); gest(S.mamad,-14)
       wide(-1)
     }else if(k===17){put(S.interior,0,0,0); miniRows(); put(S.signAntre,-1.2,13.7,-4.5,0,0.92)
       put(S.pintu,8.4,0,0.2,0,0.98); S.pintu.userData.door.rotation.y=-0.15-bp*0.35
@@ -469,15 +469,15 @@ export default {
       put(S.pintu,4.2,0,0.2,0,0.98); S.pintu.userData.door.rotation.y=-0.4-bp*1.35
       show(S.pakkunci,0.8,0,5.6,12,F(n,['laugh','happy','laugh'])); clap(S.pakkunci,10)
       put(S.airmata,2.2,6.4-bp*1.8,6.9,0,1.15)
-      show(S.mamad,-6.0,0,6.4,16,F(n,['oh','smile','happy'])); gest(S.mamad,14)
+      show(S.mamad,-5.7,0,6.4,16,F(n,['oh','smile','happy'])); gest(S.mamad,14)
       show(S.tini,6.4,0,5.2,-16,F(n,['laugh','happy','laugh'])); clap(S.tini,-14)
       inCam(-1)
     }else if(k===19){put(S.kota,0,0,0); put(S.signBukaLagi,0,15.8,-4); put(S.confetti,0,0,4.5)
       put(S.pintu,-8.4,0,-1.2,0,0.92); S.pintu.userData.door.rotation.y=-1.5
       put(S.kunci,6.8,11.2,0.4,0,1.0); S.kunci.rotation.z=Math.sin(t*2.2)*0.1
-      show(S.pakkunci,-4.4,0,6.2,16,F(n,['happy','laugh','happy'])); up(S.pakkunci,14)
-      show(S.mamad,1.0,0,6.4,-14,F(n,['happy','laugh','happy'])); clap(S.mamad,-12)
-      show(S.sinta,6.4,0,5.6,-18,F(n,['happy','smile','happy'])); clap(S.sinta,16)
+      show(S.pakkunci,-5.8,0,6.2,16,F(n,['happy','laugh','happy'])); up(S.pakkunci,14)
+      show(S.mamad,0.6,0,6.4,-14,F(n,['happy','laugh','happy'])); clap(S.mamad,-12)
+      show(S.sinta,6.2,0,5.6,-18,F(n,['happy','smile','happy'])); clap(S.sinta,16)
       wide(1)
     }else if(k===20){put(S.kota,0,0,0); put(S.signKembali,0,15.6,-4)
       S.minis.forEach((m,i)=>{const row=i<6?0:1,col=i%6
