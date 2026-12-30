@@ -1,0 +1,491 @@
+{
+ "title": "Yang Memindah Pintu Ternyata... (Bagian 3)",
+ "format": "vertical",
+ "fps": 30,
+ "captions": false,
+ "mode": "narrator",
+ "render": {
+  "preset": "cpu-vivid"
+ },
+ "voice": {
+  "provider": "import",
+  "language": "id-ID",
+  "align": "none",
+  "paceWpm": [
+   150,
+   165
+  ]
+ },
+ "music": "audio/lofi-beat-loop.mp3",
+ "musicVolume": 0.11,
+ "sound": {
+  "bed": "city",
+  "music": -15
+ },
+ "keys": [
+  "pintu",
+  "kunci",
+  "bengkel",
+  "mengetuk",
+  "emas",
+  "kos"
+ ],
+ "caption": {
+  "words": 1,
+  "y": 0.7
+ },
+ "places": [
+  {
+   "name": "interior bengkel kunci padat pintu miniatur, lalu plaza warung kota cerah",
+   "lines": [
+    "1-23"
+   ],
+   "build": "hand",
+   "models": [],
+   "why": "reveal Pak Kunci, Visual QC dan referensi zaylento"
+  }
+ ],
+ "beats": [
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "masuk"
+    },
+    {
+     "label": "a2",
+     "word": "bengkel"
+    }
+   ],
+   "line": "Gue masuk bengkel kunci yang tutup sepuluh tahun.",
+   "scene": "pintupindah3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "masuk"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "pintu"
+    },
+    {
+     "label": "a2",
+     "word": "dalamnya"
+    }
+   ],
+   "line": "Dan semua pintu kota ada di dalamnya.",
+   "scene": "pintupindah3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "pintu"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "miniatur"
+    },
+    {
+     "label": "a2",
+     "word": "berlabel"
+    }
+   ],
+   "line": "Ratusan pintu miniatur tergantung berlabel nama warga.",
+   "scene": "pintupindah3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "memoles"
+    },
+    {
+     "label": "a2",
+     "word": "gagang"
+    }
+   ],
+   "line": "Di tengahnya, tukang kunci tua memoles gagang pintu.",
+   "scene": "pintupindah3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "click",
+     "at": "memoles"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "berkilau"
+    },
+    {
+     "label": "a2",
+     "word": "emas"
+    }
+   ],
+   "line": "Gagang berkilau kena cat emas.",
+   "scene": "pintupindah3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "emas"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "tanya"
+    },
+    {
+     "label": "a2",
+     "word": "dipindah"
+    }
+   ],
+   "line": "Gue tanya, kenapa pintu kota dipindah semua?",
+   "scene": "pintupindah3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "dipindah"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "berhenti"
+    },
+    {
+     "label": "a2",
+     "word": "menunduk"
+    }
+   ],
+   "line": "Pak Kunci berhenti, lalu menunduk pelan sekali.",
+   "scene": "pintupindah3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "mengetuk"
+    },
+    {
+     "label": "a2",
+     "word": "tolong"
+    }
+   ],
+   "line": "Dulu, semua warga mengetuk pintunya minta tolong.",
+   "scene": "pintupindah3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "click",
+     "at": "mengetuk"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "macet"
+    },
+    {
+     "label": "a2",
+     "word": "hilang"
+    }
+   ],
+   "line": "Pintu macet, kunci hilang, semua datang ke sini.",
+   "scene": "pintupindah3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "click",
+     "at": "kunci"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "sibuk"
+    },
+    {
+     "label": "a2",
+     "word": "buru-buru"
+    }
+   ],
+   "line": "Lalu kota makin sibuk, orang makin buru-buru.",
+   "scene": "pintupindah3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "lagi"
+    },
+    {
+     "label": "a2",
+     "word": "mengetuk"
+    }
+   ],
+   "line": "Tidak ada lagi yang datang mengetuk pintunya.",
+   "scene": "pintupindah3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "sepi"
+    },
+    {
+     "label": "a2",
+     "word": "sepuluh"
+    }
+   ],
+   "line": "Bengkel ini sepi sepuluh tahun.",
+   "scene": "pintupindah3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "sepi"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "memindah"
+    },
+    {
+     "label": "a2",
+     "word": "bertemu"
+    }
+   ],
+   "line": "Jadi dia memindah pintu supaya warga bertemu.",
+   "scene": "pintupindah3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "memindah"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "terpaksa"
+    },
+    {
+     "label": "a2",
+     "word": "mengetuk"
+    }
+   ],
+   "line": "Supaya mereka terpaksa mengetuk pintu satu sama lain.",
+   "scene": "pintupindah3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "click",
+     "at": "mengetuk"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "marah"
+    },
+    {
+     "label": "a2",
+     "word": "mengangguk"
+    }
+   ],
+   "line": "Gue tidak marah, gue cuma mengangguk pelan.",
+   "scene": "pintupindah3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "ajak"
+    },
+    {
+     "label": "a2",
+     "word": "teh"
+    }
+   ],
+   "line": "Gue ajak warga datang membawa teh hangat.",
+   "scene": "pintupindah3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "teh"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "makanan"
+    },
+    {
+     "label": "a2",
+     "word": "kue"
+    }
+   ],
+   "line": "Bu Tini membawa makanan, Sinta membawa kue.",
+   "scene": "pintupindah3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "antre"
+    },
+    {
+     "label": "a2",
+     "word": "mengetuk"
+    }
+   ],
+   "line": "Kami antre mengetuk pintu Pak Kunci satu-satu.",
+   "scene": "pintupindah3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "click",
+     "at": "mengetuk"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "membuka"
+    },
+    {
+     "label": "a2",
+     "word": "menangis"
+    }
+   ],
+   "line": "Pak Kunci membuka pintu sambil menangis bahagia.",
+   "scene": "pintupindah3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "membuka"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "buka"
+    },
+    {
+     "label": "a2",
+     "word": "ramai"
+    }
+   ],
+   "line": "Bengkel itu buka lagi, ramai sekali.",
+   "scene": "pintupindah3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "group_laugh",
+     "at": "ramai"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "kembali"
+    },
+    {
+     "label": "a2",
+     "word": "tempatnya"
+    }
+   ],
+   "line": "Pintu-pintu kota kembali ke tempatnya masing-masing.",
+   "scene": "pintupindah3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "kembali"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "kamar"
+    },
+    {
+     "label": "a2",
+     "word": "warung"
+    }
+   ],
+   "line": "Kecuali pintu kamar gue ke warung Bu Tini.",
+   "scene": "pintupindah3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menagih"
+    },
+    {
+     "label": "a2",
+     "word": "kos"
+    }
+   ],
+   "line": "Sekarang Bu Tini menagih uang kos.",
+   "scene": "pintupindah3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "kos"
+    }
+   ]
+  }
+ ]
+}
