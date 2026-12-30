@@ -484,8 +484,8 @@ export default {
       show(S.budi,10.6,0,6.0,-20,F(n,['oh','oh','smile'])); point(S.budi,-26)
       wide(1)
     }else if(k===15){put(S.kota,0,0,0); signTop(S.s16,0,16.0); put(S.jejak,0,0,4.4,0,1.12)
-      show(S.mamad,-7.5+bp*5.5,Math.abs(Math.sin(t*6.5))*0.22,7.0,22,F(n,['determined','oh','determined'])); gest(S.mamad,20); S.mamad.airborne=true; S.mamad.touching=true
-      show(S.tini,-11.8+bp*4.2,Math.abs(Math.sin(t*6.5+2))*0.22,5.4,20,F(n,['oh','smile','oh'])); gest(S.tini,18); S.tini.airborne=true; S.tini.touching=true
+      show(S.mamad,-6.2+bp*4.2,Math.abs(Math.sin(t*6.5))*0.22,7.0,22,F(n,['determined','oh','determined'])); gest(S.mamad,20); S.mamad.airborne=true; S.mamad.touching=true
+      show(S.tini,-10.6+bp*3.6,Math.abs(Math.sin(t*6.5+2))*0.22,5.4,20,F(n,['oh','smile','oh'])); gest(S.tini,18); S.tini.airborne=true; S.tini.touching=true
       show(S.sinta,7.8-bp*2.2,Math.abs(Math.sin(t*6.5+4))*0.22,5.8,-18,F(n,['oh','smile','oh'])); gest(S.sinta,-16); S.sinta.airborne=true; S.sinta.touching=true
       put(S.kucing,12.4,0,4.2,-14,0.95)
       wide(-1)
