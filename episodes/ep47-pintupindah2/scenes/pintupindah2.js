@@ -478,7 +478,7 @@ export default {
     const gest=(c,ry)=>{const a=sway(ry,6);c.pose({armL:[48+a,26],armR:[48-a,26],head:[-4+sway(1,3),ry,sway(2,3)],torso:[2,sway(3,3),0]});breathe(c,ry)}
     const clap=(c,ry)=>{const a=Math.sin(t*9+ry)*16;c.pose({armL:[86+a,20],armR:[86-a,20],head:[-8+sway(1,2),ry,0],torso:[2,0,0]});breathe(c,ry)}
     const wave=(c,ry)=>{const a=Math.sin(t*7+ry)*18;c.pose({armL:[16,10],armR:[150+a,14],head:[-6+sway(1,2),ry,sway(2,3)],torso:[2,0,sway(3,2)]});breathe(c,ry)}
-    const hold=(c,ry)=>{const a=sway(ry,3);c.pose({armL:[72+a,24],armR:[72-a,24],head:[-6+sway(1,2),ry,sway(2,2)],torso:[4,sway(3,2),0]});breathe(c,ry)}
+    const hold=(c,ry)=>{const a=sway(ry,3);c.pose({armL:[72+a,11],armR:[72-a,11],head:[-6+sway(1,2),ry,sway(2,2)],torso:[4,sway(3,2),0]});breathe(c,ry)}
     const scared=(c,ry)=>{const a=sway(ry,5);c.pose({armL:[96+a,34],armR:[96-a,34],head:[-12+sway(1,3),ry,sway(2,4)],torso:[-6,0,sway(3,2)]});breathe(c,ry)}
     const acts=[['Kemarin','geser'],['Hari','jalan-jalan'],['kulkas','perpustakaan'],['susu','buku'],['Kucing','kerupuk'],['kantor','kolam'],['berkas','basah'],['pelampung','bebek'],['bus','atap'],['Penumpang','tiket'],['Warga','peta'],['berubah','jam'],['petugas','pintu'],['peluit','papan'],['papan','ganti'],['sekolah','dapur'],['pasar','pantai'],['jejak','emas'],['engsel','gang'],['Jejak','bengkel'],['tutup','sepuluh'],['ratusan','berdenting'],['kecil','terbuka']]
     const n=d.cut(acts[k][0],acts[k][1])
@@ -519,7 +519,7 @@ export default {
       put(S.susu,-2.2,4.6,6.6,0,0.95)
       show(S.tini,-5.2,0,6.0,18,F(n,['oh','smile','happy'])); hold(S.tini,16)
       show(S.mamad,3.4,0,6.2,12,F(n,['oh','smirk','smile'])); gest(S.mamad,10)
-      show(S.sinta,6.6,0,4.6,-16,F(n,['oh','smile','happy'])); clap(S.sinta,-14)
+      show(S.sinta,7.6,0,3.9,-16,F(n,['oh','smile','happy'])); clap(S.sinta,-14)
       inCam(1)
     }else if(k===4){put(S.warung,0,0,0); signTop(S.s4)
       put(S.kerupuk,1.2,0,6.8,0,1.05); put(S.kucing,1.2,3.15,6.8,6,0.95)
@@ -559,10 +559,10 @@ export default {
       show(S.budi,6.4,0,5.2,-16,F(n,['oh','smile','happy'])); wave(S.budi,-14)
       mid(1)
     }else if(k===10){put(S.kota,0,0,0); signTop(S.s10)
-      show(S.mamad,-6.6,0,6.4,18,F(n,['oh','determined','oh'])); gest(S.mamad,16)
-      show(S.tini,-2.2,0,5.6,14,F(n,['oh','smile','oh'])); hold(S.tini,12); put(S.peta1,-2.2,4.5,6.9,0,0.85)
-      show(S.sinta,2.2,0,5.6,10,F(n,['oh','smile','happy'])); hold(S.sinta,8); put(S.peta2,2.2,4.5,6.9,0,0.85)
-      show(S.budi,6.6,0,5.6,-14,F(n,['oh','smile','oh'])); hold(S.budi,-12); put(S.peta3,6.6,4.5,6.9,0,0.85)
+      show(S.mamad,-6.6,0,6.9,18,F(n,['oh','determined','oh'])); gest(S.mamad,16)
+      show(S.tini,-2.2,0,5.1,14,F(n,['oh','smile','oh'])); hold(S.tini,12); put(S.peta1,-2.2,4.5,6.9,0,0.85)
+      show(S.sinta,2.2,0,6.9,10,F(n,['oh','smile','happy'])); hold(S.sinta,8); put(S.peta2,2.2,4.5,6.9,0,0.85)
+      show(S.budi,6.6,0,5.1,-14,F(n,['oh','smile','oh'])); hold(S.budi,-12); put(S.peta3,6.6,4.5,6.9,0,0.85)
       sky(-1)
     }else if(k===11){put(S.kota,0,0,0); signTop(S.s11)
       put(S.peta1,0.4,6.4,3.4,0,1.9); S.peta1.userData.arrow.rotation.z=0.5+bp*2.4
