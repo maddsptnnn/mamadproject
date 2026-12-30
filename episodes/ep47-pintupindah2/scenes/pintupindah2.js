@@ -384,7 +384,7 @@ export default {
     await loadModels(['rumah_kampung','house_suburban','pagar_kebun','mailbox','flower_planter'])
     const w=world({kind:'suburb',theme:'day',seed:4747,clearStage:{x:0,z:0,rx:38,rz:30}})
     scene.add(w.root); w.root.visible=false; scene.fog=w.fog
-    const S={mood:w.mood,mouth:await loadMouth(),world:w}
+    const S={mood:w.mood,mouth:await loadMouth(),world:w,sceneRef:scene}
     const L=life(w,{people:0,cars:0,seed:474,stage:[[0,2,16]]}); scene.add(L.root); S.life=L
     const C=(o)=>{const c=Classic(o); scene.add(c.root); return c}
     S.mamad=C({name:'mamad',skin:'#c98d5f',top:{kind:'hoodie',color:'#f06423'},pants:{kind:'jeans',color:'#2b3a55',shoes:'#f2f2f2',sole:'#22242c'},hair:{style:'messy',color:'#1d1a1c'},scale:0.95,seed:11})
@@ -465,9 +465,9 @@ export default {
     const {state:S,globalT:t,index:k,p:bp=0}=env
     const d=direct(env,S.all); const {show,cam}=d
     if(S.vividFx) updateVivid(S.vividFx,t,S.all.map(c=>c.root))
-    for(const [pi,p] of S.props.entries()){p.visible=false;p.position.set(300+pi*90,-80,300);p.rotation.set(0,0,0);p.scale.setScalar(1)}
+    for(const [pi,p] of S.props.entries()){p.visible=false;if(p.parent)p.parent.remove(p);p.position.set(300+pi*90,-80,300);p.rotation.set(0,0,0);p.scale.setScalar(1)}
     const F=(n,f)=>f[Math.min(n,f.length-1)]
-    const put=(p,x,y,z,ry=0,s=1)=>{p.visible=true;p.position.set(x,y,z);p.rotation.y=D(ry);p.scale.setScalar(s)}
+    const put=(p,x,y,z,ry=0,s=1)=>{if(!p.parent)S.sceneRef.add(p);p.visible=true;p.position.set(x,y,z);p.rotation.y=D(ry);p.scale.setScalar(s)}
     const sway=(ph,amp=1)=>Math.sin(t*2.1+ph)*amp
     const breathe=(c,ph=0)=>{c.root.position.y+=0.035+Math.sin(t*1.9+ph)*0.035}
     const up=(c,ry)=>{const a=sway(ry,4);c.pose({armL:[118+a,22],armR:[118-a,22],head:[-16+sway(1,2),ry,sway(2,2)],torso:[-3,sway(3,2),0]});breathe(c,ry)}
