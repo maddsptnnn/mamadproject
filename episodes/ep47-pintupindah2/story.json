@@ -1,0 +1,533 @@
+{
+ "title": "Pintu Kotaku Makin Ngaco! (Bagian 2)",
+ "format": "vertical",
+ "fps": 30,
+ "captions": false,
+ "mode": "narrator",
+ "render": {
+  "preset": "cpu-vivid"
+ },
+ "voice": {
+  "provider": "import",
+  "language": "id-ID",
+  "align": "none",
+  "paceWpm": [
+   150,
+   165
+  ]
+ },
+ "music": "audio/lofi-beat-loop.mp3",
+ "musicVolume": 0.11,
+ "sound": {
+  "bed": "city",
+  "music": -15
+ },
+ "keys": [
+  "pintu",
+  "kulkas",
+  "kolam",
+  "peluit",
+  "emas",
+  "kunci"
+ ],
+ "caption": {
+  "words": 1,
+  "y": 0.7
+ },
+ "places": [
+  {
+   "name": "warung perpustakaan kantor kolam atap plaza gang malam bengkel kunci",
+   "lines": [
+    "1-23"
+   ],
+   "build": "hand",
+   "models": [],
+   "why": "pintu pindah eskalasi Visual QC zaylento"
+  }
+ ],
+ "beats": [
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Kemarin"
+    },
+    {
+     "label": "a2",
+     "word": "geser"
+    }
+   ],
+   "line": "Kemarin pintu kota cuma geser satu tempat.",
+   "scene": "pintupindah2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "geser"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Hari"
+    },
+    {
+     "label": "a2",
+     "word": "jalan-jalan"
+    }
+   ],
+   "line": "Hari ini pintunya mulai jalan-jalan sendiri.",
+   "scene": "pintupindah2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "jalan-jalan"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "kulkas"
+    },
+    {
+     "label": "a2",
+     "word": "perpustakaan"
+    }
+   ],
+   "line": "Pagi ini pintu kulkas warung membuka perpustakaan.",
+   "scene": "pintupindah2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "click",
+     "at": "kulkas"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "susu"
+    },
+    {
+     "label": "a2",
+     "word": "buku"
+    }
+   ],
+   "line": "Bu Tini mengambil susu di antara rak buku.",
+   "scene": "pintupindah2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "susu"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Kucing"
+    },
+    {
+     "label": "a2",
+     "word": "kerupuk"
+    }
+   ],
+   "line": "Kucing perpustakaan tidur di atas tumpukan kerupuk.",
+   "scene": "pintupindah2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "cat_meow",
+     "at": "Kucing"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "kantor"
+    },
+    {
+     "label": "a2",
+     "word": "kolam"
+    }
+   ],
+   "line": "Pintu kantor membuka langsung ke kolam renang.",
+   "scene": "pintupindah2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "kolam"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "berkas"
+    },
+    {
+     "label": "a2",
+     "word": "basah"
+    }
+   ],
+   "line": "Pegawai keluar membawa berkas yang basah kuyup.",
+   "scene": "pintupindah2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "rain_patter",
+     "at": "basah"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "pelampung"
+    },
+    {
+     "label": "a2",
+     "word": "bebek"
+    }
+   ],
+   "line": "Satu pegawai masih memakai pelampung bebek kuning.",
+   "scene": "pintupindah2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "quack",
+     "at": "bebek"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "bus"
+    },
+    {
+     "label": "a2",
+     "word": "atap"
+    }
+   ],
+   "line": "Pintu bus membuka di atap gedung tinggi.",
+   "scene": "pintupindah2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "car_horn",
+     "at": "bus"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Penumpang"
+    },
+    {
+     "label": "a2",
+     "word": "tiket"
+    }
+   ],
+   "line": "Penumpang turun sambil memegang tiket dan payung.",
+   "scene": "pintupindah2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "tiket"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Warga"
+    },
+    {
+     "label": "a2",
+     "word": "peta"
+    }
+   ],
+   "line": "Warga antre membawa peta pintu kota.",
+   "scene": "pintupindah2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "click",
+     "at": "peta"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "berubah"
+    },
+    {
+     "label": "a2",
+     "word": "jam"
+    }
+   ],
+   "line": "Peta itu berubah sendiri setiap satu jam.",
+   "scene": "pintupindah2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "berubah"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "petugas"
+    },
+    {
+     "label": "a2",
+     "word": "pintu"
+    }
+   ],
+   "line": "Gue jadi petugas pengatur pintu dadakan kota.",
+   "scene": "pintupindah2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "pintu"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "peluit"
+    },
+    {
+     "label": "a2",
+     "word": "papan"
+    }
+   ],
+   "line": "Gue meniup peluit sambil mengangkat papan petunjuk.",
+   "scene": "pintupindah2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "police_whistle",
+     "at": "peluit"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "papan"
+    },
+    {
+     "label": "a2",
+     "word": "ganti"
+    }
+   ],
+   "line": "Papan petunjuk harus gue ganti terus-menerus.",
+   "scene": "pintupindah2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "click",
+     "at": "ganti"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "sekolah"
+    },
+    {
+     "label": "a2",
+     "word": "dapur"
+    }
+   ],
+   "line": "Anak sekolah masuk pintu gerbang, keluar dapur.",
+   "scene": "pintupindah2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "keluar"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "pasar"
+    },
+    {
+     "label": "a2",
+     "word": "pantai"
+    }
+   ],
+   "line": "Ibu-ibu membuka pintu pasar, sampai di pantai.",
+   "scene": "pintupindah2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "pantai"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "jejak"
+    },
+    {
+     "label": "a2",
+     "word": "emas"
+    }
+   ],
+   "line": "Malamnya gue mengikuti jejak cat emas berkilau.",
+   "scene": "pintupindah2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "emas"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "engsel"
+    },
+    {
+     "label": "a2",
+     "word": "gang"
+    }
+   ],
+   "line": "Suara engsel berderit dari gang sempit gelap.",
+   "scene": "pintupindah2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "click",
+     "at": "engsel"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Jejak"
+    },
+    {
+     "label": "a2",
+     "word": "bengkel"
+    }
+   ],
+   "line": "Jejak berhenti di depan bengkel kunci tua.",
+   "scene": "pintupindah2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "bengkel"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "tutup"
+    },
+    {
+     "label": "a2",
+     "word": "sepuluh"
+    }
+   ],
+   "line": "Bengkel itu sudah tutup sepuluh tahun lalu.",
+   "scene": "pintupindah2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "tutup"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "ratusan"
+    },
+    {
+     "label": "a2",
+     "word": "berdenting"
+    }
+   ],
+   "line": "Dari dalam terdengar ratusan kunci berdenting keras.",
+   "scene": "pintupindah2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "berdenting"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "kecil"
+    },
+    {
+     "label": "a2",
+     "word": "terbuka"
+    }
+   ],
+   "line": "Pintu kecil berlabel Pintu Terakhir terbuka sendiri.",
+   "scene": "pintupindah2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "terbuka"
+    }
+   ]
+  }
+ ]
+}
