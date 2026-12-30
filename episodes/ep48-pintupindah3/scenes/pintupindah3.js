@@ -463,7 +463,7 @@ export default {
       show(S.tini,4.6,0,6.0,16,F(n,['happy','smile','happy'])); knock(S.tini,14,0)
       show(S.sinta,-0.6,0,6.8,14,F(n,['oh','smile','happy'])); gest(S.sinta,12)
       show(S.budi,-5.8,0,6.0,16,F(n,['smile','happy','smile'])); gest(S.budi,14)
-      show(S.mamad,-10.8,0,6.6,18,F(n,['oh','smile','happy'])); gest(S.mamad,16)
+      show(S.mamad,-11.8,0,6.6,18,F(n,['oh','smile','happy'])); gest(S.mamad,16)
       inCam(1)
     }else if(k===18){put(S.interior,0,0,0); miniRows(); put(S.signBahagia,-1.2,13.7,-4.5,0,0.92)
       put(S.pintu,4.8,0,0.4,0,1.02); S.pintu.userData.door.rotation.y=-0.4-bp*1.35
