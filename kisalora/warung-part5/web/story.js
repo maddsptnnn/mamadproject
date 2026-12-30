@@ -43,7 +43,7 @@ const penonton = (s, mode = 0) => {
 };
 const DIAM = { expr: 'ramah', facing: 0.2, look: 0.3, tR: [604, 712, 0, 98, 640], tL: [396, 712, 0, 98, 640] };
 // posisi panggung pembuktian (kontinuitas)
-const P_IBU = [-1.25, 0, -7.1], P_MAMAD = [-2.45, 0, -7.0], P_BRAM = [1.75, 0, -7.1], P_RUDI = [2.95, 0, -7.35], P_JURI = [0.15, 0, -6.55];
+const P_IBU = [-1.25, 0, -7.1], P_MAMAD = [-2.45, 0, -7.0], P_BRAM = [1.75, 0, -7.1], P_RUDI = [2.95, 0, -7.35], P_JURI = [0.35, 0, -7.05];
 const poseIbuBuku = (hr) => ({ expr: 'tenang', facing: 0.35, look: 0.55, nd: 9, headTilt: 5, tR: [665, 600, 1, 168, 635], hr, tL: [430, 640, 1, 175, 675] });
 const poseBram = (expr, f = -0.6) => ({ expr, facing: f, look: f * 1.5, nd: 7, headTilt: 4, nf: 3, tR: [680, 600, 1, 165, 635], tL: [396, 712, 0, 98, 640] });
 const poseRudi = (expr, f = -0.55) => ({ expr, facing: f, look: f * 1.5, nd: 12, headTilt: 8, tR: [630, 680, 1, 155, 655], tL: [400, 700, 1, 145, 655] });
@@ -94,7 +94,7 @@ const N = {
       [T['05'] + 1.8, { ...poseIbuBuku('halamanCap'), nd: 13, headTilt: 7 }, 0.9],
       [B['6A'] - 0.3, { ...poseIbuBuku('halamanCap'), facing: 0.5, look: 0.8, nd: 10 }, 0.8]]);
     const poseB = pz(s, [[B['5A'], poseBram('curiga')], [T['05'] + 4.6, { ...poseBram('terkejut'), open: 0.4, ba: 4 }, 0.6]]);
-    return { cam: K(s, [[B['5A'], cam([-0.1, 1.98, -0.05], [-1.05, 1.28, -8.7], 46, 1)], [B['6A'], cam([-0.35, 1.86, -1.75], [-1.12, 1.22, -8.5], 45, -0.5), 'lin']]),
+    return { cam: K(s, [[B['5A'], cam([-0.1, 1.98, -0.05], [-1.05, 1.28, -8.7], 46, 1)], [B['6A'], cam([-0.35, 1.86, -2.45], [-1.12, 1.22, -8.5], 45, -0.5), 'lin']]),
       foc: [-1.1, 1.2, -8.2], ap: 0.0007, sh: [-1.0, 0, -8.4], light: ISTIMEWA, world: dunia(s),
       act: [rig(s, IBU, poseI, P_IBU, 1.12),
         rig(s, MAMAD, bicara(poseMamad('stern', 0.45), 'MAMAD', s, 'stern'), P_MAMAD, 1.02),
@@ -107,7 +107,7 @@ const N = {
       [T['06'] + 1.2, { ...poseJuri('kagum', -0.55), nd: 8, tR: [720, 540, 1, 174, 618] }, 0.7]]);
     return { cam: K(s, [[B['6A'], cam([0.7, 2.0, 0.15], [-0.5, 1.3, -8.7], 46, -1)], [B['7A'], cam([0.35, 1.94, -0.85], [-0.6, 1.28, -8.7], 45, 0.5), 'lin']]),
       foc: [-0.6, 1.25, -8.3], ap: 0.0006, sh: [-0.5, 0, -8.4], light: SIANG2, world: dunia(s),
-      act: [rig(s, JURI, bicara(poseJ, 'JURI', s, 'kagum'), [q(0.15 - 0.55 * u, 3), 0, q(-6.55 - 0.25 * u, 3)], 1.08),
+      act: [rig(s, JURI, bicara(poseJ, 'JURI', s, 'kagum'), [q(0.35 - 0.5 * u, 3), 0, q(-7.05 - 0.1 * u, 3)], 1.08),
         rig(s, IBU, poseIbuBuku('halamanCap'), P_IBU, 1.08),
         rig(s, MAMAD, poseMamad('kagum'), P_MAMAD, 1.0), rig(s, BRAM, poseBram('marah'), P_BRAM, 1.08),
         rig(s, RUDI, poseRudi('oh'), P_RUDI, 1.0), ...penonton(s, 1), ...daunJatuh(s)] }; },
@@ -118,7 +118,7 @@ const N = {
       foc: [0.7, 1.25, -8.4], ap: 0.0005, sh: [0.6, 0, -8.4], light: SIANG2, world: dunia(s),
       act: [rig(s, BRAM, bicara(poseB, 'PAK BRAM', s, 'marah'), P_BRAM, 1.12),
         rig(s, IBU, { ...poseIbuBuku('halamanCap'), expr: 'stern', facing: 0.55, look: 0.85 }, P_IBU, 1.08),
-        rig(s, MAMAD, poseMamad('marah'), P_MAMAD, 1.02), rig(s, JURI, poseJuri('stern', 0.5), [-0.4, 0, -6.8], 1.05),
+        rig(s, MAMAD, poseMamad('marah'), P_MAMAD, 1.02), rig(s, JURI, poseJuri('stern', 0.5), [-0.15, 0, -7.0], 1.05),
         rig(s, RUDI, poseRudi('bingung'), P_RUDI, 1.02), ...penonton(s, 1), ...daunJatuh(s)] }; },
   // 8A Rudi melangkah maju mengaku: saya yang memotret buku itu
   '8A': (f, l, s) => { const u = E(s, B['8A'] + 0.15, B['8A'] + 1.7);
@@ -130,7 +130,7 @@ const N = {
       act: [rig(s, RUDI, bicara(poseR, 'RUDI', s, 'stern'), [q(2.95 - 1.15 * u, 3), 0, q(-7.35 + 0.45 * u, 3)], 1.1),
         rig(s, BRAM, { ...poseBram('terkejut', 0.55), open: 0.4 }, P_BRAM, 1.1),
         rig(s, IBU, poseIbuBuku('halamanCap'), P_IBU, 1.05), rig(s, MAMAD, poseMamad('oh', 0.55), P_MAMAD, 1.0),
-        rig(s, JURI, poseJuri('oh', 0.5), [-0.4, 0, -6.8], 1.02),
+        rig(s, JURI, poseJuri('oh', 0.5), [-0.15, 0, -7.0], 1.02),
         ...penonton(s, 1), ...daunJatuh(s), ...kartu('RUDI MENGAKU', s, T['08'] + 1.7, [0.8, 3.2, -8.2], 0.54, 112)] }; },
   // 9A Bram menagih utang modal, menunjuk Rudi
   '9A': (f, l, s) => { const poseB = pz(s, [[B['9A'], { ...poseBram('marah', 0.45), nf: 4, tR: [745, 470, 1, 178, 575] }],
@@ -149,7 +149,7 @@ const N = {
       act: [rig(s, RUDI, bicara(poseR, 'RUDI', s, 'stern'), [1.8, 0, -6.9], 1.12),
         rig(s, BRAM, { ...poseBram('terkejut', 0.45), open: 0.35 }, P_BRAM, 1.1),
         rig(s, IBU, { ...poseIbuBuku('halamanCap'), expr: 'kagum' }, P_IBU, 1.02),
-        rig(s, MAMAD, poseMamad('kagum', 0.55), P_MAMAD, 1.0), rig(s, JURI, poseJuri('kagum', 0.5), [-0.4, 0, -6.8], 1.02),
+        rig(s, MAMAD, poseMamad('kagum', 0.55), P_MAMAD, 1.0), rig(s, JURI, poseJuri('kagum', 0.5), [-0.15, 0, -7.0], 1.02),
         ...penonton(s, 1), ...daunJatuh(s)] }; },
   // 11A Panitia mengumumkan pemenang dari panggung, Ibu mengangkat buku
   '11A': (f, l, s) => { const poseP = pz(s, [[B['11A'], posePanitia('stern')],
@@ -162,7 +162,7 @@ const N = {
         rig(s, IBU, poseI, P_IBU, 1.08), rig(s, MAMAD, { ...poseMamad('kagum', 0.35), tR: [720, 460, 1, 176, 580] }, P_MAMAD, 1.05),
         rig(s, RUDI, { ...poseRudi('kagum', -0.4), hr: 'amplopUtang', tR: [665, 600, 1, 168, 635], tL: [420, 660, 1, 170, 670] }, [1.8, 0, -6.9], 1.05),
         rig(s, BRAM, { ...poseBram('terkejut', -0.4), open: 0.4 }, P_BRAM, 1.08),
-        rig(s, JURI, poseJuri('kagum', -0.4), [-0.4, 0, -6.8], 1.02),
+        rig(s, JURI, poseJuri('kagum', -0.4), [-0.15, 0, -7.0], 1.02),
         ...penonton(s, 2), ...daunJatuh(s), ...kartu('IBU MENANG', s, T['11'] + 2.9, [0, 3.55, -10.2], 0.62, 128)] }; },
   // 12A penonton tepuk tangan, Bram pergi diam
   '12A': (f, l, s) => { const u = E(s, B['12A'] + 0.5, B['13A'] - 0.3);
@@ -174,16 +174,16 @@ const N = {
         rig(s, IBU, { ...poseIbuBuku('bukuBiru'), expr: 'kagum' }, P_IBU, 1.08),
         rig(s, MAMAD, bicara({ ...poseMamad('kagum', 0.5), tR: [700, 500, 1, 174, 600] }, 'MAMAD', s, 'kagum'), P_MAMAD, 1.05),
         rig(s, RUDI, { ...poseRudi('tenang', -0.4), hr: 'amplopUtang', tR: [665, 600, 1, 168, 635], tL: [420, 660, 1, 170, 670] }, [1.8, 0, -6.9], 1.05),
-        rig(s, JURI, poseJuri('kagum', -0.4), [-0.4, 0, -6.8], 1.02),
+        rig(s, JURI, poseJuri('kagum', -0.4), [-0.15, 0, -7.0], 1.02),
         ...penonton(s, 2), ...daunJatuh(s)] }; },
   // 13A seminggu kemudian: banner turun di tanah, gerobak SOTO RUDI, Rudi melayani + cicilan
   '13A': (f, l, s) => { const poseR = pz(s, [[B['13A'], { expr: 'ramah', facing: -0.45, look: -0.7, nd: 9, headTilt: 5, tR: [665, 600, 1, 168, 635], hr: 'mangkukSoto', tL: [420, 660, 1, 170, 670] }],
       [T['13'] + 4.6, { expr: 'tenang', facing: -0.35, look: -0.55, nd: 10, headTilt: 6, tR: [665, 600, 1, 168, 635], hr: 'amplopUtang', tL: [420, 660, 1, 170, 670] }, 0.8]]);
-    return { cam: K(s, [[B['13A'], cam([1.2, 2.15, 0.75], [2.9, 1.3, -8.2], 48, 1)], [B['14A'], cam([1.9, 2.05, -0.45], [3.3, 1.28, -8.2], 47, -0.5), 'lin']]),
+    return { cam: K(s, [[B['13A'], cam([0.7, 2.2, 1.15], [3.0, 1.3, -8.2], 49, 1)], [B['14A'], cam([1.35, 2.1, 0.15], [3.25, 1.28, -8.2], 48, -0.5), 'lin']]),
       foc: [3.1, 1.25, -7.8], ap: 0.0005, sh: [3.0, 0, -7.8], light: CAHAYA, world: dunia(s),
-      act: [rig(s, RUDI, poseR, [4.05, 0, -7.75], 1.08),
-        rig(s, PEL5, { expr: 'ramah', facing: 0.5, look: 0.8, nd: 8, tR: [665, 600, 1, 168, 635], hr: 'mangkukSoto', tL: [420, 660, 1, 170, 670] }, [3.15, 0, -6.15], 0.95),
-        rig(s, PEL2, { ...DIAM, expr: 'kepo', facing: 0.45, look: 0.7 }, [2.35, 0, -5.7], 0.9),
+      act: [rig(s, RUDI, poseR, [3.85, 0, -6.85], 1.08),
+        rig(s, PEL5, { expr: 'ramah', facing: 0.5, look: 0.8, nd: 8, tR: [665, 600, 1, 168, 635], hr: 'mangkukSoto', tL: [420, 660, 1, 170, 670] }, [2.95, 0, -5.95], 0.88),
+        rig(s, PEL2, { ...DIAM, expr: 'kepo', facing: 0.45, look: 0.7 }, [2.2, 0, -5.55], 0.85),
         rig(s, MAMAD, bicara(poseMamad('ramah', 0.55), 'MAMAD', s, 'ramah'), [0.9, 0, -6.6], 1.0),
         ...daunJatuh(s), ...kartu('SEMINGGU KEMUDIAN', s, T['13'] + 0.4, [2.2, 3.25, -8.2], 0.5, 96),
         ...kartu('NAMA SENDIRI', s, T['13'] + 4.8, [2.9, 3.25, -8.2], 0.54, 112)] }; },
