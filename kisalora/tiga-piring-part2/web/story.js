@@ -30,7 +30,7 @@ const MEJA = { mejaMakan: { p: [0.15, 0, -8.55], s: 1 },
   pintuLemari: { p: [2.32, 0, -10.02], r: [0, 0, 0], s: 1 },
   pintuKamar: { p: [-3.15, 0, -6.55], r: [0, 0, 0], s: 1 },
   mejaCCTV: { p: [2.72, 0, -4.55], r: [0, -Math.PI / 2, 0], s: 1.08 },
-  kursiDesk: { p: [2.04, 0, -4.37], r: [0, Math.PI / 2, 0], s: 1 },
+  kursiDesk: { p: [2.3, 0, -4.37], r: [0, Math.PI / 2, 0], s: 1 },
   kameraCCTV: { p: [-2.66, 2.56, -10.3], r: [0.42, 0.55, 0], s: 0.55 },
   laciKecil: { p: [3.02, 0, -5.62], r: [0, -Math.PI / 2, 0], s: 1 },
   bingkaiNikah: { p: [2.62, 0.78, -5.18], r: [-0.08, -Math.PI / 2 + 0.35, 0], s: 0.72 } };
@@ -70,8 +70,8 @@ const N = {
     const poseA = pz(s, [[t0, duduk(raih(poseArman('fokus', 0.45)))],
       [t0 + 1.2, duduk(pegang(poseArman('fokus', 0.35), 'fotoLama')), 0.55],
       [t0 + 2.6, duduk(pegang(poseArman('curiga', 0.2), 'fotoBalik')), 0.55]]);
-    return { cam: K(s, [[t0, cam([-0.45, 1.62, -2.95], [1.8, 1.05, -4.5], 49, 0)],
-        [B['1C'], cam([-0.3, 1.58, -3.1], [1.8, 1.05, -4.5], 48, 0), 'lin']]),
+    return { cam: K(s, [[t0, cam([-0.85, 1.62, -2.9], [1.55, 1.05, -4.5], 50, 0)],
+        [B['1C'], cam([-0.7, 1.58, -3.05], [1.55, 1.05, -4.5], 49, 0), 'lin']]),
       foc: [2.0, 1.05, -4.45], ap: 0.0007, sh: [1.9, 0, -4.4], light: MALAM_R,
       world: dunia(s, MEJA, { cctv: 0.97, cctvZoom: 0.55 }),
       act: [rig(s, ARMAN, poseA, [1.88, -0.085, -4.37], 1.05)] }; },
@@ -80,8 +80,8 @@ const N = {
     const poseA = pz(s, [[t0, duduk(pegang(poseArman('curiga', 0.15), 'fotoBalik'))],
       [t0 + 1.8, duduk({ ...pegang(poseArman('curiga', -0.35), 'fotoBalik'), nd: 6 }), 0.6],
       [B['2A'] - 1.4, duduk({ ...pegang(poseArman('terkejut_', 0.05), 'fotoBalik'), nd: 4, cr: 10 }), 0.6]]);
-    return { cam: K(s, [[t0, cam([-0.55, 1.6, -2.75], [1.75, 1.08, -4.55], 49, 0)],
-        [B['2A'], cam([-0.4, 1.56, -2.9], [1.75, 1.08, -4.55], 48, 0), 'lin']]),
+    return { cam: K(s, [[t0, cam([-0.95, 1.6, -2.7], [1.5, 1.08, -4.55], 50, 0)],
+        [B['2A'], cam([-0.8, 1.56, -2.85], [1.5, 1.08, -4.55], 49, 0), 'lin']]),
       foc: [1.95, 1.08, -4.45], ap: 0.0007, sh: [1.9, 0, -4.4], light: MALAM_R,
       world: dunia(s, MEJA, { cctv: 0.97, cctvZoom: 0.35 }),
       act: [rig(s, ARMAN, poseA, [1.88, -0.085, -4.37], 1.05),
@@ -95,8 +95,8 @@ const N = {
       [t0 + 0.9, { ...poseArman('curiga', -0.2), nd: 10 }, 0.55],
       [t0 + 1.5, jalanA(s, 'curiga', 0.45), 0.45],
       [B['2B'] - 0.7, raih(poseArman('curiga', 0.5)), 0.5]]);
-    return { cam: K(s, [[t0, cam([-1.3, 2.0, -1.45], [1.05, 0.95, -6.0], 58, 0)],
-        [B['2B'], cam([-1.0, 1.95, -1.7], [0.95, 0.95, -6.0], 57, 0), 'lin']]),
+    return { cam: K(s, [[t0, cam([3.05, 1.98, -2.75], [-0.55, 0.95, -6.35], 58, 0)],
+        [B['2B'], cam([2.85, 1.94, -3.0], [-0.5, 0.95, -6.35], 57, 0), 'lin']]),
       foc: [0.1, 0.98, -5.6], ap: 0.0006, sh: [0.1, 0, -5.6], light: MALAM_R,
       world: dunia(s, { ...MEJA, ...pintu(buka) }, { cctv: 0.2 }),
       act: [rig(s, ARMAN, poseA, posK(s, [[t0, 1.88, -0.085, -4.37], [t0 + 1.4, 1.95, 0, -4.5],
@@ -124,8 +124,8 @@ const N = {
     const poseA = pz(s, [[t0, { ...poseArman('tenang', -0.3), nd: 9 }],
       [B['3A'] - 1.6, raih(poseArman('curiga', 0.45)), 0.55],
       [B['3A'] - 0.6, pegang(poseArman('curiga', 0.3), 'fotoBalik'), 0.5]]);
-    return { cam: K(s, [[t0, cam([-1.45, 1.95, -2.35], [0.7, 0.95, -6.4], 57, 0)],
-        [B['3A'], cam([-0.7, 1.9, -2.55], [1.45, 0.95, -6.1], 55, 0), 'lin']]),
+    return { cam: K(s, [[t0, cam([3.0, 1.96, -2.8], [-0.35, 0.95, -6.3], 57, 0)],
+        [B['3A'], cam([2.8, 1.92, -3.05], [0.15, 0.95, -6.1], 55, 0), 'lin']]),
       foc: [0, 0.96, -6.5], ap: 0.0006, sh: [0, 0, -6.5], light: MALAM_R,
       world: dunia(s, { ...MEJA, ...pintu(Math.max(0, buka)),
         gelasMeja: { p: [-0.55, 0.8, -7.95], s: 1 } }, { cctv: 0.2 }),
@@ -170,8 +170,8 @@ const N = {
       [t0 + 1.3, duduk(raih(poseRina('tenang', 0.2))), 0.75],
       [t0 + 2.6, duduk(pegang(poseRina('tenang', -0.1), 'fotoLama')), 0.6],
       [B['4A'] - 1.0, duduk({ ...pegang(poseRina('nangis_', -0.15), 'fotoLama'), headTilt: 10, nd: 10 }), 0.8]]);
-    return { cam: K(s, [[t0, cam([0.7, 1.66, -5.95], [1.82, 0.64, -8.85], 50, 0)],
-        [B['4A'], cam([0.85, 1.6, -6.2], [1.82, 0.64, -8.85], 49, 0), 'lin']]),
+    return { cam: K(s, [[t0, cam([2.95, 1.62, -6.55], [1.72, 0.64, -8.85], 50, 0)],
+        [B['4A'], cam([2.85, 1.58, -6.75], [1.72, 0.64, -8.85], 49, 0), 'lin']]),
       foc: [1.95, 0.66, -9.0], ap: 0.0007, sh: [1.95, 0, -9.0], light: MALAM_R,
       world: dunia(s, { ...MEJA, ...LEMARI_BUKA, ...KOTAK }),
       act: [rig(s, RINA, poseR, posK(s, [[t0, 1.66, 0, -8.95], [t0 + 1.2, 1.6, -0.18, -8.92],
@@ -234,7 +234,7 @@ const N = {
       [t0 + 1.5, jalanR(s, 'nangis_', 0.5), 0.45],
       [B['5B'] - 2.2, duduk(raih(poseRina('nangis', 0.25))), 0.65],
       [B['5B'] - 1.1, duduk(pegang(poseRina('nangis', 0.15), 'suratTua')), 0.55]]);
-    return { cam: K(s, [[t0, cam([-2.0, 1.84, -5.15], [0.35, 0.92, -8.8], 53, 0)],
+    return { cam: K(s, [[t0, cam([-2.05, 1.84, -5.05], [0.55, 0.92, -8.8], 54, 0)],
         [B['5B'], cam([-0.85, 1.78, -5.6], [1.35, 0.86, -8.85], 51, 0), 'lin']]),
       foc: [0.6, 0.92, -8.85], ap: 0.0006, sh: [0.6, 0, -8.8], light: MALAM_R,
       world: dunia(s, { ...MEJA, ...KOTAK, ...FOTO_KURSI,
@@ -293,8 +293,8 @@ const N = {
   '6B': (f, l, s) => { const t0 = B['6B'];
     const poseA = pz(s, [[t0, { ...pegang(poseArman('curiga', 0.0), 'kertasJanji'), nd: 9 }],
       [B['6C'] - 1.0, { ...pegang(poseArman('terkejut_', -0.05), 'kertasJanji'), nd: 4, cr: 10 }, 0.6]]);
-    return { cam: K(s, [[t0, cam([-0.4, 1.6, -5.55], [0.85, 1.12, -7.6], 48, 0)],
-        [B['6C'], cam([-0.3, 1.57, -5.7], [0.85, 1.12, -7.6], 47, 0), 'lin']]),
+    return { cam: K(s, [[t0, cam([-0.75, 1.6, -5.45], [0.55, 1.12, -7.6], 49, 0)],
+        [B['6C'], cam([-0.65, 1.57, -5.6], [0.55, 1.12, -7.6], 48, 0), 'lin']]),
       foc: [0.95, 1.12, -7.6], ap: 0.0007, sh: [0.92, 0, -7.6], light: MALAM_R,
       world: dunia(s, { ...MEJA, ...KOTAK, kursiK1: { p: [-0.15, 0, -7.45], r: [0, Math.PI, 0], s: 1 },
         kursiK2: { p: [2.06, 0, -8.55], r: [0, -Math.PI / 2 + 0.12, 0], s: 1 },
