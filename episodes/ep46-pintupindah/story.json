@@ -1,0 +1,533 @@
+{
+ "title": "Pintu Kamarku Pindah ke Warung! (Bagian 1)",
+ "format": "vertical",
+ "fps": 30,
+ "captions": false,
+ "mode": "narrator",
+ "render": {
+  "preset": "cpu-vivid"
+ },
+ "voice": {
+  "provider": "import",
+  "language": "id-ID",
+  "align": "none",
+  "paceWpm": [
+   150,
+   165
+  ]
+ },
+ "music": "audio/lofi-beat-loop.mp3",
+ "musicVolume": 0.11,
+ "sound": {
+  "bed": "city",
+  "music": -15
+ },
+ "keys": [
+  "pintu",
+  "warung",
+  "bergeser",
+  "emas",
+  "plaza",
+  "ketukan"
+ ],
+ "caption": {
+  "words": 1,
+  "y": 0.7
+ },
+ "places": [
+  {
+   "name": "interior kamar dan warung, plaza kota pintu pindah",
+   "lines": [
+    "1-23"
+   ],
+   "build": "hand",
+   "models": [],
+   "why": "arc pintu pindah, Visual QC dan referensi zaylento"
+  }
+ ],
+ "beats": [
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "buka"
+    },
+    {
+     "label": "a2",
+     "word": "warung"
+    }
+   ],
+   "line": "Pagi ini gue buka pintu kamar, dan gue langsung sampai di warung Bu Tini.",
+   "scene": "pintupindah",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "buka"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "kaget"
+    },
+    {
+     "label": "a2",
+     "word": "piyama"
+    }
+   ],
+   "line": "Bu Tini kaget lihat piyama gue.",
+   "scene": "pintupindah",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "kaget"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "semalam"
+    },
+    {
+     "label": "a2",
+     "word": "bergeser"
+    }
+   ],
+   "line": "Ternyata semalam semua pintu kota bergeser satu tempat.",
+   "scene": "pintupindah",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "bergeser"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "mandi"
+    },
+    {
+     "label": "a2",
+     "word": "satpam"
+    }
+   ],
+   "line": "Pintu kamar mandi membuka ke pos satpam.",
+   "scene": "pintupindah",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "click",
+     "at": "mandi"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Sikat"
+    },
+    {
+     "label": "a2",
+     "word": "terbang"
+    }
+   ],
+   "line": "Sikat gigi gue ikut terbang kaget.",
+   "scene": "pintupindah",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "terbang"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Sinta"
+    },
+    {
+     "label": "a2",
+     "word": "dapur"
+    }
+   ],
+   "line": "Pintu rumah Sinta membuka ke dapur warung.",
+   "scene": "pintupindah",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "dapur"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "panci"
+    },
+    {
+     "label": "a2",
+     "word": "tertawa"
+    }
+   ],
+   "line": "Sinta masuk membawa panci, Bu Tini tertawa.",
+   "scene": "pintupindah",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "group_laugh",
+     "at": "tertawa"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "angkot"
+    },
+    {
+     "label": "a2",
+     "word": "kelas"
+    }
+   ],
+   "line": "Pintu angkot membuka ke ruang kelas sekolah.",
+   "scene": "pintupindah",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "angkot"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Penumpang"
+    },
+    {
+     "label": "a2",
+     "word": "tepuk"
+    }
+   ],
+   "line": "Penumpang turun disambut tepuk tangan murid.",
+   "scene": "pintupindah",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "tepuk"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "klakson"
+    },
+    {
+     "label": "a2",
+     "word": "melambaikan"
+    }
+   ],
+   "line": "Sopir membunyikan klakson, guru melambaikan tangan.",
+   "scene": "pintupindah",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "car_horn",
+     "at": "klakson"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "kebingungan"
+    },
+    {
+     "label": "a2",
+     "word": "bertemu"
+    }
+   ],
+   "line": "Warga kebingungan, tapi mulai saling bertemu menyapa.",
+   "scene": "pintupindah",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "bertemu"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "bertukar"
+    },
+    {
+     "label": "a2",
+     "word": "sarapan"
+    }
+   ],
+   "line": "Ibu-ibu bertukar sarapan pagi ini.",
+   "scene": "pintupindah",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "click",
+     "at": "bertukar"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "periksa"
+    },
+    {
+     "label": "a2",
+     "word": "hangat"
+    }
+   ],
+   "line": "Gue periksa engselnya, ternyata masih terasa hangat.",
+   "scene": "pintupindah",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "click",
+     "at": "periksa"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "gagangnya"
+    },
+    {
+     "label": "a2",
+     "word": "emas"
+    }
+   ],
+   "line": "Di gagangnya ada bekas cat emas berkilau.",
+   "scene": "pintupindah",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "emas"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "jejak"
+    },
+    {
+     "label": "a2",
+     "word": "plaza"
+    }
+   ],
+   "line": "Cat emas membentuk jejak menuju plaza kota.",
+   "scene": "pintupindah",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "jejak"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "mengikuti"
+    },
+    {
+     "label": "a2",
+     "word": "emas"
+    }
+   ],
+   "line": "Warga mengikuti gue menyusuri jejak emas.",
+   "scene": "pintupindah",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "mengikuti"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "plaza"
+    },
+    {
+     "label": "a2",
+     "word": "pintu"
+    }
+   ],
+   "line": "Di tengah plaza berdiri pintu rumah gue.",
+   "scene": "pintupindah",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "berdiri"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "sendirian"
+    },
+    {
+     "label": "a2",
+     "word": "ruangan"
+    }
+   ],
+   "line": "Pintu tegak sendirian, tanpa dinding, tanpa ruangan.",
+   "scene": "pintupindah",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "sendirian"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "berbisik"
+    },
+    {
+     "label": "a2",
+     "word": "dibuka"
+    }
+   ],
+   "line": "Bu Tini berbisik, jangan dibuka dulu, Mamad.",
+   "scene": "pintupindah",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "click",
+     "at": "berbisik"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "celahnya"
+    },
+    {
+     "label": "a2",
+     "word": "ketukan"
+    }
+   ],
+   "line": "Tiba-tiba dari celahnya terdengar ketukan tiga kali.",
+   "scene": "pintupindah",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "ketukan"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "terdiam"
+    },
+    {
+     "label": "a2",
+     "word": "mengeong"
+    }
+   ],
+   "line": "Semua terdiam, kucing berhenti mengeong.",
+   "scene": "pintupindah",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "cat_meow",
+     "at": "mengeong"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "dalam"
+    },
+    {
+     "label": "a2",
+     "word": "ruangan"
+    }
+   ],
+   "line": "Ketukan datang dari dalam, padahal tak ada ruangan.",
+   "scene": "pintupindah",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "dalam"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "mengetuk"
+    },
+    {
+     "label": "a2",
+     "word": "dalam"
+    }
+   ],
+   "line": "Siapa mengetuk pintu rumah gue dari dalam?",
+   "scene": "pintupindah",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "click",
+     "at": "mengetuk"
+    }
+   ]
+  }
+ ]
+}
