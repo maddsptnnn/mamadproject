@@ -1,0 +1,1009 @@
+{
+ "provider": "imported-lines",
+ "voice": "23 per-line files",
+ "duration": 64.706,
+ "lines": [
+  {
+   "index": 0,
+   "text": "Gue masuk bengkel kunci yang tutup sepuluh tahun.",
+   "start": 0,
+   "speechStart": 0.05,
+   "end": 2.593,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 0.05,
+     "end": 0.222
+    },
+    {
+     "word": "masuk",
+     "start": 0.222,
+     "end": 0.53
+    },
+    {
+     "word": "bengkel",
+     "start": 0.53,
+     "end": 0.863
+    },
+    {
+     "word": "kunci",
+     "start": 0.863,
+     "end": 1.172
+    },
+    {
+     "word": "yang",
+     "start": 1.172,
+     "end": 1.356
+    },
+    {
+     "word": "tutup",
+     "start": 1.356,
+     "end": 1.664
+    },
+    {
+     "word": "sepuluh",
+     "start": 1.664,
+     "end": 2.108
+    },
+    {
+     "word": "tahun.",
+     "start": 2.108,
+     "end": 2.543
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "text": "Dan semua pintu kota ada di dalamnya.",
+   "start": 2.743,
+   "speechStart": 2.793,
+   "end": 5.138,
+   "words": [
+    {
+     "word": "Dan",
+     "start": 2.793,
+     "end": 2.981
+    },
+    {
+     "word": "semua",
+     "start": 2.981,
+     "end": 3.316
+    },
+    {
+     "word": "pintu",
+     "start": 3.316,
+     "end": 3.651
+    },
+    {
+     "word": "kota",
+     "start": 3.651,
+     "end": 3.972
+    },
+    {
+     "word": "ada",
+     "start": 3.972,
+     "end": 4.28
+    },
+    {
+     "word": "di",
+     "start": 4.28,
+     "end": 4.454
+    },
+    {
+     "word": "dalamnya.",
+     "start": 4.454,
+     "end": 5.088
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Ratusan pintu miniatur tergantung berlabel nama warga.",
+   "start": 5.288,
+   "speechStart": 5.338,
+   "end": 8.236,
+   "words": [
+    {
+     "word": "Ratusan",
+     "start": 5.338,
+     "end": 5.778
+    },
+    {
+     "word": "pintu",
+     "start": 5.778,
+     "end": 6.083
+    },
+    {
+     "word": "miniatur",
+     "start": 6.083,
+     "end": 6.534
+    },
+    {
+     "word": "tergantung",
+     "start": 6.534,
+     "end": 7.011
+    },
+    {
+     "word": "berlabel",
+     "start": 7.011,
+     "end": 7.463
+    },
+    {
+     "word": "nama",
+     "start": 7.463,
+     "end": 7.755
+    },
+    {
+     "word": "warga.",
+     "start": 7.755,
+     "end": 8.186
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Di tengahnya, tukang kunci tua memoles gagang pintu.",
+   "start": 8.386,
+   "speechStart": 8.436,
+   "end": 11.226,
+   "words": [
+    {
+     "word": "Di",
+     "start": 8.436,
+     "end": 8.598
+    },
+    {
+     "word": "tengahnya,",
+     "start": 8.598,
+     "end": 9.146
+    },
+    {
+     "word": "tukang",
+     "start": 9.146,
+     "end": 9.471
+    },
+    {
+     "word": "kunci",
+     "start": 9.471,
+     "end": 9.784
+    },
+    {
+     "word": "tua",
+     "start": 9.784,
+     "end": 9.959
+    },
+    {
+     "word": "memoles",
+     "start": 9.959,
+     "end": 10.409
+    },
+    {
+     "word": "gagang",
+     "start": 10.409,
+     "end": 10.734
+    },
+    {
+     "word": "pintu.",
+     "start": 10.734,
+     "end": 11.176
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Gagang berkilau kena cat emas.",
+   "start": 11.376,
+   "speechStart": 11.426,
+   "end": 13.566,
+   "words": [
+    {
+     "word": "Gagang",
+     "start": 11.426,
+     "end": 11.828
+    },
+    {
+     "word": "berkilau",
+     "start": 11.828,
+     "end": 12.4
+    },
+    {
+     "word": "kena",
+     "start": 12.4,
+     "end": 12.77
+    },
+    {
+     "word": "cat",
+     "start": 12.77,
+     "end": 12.987
+    },
+    {
+     "word": "emas.",
+     "start": 12.987,
+     "end": 13.516
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Gue tanya, kenapa pintu kota dipindah semua?",
+   "start": 13.716,
+   "speechStart": 13.766,
+   "end": 16.642,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 13.766,
+     "end": 13.963
+    },
+    {
+     "word": "tanya,",
+     "start": 13.963,
+     "end": 14.395
+    },
+    {
+     "word": "kenapa",
+     "start": 14.395,
+     "end": 14.887
+    },
+    {
+     "word": "pintu",
+     "start": 14.887,
+     "end": 15.239
+    },
+    {
+     "word": "kota",
+     "start": 15.239,
+     "end": 15.576
+    },
+    {
+     "word": "dipindah",
+     "start": 15.576,
+     "end": 16.096
+    },
+    {
+     "word": "semua?",
+     "start": 16.096,
+     "end": 16.592
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Pak Kunci berhenti, lalu menunduk pelan sekali.",
+   "start": 16.792,
+   "speechStart": 16.842,
+   "end": 19.411,
+   "words": [
+    {
+     "word": "Pak",
+     "start": 16.842,
+     "end": 17.007
+    },
+    {
+     "word": "Kunci",
+     "start": 17.007,
+     "end": 17.303
+    },
+    {
+     "word": "berhenti,",
+     "start": 17.303,
+     "end": 17.809
+    },
+    {
+     "word": "lalu",
+     "start": 17.809,
+     "end": 18.093
+    },
+    {
+     "word": "menunduk",
+     "start": 18.093,
+     "end": 18.53
+    },
+    {
+     "word": "pelan",
+     "start": 18.53,
+     "end": 18.826
+    },
+    {
+     "word": "sekali.",
+     "start": 18.826,
+     "end": 19.361
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Dulu, semua warga mengetuk pintunya minta tolong.",
+   "start": 19.561,
+   "speechStart": 19.611,
+   "end": 22.388,
+   "words": [
+    {
+     "word": "Dulu,",
+     "start": 19.611,
+     "end": 19.989
+    },
+    {
+     "word": "semua",
+     "start": 19.989,
+     "end": 20.306
+    },
+    {
+     "word": "warga",
+     "start": 20.306,
+     "end": 20.623
+    },
+    {
+     "word": "mengetuk",
+     "start": 20.623,
+     "end": 21.092
+    },
+    {
+     "word": "pintunya",
+     "start": 21.092,
+     "end": 21.561
+    },
+    {
+     "word": "minta",
+     "start": 21.561,
+     "end": 21.878
+    },
+    {
+     "word": "tolong.",
+     "start": 21.878,
+     "end": 22.338
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Pintu macet, kunci hilang, semua datang ke sini.",
+   "start": 22.538,
+   "speechStart": 22.588,
+   "end": 25.288,
+   "words": [
+    {
+     "word": "Pintu",
+     "start": 22.588,
+     "end": 22.902
+    },
+    {
+     "word": "macet,",
+     "start": 22.902,
+     "end": 23.289
+    },
+    {
+     "word": "kunci",
+     "start": 23.289,
+     "end": 23.603
+    },
+    {
+     "word": "hilang,",
+     "start": 23.603,
+     "end": 24.003
+    },
+    {
+     "word": "semua",
+     "start": 24.003,
+     "end": 24.317
+    },
+    {
+     "word": "datang",
+     "start": 24.317,
+     "end": 24.644
+    },
+    {
+     "word": "ke",
+     "start": 24.644,
+     "end": 24.807
+    },
+    {
+     "word": "sini.",
+     "start": 24.807,
+     "end": 25.238
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Lalu kota makin sibuk, orang makin buru-buru.",
+   "start": 25.438,
+   "speechStart": 25.488,
+   "end": 28.304,
+   "words": [
+    {
+     "word": "Lalu",
+     "start": 25.488,
+     "end": 25.802
+    },
+    {
+     "word": "kota",
+     "start": 25.802,
+     "end": 26.117
+    },
+    {
+     "word": "makin",
+     "start": 26.117,
+     "end": 26.444
+    },
+    {
+     "word": "sibuk,",
+     "start": 26.444,
+     "end": 26.848
+    },
+    {
+     "word": "orang",
+     "start": 26.848,
+     "end": 27.175
+    },
+    {
+     "word": "makin",
+     "start": 27.175,
+     "end": 27.503
+    },
+    {
+     "word": "buru-buru.",
+     "start": 27.503,
+     "end": 28.254
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Tidak ada lagi yang datang mengetuk pintunya.",
+   "start": 28.454,
+   "speechStart": 28.504,
+   "end": 30.789,
+   "words": [
+    {
+     "word": "Tidak",
+     "start": 28.504,
+     "end": 28.787
+    },
+    {
+     "word": "ada",
+     "start": 28.787,
+     "end": 29.047
+    },
+    {
+     "word": "lagi",
+     "start": 29.047,
+     "end": 29.319
+    },
+    {
+     "word": "yang",
+     "start": 29.319,
+     "end": 29.489
+    },
+    {
+     "word": "datang",
+     "start": 29.489,
+     "end": 29.784
+    },
+    {
+     "word": "mengetuk",
+     "start": 29.784,
+     "end": 30.203
+    },
+    {
+     "word": "pintunya.",
+     "start": 30.203,
+     "end": 30.739
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Bengkel ini sepi sepuluh tahun.",
+   "start": 30.939,
+   "speechStart": 30.989,
+   "end": 33.224,
+   "words": [
+    {
+     "word": "Bengkel",
+     "start": 30.989,
+     "end": 31.395
+    },
+    {
+     "word": "ini",
+     "start": 31.395,
+     "end": 31.741
+    },
+    {
+     "word": "sepi",
+     "start": 31.741,
+     "end": 32.101
+    },
+    {
+     "word": "sepuluh",
+     "start": 32.101,
+     "end": 32.643
+    },
+    {
+     "word": "tahun.",
+     "start": 32.643,
+     "end": 33.174
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Jadi dia memindah pintu supaya warga bertemu.",
+   "start": 33.374,
+   "speechStart": 33.424,
+   "end": 36.236,
+   "words": [
+    {
+     "word": "Jadi",
+     "start": 33.424,
+     "end": 33.745
+    },
+    {
+     "word": "dia",
+     "start": 33.745,
+     "end": 33.932
+    },
+    {
+     "word": "memindah",
+     "start": 33.932,
+     "end": 34.428
+    },
+    {
+     "word": "pintu",
+     "start": 34.428,
+     "end": 34.763
+    },
+    {
+     "word": "supaya",
+     "start": 34.763,
+     "end": 35.231
+    },
+    {
+     "word": "warga",
+     "start": 35.231,
+     "end": 35.566
+    },
+    {
+     "word": "bertemu.",
+     "start": 35.566,
+     "end": 36.186
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Supaya mereka terpaksa mengetuk pintu satu sama lain.",
+   "start": 36.386,
+   "speechStart": 36.436,
+   "end": 39.138,
+   "words": [
+    {
+     "word": "Supaya",
+     "start": 36.436,
+     "end": 36.819
+    },
+    {
+     "word": "mereka",
+     "start": 36.819,
+     "end": 37.202
+    },
+    {
+     "word": "terpaksa",
+     "start": 37.202,
+     "end": 37.607
+    },
+    {
+     "word": "mengetuk",
+     "start": 37.607,
+     "end": 38.012
+    },
+    {
+     "word": "pintu",
+     "start": 38.012,
+     "end": 38.286
+    },
+    {
+     "word": "satu",
+     "start": 38.286,
+     "end": 38.549
+    },
+    {
+     "word": "sama",
+     "start": 38.549,
+     "end": 38.811
+    },
+    {
+     "word": "lain.",
+     "start": 38.811,
+     "end": 39.088
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Gue tidak marah, gue cuma mengangguk pelan.",
+   "start": 39.288,
+   "speechStart": 39.338,
+   "end": 42.003,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 39.338,
+     "end": 39.539
+    },
+    {
+     "word": "tidak",
+     "start": 39.539,
+     "end": 39.898
+    },
+    {
+     "word": "marah,",
+     "start": 39.898,
+     "end": 40.34
+    },
+    {
+     "word": "gue",
+     "start": 40.34,
+     "end": 40.541
+    },
+    {
+     "word": "cuma",
+     "start": 40.541,
+     "end": 40.886
+    },
+    {
+     "word": "mengangguk",
+     "start": 40.886,
+     "end": 41.446
+    },
+    {
+     "word": "pelan.",
+     "start": 41.446,
+     "end": 41.953
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Gue ajak warga datang membawa teh hangat.",
+   "start": 42.153,
+   "speechStart": 42.203,
+   "end": 44.613,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 42.203,
+     "end": 42.391
+    },
+    {
+     "word": "ajak",
+     "start": 42.391,
+     "end": 42.714
+    },
+    {
+     "word": "warga",
+     "start": 42.714,
+     "end": 43.051
+    },
+    {
+     "word": "datang",
+     "start": 43.051,
+     "end": 43.401
+    },
+    {
+     "word": "membawa",
+     "start": 43.401,
+     "end": 43.886
+    },
+    {
+     "word": "teh",
+     "start": 43.886,
+     "end": 44.074
+    },
+    {
+     "word": "hangat.",
+     "start": 44.074,
+     "end": 44.563
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Bu Tini membawa makanan, Sinta membawa kue.",
+   "start": 44.763,
+   "speechStart": 44.813,
+   "end": 47.939,
+   "words": [
+    {
+     "word": "Bu",
+     "start": 44.813,
+     "end": 45.012
+    },
+    {
+     "word": "Tini",
+     "start": 45.012,
+     "end": 45.381
+    },
+    {
+     "word": "membawa",
+     "start": 45.381,
+     "end": 45.935
+    },
+    {
+     "word": "makanan,",
+     "start": 45.935,
+     "end": 46.578
+    },
+    {
+     "word": "Sinta",
+     "start": 46.578,
+     "end": 46.962
+    },
+    {
+     "word": "membawa",
+     "start": 46.962,
+     "end": 47.516
+    },
+    {
+     "word": "kue.",
+     "start": 47.516,
+     "end": 47.889
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Kami antre mengetuk pintu Pak Kunci satu-satu.",
+   "start": 48.089,
+   "speechStart": 48.139,
+   "end": 50.554,
+   "words": [
+    {
+     "word": "Kami",
+     "start": 48.139,
+     "end": 48.413
+    },
+    {
+     "word": "antre",
+     "start": 48.413,
+     "end": 48.698
+    },
+    {
+     "word": "mengetuk",
+     "start": 48.698,
+     "end": 49.12
+    },
+    {
+     "word": "pintu",
+     "start": 49.12,
+     "end": 49.406
+    },
+    {
+     "word": "Pak",
+     "start": 49.406,
+     "end": 49.565
+    },
+    {
+     "word": "Kunci",
+     "start": 49.565,
+     "end": 49.85
+    },
+    {
+     "word": "satu-satu.",
+     "start": 49.85,
+     "end": 50.504
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "text": "Pak Kunci membuka pintu sambil menangis bahagia.",
+   "start": 50.704,
+   "speechStart": 50.754,
+   "end": 53.63,
+   "words": [
+    {
+     "word": "Pak",
+     "start": 50.754,
+     "end": 50.943
+    },
+    {
+     "word": "Kunci",
+     "start": 50.943,
+     "end": 51.281
+    },
+    {
+     "word": "membuka",
+     "start": 51.281,
+     "end": 51.767
+    },
+    {
+     "word": "pintu",
+     "start": 51.767,
+     "end": 52.104
+    },
+    {
+     "word": "sambil",
+     "start": 52.104,
+     "end": 52.455
+    },
+    {
+     "word": "menangis",
+     "start": 52.455,
+     "end": 52.955
+    },
+    {
+     "word": "bahagia.",
+     "start": 52.955,
+     "end": 53.58
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "text": "Bengkel itu buka lagi, ramai sekali.",
+   "start": 53.78,
+   "speechStart": 53.83,
+   "end": 56.142,
+   "words": [
+    {
+     "word": "Bengkel",
+     "start": 53.83,
+     "end": 54.181
+    },
+    {
+     "word": "itu",
+     "start": 54.181,
+     "end": 54.479
+    },
+    {
+     "word": "buka",
+     "start": 54.479,
+     "end": 54.791
+    },
+    {
+     "word": "lagi,",
+     "start": 54.791,
+     "end": 55.178
+    },
+    {
+     "word": "ramai",
+     "start": 55.178,
+     "end": 55.503
+    },
+    {
+     "word": "sekali.",
+     "start": 55.503,
+     "end": 56.092
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "text": "Pintu-pintu kota kembali ke tempatnya masing-masing.",
+   "start": 56.292,
+   "speechStart": 56.342,
+   "end": 58.914,
+   "words": [
+    {
+     "word": "Pintu-pintu",
+     "start": 56.342,
+     "end": 56.902
+    },
+    {
+     "word": "kota",
+     "start": 56.902,
+     "end": 57.181
+    },
+    {
+     "word": "kembali",
+     "start": 57.181,
+     "end": 57.601
+    },
+    {
+     "word": "ke",
+     "start": 57.601,
+     "end": 57.753
+    },
+    {
+     "word": "tempatnya",
+     "start": 57.753,
+     "end": 58.196
+    },
+    {
+     "word": "masing-masing.",
+     "start": 58.196,
+     "end": 58.864
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "text": "Kecuali pintu kamar gue ke warung Bu Tini.",
+   "start": 59.064,
+   "speechStart": 59.114,
+   "end": 61.603,
+   "words": [
+    {
+     "word": "Kecuali",
+     "start": 59.114,
+     "end": 59.586
+    },
+    {
+     "word": "pintu",
+     "start": 59.586,
+     "end": 59.913
+    },
+    {
+     "word": "kamar",
+     "start": 59.913,
+     "end": 60.24
+    },
+    {
+     "word": "gue",
+     "start": 60.24,
+     "end": 60.424
+    },
+    {
+     "word": "ke",
+     "start": 60.424,
+     "end": 60.593
+    },
+    {
+     "word": "warung",
+     "start": 60.593,
+     "end": 60.934
+    },
+    {
+     "word": "Bu",
+     "start": 60.934,
+     "end": 61.104
+    },
+    {
+     "word": "Tini.",
+     "start": 61.104,
+     "end": 61.553
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "text": "Sekarang Bu Tini menagih uang kos.",
+   "start": 61.753,
+   "speechStart": 61.803,
+   "end": 64.106,
+   "words": [
+    {
+     "word": "Sekarang",
+     "start": 61.803,
+     "end": 62.362
+    },
+    {
+     "word": "Bu",
+     "start": 62.362,
+     "end": 62.557
+    },
+    {
+     "word": "Tini",
+     "start": 62.557,
+     "end": 62.92
+    },
+    {
+     "word": "menagih",
+     "start": 62.92,
+     "end": 63.463
+    },
+    {
+     "word": "uang",
+     "start": 63.463,
+     "end": 63.69
+    },
+    {
+     "word": "kos.",
+     "start": 63.69,
+     "end": 64.056
+    }
+   ]
+  }
+ ]
+}
