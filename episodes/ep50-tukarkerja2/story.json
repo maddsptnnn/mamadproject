@@ -1,0 +1,506 @@
+{
+ "title": "Kucing Jadi Walikota Kotaku! (Bagian 2)",
+ "format": "vertical",
+ "fps": 30,
+ "captions": false,
+ "mode": "narrator",
+ "render": {
+  "preset": "cpu-vivid"
+ },
+ "voice": {
+  "provider": "import",
+  "language": "id-ID",
+  "align": "none",
+  "paceWpm": [
+   150,
+   165
+  ]
+ },
+ "music": "audio/lofi-beat-loop.mp3",
+ "musicVolume": 0.11,
+ "sound": {
+  "bed": "city",
+  "music": -15
+ },
+ "keys": [
+  "kucing",
+  "walikota",
+  "stempel",
+  "peluit",
+  "lampu",
+  "bakso",
+  "daftar"
+ ],
+ "caption": {
+  "words": 1,
+  "y": 0.7
+ },
+ "places": [
+  {
+   "name": "interior balai kota, lalu montase lokasi kota cerah: pohon, rumah, lapangan bola, lampu jalan malam, warung, angkot",
+   "lines": [
+    "1-23"
+   ],
+   "build": "hand",
+   "models": [],
+   "why": "montase eskalasi tukar kerjaan, Visual QC dan referensi zaylento"
+  }
+ ],
+ "beats": [
+  {
+   "line": "Walikota baru kota gue: kucing oranye berdasi.",
+   "scene": "tukarkerja2",
+   "style": "town",
+   "actions": [
+    {
+     "label": "a1",
+     "word": "walikota"
+    },
+    {
+     "label": "a2",
+     "word": "kucing"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "cat_meow",
+     "at": "kucing"
+    }
+   ]
+  },
+  {
+   "line": "Dia menstempel surat tugas gue pakai telapak kakinya.",
+   "scene": "tukarkerja2",
+   "style": "town",
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menstempel"
+    },
+    {
+     "label": "a2",
+     "word": "telapak"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "menstempel"
+    }
+   ]
+  },
+  {
+   "line": "Capnya resmi, ada tanda tangan cakarnya.",
+   "scene": "tukarkerja2",
+   "style": "town",
+   "actions": [
+    {
+     "label": "a1",
+     "word": "resmi"
+    },
+    {
+     "label": "a2",
+     "word": "cakarnya"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "resmi"
+    }
+   ]
+  },
+  {
+   "line": "Karena cuma gue belum tukar, gue kena tugas khusus.",
+   "scene": "tukarkerja2",
+   "style": "town",
+   "actions": [
+    {
+     "label": "a1",
+     "word": "tukar"
+    },
+    {
+     "label": "a2",
+     "word": "khusus"
+    }
+   ]
+  },
+  {
+   "line": "Mengisi semua pekerjaan kosong bergiliran seharian.",
+   "scene": "tukarkerja2",
+   "style": "town",
+   "actions": [
+    {
+     "label": "a1",
+     "word": "pekerjaan"
+    },
+    {
+     "label": "a2",
+     "word": "seharian"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "bergiliran"
+    }
+   ]
+  },
+  {
+   "line": "Pagi, gue pemadam kebakaran bertopi merah raksasa.",
+   "scene": "tukarkerja2",
+   "style": "town",
+   "actions": [
+    {
+     "label": "a1",
+     "word": "pagi"
+    },
+    {
+     "label": "a2",
+     "word": "pemadam"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "car_horn",
+     "at": "pemadam"
+    }
+   ]
+  },
+  {
+   "line": "Gue menyiram pohon kepanasan sampai segar lagi.",
+   "scene": "tukarkerja2",
+   "style": "town",
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menyiram"
+    },
+    {
+     "label": "a2",
+     "word": "segar"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "splash",
+     "at": "menyiram"
+    }
+   ]
+  },
+  {
+   "line": "Siang, gue tukang pos membawa tas sekarung.",
+   "scene": "tukarkerja2",
+   "style": "town",
+   "actions": [
+    {
+     "label": "a1",
+     "word": "siang"
+    },
+    {
+     "label": "a2",
+     "word": "pos"
+    }
+   ]
+  },
+  {
+   "line": "Surat pertama ke rumah gue, tanda tangan sendiri.",
+   "scene": "tukarkerja2",
+   "style": "town",
+   "actions": [
+    {
+     "label": "a1",
+     "word": "surat"
+    },
+    {
+     "label": "a2",
+     "word": "sendiri"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "sendiri"
+    }
+   ]
+  },
+  {
+   "line": "Sore, gue wasit bola kampung berpeluit mengkilap.",
+   "scene": "tukarkerja2",
+   "style": "town",
+   "actions": [
+    {
+     "label": "a1",
+     "word": "sore"
+    },
+    {
+     "label": "a2",
+     "word": "wasit"
+    }
+   ]
+  },
+  {
+   "line": "Gue meniup peluit ke kucing masuk lapangan.",
+   "scene": "tukarkerja2",
+   "style": "town",
+   "actions": [
+    {
+     "label": "a1",
+     "word": "meniup"
+    },
+    {
+     "label": "a2",
+     "word": "kucing"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "police_whistle",
+     "at": "peluit"
+    },
+    {
+     "sound": "cat_meow",
+     "at": "kucing"
+    }
+   ]
+  },
+  {
+   "line": "Malam, gue penjaga lampu membawa tangga panjang.",
+   "scene": "tukarkerja2",
+   "style": "town",
+   "actions": [
+    {
+     "label": "a1",
+     "word": "malam"
+    },
+    {
+     "label": "a2",
+     "word": "tangga"
+    }
+   ]
+  },
+  {
+   "line": "Gue menyalakan lampu kota satu-satu sampai terang.",
+   "scene": "tukarkerja2",
+   "style": "town",
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menyalakan"
+    },
+    {
+     "label": "a2",
+     "word": "terang"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "terang"
+    }
+   ]
+  },
+  {
+   "line": "Anehnya kota justru makin rapi sendiri.",
+   "scene": "tukarkerja2",
+   "style": "town",
+   "actions": [
+    {
+     "label": "a1",
+     "word": "anehnya"
+    },
+    {
+     "label": "a2",
+     "word": "rapi"
+    }
+   ]
+  },
+  {
+   "line": "Bakso dokter menyembuhkan lapar satu kampung.",
+   "scene": "tukarkerja2",
+   "style": "town",
+   "actions": [
+    {
+     "label": "a1",
+     "word": "bakso"
+    },
+    {
+     "label": "a2",
+     "word": "lapar"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "menyembuhkan"
+    }
+   ]
+  },
+  {
+   "line": "Penumpang angkot guru hafal perkalian sebelum sampai.",
+   "scene": "tukarkerja2",
+   "style": "town",
+   "actions": [
+    {
+     "label": "a1",
+     "word": "angkot"
+    },
+    {
+     "label": "a2",
+     "word": "perkalian"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "car_horn",
+     "at": "angkot"
+    }
+   ]
+  },
+  {
+   "line": "Pasien Bu Tini pulang bawa resep sambal.",
+   "scene": "tukarkerja2",
+   "style": "town",
+   "actions": [
+    {
+     "label": "a1",
+     "word": "pasien"
+    },
+    {
+     "label": "a2",
+     "word": "sambal"
+    }
+   ]
+  },
+  {
+   "line": "Gue kelelahan, seragam bertumpuk berlapis-lapis.",
+   "scene": "tukarkerja2",
+   "style": "town",
+   "actions": [
+    {
+     "label": "a1",
+     "word": "kelelahan"
+    },
+    {
+     "label": "a2",
+     "word": "bertumpuk"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "bertumpuk"
+    }
+   ]
+  },
+  {
+   "line": "Warga berterima kasih sambil bertepuk tangan.",
+   "scene": "tukarkerja2",
+   "style": "town",
+   "actions": [
+    {
+     "label": "a1",
+     "word": "berterima"
+    },
+    {
+     "label": "a2",
+     "word": "bertepuk"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "crowd_cheer",
+     "at": "bertepuk"
+    }
+   ]
+  },
+  {
+   "line": "Walikota kucing menstempel surat terakhir, warga bersorak meriah.",
+   "scene": "tukarkerja2",
+   "style": "town",
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menstempel"
+    },
+    {
+     "label": "a2",
+     "word": "bersorak"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "menstempel"
+    },
+    {
+     "sound": "crowd_cheer",
+     "at": "bersorak"
+    }
+   ]
+  },
+  {
+   "line": "Isinya: gue diangkat jadi walikota besok pagi!",
+   "scene": "tukarkerja2",
+   "style": "town",
+   "actions": [
+    {
+     "label": "a1",
+     "word": "diangkat"
+    },
+    {
+     "label": "a2",
+     "word": "walikota"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "walikota"
+    }
+   ]
+  },
+  {
+   "line": "Di laci mejanya ada daftar tukar kerjaan sekota.",
+   "scene": "tukarkerja2",
+   "style": "town",
+   "actions": [
+    {
+     "label": "a1",
+     "word": "laci"
+    },
+    {
+     "label": "a2",
+     "word": "daftar"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "laci"
+    }
+   ]
+  },
+  {
+   "line": "Tulisan tangannya... tulisan gue. Kapan gue menulis ini?",
+   "scene": "tukarkerja2",
+   "style": "town",
+   "actions": [
+    {
+     "label": "a1",
+     "word": "tulisan"
+    },
+    {
+     "label": "a2",
+     "word": "kapan"
+    }
+   ],
+   "sfx": [
+    {
+     "sound": "cat_meow",
+     "at": "kapan"
+    }
+   ]
+  }
+ ]
+}
