@@ -410,7 +410,7 @@ export default {
       put(S.angkot,6.8-bp*2.2,0,0.6,0,0.8)
       S.angkot.userData.wheels.forEach(w=>{w.rotation.z=-t*3})
       show(S.sinta,-3.4,0,5.2,18,F(n,['oh','determined','smile'])); gest(S.sinta,16)
-      show(S.budi,0.6,0,5.8,-14,F(n,['smile','happy','smile'])); point(S.budi,-20)
+      show(S.budi,1.9,0,7.2,-14,F(n,['smile','happy','smile'])); point(S.budi,-20)
       show(S.mamad,-8.8,0,7.4,16,F(n,['oh','shock','oh'])); gest(S.mamad,14)
       wide(1)
     }else if(k===7){put(S.kota,0,0,0); put(S.signKoki,0,15.6,-4)
