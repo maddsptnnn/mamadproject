@@ -1,0 +1,482 @@
+{
+ "title": "Semua Orang di Kotaku Tukar Kerjaan! (Bagian 1)",
+ "format": "vertical",
+ "fps": 30,
+ "captions": false,
+ "mode": "narrator",
+ "render": {
+  "preset": "cpu-vivid"
+ },
+ "voice": {
+  "provider": "import",
+  "language": "id-ID",
+  "align": "none",
+  "paceWpm": [
+   150,
+   165
+  ]
+ },
+ "music": "audio/lofi-beat-loop.mp3",
+ "musicVolume": 0.11,
+ "sound": {
+  "bed": "city",
+  "music": -15
+ },
+ "keys": [
+  "tukar",
+  "pekerjaan",
+  "bakso",
+  "stetoskop",
+  "klakson",
+  "walikota",
+  "kucing"
+ ],
+ "caption": {
+  "words": 1,
+  "y": 0.7
+ },
+ "places": [
+  {
+   "name": "interior warung, kelas, pos satpam, dapur, balai kota padat + plaza kota cerah",
+   "lines": [
+    "1-23"
+   ],
+   "build": "hand",
+   "models": [],
+   "why": "tur penemuan tukar kerjaan, Visual QC dan referensi zaylento"
+  }
+ ],
+ "beats": [
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Pagi"
+    },
+    {
+     "label": "a2",
+     "word": "tukar"
+    }
+   ],
+   "line": "Pagi ini semua orang kotaku tukar pekerjaan.",
+   "scene": "tukarkerja",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "tukar"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "cuma"
+    },
+    {
+     "label": "a2",
+     "word": "aneh"
+    }
+   ],
+   "line": "Dan cuma gue yang sadar ini aneh.",
+   "scene": "tukarkerja",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "memakai"
+    },
+    {
+     "label": "a2",
+     "word": "warung"
+    }
+   ],
+   "line": "Bu Tini memakai jas dokter di warung.",
+   "scene": "tukarkerja",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "memeriksa"
+    },
+    {
+     "label": "a2",
+     "word": "stetoskop"
+    }
+   ],
+   "line": "Dia memeriksa semangkuk bakso pakai stetoskop.",
+   "scene": "tukarkerja",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "stetoskop"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Diagnosisnya"
+    },
+    {
+     "label": "a2",
+     "word": "sambal"
+    }
+   ],
+   "line": "Diagnosisnya serius, bakso ini kurang sambal.",
+   "scene": "tukarkerja",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "sambal"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Dokter"
+    },
+    {
+     "label": "a2",
+     "word": "bakso"
+    }
+   ],
+   "line": "Dokter kota jadi tukang bakso sekarang.",
+   "scene": "tukarkerja",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menulis"
+    },
+    {
+     "label": "a2",
+     "word": "menyajikan"
+    }
+   ],
+   "line": "Dia menulis resep, lalu menyajikan bakso.",
+   "scene": "tukarkerja",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "click",
+     "at": "menulis"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "obat"
+    },
+    {
+     "label": "a2",
+     "word": "antre"
+    }
+   ],
+   "line": "Bakso itu obat, pasien antre sembuh laparnya.",
+   "scene": "tukarkerja",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "obat"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Sopir"
+    },
+    {
+     "label": "a2",
+     "word": "guru"
+    }
+   ],
+   "line": "Sopir angkot jadi guru di kelas.",
+   "scene": "tukarkerja",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Klaksonnya"
+    },
+    {
+     "label": "a2",
+     "word": "bel"
+    }
+   ],
+   "line": "Klaksonnya jadi bel masuk sekolah pagi ini.",
+   "scene": "tukarkerja",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "car_horn",
+     "at": "Klaksonnya"
+    },
+    {
+     "sound": "ting",
+     "at": "bel"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "berbaris"
+    },
+    {
+     "label": "a2",
+     "word": "penumpang"
+    }
+   ],
+   "line": "Murid berbaris rapi seperti penumpang angkot.",
+   "scene": "tukarkerja",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "guru"
+    },
+    {
+     "label": "a2",
+     "word": "sopir"
+    }
+   ],
+   "line": "Sebaliknya, guru jadi sopir angkot kota.",
+   "scene": "tukarkerja",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "mengajar"
+    },
+    {
+     "label": "a2",
+     "word": "menyetir"
+    }
+   ],
+   "line": "Dia mengajar perkalian sambil menyetir pelan.",
+   "scene": "tukarkerja",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "click",
+     "at": "perkalian"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menjawab"
+    },
+    {
+     "label": "a2",
+     "word": "enam"
+    }
+   ],
+   "line": "Penumpang menjawab kompak, dua kali tiga enam.",
+   "scene": "tukarkerja",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "group_laugh",
+     "at": "kompak"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Satpam"
+    },
+    {
+     "label": "a2",
+     "word": "koki"
+    }
+   ],
+   "line": "Satpam jadi koki bertopi koki tinggi.",
+   "scene": "tukarkerja",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "mengaduk"
+    },
+    {
+     "label": "a2",
+     "word": "berjaga"
+    }
+   ],
+   "line": "Dia mengaduk panci besar sambil berjaga.",
+   "scene": "tukarkerja",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "mengaduk"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "memeriksa"
+    },
+    {
+     "label": "a2",
+     "word": "sendok"
+    }
+   ],
+   "line": "Koki jadi satpam memeriksa tamu pakai sendok sayur.",
+   "scene": "tukarkerja",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "click",
+     "at": "sendok"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "merasa"
+    },
+    {
+     "label": "a2",
+     "word": "dulu"
+    }
+   ],
+   "line": "Semua merasa itu pekerjaannya sejak dulu.",
+   "scene": "tukarkerja",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Foto"
+    },
+    {
+     "label": "a2",
+     "word": "berubah"
+    }
+   ],
+   "line": "Foto dinding ikut berubah mengikuti pekerjaan baru.",
+   "scene": "tukarkerja",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "berubah"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "tanya"
+    },
+    {
+     "label": "a2",
+     "word": "bingung"
+    }
+   ],
+   "line": "Gue tanya warga, mereka bingung gue heran.",
+   "scene": "tukarkerja",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Papan"
+    },
+    {
+     "label": "a2",
+     "word": "tukar"
+    }
+   ],
+   "line": "Papan plaza berbunyi, hari tukar kerjaan.",
+   "scene": "tukarkerja",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "ting",
+     "at": "berbunyi"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menoleh"
+    },
+    {
+     "label": "a2",
+     "word": "walikota"
+    }
+   ],
+   "line": "Semua menoleh, yang belum tukar menghadap walikota.",
+   "scene": "tukarkerja",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Kucing"
+    },
+    {
+     "label": "a2",
+     "word": "stempelnya"
+    }
+   ],
+   "line": "Kucing oranye berdasi jadi walikota, stempelnya menunggu, kerjaan apa buat gue?",
+   "scene": "tukarkerja",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "cat_meow",
+     "at": "Kucing"
+    },
+    {
+     "sound": "thud_big",
+     "at": "stempelnya"
+    }
+   ]
+  }
+ ]
+}
