@@ -1,0 +1,1019 @@
+{
+ "provider": "imported-lines",
+ "voice": "23 per-line files",
+ "duration": 65.606,
+ "lines": [
+  {
+   "index": 0,
+   "text": "Walikota baru kota gue: kucing oranye berdasi.",
+   "start": 0,
+   "speechStart": 0.05,
+   "end": 2.732,
+   "words": [
+    {
+     "word": "Walikota",
+     "start": 0.05,
+     "end": 0.598
+    },
+    {
+     "word": "baru",
+     "start": 0.598,
+     "end": 0.883
+    },
+    {
+     "word": "kota",
+     "start": 0.883,
+     "end": 1.169
+    },
+    {
+     "word": "gue:",
+     "start": 1.169,
+     "end": 1.404
+    },
+    {
+     "word": "kucing",
+     "start": 1.404,
+     "end": 1.714
+    },
+    {
+     "word": "oranye",
+     "start": 1.714,
+     "end": 2.13
+    },
+    {
+     "word": "berdasi.",
+     "start": 2.13,
+     "end": 2.682
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "text": "Dia menstempel surat tugas gue pakai telapak kakinya.",
+   "start": 2.882,
+   "speechStart": 2.932,
+   "end": 5.548,
+   "words": [
+    {
+     "word": "Dia",
+     "start": 2.932,
+     "end": 3.092
+    },
+    {
+     "word": "menstempel",
+     "start": 3.092,
+     "end": 3.538
+    },
+    {
+     "word": "surat",
+     "start": 3.538,
+     "end": 3.824
+    },
+    {
+     "word": "tugas",
+     "start": 3.824,
+     "end": 4.11
+    },
+    {
+     "word": "gue",
+     "start": 4.11,
+     "end": 4.27
+    },
+    {
+     "word": "pakai",
+     "start": 4.27,
+     "end": 4.556
+    },
+    {
+     "word": "telapak",
+     "start": 4.556,
+     "end": 4.968
+    },
+    {
+     "word": "kakinya.",
+     "start": 4.968,
+     "end": 5.498
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Capnya resmi, ada tanda tangan cakarnya.",
+   "start": 5.698,
+   "speechStart": 5.748,
+   "end": 7.93,
+   "words": [
+    {
+     "word": "Capnya",
+     "start": 5.748,
+     "end": 6.06
+    },
+    {
+     "word": "resmi,",
+     "start": 6.06,
+     "end": 6.428
+    },
+    {
+     "word": "ada",
+     "start": 6.428,
+     "end": 6.703
+    },
+    {
+     "word": "tanda",
+     "start": 6.703,
+     "end": 7.003
+    },
+    {
+     "word": "tangan",
+     "start": 7.003,
+     "end": 7.314
+    },
+    {
+     "word": "cakarnya.",
+     "start": 7.314,
+     "end": 7.88
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Karena cuma gue belum tukar, gue kena tugas khusus.",
+   "start": 8.08,
+   "speechStart": 8.13,
+   "end": 10.733,
+   "words": [
+    {
+     "word": "Karena",
+     "start": 8.13,
+     "end": 8.522
+    },
+    {
+     "word": "cuma",
+     "start": 8.522,
+     "end": 8.791
+    },
+    {
+     "word": "gue",
+     "start": 8.791,
+     "end": 8.947
+    },
+    {
+     "word": "belum",
+     "start": 8.947,
+     "end": 9.227
+    },
+    {
+     "word": "tukar,",
+     "start": 9.227,
+     "end": 9.572
+    },
+    {
+     "word": "gue",
+     "start": 9.572,
+     "end": 9.728
+    },
+    {
+     "word": "kena",
+     "start": 9.728,
+     "end": 9.997
+    },
+    {
+     "word": "tugas",
+     "start": 9.997,
+     "end": 10.277
+    },
+    {
+     "word": "khusus.",
+     "start": 10.277,
+     "end": 10.683
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Mengisi semua pekerjaan kosong bergiliran seharian.",
+   "start": 10.883,
+   "speechStart": 10.933,
+   "end": 13.62,
+   "words": [
+    {
+     "word": "Mengisi",
+     "start": 10.933,
+     "end": 11.364
+    },
+    {
+     "word": "semua",
+     "start": 11.364,
+     "end": 11.663
+    },
+    {
+     "word": "pekerjaan",
+     "start": 11.663,
+     "end": 12.118
+    },
+    {
+     "word": "kosong",
+     "start": 12.118,
+     "end": 12.429
+    },
+    {
+     "word": "bergiliran",
+     "start": 12.429,
+     "end": 13.004
+    },
+    {
+     "word": "seharian.",
+     "start": 13.004,
+     "end": 13.57
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Pagi, gue pemadam kebakaran bertopi merah raksasa.",
+   "start": 13.77,
+   "speechStart": 13.82,
+   "end": 16.657,
+   "words": [
+    {
+     "word": "Pagi,",
+     "start": 13.82,
+     "end": 14.174
+    },
+    {
+     "word": "gue",
+     "start": 14.174,
+     "end": 14.341
+    },
+    {
+     "word": "pemadam",
+     "start": 14.341,
+     "end": 14.769
+    },
+    {
+     "word": "kebakaran",
+     "start": 14.769,
+     "end": 15.329
+    },
+    {
+     "word": "bertopi",
+     "start": 15.329,
+     "end": 15.758
+    },
+    {
+     "word": "merah",
+     "start": 15.758,
+     "end": 16.056
+    },
+    {
+     "word": "raksasa.",
+     "start": 16.056,
+     "end": 16.607
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Gue menyiram pohon kepanasan sampai segar lagi.",
+   "start": 16.807,
+   "speechStart": 16.857,
+   "end": 19.488,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 16.857,
+     "end": 17.03
+    },
+    {
+     "word": "menyiram",
+     "start": 17.03,
+     "end": 17.489
+    },
+    {
+     "word": "pohon",
+     "start": 17.489,
+     "end": 17.799
+    },
+    {
+     "word": "kepanasan",
+     "start": 17.799,
+     "end": 18.381
+    },
+    {
+     "word": "sampai",
+     "start": 18.381,
+     "end": 18.704
+    },
+    {
+     "word": "segar",
+     "start": 18.704,
+     "end": 19.014
+    },
+    {
+     "word": "lagi.",
+     "start": 19.014,
+     "end": 19.438
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Siang, gue tukang pos membawa tas sekarung.",
+   "start": 19.638,
+   "speechStart": 19.688,
+   "end": 22.229,
+   "words": [
+    {
+     "word": "Siang,",
+     "start": 19.688,
+     "end": 20.002
+    },
+    {
+     "word": "gue",
+     "start": 20.002,
+     "end": 20.203
+    },
+    {
+     "word": "tukang",
+     "start": 20.203,
+     "end": 20.578
+    },
+    {
+     "word": "pos",
+     "start": 20.578,
+     "end": 20.779
+    },
+    {
+     "word": "membawa",
+     "start": 20.779,
+     "end": 21.297
+    },
+    {
+     "word": "tas",
+     "start": 21.297,
+     "end": 21.498
+    },
+    {
+     "word": "sekarung.",
+     "start": 21.498,
+     "end": 22.179
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Surat pertama ke rumah gue, tanda tangan sendiri.",
+   "start": 22.379,
+   "speechStart": 22.429,
+   "end": 24.583,
+   "words": [
+    {
+     "word": "Surat",
+     "start": 22.429,
+     "end": 22.673
+    },
+    {
+     "word": "pertama",
+     "start": 22.673,
+     "end": 23.023
+    },
+    {
+     "word": "ke",
+     "start": 23.023,
+     "end": 23.149
+    },
+    {
+     "word": "rumah",
+     "start": 23.149,
+     "end": 23.393
+    },
+    {
+     "word": "gue,",
+     "start": 23.393,
+     "end": 23.585
+    },
+    {
+     "word": "tanda",
+     "start": 23.585,
+     "end": 23.829
+    },
+    {
+     "word": "tangan",
+     "start": 23.829,
+     "end": 24.082
+    },
+    {
+     "word": "sendiri.",
+     "start": 24.082,
+     "end": 24.533
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Sore, gue wasit bola kampung berpeluit mengkilap.",
+   "start": 24.733,
+   "speechStart": 24.783,
+   "end": 27.406,
+   "words": [
+    {
+     "word": "Sore,",
+     "start": 24.783,
+     "end": 25.155
+    },
+    {
+     "word": "gue",
+     "start": 25.155,
+     "end": 25.329
+    },
+    {
+     "word": "wasit",
+     "start": 25.329,
+     "end": 25.641
+    },
+    {
+     "word": "bola",
+     "start": 25.641,
+     "end": 25.941
+    },
+    {
+     "word": "kampung",
+     "start": 25.941,
+     "end": 26.278
+    },
+    {
+     "word": "berpeluit",
+     "start": 26.278,
+     "end": 26.753
+    },
+    {
+     "word": "mengkilap.",
+     "start": 26.753,
+     "end": 27.356
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Gue meniup peluit ke kucing masuk lapangan.",
+   "start": 27.556,
+   "speechStart": 27.606,
+   "end": 30.046,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 27.606,
+     "end": 27.795
+    },
+    {
+     "word": "meniup",
+     "start": 27.795,
+     "end": 28.145
+    },
+    {
+     "word": "peluit",
+     "start": 28.145,
+     "end": 28.496
+    },
+    {
+     "word": "ke",
+     "start": 28.496,
+     "end": 28.671
+    },
+    {
+     "word": "kucing",
+     "start": 28.671,
+     "end": 29.021
+    },
+    {
+     "word": "masuk",
+     "start": 29.021,
+     "end": 29.358
+    },
+    {
+     "word": "lapangan.",
+     "start": 29.358,
+     "end": 29.996
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Malam, gue penjaga lampu membawa tangga panjang.",
+   "start": 30.196,
+   "speechStart": 30.246,
+   "end": 32.989,
+   "words": [
+    {
+     "word": "Malam,",
+     "start": 30.246,
+     "end": 30.65
+    },
+    {
+     "word": "gue",
+     "start": 30.65,
+     "end": 30.834
+    },
+    {
+     "word": "penjaga",
+     "start": 30.834,
+     "end": 31.307
+    },
+    {
+     "word": "lampu",
+     "start": 31.307,
+     "end": 31.635
+    },
+    {
+     "word": "membawa",
+     "start": 31.635,
+     "end": 32.108
+    },
+    {
+     "word": "tangga",
+     "start": 32.108,
+     "end": 32.449
+    },
+    {
+     "word": "panjang.",
+     "start": 32.449,
+     "end": 32.939
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Gue menyalakan lampu kota satu-satu sampai terang.",
+   "start": 33.139,
+   "speechStart": 33.189,
+   "end": 35.622,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 33.189,
+     "end": 33.34
+    },
+    {
+     "word": "menyalakan",
+     "start": 33.34,
+     "end": 33.86
+    },
+    {
+     "word": "lampu",
+     "start": 33.86,
+     "end": 34.13
+    },
+    {
+     "word": "kota",
+     "start": 34.13,
+     "end": 34.39
+    },
+    {
+     "word": "satu-satu",
+     "start": 34.39,
+     "end": 34.898
+    },
+    {
+     "word": "sampai",
+     "start": 34.898,
+     "end": 35.179
+    },
+    {
+     "word": "terang.",
+     "start": 35.179,
+     "end": 35.572
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Anehnya kota justru makin rapi sendiri.",
+   "start": 35.772,
+   "speechStart": 35.822,
+   "end": 38.004,
+   "words": [
+    {
+     "word": "Anehnya",
+     "start": 35.822,
+     "end": 36.245
+    },
+    {
+     "word": "kota",
+     "start": 36.245,
+     "end": 36.528
+    },
+    {
+     "word": "justru",
+     "start": 36.528,
+     "end": 36.834
+    },
+    {
+     "word": "makin",
+     "start": 36.834,
+     "end": 37.128
+    },
+    {
+     "word": "rapi",
+     "start": 37.128,
+     "end": 37.41
+    },
+    {
+     "word": "sendiri.",
+     "start": 37.41,
+     "end": 37.954
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Bakso dokter menyembuhkan lapar satu kampung.",
+   "start": 38.154,
+   "speechStart": 38.204,
+   "end": 40.727,
+   "words": [
+    {
+     "word": "Bakso",
+     "start": 38.204,
+     "end": 38.538
+    },
+    {
+     "word": "dokter",
+     "start": 38.538,
+     "end": 38.885
+    },
+    {
+     "word": "menyembuhkan",
+     "start": 38.885,
+     "end": 39.526
+    },
+    {
+     "word": "lapar",
+     "start": 39.526,
+     "end": 39.859
+    },
+    {
+     "word": "satu",
+     "start": 39.859,
+     "end": 40.179
+    },
+    {
+     "word": "kampung.",
+     "start": 40.179,
+     "end": 40.677
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Penumpang angkot guru hafal perkalian sebelum sampai.",
+   "start": 40.877,
+   "speechStart": 40.927,
+   "end": 43.41,
+   "words": [
+    {
+     "word": "Penumpang",
+     "start": 40.927,
+     "end": 41.341
+    },
+    {
+     "word": "angkot",
+     "start": 41.341,
+     "end": 41.624
+    },
+    {
+     "word": "guru",
+     "start": 41.624,
+     "end": 41.886
+    },
+    {
+     "word": "hafal",
+     "start": 41.886,
+     "end": 42.158
+    },
+    {
+     "word": "perkalian",
+     "start": 42.158,
+     "end": 42.572
+    },
+    {
+     "word": "sebelum",
+     "start": 42.572,
+     "end": 42.965
+    },
+    {
+     "word": "sampai.",
+     "start": 42.965,
+     "end": 43.36
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Pasien Bu Tini pulang bawa resep sambal.",
+   "start": 43.56,
+   "speechStart": 43.61,
+   "end": 46.058,
+   "words": [
+    {
+     "word": "Pasien",
+     "start": 43.61,
+     "end": 43.968
+    },
+    {
+     "word": "Bu",
+     "start": 43.968,
+     "end": 44.146
+    },
+    {
+     "word": "Tini",
+     "start": 44.146,
+     "end": 44.476
+    },
+    {
+     "word": "pulang",
+     "start": 44.476,
+     "end": 44.834
+    },
+    {
+     "word": "bawa",
+     "start": 44.834,
+     "end": 45.164
+    },
+    {
+     "word": "resep",
+     "start": 45.164,
+     "end": 45.508
+    },
+    {
+     "word": "sambal.",
+     "start": 45.508,
+     "end": 46.008
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Gue kelelahan, seragam bertumpuk berlapis-lapis.",
+   "start": 46.208,
+   "speechStart": 46.258,
+   "end": 48.762,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 46.258,
+     "end": 46.423
+    },
+    {
+     "word": "kelelahan,",
+     "start": 46.423,
+     "end": 47.049
+    },
+    {
+     "word": "seragam",
+     "start": 47.049,
+     "end": 47.476
+    },
+    {
+     "word": "bertumpuk",
+     "start": 47.476,
+     "end": 47.926
+    },
+    {
+     "word": "berlapis-lapis.",
+     "start": 47.926,
+     "end": 48.712
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "text": "Warga berterima kasih sambil bertepuk tangan.",
+   "start": 48.912,
+   "speechStart": 48.962,
+   "end": 51.369,
+   "words": [
+    {
+     "word": "Warga",
+     "start": 48.962,
+     "end": 49.262
+    },
+    {
+     "word": "berterima",
+     "start": 49.262,
+     "end": 49.827
+    },
+    {
+     "word": "kasih",
+     "start": 49.827,
+     "end": 50.127
+    },
+    {
+     "word": "sambil",
+     "start": 50.127,
+     "end": 50.439
+    },
+    {
+     "word": "bertepuk",
+     "start": 50.439,
+     "end": 50.884
+    },
+    {
+     "word": "tangan.",
+     "start": 50.884,
+     "end": 51.319
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "text": "Walikota kucing menstempel surat terakhir, warga bersorak meriah.",
+   "start": 51.519,
+   "speechStart": 51.569,
+   "end": 55.104,
+   "words": [
+    {
+     "word": "Walikota",
+     "start": 51.569,
+     "end": 52.148
+    },
+    {
+     "word": "kucing",
+     "start": 52.148,
+     "end": 52.475
+    },
+    {
+     "word": "menstempel",
+     "start": 52.475,
+     "end": 52.966
+    },
+    {
+     "word": "surat",
+     "start": 52.966,
+     "end": 53.28
+    },
+    {
+     "word": "terakhir,",
+     "start": 53.28,
+     "end": 53.818
+    },
+    {
+     "word": "warga",
+     "start": 53.818,
+     "end": 54.133
+    },
+    {
+     "word": "bersorak",
+     "start": 54.133,
+     "end": 54.598
+    },
+    {
+     "word": "meriah.",
+     "start": 54.598,
+     "end": 55.054
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "text": "Isinya: gue diangkat jadi walikota besok pagi!",
+   "start": 55.254,
+   "speechStart": 55.304,
+   "end": 58.403,
+   "words": [
+    {
+     "word": "Isinya:",
+     "start": 55.304,
+     "end": 55.891
+    },
+    {
+     "word": "gue",
+     "start": 55.891,
+     "end": 56.092
+    },
+    {
+     "word": "diangkat",
+     "start": 56.092,
+     "end": 56.495
+    },
+    {
+     "word": "jadi",
+     "start": 56.495,
+     "end": 56.84
+    },
+    {
+     "word": "walikota",
+     "start": 56.84,
+     "end": 57.501
+    },
+    {
+     "word": "besok",
+     "start": 57.501,
+     "end": 57.861
+    },
+    {
+     "word": "pagi!",
+     "start": 57.861,
+     "end": 58.353
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "text": "Di laci mejanya ada daftar tukar kerjaan sekota.",
+   "start": 58.553,
+   "speechStart": 58.603,
+   "end": 61.43,
+   "words": [
+    {
+     "word": "Di",
+     "start": 58.603,
+     "end": 58.768
+    },
+    {
+     "word": "laci",
+     "start": 58.768,
+     "end": 59.071
+    },
+    {
+     "word": "mejanya",
+     "start": 59.071,
+     "end": 59.528
+    },
+    {
+     "word": "ada",
+     "start": 59.528,
+     "end": 59.819
+    },
+    {
+     "word": "daftar",
+     "start": 59.819,
+     "end": 60.148
+    },
+    {
+     "word": "tukar",
+     "start": 60.148,
+     "end": 60.465
+    },
+    {
+     "word": "kerjaan",
+     "start": 60.465,
+     "end": 60.807
+    },
+    {
+     "word": "sekota.",
+     "start": 60.807,
+     "end": 61.38
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "text": "Tulisan tangannya... tulisan gue. Kapan gue menulis ini?",
+   "start": 61.58,
+   "speechStart": 61.63,
+   "end": 65.006,
+   "words": [
+    {
+     "word": "Tulisan",
+     "start": 61.63,
+     "end": 62.104
+    },
+    {
+     "word": "tangannya...",
+     "start": 62.104,
+     "end": 62.739
+    },
+    {
+     "word": "tulisan",
+     "start": 62.739,
+     "end": 63.213
+    },
+    {
+     "word": "gue.",
+     "start": 63.213,
+     "end": 63.532
+    },
+    {
+     "word": "Kapan",
+     "start": 63.532,
+     "end": 63.861
+    },
+    {
+     "word": "gue",
+     "start": 63.861,
+     "end": 64.045
+    },
+    {
+     "word": "menulis",
+     "start": 64.045,
+     "end": 64.518
+    },
+    {
+     "word": "ini?",
+     "start": 64.518,
+     "end": 64.956
+    }
+   ]
+  }
+ ]
+}
