@@ -1,0 +1,994 @@
+{
+ "provider": "imported-lines",
+ "voice": "23 per-line files",
+ "duration": 63.744,
+ "lines": [
+  {
+   "index": 0,
+   "text": "Gue periksa daftar tukar pekerjaan itu.",
+   "start": 0,
+   "speechStart": 0.05,
+   "end": 2.342,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 0.05,
+     "end": 0.232
+    },
+    {
+     "word": "periksa",
+     "start": 0.232,
+     "end": 0.701
+    },
+    {
+     "word": "daftar",
+     "start": 0.701,
+     "end": 1.039
+    },
+    {
+     "word": "tukar",
+     "start": 1.039,
+     "end": 1.365
+    },
+    {
+     "word": "pekerjaan",
+     "start": 1.365,
+     "end": 1.86
+    },
+    {
+     "word": "itu.",
+     "start": 1.86,
+     "end": 2.292
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "text": "Ternyata semalam gue sendiri yang jadi panitianya.",
+   "start": 2.492,
+   "speechStart": 2.542,
+   "end": 5.064,
+   "words": [
+    {
+     "word": "Ternyata",
+     "start": 2.542,
+     "end": 2.96
+    },
+    {
+     "word": "semalam",
+     "start": 2.96,
+     "end": 3.365
+    },
+    {
+     "word": "gue",
+     "start": 3.365,
+     "end": 3.523
+    },
+    {
+     "word": "sendiri",
+     "start": 3.523,
+     "end": 3.929
+    },
+    {
+     "word": "yang",
+     "start": 3.929,
+     "end": 4.098
+    },
+    {
+     "word": "jadi",
+     "start": 4.098,
+     "end": 4.368
+    },
+    {
+     "word": "panitianya.",
+     "start": 4.368,
+     "end": 5.014
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Kota ini punya tradisi sepuluh tahun sekali.",
+   "start": 5.214,
+   "speechStart": 5.264,
+   "end": 7.688,
+   "words": [
+    {
+     "word": "Kota",
+     "start": 5.264,
+     "end": 5.529
+    },
+    {
+     "word": "ini",
+     "start": 5.529,
+     "end": 5.784
+    },
+    {
+     "word": "punya",
+     "start": 5.784,
+     "end": 6.061
+    },
+    {
+     "word": "tradisi",
+     "start": 6.061,
+     "end": 6.46
+    },
+    {
+     "word": "sepuluh",
+     "start": 6.46,
+     "end": 6.859
+    },
+    {
+     "word": "tahun",
+     "start": 6.859,
+     "end": 7.136
+    },
+    {
+     "word": "sekali.",
+     "start": 7.136,
+     "end": 7.638
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Namanya Hari Tukar Kerjaan, gue menulis daftarnya.",
+   "start": 7.838,
+   "speechStart": 7.888,
+   "end": 11.22,
+   "words": [
+    {
+     "word": "Namanya",
+     "start": 7.888,
+     "end": 8.435
+    },
+    {
+     "word": "Hari",
+     "start": 8.435,
+     "end": 8.799
+    },
+    {
+     "word": "Tukar",
+     "start": 8.799,
+     "end": 9.179
+    },
+    {
+     "word": "Kerjaan,",
+     "start": 9.179,
+     "end": 9.677
+    },
+    {
+     "word": "gue",
+     "start": 9.677,
+     "end": 9.89
+    },
+    {
+     "word": "menulis",
+     "start": 9.89,
+     "end": 10.437
+    },
+    {
+     "word": "daftarnya.",
+     "start": 10.437,
+     "end": 11.17
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Sambil mengantuk, semua warga gue tukar pekerjaannya.",
+   "start": 11.37,
+   "speechStart": 11.42,
+   "end": 14.305,
+   "words": [
+    {
+     "word": "Sambil",
+     "start": 11.42,
+     "end": 11.762
+    },
+    {
+     "word": "mengantuk,",
+     "start": 11.762,
+     "end": 12.336
+    },
+    {
+     "word": "semua",
+     "start": 12.336,
+     "end": 12.664
+    },
+    {
+     "word": "warga",
+     "start": 12.664,
+     "end": 12.992
+    },
+    {
+     "word": "gue",
+     "start": 12.992,
+     "end": 13.175
+    },
+    {
+     "word": "tukar",
+     "start": 13.175,
+     "end": 13.503
+    },
+    {
+     "word": "pekerjaannya.",
+     "start": 13.503,
+     "end": 14.255
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Bu Tini jadi dokter, dokter jaga warung.",
+   "start": 14.455,
+   "speechStart": 14.505,
+   "end": 17.112,
+   "words": [
+    {
+     "word": "Bu",
+     "start": 14.505,
+     "end": 14.69
+    },
+    {
+     "word": "Tini",
+     "start": 14.69,
+     "end": 15.033
+    },
+    {
+     "word": "jadi",
+     "start": 15.033,
+     "end": 15.375
+    },
+    {
+     "word": "dokter,",
+     "start": 15.375,
+     "end": 15.829
+    },
+    {
+     "word": "dokter",
+     "start": 15.829,
+     "end": 16.201
+    },
+    {
+     "word": "jaga",
+     "start": 16.201,
+     "end": 16.544
+    },
+    {
+     "word": "warung.",
+     "start": 16.544,
+     "end": 17.062
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Guru jadi sopir, sopir jadi guru.",
+   "start": 17.262,
+   "speechStart": 17.312,
+   "end": 19.461,
+   "words": [
+    {
+     "word": "Guru",
+     "start": 17.312,
+     "end": 17.623
+    },
+    {
+     "word": "jadi",
+     "start": 17.623,
+     "end": 17.934
+    },
+    {
+     "word": "sopir,",
+     "start": 17.934,
+     "end": 18.332
+    },
+    {
+     "word": "sopir",
+     "start": 18.332,
+     "end": 18.656
+    },
+    {
+     "word": "jadi",
+     "start": 18.656,
+     "end": 18.967
+    },
+    {
+     "word": "guru.",
+     "start": 18.967,
+     "end": 19.411
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Satpam jadi koki, koki jaga malam.",
+   "start": 19.611,
+   "speechStart": 19.661,
+   "end": 21.936,
+   "words": [
+    {
+     "word": "Satpam",
+     "start": 19.661,
+     "end": 20.016
+    },
+    {
+     "word": "jadi",
+     "start": 20.016,
+     "end": 20.343
+    },
+    {
+     "word": "koki,",
+     "start": 20.343,
+     "end": 20.75
+    },
+    {
+     "word": "koki",
+     "start": 20.75,
+     "end": 21.077
+    },
+    {
+     "word": "jaga",
+     "start": 21.077,
+     "end": 21.404
+    },
+    {
+     "word": "malam.",
+     "start": 21.404,
+     "end": 21.886
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Kucing oranye tidur di atas daftar itu.",
+   "start": 22.086,
+   "speechStart": 22.136,
+   "end": 24.367,
+   "words": [
+    {
+     "word": "Kucing",
+     "start": 22.136,
+     "end": 22.447
+    },
+    {
+     "word": "oranye",
+     "start": 22.447,
+     "end": 22.866
+    },
+    {
+     "word": "tidur",
+     "start": 22.866,
+     "end": 23.165
+    },
+    {
+     "word": "di",
+     "start": 23.165,
+     "end": 23.32
+    },
+    {
+     "word": "atas",
+     "start": 23.32,
+     "end": 23.608
+    },
+    {
+     "word": "daftar",
+     "start": 23.608,
+     "end": 23.919
+    },
+    {
+     "word": "itu.",
+     "start": 23.919,
+     "end": 24.317
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Namanya ikut tertulis jadi walikota kota ini.",
+   "start": 24.517,
+   "speechStart": 24.567,
+   "end": 27.121,
+   "words": [
+    {
+     "word": "Namanya",
+     "start": 24.567,
+     "end": 24.969
+    },
+    {
+     "word": "ikut",
+     "start": 24.969,
+     "end": 25.237
+    },
+    {
+     "word": "tertulis",
+     "start": 25.237,
+     "end": 25.65
+    },
+    {
+     "word": "jadi",
+     "start": 25.65,
+     "end": 25.918
+    },
+    {
+     "word": "walikota",
+     "start": 25.918,
+     "end": 26.432
+    },
+    {
+     "word": "kota",
+     "start": 26.432,
+     "end": 26.7
+    },
+    {
+     "word": "ini.",
+     "start": 26.7,
+     "end": 27.071
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Dan gue lupa menuliskan nama gue sendiri.",
+   "start": 27.271,
+   "speechStart": 27.321,
+   "end": 29.539,
+   "words": [
+    {
+     "word": "Dan",
+     "start": 27.321,
+     "end": 27.486
+    },
+    {
+     "word": "gue",
+     "start": 27.486,
+     "end": 27.65
+    },
+    {
+     "word": "lupa",
+     "start": 27.65,
+     "end": 27.933
+    },
+    {
+     "word": "menuliskan",
+     "start": 27.933,
+     "end": 28.498
+    },
+    {
+     "word": "nama",
+     "start": 28.498,
+     "end": 28.78
+    },
+    {
+     "word": "gue",
+     "start": 28.78,
+     "end": 28.945
+    },
+    {
+     "word": "sendiri.",
+     "start": 28.945,
+     "end": 29.489
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Makanya gue mengisi semua pekerjaan yang kosong.",
+   "start": 29.689,
+   "speechStart": 29.739,
+   "end": 32.239,
+   "words": [
+    {
+     "word": "Makanya",
+     "start": 29.739,
+     "end": 30.18
+    },
+    {
+     "word": "gue",
+     "start": 30.18,
+     "end": 30.351
+    },
+    {
+     "word": "mengisi",
+     "start": 30.351,
+     "end": 30.791
+    },
+    {
+     "word": "semua",
+     "start": 30.791,
+     "end": 31.097
+    },
+    {
+     "word": "pekerjaan",
+     "start": 31.097,
+     "end": 31.562
+    },
+    {
+     "word": "yang",
+     "start": 31.562,
+     "end": 31.745
+    },
+    {
+     "word": "kosong.",
+     "start": 31.745,
+     "end": 32.189
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Gue mau membatalkan semuanya, warga langsung menolak.",
+   "start": 32.389,
+   "speechStart": 32.439,
+   "end": 35.268,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 32.439,
+     "end": 32.617
+    },
+    {
+     "word": "mau",
+     "start": 32.617,
+     "end": 32.796
+    },
+    {
+     "word": "membatalkan",
+     "start": 32.796,
+     "end": 33.408
+    },
+    {
+     "word": "semuanya,",
+     "start": 33.408,
+     "end": 33.953
+    },
+    {
+     "word": "warga",
+     "start": 33.953,
+     "end": 34.271
+    },
+    {
+     "word": "langsung",
+     "start": 34.271,
+     "end": 34.629
+    },
+    {
+     "word": "menolak.",
+     "start": 34.629,
+     "end": 35.218
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Bu Tini belajar memeriksa dengan sangat teliti.",
+   "start": 35.418,
+   "speechStart": 35.468,
+   "end": 37.84,
+   "words": [
+    {
+     "word": "Bu",
+     "start": 35.468,
+     "end": 35.607
+    },
+    {
+     "word": "Tini",
+     "start": 35.607,
+     "end": 35.863
+    },
+    {
+     "word": "belajar",
+     "start": 35.863,
+     "end": 36.248
+    },
+    {
+     "word": "memeriksa",
+     "start": 36.248,
+     "end": 36.751
+    },
+    {
+     "word": "dengan",
+     "start": 36.751,
+     "end": 37.029
+    },
+    {
+     "word": "sangat",
+     "start": 37.029,
+     "end": 37.307
+    },
+    {
+     "word": "teliti.",
+     "start": 37.307,
+     "end": 37.79
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Dokter belajar melayani tanpa antrean yang panjang.",
+   "start": 37.99,
+   "speechStart": 38.04,
+   "end": 40.647,
+   "words": [
+    {
+     "word": "Dokter",
+     "start": 38.04,
+     "end": 38.354
+    },
+    {
+     "word": "belajar",
+     "start": 38.354,
+     "end": 38.787
+    },
+    {
+     "word": "melayani",
+     "start": 38.787,
+     "end": 39.341
+    },
+    {
+     "word": "tanpa",
+     "start": 39.341,
+     "end": 39.642
+    },
+    {
+     "word": "antrean",
+     "start": 39.642,
+     "end": 39.967
+    },
+    {
+     "word": "yang",
+     "start": 39.967,
+     "end": 40.148
+    },
+    {
+     "word": "panjang.",
+     "start": 40.148,
+     "end": 40.597
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Guru, sopir, satpam, koki saling menghargai sekarang.",
+   "start": 40.797,
+   "speechStart": 40.847,
+   "end": 44.241,
+   "words": [
+    {
+     "word": "Guru,",
+     "start": 40.847,
+     "end": 41.282
+    },
+    {
+     "word": "sopir,",
+     "start": 41.282,
+     "end": 41.733
+    },
+    {
+     "word": "satpam,",
+     "start": 41.733,
+     "end": 42.197
+    },
+    {
+     "word": "koki",
+     "start": 42.197,
+     "end": 42.548
+    },
+    {
+     "word": "saling",
+     "start": 42.548,
+     "end": 42.929
+    },
+    {
+     "word": "menghargai",
+     "start": 42.929,
+     "end": 43.499
+    },
+    {
+     "word": "sekarang.",
+     "start": 43.499,
+     "end": 44.191
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Besok semua pekerjaan kembali seperti semula lagi.",
+   "start": 44.391,
+   "speechStart": 44.441,
+   "end": 46.998,
+   "words": [
+    {
+     "word": "Besok",
+     "start": 44.441,
+     "end": 44.714
+    },
+    {
+     "word": "semua",
+     "start": 44.714,
+     "end": 44.988
+    },
+    {
+     "word": "pekerjaan",
+     "start": 44.988,
+     "end": 45.404
+    },
+    {
+     "word": "kembali",
+     "start": 45.404,
+     "end": 45.797
+    },
+    {
+     "word": "seperti",
+     "start": 45.797,
+     "end": 46.191
+    },
+    {
+     "word": "semula",
+     "start": 46.191,
+     "end": 46.574
+    },
+    {
+     "word": "lagi.",
+     "start": 46.574,
+     "end": 46.948
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Tapi tiap warga membawa pulang satu pelajaran.",
+   "start": 47.148,
+   "speechStart": 47.198,
+   "end": 49.691,
+   "words": [
+    {
+     "word": "Tapi",
+     "start": 47.198,
+     "end": 47.481
+    },
+    {
+     "word": "tiap",
+     "start": 47.481,
+     "end": 47.658
+    },
+    {
+     "word": "warga",
+     "start": 47.658,
+     "end": 47.952
+    },
+    {
+     "word": "membawa",
+     "start": 47.952,
+     "end": 48.377
+    },
+    {
+     "word": "pulang",
+     "start": 48.377,
+     "end": 48.683
+    },
+    {
+     "word": "satu",
+     "start": 48.683,
+     "end": 48.966
+    },
+    {
+     "word": "pelajaran.",
+     "start": 48.966,
+     "end": 49.641
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "text": "Kucing itu menolak turun dari kursi walikota.",
+   "start": 49.841,
+   "speechStart": 49.891,
+   "end": 52.458,
+   "words": [
+    {
+     "word": "Kucing",
+     "start": 49.891,
+     "end": 50.195
+    },
+    {
+     "word": "itu",
+     "start": 50.195,
+     "end": 50.464
+    },
+    {
+     "word": "menolak",
+     "start": 50.464,
+     "end": 50.885
+    },
+    {
+     "word": "turun",
+     "start": 50.885,
+     "end": 51.177
+    },
+    {
+     "word": "dari",
+     "start": 51.177,
+     "end": 51.458
+    },
+    {
+     "word": "kursi",
+     "start": 51.458,
+     "end": 51.75
+    },
+    {
+     "word": "walikota.",
+     "start": 51.75,
+     "end": 52.408
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "text": "Dia jadi Walikota Urusan Tidur Siang resmi.",
+   "start": 52.608,
+   "speechStart": 52.658,
+   "end": 55.076,
+   "words": [
+    {
+     "word": "Dia",
+     "start": 52.658,
+     "end": 52.828
+    },
+    {
+     "word": "jadi",
+     "start": 52.828,
+     "end": 53.119
+    },
+    {
+     "word": "Walikota",
+     "start": 53.119,
+     "end": 53.677
+    },
+    {
+     "word": "Urusan",
+     "start": 53.677,
+     "end": 54.101
+    },
+    {
+     "word": "Tidur",
+     "start": 54.101,
+     "end": 54.404
+    },
+    {
+     "word": "Siang",
+     "start": 54.404,
+     "end": 54.599
+    },
+    {
+     "word": "resmi.",
+     "start": 54.599,
+     "end": 55.026
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "text": "Gue kembalikan papan nama pekerjaan satu-satu.",
+   "start": 55.226,
+   "speechStart": 55.276,
+   "end": 57.903,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 55.276,
+     "end": 55.451
+    },
+    {
+     "word": "kembalikan",
+     "start": 55.451,
+     "end": 56.051
+    },
+    {
+     "word": "papan",
+     "start": 56.051,
+     "end": 56.363
+    },
+    {
+     "word": "nama",
+     "start": 56.363,
+     "end": 56.662
+    },
+    {
+     "word": "pekerjaan",
+     "start": 56.662,
+     "end": 57.137
+    },
+    {
+     "word": "satu-satu.",
+     "start": 57.137,
+     "end": 57.853
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "text": "Besok paginya semua normal, warga antre berkas.",
+   "start": 58.053,
+   "speechStart": 58.103,
+   "end": 60.858,
+   "words": [
+    {
+     "word": "Besok",
+     "start": 58.103,
+     "end": 58.434
+    },
+    {
+     "word": "paginya",
+     "start": 58.434,
+     "end": 58.911
+    },
+    {
+     "word": "semua",
+     "start": 58.911,
+     "end": 59.243
+    },
+    {
+     "word": "normal,",
+     "start": 59.243,
+     "end": 59.664
+    },
+    {
+     "word": "warga",
+     "start": 59.664,
+     "end": 59.995
+    },
+    {
+     "word": "antre",
+     "start": 59.995,
+     "end": 60.327
+    },
+    {
+     "word": "berkas.",
+     "start": 60.327,
+     "end": 60.808
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "text": "Ternyata masa jabatan gue baru mulai.",
+   "start": 61.008,
+   "speechStart": 61.058,
+   "end": 63.144,
+   "words": [
+    {
+     "word": "Ternyata",
+     "start": 61.058,
+     "end": 61.5
+    },
+    {
+     "word": "masa",
+     "start": 61.5,
+     "end": 61.787
+    },
+    {
+     "word": "jabatan",
+     "start": 61.787,
+     "end": 62.218
+    },
+    {
+     "word": "gue",
+     "start": 62.218,
+     "end": 62.385
+    },
+    {
+     "word": "baru",
+     "start": 62.385,
+     "end": 62.672
+    },
+    {
+     "word": "mulai.",
+     "start": 62.672,
+     "end": 63.094
+    }
+   ]
+  }
+ ]
+}
