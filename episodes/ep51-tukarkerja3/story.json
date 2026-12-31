@@ -1,0 +1,515 @@
+{
+ "title": "Yang Menukar Kerjaan Ternyata... (Bagian 3)",
+ "format": "vertical",
+ "fps": 30,
+ "captions": false,
+ "mode": "narrator",
+ "render": {
+  "preset": "cpu-vivid"
+ },
+ "voice": {
+  "provider": "import",
+  "language": "id-ID",
+  "align": "none",
+  "paceWpm": [
+   150,
+   165
+  ]
+ },
+ "music": "audio/lofi-beat-loop.mp3",
+ "musicVolume": 0.11,
+ "sound": {
+  "bed": "city",
+  "music": -15
+ },
+ "keys": [
+  "daftar",
+  "panitia",
+  "tukar",
+  "walikota",
+  "kucing",
+  "jabatan"
+ ],
+ "caption": {
+  "words": 1,
+  "y": 0.7
+ },
+ "places": [
+  {
+   "name": "interior balai kota padat, lalu plaza kota dan kamar Mamad",
+   "lines": [
+    "1-23"
+   ],
+   "build": "hand",
+   "models": [],
+   "why": "payoff tukar kerjaan, Visual QC dan referensi zaylento"
+  }
+ ],
+ "beats": [
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "periksa"
+    },
+    {
+     "label": "a2",
+     "word": "daftar"
+    }
+   ],
+   "line": "Gue periksa daftar tukar pekerjaan itu.",
+   "scene": "tukarkerja3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "click",
+     "at": "periksa"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "semalam"
+    },
+    {
+     "label": "a2",
+     "word": "panitianya"
+    }
+   ],
+   "line": "Ternyata semalam gue sendiri yang jadi panitianya.",
+   "scene": "tukarkerja3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "panitianya"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "tradisi"
+    },
+    {
+     "label": "a2",
+     "word": "sepuluh"
+    }
+   ],
+   "line": "Kota ini punya tradisi sepuluh tahun sekali.",
+   "scene": "tukarkerja3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Tukar"
+    },
+    {
+     "label": "a2",
+     "word": "menulis"
+    }
+   ],
+   "line": "Namanya Hari Tukar Kerjaan, gue menulis daftarnya.",
+   "scene": "tukarkerja3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "menulis"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "mengantuk"
+    },
+    {
+     "label": "a2",
+     "word": "tukar"
+    }
+   ],
+   "line": "Sambil mengantuk, semua warga gue tukar pekerjaannya.",
+   "scene": "tukarkerja3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "tukar"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "dokter"
+    },
+    {
+     "label": "a2",
+     "word": "warung"
+    }
+   ],
+   "line": "Bu Tini jadi dokter, dokter jaga warung.",
+   "scene": "tukarkerja3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "warung"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "sopir"
+    },
+    {
+     "label": "a2",
+     "word": "guru"
+    }
+   ],
+   "line": "Guru jadi sopir, sopir jadi guru.",
+   "scene": "tukarkerja3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "sopir"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "koki"
+    },
+    {
+     "label": "a2",
+     "word": "malam"
+    }
+   ],
+   "line": "Satpam jadi koki, koki jaga malam.",
+   "scene": "tukarkerja3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "koki"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Kucing"
+    },
+    {
+     "label": "a2",
+     "word": "tidur"
+    }
+   ],
+   "line": "Kucing oranye tidur di atas daftar itu.",
+   "scene": "tukarkerja3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "cat_meow",
+     "at": "Kucing"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "tertulis"
+    },
+    {
+     "label": "a2",
+     "word": "walikota"
+    }
+   ],
+   "line": "Namanya ikut tertulis jadi walikota kota ini.",
+   "scene": "tukarkerja3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "walikota"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "lupa"
+    },
+    {
+     "label": "a2",
+     "word": "sendiri"
+    }
+   ],
+   "line": "Dan gue lupa menuliskan nama gue sendiri.",
+   "scene": "tukarkerja3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "lupa"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "mengisi"
+    },
+    {
+     "label": "a2",
+     "word": "kosong"
+    }
+   ],
+   "line": "Makanya gue mengisi semua pekerjaan yang kosong.",
+   "scene": "tukarkerja3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "mengisi"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "membatalkan"
+    },
+    {
+     "label": "a2",
+     "word": "menolak"
+    }
+   ],
+   "line": "Gue mau membatalkan semuanya, warga langsung menolak.",
+   "scene": "tukarkerja3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "menolak"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "belajar"
+    },
+    {
+     "label": "a2",
+     "word": "teliti"
+    }
+   ],
+   "line": "Bu Tini belajar memeriksa dengan sangat teliti.",
+   "scene": "tukarkerja3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "melayani"
+    },
+    {
+     "label": "a2",
+     "word": "antrean"
+    }
+   ],
+   "line": "Dokter belajar melayani tanpa antrean yang panjang.",
+   "scene": "tukarkerja3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "saling"
+    },
+    {
+     "label": "a2",
+     "word": "menghargai"
+    }
+   ],
+   "line": "Guru, sopir, satpam, koki saling menghargai sekarang.",
+   "scene": "tukarkerja3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "group_laugh",
+     "at": "menghargai"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "kembali"
+    },
+    {
+     "label": "a2",
+     "word": "semula"
+    }
+   ],
+   "line": "Besok semua pekerjaan kembali seperti semula lagi.",
+   "scene": "tukarkerja3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "kembali"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "membawa"
+    },
+    {
+     "label": "a2",
+     "word": "pelajaran"
+    }
+   ],
+   "line": "Tapi tiap warga membawa pulang satu pelajaran.",
+   "scene": "tukarkerja3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "pelajaran"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menolak"
+    },
+    {
+     "label": "a2",
+     "word": "kursi"
+    }
+   ],
+   "line": "Kucing itu menolak turun dari kursi walikota.",
+   "scene": "tukarkerja3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "cat_meow",
+     "at": "Kucing"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Tidur"
+    },
+    {
+     "label": "a2",
+     "word": "resmi"
+    }
+   ],
+   "line": "Dia jadi Walikota Urusan Tidur Siang resmi.",
+   "scene": "tukarkerja3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "resmi"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "kembalikan"
+    },
+    {
+     "label": "a2",
+     "word": "papan"
+    }
+   ],
+   "line": "Gue kembalikan papan nama pekerjaan satu-satu.",
+   "scene": "tukarkerja3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "click",
+     "at": "papan"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "normal"
+    },
+    {
+     "label": "a2",
+     "word": "antre"
+    }
+   ],
+   "line": "Besok paginya semua normal, warga antre berkas.",
+   "scene": "tukarkerja3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "antre"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "jabatan"
+    },
+    {
+     "label": "a2",
+     "word": "mulai"
+    }
+   ],
+   "line": "Ternyata masa jabatan gue baru mulai.",
+   "scene": "tukarkerja3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "mulai"
+    }
+   ]
+  }
+ ]
+}
