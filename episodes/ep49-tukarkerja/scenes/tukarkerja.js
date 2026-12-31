@@ -139,7 +139,7 @@ function mangkukBakso(){
     const b=new T.Mesh(new T.SphereGeometry(0.42,14,10),mat('#8a5a3a')); b.position.set(dx,1.28,dz); g.add(b)}
   for(let i=0;i<5;i++) box(g,0.5,0.12,0.16,'#57d977',-0.7+i*0.35,1.42,(i%2?0.35:-0.3))
   const steam=new T.Mesh(new T.SphereGeometry(0.5,12,10),new T.MeshBasicMaterial({color:'#ffffff',transparent:true,opacity:0.7}))
-  steam.scale.y=1.7; steam.position.set(0.3,2.3,0); g.add(steam)
+  steam.scale.set(0.6,1.0,0.6); steam.position.set(0.3,2.1,0); g.add(steam)
   box(g,3.6,0.28,3.6,'#3d8bfd',0,0.05,0)
   g.userData={carried:true,steam}; texturize(g); return g
 }
@@ -162,7 +162,7 @@ function gerobakBakso(){
   const soup=new T.Mesh(new T.CylinderGeometry(1.5,1.5,0.25,20),mat('#c96a2e')); soup.position.set(-2.4,7.9,0); g.add(soup)
   for(let i=0;i<3;i++){const b=new T.Mesh(new T.SphereGeometry(0.45,12,10),mat('#8a5a3a')); b.position.set(-3.1+i*0.8,8.15,(i%2?0.5:-0.4)); g.add(b)}
   const steam=new T.Mesh(new T.SphereGeometry(0.65,12,10),new T.MeshBasicMaterial({color:'#ffffff',transparent:true,opacity:0.7}))
-  steam.scale.y=1.8; steam.position.set(-2.4,9.3,0); g.add(steam)
+  steam.scale.set(0.65,1.1,0.65); steam.position.set(-2.4,9.0,0); g.add(steam)
   for(let i=0;i<4;i++){const jar=new T.Mesh(new T.CylinderGeometry(0.48,0.48,1.05,12),mat(['#e8392c','#f2c14e','#57d977','#ef5da8'][i])); jar.position.set(1.2+i*1.25,6.75,1.2); g.add(jar)}
   const bs=sign('BAKSO DOKTER',8.4,1.7,'#b03a2e','#ffe9a8',150); bs.position.set(0,2.2,2.5); g.add(bs)
   for(const dx of[-3.4,3.4]){const w=new T.Mesh(new T.CylinderGeometry(1.15,1.15,0.5,20),mat('#1c1e26')); w.rotation.x=Math.PI/2; w.position.set(dx,1.15,2.2); g.add(w)}
@@ -190,7 +190,7 @@ function panciBesar(){
   for(let i=0;i<7;i++){const a=i/7*Math.PI*2; const b=new T.Mesh(new T.SphereGeometry(0.42,12,10),mat(i%2?'#57d977':'#e8392c')); b.position.set(Math.cos(a)*1.8,3.72,Math.sin(a)*1.8); g.add(b)}
   for(const dx of[-3.5,3.5]) box(g,1.0,0.4,0.5,'#22242c',dx,2.9,0)
   const steam=new T.Mesh(new T.SphereGeometry(0.9,14,10),new T.MeshBasicMaterial({color:'#ffffff',transparent:true,opacity:0.65}))
-  steam.scale.y=1.9; steam.position.set(0.6,5.6,0); g.add(steam)
+  steam.scale.set(0.6,1.05,0.6); steam.position.set(0.6,5.2,0); g.add(steam)
   box(g,7.6,0.9,6.4,'#8a5a2e',0,-0.45,0)
   for(let i=0;i<4;i++){const f=new T.Mesh(new T.ConeGeometry(0.55,1.5,10),new T.MeshBasicMaterial({color:i%2?'#f28c28':'#ffd94a'})); f.position.set(-2.2+i*1.5,-1.35,2.4); g.add(f)}
   g.userData={carried:true,steam}; texturize(g); return g
@@ -440,23 +440,23 @@ export default {
     S.confetti.userData.bits.forEach(b=>{const u=b.userData
       b.position.set(u.x+Math.sin(t*1.4+u.ph)*0.8,20-((u.ph+t*u.sp)%19),u.z)
       b.rotation.set(t*2.2+u.rot,t*1.7+u.rot,u.rot)})
-    S.mangkuk.userData.steam.position.y=2.3+Math.sin(t*3)*0.22
-    S.mangkuk2.userData.steam.position.y=2.3+Math.cos(t*3.2)*0.22
-    S.gerobak.userData.steam.position.y=9.3+Math.sin(t*2.6)*0.3
-    S.panci.userData.steam.position.y=5.6+Math.sin(t*2.8)*0.35
+    S.mangkuk.userData.steam.position.y=2.1+Math.sin(t*3)*0.22
+    S.mangkuk2.userData.steam.position.y=2.1+Math.cos(t*3.2)*0.22
+    S.gerobak.userData.steam.position.y=9.0+Math.sin(t*2.6)*0.3
+    S.panci.userData.steam.position.y=5.2+Math.sin(t*2.8)*0.35
     S.klakson.userData.bell.rotation.z=Math.sin(t*9)*0.22
-    const wide=(side=1)=>cam([side*2.2-bp*0.6*side,7.4-bp*0.5,22-bp*1.6],[-0.8,5.8,-1.5],62)
+    const wide=(side=1)=>cam([side*2.2-bp*0.6*side,7.4-bp*0.5,20.5-bp*1.4],[-0.8,5.8,-1.5],62)
     const mid=(side=1)=>cam([side*2.6-bp*0.8*side,6.6-bp*0.4,18-bp*1.4],[-0.6,5.6,-0.6],58)
-    const inCam=(side=1)=>cam([side*1.0-bp*0.5*side-0.8,7.6-bp*0.3,24.5-bp*1.3],[-0.9,7.0,-2],62)
+    const inCam=(side=1)=>cam([side*1.0-bp*0.5*side-0.8,7.6-bp*0.3,23-bp*1.2],[-0.9,7.0,-2],62)
     const kotaSign=(s)=>{put(S.kota,0,0,0); if(s)put(s,0,15.6,-4)}
-    const warungSet=(s)=>{put(S.warung,0,0,0); put(S.rakWarung,-14.5,3.2,-6.8); put(S.meja1,-11,0,1.5,12,0.95); put(S.meja2,11.5,0,0.8,-14,0.95); if(s)put(s,-1.2,13.7,-4.5,0,0.92)}
-    const kelasSet=(s)=>{put(S.kelas,0,0,0); put(S.papanTulis,0,13.2,-7.6); put(S.meja1,-11,0,2.5,8,0.95); put(S.meja2,11.5,0,2.0,-8,0.95); put(S.meja3,0,0,-1.8,0,0.9); if(s)put(s,-1.2,20.2,-4.5,0,0.92)}
-    const dapurSet=(s)=>{put(S.dapur,0,0,0); put(S.rakDapur,14.5,3.2,-6.8); put(S.meja1,-12,0,1.2,10,0.95); if(s)put(s,-1.2,13.7,-4.5,0,0.92)}
+    const warungSet=(s)=>{put(S.warung,0,0,0); put(S.rakWarung,-10.2,3.2,-6.8,0,0.92); put(S.meja1,-9.5,0,1.5,12,0.95); put(S.meja2,9.8,0,0.8,-14,0.95); if(s)put(s,-1.2,13.7,-4.5,0,0.92)}
+    const kelasSet=(s)=>{put(S.kelas,0,0,0); put(S.papanTulis,0,13.2,-7.6); put(S.meja1,-8.8,0,2.5,8,0.95); put(S.meja2,9.2,0,2.0,-8,0.95); put(S.meja3,0,0,-1.8,0,0.9); if(s)put(s,-1.2,20.2,-4.5,0,0.92)}
+    const dapurSet=(s)=>{put(S.dapur,0,0,0); put(S.rakDapur,10.4,3.2,-6.8,0,0.92); put(S.meja1,-10,0,1.2,10,0.95); if(s)put(s,-1.2,13.7,-4.5,0,0.92)}
 
     if(k===0){kotaSign(S.sTukar); put(S.angkot,10.5,0,-0.6,0,0.8)
       show(S.mamad,-2.6,0,6.8,14,F(n,['oh','shock','oh'])); up(S.mamad,12)
       show(S.tini,-8.6,0,5.2,18,F(n,['smile','happy','smile'])); gest(S.tini,16)
-      put(S.stetoskop,-8.6,4.6,6.6,0,0.72)
+      put(S.stetoskop,-8.6,3.0,6.7,0,0.66)
       show(S.sopir,4.2,0,5.4,-14,F(n,['smile','happy','smile'])); gest(S.sopir,-12)
       wide(1)
     }else if(k===1){kotaSign(S.sCuma)
@@ -465,11 +465,11 @@ export default {
       show(S.dokter,3.4,0,5.2,-14,F(n,['smile','happy','smile'])); carry(S.dokter,-12)
       put(S.mangkuk,3.4,3.1,6.7,0,0.72)
       show(S.satpam,9.2,0,4.8,-18,F(n,['smile','happy','smile'])); gest(S.satpam,-16)
-      put(S.topiKoki,9.2,7.6,4.8,0,0.85)
+      put(S.topiKoki,9.2,6.55,4.8,0,0.85)
       wide(-1)
     }else if(k===2){warungSet(S.sJas)
       show(S.tini,0.4,0,5.6,12,F(n,['smile','happy','smile'])); gest(S.tini,10)
-      put(S.stetoskop,0.4,4.7,7.0,0,0.8)
+      put(S.stetoskop,0.4,3.1,7.1,0,0.72)
       show(S.mamad,-6.4,0,6.4,18,F(n,['oh','shock','oh'])); point(S.mamad,26)
       put(S.mangkuk,5.6,2.9,5.4,0,0.95)
       show(S.sinta,10.6,0,4.6,-16,F(n,['oh','smile','happy'])); gest(S.sinta,-14)
@@ -477,7 +477,7 @@ export default {
     }else if(k===3){warungSet(S.sPeriksa)
       show(S.tini,-1.2,0,5.4,14,F(n,['determined','oh','determined'])); stir(S.tini,12)
       put(S.mangkuk,3.2,2.6,6.2,0,1.15)
-      put(S.stetoskop,1.4,4.4,7.2,0,0.95)
+      put(S.stetoskop,1.2,3.6,7.3,0,0.85)
       show(S.mamad,-7.2,0,6.4,18,F(n,['oh','shock','oh'])); gest(S.mamad,16)
       inCam(-1)
     }else if(k===4){warungSet(S.sSambal)
@@ -486,7 +486,7 @@ export default {
       put(S.spark,3.4,6.4,6.4,0,0.9)
       show(S.mamad,-7.4,0,6.4,18,F(n,['oh','shock','laugh'])); gest(S.mamad,16)
       inCam(1)
-    }else if(k===5){kotaSign(S.sTukang); put(S.gerobak,3.8,0,0.2,0,1.0)
+    }else if(k===5){kotaSign(S.sTukang); put(S.gerobak,2.4,0,0.2,0,0.92)
       show(S.dokter,-3.4,0,6.2,16,F(n,['smile','happy','smile'])); gest(S.dokter,14)
       show(S.mamad,-9.2,0,6.6,18,F(n,['oh','shock','oh'])); point(S.mamad,26)
       wide(-1)
@@ -497,9 +497,9 @@ export default {
       wide(1)
     }else if(k===7){kotaSign(S.sObat); put(S.gerobak,8.6,0,-0.6,0,0.92)
       show(S.dokter,2.2,0,5.6,14,F(n,['smile','happy','smile'])); carry(S.dokter,12)
-      put(S.mangkuk,2.2,3.2,7.1,0,0.8)
+      put(S.mangkuk,2.2,2.35,7.3,0,0.68)
       show(S.sinta,-3.2,0,6.2,14,F(n,['happy','laugh','happy'])); carry(S.sinta,12)
-      put(S.mangkuk2,-3.2,3.0,7.6,0,0.72)
+      put(S.mangkuk2,-3.2,2.3,7.8,0,0.64)
       show(S.budi,-8.4,0,5.8,16,F(n,['smile','happy','smile'])); gest(S.budi,14)
       show(S.mamad,-13.1,0,5.1,18,F(n,['oh','shock','oh'])); shrug(S.mamad,16)
       wide(-1)
@@ -511,7 +511,7 @@ export default {
       inCam(1)
     }else if(k===9){kelasSet(S.sBel)
       show(S.sopir,-2.4,0,5.0,14,F(n,['determined','smile','happy'])); up(S.sopir,12)
-      put(S.klakson,2.6,5.6,6.2,0,1.05)
+      put(S.klakson,3.6,4.4,6.2,0,0.78)
       show(S.murid1,-8.2,0,6.6,16,F(n,['oh','shock','happy'])); up(S.murid1,14)
       show(S.murid2,8.6,0,6.2,-16,F(n,['oh','shock','happy'])); up(S.murid2,-14)
       inCam(-1)
@@ -535,16 +535,16 @@ export default {
       show(S.sinta,-6.8,0,6.4,16,F(n,['happy','laugh','happy'])); clap(S.sinta,14)
       show(S.budi,-1.4,0,6.8,12,F(n,['happy','laugh','happy'])); clap(S.budi,10)
       show(S.ibu,3.8,0,6.2,-12,F(n,['happy','laugh','happy'])); clap(S.ibu,-10)
-      show(S.guru,-11.2,0,5.2,18,F(n,['smile','happy','smile'])); gest(S.guru,16)
+      show(S.guru,-10.8,0,5.4,18,F(n,['smile','happy','smile'])); gest(S.guru,16)
       wide(1)
     }else if(k===14){dapurSet(S.sKoki); put(S.panci,4.8,1.6,2.2,0,1.0)
       show(S.satpam,-2.6,0,6.0,14,F(n,['smile','happy','smile'])); gest(S.satpam,12)
-      put(S.topiKoki,-2.6,7.7,6.0,0,0.95)
+      put(S.topiKoki,-2.6,6.6,6.0,0,0.95)
       show(S.mamad,-8.6,0,6.6,18,F(n,['oh','shock','oh'])); point(S.mamad,26)
       inCam(-1)
     }else if(k===15){dapurSet(S.sAduk); put(S.panci,3.6,1.6,2.6,0,1.1)
       show(S.satpam,-2.8,0,6.0,14,F(n,['determined','smile','happy'])); stir(S.satpam,12)
-      put(S.topiKoki,-2.8,7.7,6.0,0,0.95)
+      put(S.topiKoki,-2.8,6.6,6.0,0,0.95)
       put(S.sendok,0.6,3.4,6.8,0,0.95); S.sendok.rotation.z=Math.sin(t*5.2)*0.18
       show(S.mamad,-8.8,0,6.6,18,F(n,['oh','shock','oh'])); gest(S.mamad,16)
       inCam(1)
@@ -556,15 +556,15 @@ export default {
       wide(-1)
     }else if(k===17){kotaSign(S.sDulu); put(S.foto1,-15.5,11.5,-4.5,8,0.95); put(S.foto2,15.5,11.5,-4.5,-8,0.95)
       show(S.tini,-5.4,0,5.8,16,F(n,['smile','happy','smile'])); gest(S.tini,14)
-      put(S.stetoskop,-5.4,4.7,7.2,0,0.72)
+      put(S.stetoskop,-5.4,3.0,7.3,0,0.66)
       show(S.satpam,0.6,0,6.2,10,F(n,['smile','happy','smile'])); gest(S.satpam,8)
-      put(S.topiKoki,0.2,7.7,6.2,0,0.9)
-      show(S.guru,6.6,0,5.6,-14,F(n,['smile','happy','smile'])); drive(S.guru,-12)
-      show(S.mamad,-12.2,0,6.8,18,F(n,['oh','shock','oh'])); shrug(S.mamad,16)
+      put(S.topiKoki,0.2,6.6,6.2,0,0.9)
+      show(S.guru,6.0,0,5.6,-14,F(n,['smile','happy','smile'])); drive(S.guru,-12)
+      show(S.mamad,-10.7,0,5.5,18,F(n,['oh','shock','oh'])); shrug(S.mamad,16)
       wide(1)
     }else if(k===18){warungSet(S.sFoto)
       put(S.foto1,-7.6,9.8,-5.2,0,1.05); put(S.foto2,0.2,10.6,-5.4,0,1.15); put(S.foto3,8.0,9.8,-5.2,0,1.05)
-      put(S.spark,0.2,11.2,-3.4,0,1.0)
+      put(S.spark,0.2,14.6,-3.4,0,0.8)
       show(S.mamad,-3.8,0,6.6,16,F(n,['oh','shock','oh'])); point(S.mamad,24)
       show(S.tini,3.4,0,5.8,-12,F(n,['smile','happy','smile'])); gest(S.tini,-10)
       inCam(-1)
@@ -585,19 +585,19 @@ export default {
       show(S.mamad,0,0,7.2,8,F(n,['oh','shock','scared'])); shrug(S.mamad,6)
       show(S.tini,-7.2,0,5.8,20,F(n,['smile','happy','smile'])); point(S.tini,28)
       show(S.satpam,7.2,0,5.8,-20,F(n,['smile','happy','smile'])); point(S.satpam,-28)
-      put(S.topiKoki,7.2,7.7,5.8,0,0.9)
+      put(S.topiKoki,7.2,6.6,5.8,0,0.9)
       show(S.dokter,-11.8,0,5.0,22,F(n,['smile','happy','smile'])); gest(S.dokter,20)
       show(S.guru,11.8,0,5.0,-22,F(n,['smile','happy','smile'])); gest(S.guru,-20)
       wide(1)
     }else{put(S.balai,0,0,0); put(S.foto1,-13.5,11.5,-6.2,0,1.0); put(S.foto3,13.5,11.5,-6.2,0,1.0)
       put(S.sWalikota,-1.2,20.4,-4.5,0,0.92)
       put(S.mejaWalikota,0.8,0,0.6,0,1.0)
-      put(S.kucing,0.8,5.1,-1.2,-78,1.55)
-      put(S.dasi,2.6,6.3,-1.2,90,0.95)
-      put(S.stempel,4.6,5.6+Math.abs(Math.sin(t*2.4))*0.5,3.4,0,0.95)
-      put(S.spark,0.8,10.5,0.5,0,0.95)
-      show(S.mamad,-5.6,0,7.4,18,F(n,['oh','shock','scared'])); up(S.mamad,16)
-      show(S.tini,8.2,0,6.6,-18,F(n,['smile','happy','smile'])); gest(S.tini,-16)
+      put(S.kucing,0.8,5.6,-0.7,-78,2.25)
+      put(S.dasi,0.8,8.0,1.15,0,1.05)
+      put(S.stempel,4.9,5.7+Math.abs(Math.sin(t*2.4))*0.5,3.6,0,1.05)
+      put(S.spark,0.8,13.8,0.5,0,0.8)
+      show(S.mamad,-5.2,0,7.6,18,F(n,['oh','shock','scared'])); up(S.mamad,16)
+      show(S.tini,7.4,0,6.8,-18,F(n,['smile','happy','smile'])); gest(S.tini,-16)
       inCam(-1)
     }
     S.all.forEach((c,i)=>{if(c.root.visible&&c.blink)c.blink(((t+i*1.31)%3.7)<0.12)})
