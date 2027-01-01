@@ -1,0 +1,1019 @@
+{
+ "provider": "imported-lines",
+ "voice": "23 per-line files",
+ "duration": 65.789,
+ "lines": [
+  {
+   "index": 0,
+   "text": "Gue masuk perpustakaan itu sendirian tengah malam.",
+   "start": 0,
+   "speechStart": 0.05,
+   "end": 2.834,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 0.05,
+     "end": 0.233
+    },
+    {
+     "word": "masuk",
+     "start": 0.233,
+     "end": 0.559
+    },
+    {
+     "word": "perpustakaan",
+     "start": 0.559,
+     "end": 1.186
+    },
+    {
+     "word": "itu",
+     "start": 1.186,
+     "end": 1.487
+    },
+    {
+     "word": "sendirian",
+     "start": 1.487,
+     "end": 1.983
+    },
+    {
+     "word": "tengah",
+     "start": 1.983,
+     "end": 2.323
+    },
+    {
+     "word": "malam.",
+     "start": 2.323,
+     "end": 2.784
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "text": "Rak-rak kayunya penuh gelembung mimpi yang bercahaya.",
+   "start": 2.984,
+   "speechStart": 3.034,
+   "end": 5.715,
+   "words": [
+    {
+     "word": "Rak-rak",
+     "start": 3.034,
+     "end": 3.352
+    },
+    {
+     "word": "kayunya",
+     "start": 3.352,
+     "end": 3.776
+    },
+    {
+     "word": "penuh",
+     "start": 3.776,
+     "end": 4.071
+    },
+    {
+     "word": "gelembung",
+     "start": 4.071,
+     "end": 4.519
+    },
+    {
+     "word": "mimpi",
+     "start": 4.519,
+     "end": 4.813
+    },
+    {
+     "word": "yang",
+     "start": 4.813,
+     "end": 4.99
+    },
+    {
+     "word": "bercahaya.",
+     "start": 4.99,
+     "end": 5.665
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Tiap gelembung berlabel nama warga kota ini.",
+   "start": 5.865,
+   "speechStart": 5.915,
+   "end": 8.364,
+   "words": [
+    {
+     "word": "Tiap",
+     "start": 5.915,
+     "end": 6.099
+    },
+    {
+     "word": "gelembung",
+     "start": 6.099,
+     "end": 6.563
+    },
+    {
+     "word": "berlabel",
+     "start": 6.563,
+     "end": 7.016
+    },
+    {
+     "word": "nama",
+     "start": 7.016,
+     "end": 7.309
+    },
+    {
+     "word": "warga",
+     "start": 7.309,
+     "end": 7.614
+    },
+    {
+     "word": "kota",
+     "start": 7.614,
+     "end": 7.907
+    },
+    {
+     "word": "ini.",
+     "start": 7.907,
+     "end": 8.314
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Di ujung rak, Nenek penjaga tersenyum tenang.",
+   "start": 8.514,
+   "speechStart": 8.564,
+   "end": 11.282,
+   "words": [
+    {
+     "word": "Di",
+     "start": 8.564,
+     "end": 8.743
+    },
+    {
+     "word": "ujung",
+     "start": 8.743,
+     "end": 9.088
+    },
+    {
+     "word": "rak,",
+     "start": 9.088,
+     "end": 9.362
+    },
+    {
+     "word": "Nenek",
+     "start": 9.362,
+     "end": 9.707
+    },
+    {
+     "word": "penjaga",
+     "start": 9.707,
+     "end": 10.205
+    },
+    {
+     "word": "tersenyum",
+     "start": 10.205,
+     "end": 10.73
+    },
+    {
+     "word": "tenang.",
+     "start": 10.73,
+     "end": 11.232
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Ternyata semalam beliau sengaja menukar mimpi kami.",
+   "start": 11.432,
+   "speechStart": 11.482,
+   "end": 14.031,
+   "words": [
+    {
+     "word": "Ternyata",
+     "start": 11.482,
+     "end": 11.883
+    },
+    {
+     "word": "semalam",
+     "start": 11.883,
+     "end": 12.274
+    },
+    {
+     "word": "beliau",
+     "start": 12.274,
+     "end": 12.557
+    },
+    {
+     "word": "sengaja",
+     "start": 12.557,
+     "end": 12.947
+    },
+    {
+     "word": "menukar",
+     "start": 12.947,
+     "end": 13.338
+    },
+    {
+     "word": "mimpi",
+     "start": 13.338,
+     "end": 13.61
+    },
+    {
+     "word": "kami.",
+     "start": 13.61,
+     "end": 13.981
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Supaya kami memahami hidup tetangga kami sendiri.",
+   "start": 14.181,
+   "speechStart": 14.231,
+   "end": 16.681,
+   "words": [
+    {
+     "word": "Supaya",
+     "start": 14.231,
+     "end": 14.585
+    },
+    {
+     "word": "kami",
+     "start": 14.585,
+     "end": 14.828
+    },
+    {
+     "word": "memahami",
+     "start": 14.828,
+     "end": 15.293
+    },
+    {
+     "word": "hidup",
+     "start": 15.293,
+     "end": 15.546
+    },
+    {
+     "word": "tetangga",
+     "start": 15.546,
+     "end": 15.92
+    },
+    {
+     "word": "kami",
+     "start": 15.92,
+     "end": 16.163
+    },
+    {
+     "word": "sendiri.",
+     "start": 16.163,
+     "end": 16.631
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Bu Tini merasakan capek gue dikejar waktu.",
+   "start": 16.831,
+   "speechStart": 16.881,
+   "end": 19.525,
+   "words": [
+    {
+     "word": "Bu",
+     "start": 16.881,
+     "end": 17.054
+    },
+    {
+     "word": "Tini",
+     "start": 17.054,
+     "end": 17.375
+    },
+    {
+     "word": "merasakan",
+     "start": 17.375,
+     "end": 18.003
+    },
+    {
+     "word": "capek",
+     "start": 18.003,
+     "end": 18.336
+    },
+    {
+     "word": "gue",
+     "start": 18.336,
+     "end": 18.523
+    },
+    {
+     "word": "dikejar",
+     "start": 18.523,
+     "end": 19.004
+    },
+    {
+     "word": "waktu.",
+     "start": 19.004,
+     "end": 19.475
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Sedangkan gue melihat mimpi Bu Tini semalam.",
+   "start": 19.675,
+   "speechStart": 19.725,
+   "end": 22.025,
+   "words": [
+    {
+     "word": "Sedangkan",
+     "start": 19.725,
+     "end": 20.161
+    },
+    {
+     "word": "gue",
+     "start": 20.161,
+     "end": 20.322
+    },
+    {
+     "word": "melihat",
+     "start": 20.322,
+     "end": 20.734
+    },
+    {
+     "word": "mimpi",
+     "start": 20.734,
+     "end": 21.021
+    },
+    {
+     "word": "Bu",
+     "start": 21.021,
+     "end": 21.169
+    },
+    {
+     "word": "Tini",
+     "start": 21.169,
+     "end": 21.444
+    },
+    {
+     "word": "semalam.",
+     "start": 21.444,
+     "end": 21.975
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Warungnya ramai sekali, semua kursi penuh pelanggan.",
+   "start": 22.175,
+   "speechStart": 22.225,
+   "end": 25.011,
+   "words": [
+    {
+     "word": "Warungnya",
+     "start": 22.225,
+     "end": 22.683
+    },
+    {
+     "word": "ramai",
+     "start": 22.683,
+     "end": 22.984
+    },
+    {
+     "word": "sekali,",
+     "start": 22.984,
+     "end": 23.476
+    },
+    {
+     "word": "semua",
+     "start": 23.476,
+     "end": 23.777
+    },
+    {
+     "word": "kursi",
+     "start": 23.777,
+     "end": 24.078
+    },
+    {
+     "word": "penuh",
+     "start": 24.078,
+     "end": 24.379
+    },
+    {
+     "word": "pelanggan.",
+     "start": 24.379,
+     "end": 24.961
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Sopir angkot bermimpi istirahat panjang seperti kucing.",
+   "start": 25.161,
+   "speechStart": 25.211,
+   "end": 27.913,
+   "words": [
+    {
+     "word": "Sopir",
+     "start": 25.211,
+     "end": 25.494
+    },
+    {
+     "word": "angkot",
+     "start": 25.494,
+     "end": 25.788
+    },
+    {
+     "word": "bermimpi",
+     "start": 25.788,
+     "end": 26.207
+    },
+    {
+     "word": "istirahat",
+     "start": 26.207,
+     "end": 26.74
+    },
+    {
+     "word": "panjang",
+     "start": 26.74,
+     "end": 27.045
+    },
+    {
+     "word": "seperti",
+     "start": 27.045,
+     "end": 27.453
+    },
+    {
+     "word": "kucing.",
+     "start": 27.453,
+     "end": 27.863
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Kucing oranye bermimpi menyetir angkot keliling kota.",
+   "start": 28.063,
+   "speechStart": 28.113,
+   "end": 31.336,
+   "words": [
+    {
+     "word": "Kucing",
+     "start": 28.113,
+     "end": 28.469
+    },
+    {
+     "word": "oranye",
+     "start": 28.469,
+     "end": 28.947
+    },
+    {
+     "word": "bermimpi",
+     "start": 28.947,
+     "end": 29.452
+    },
+    {
+     "word": "menyetir",
+     "start": 29.452,
+     "end": 29.958
+    },
+    {
+     "word": "angkot",
+     "start": 29.958,
+     "end": 30.313
+    },
+    {
+     "word": "keliling",
+     "start": 30.313,
+     "end": 30.818
+    },
+    {
+     "word": "kota.",
+     "start": 30.818,
+     "end": 31.286
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Guru merasakan lelah satpam yang jaga malam.",
+   "start": 31.486,
+   "speechStart": 31.536,
+   "end": 34.109,
+   "words": [
+    {
+     "word": "Guru",
+     "start": 31.536,
+     "end": 31.844
+    },
+    {
+     "word": "merasakan",
+     "start": 31.844,
+     "end": 32.449
+    },
+    {
+     "word": "lelah",
+     "start": 32.449,
+     "end": 32.77
+    },
+    {
+     "word": "satpam",
+     "start": 32.77,
+     "end": 33.104
+    },
+    {
+     "word": "yang",
+     "start": 33.104,
+     "end": 33.297
+    },
+    {
+     "word": "jaga",
+     "start": 33.297,
+     "end": 33.605
+    },
+    {
+     "word": "malam.",
+     "start": 33.605,
+     "end": 34.059
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Satpam bermimpi mengajar kelas yang sangat ramai.",
+   "start": 34.259,
+   "speechStart": 34.309,
+   "end": 36.971,
+   "words": [
+    {
+     "word": "Satpam",
+     "start": 34.309,
+     "end": 34.646
+    },
+    {
+     "word": "bermimpi",
+     "start": 34.646,
+     "end": 35.127
+    },
+    {
+     "word": "mengajar",
+     "start": 35.127,
+     "end": 35.607
+    },
+    {
+     "word": "kelas",
+     "start": 35.607,
+     "end": 35.931
+    },
+    {
+     "word": "yang",
+     "start": 35.931,
+     "end": 36.126
+    },
+    {
+     "word": "sangat",
+     "start": 36.126,
+     "end": 36.463
+    },
+    {
+     "word": "ramai.",
+     "start": 36.463,
+     "end": 36.921
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Ternyata semua mimpi itu menyimpan cerita sendiri.",
+   "start": 37.121,
+   "speechStart": 37.171,
+   "end": 39.854,
+   "words": [
+    {
+     "word": "Ternyata",
+     "start": 37.171,
+     "end": 37.596
+    },
+    {
+     "word": "semua",
+     "start": 37.596,
+     "end": 37.883
+    },
+    {
+     "word": "mimpi",
+     "start": 37.883,
+     "end": 38.17
+    },
+    {
+     "word": "itu",
+     "start": 38.17,
+     "end": 38.434
+    },
+    {
+     "word": "menyimpan",
+     "start": 38.434,
+     "end": 38.871
+    },
+    {
+     "word": "cerita",
+     "start": 38.871,
+     "end": 39.273
+    },
+    {
+     "word": "sendiri.",
+     "start": 39.273,
+     "end": 39.804
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Nenek meminta gue membantu mengembalikan semua gelembungnya.",
+   "start": 40.004,
+   "speechStart": 40.054,
+   "end": 43.029,
+   "words": [
+    {
+     "word": "Nenek",
+     "start": 40.054,
+     "end": 40.345
+    },
+    {
+     "word": "meminta",
+     "start": 40.345,
+     "end": 40.764
+    },
+    {
+     "word": "gue",
+     "start": 40.764,
+     "end": 40.927
+    },
+    {
+     "word": "membantu",
+     "start": 40.927,
+     "end": 41.358
+    },
+    {
+     "word": "mengembalikan",
+     "start": 41.358,
+     "end": 42.021
+    },
+    {
+     "word": "semua",
+     "start": 42.021,
+     "end": 42.312
+    },
+    {
+     "word": "gelembungnya.",
+     "start": 42.312,
+     "end": 42.979
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Sebelum fajar, kami berkeliling ke rumah-rumah warga.",
+   "start": 43.179,
+   "speechStart": 43.229,
+   "end": 46.014,
+   "words": [
+    {
+     "word": "Sebelum",
+     "start": 43.229,
+     "end": 43.648
+    },
+    {
+     "word": "fajar,",
+     "start": 43.648,
+     "end": 44.006
+    },
+    {
+     "word": "kami",
+     "start": 44.006,
+     "end": 44.285
+    },
+    {
+     "word": "berkeliling",
+     "start": 44.285,
+     "end": 44.844
+    },
+    {
+     "word": "ke",
+     "start": 44.844,
+     "end": 44.995
+    },
+    {
+     "word": "rumah-rumah",
+     "start": 44.995,
+     "end": 45.554
+    },
+    {
+     "word": "warga.",
+     "start": 45.554,
+     "end": 45.964
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Satu-satu gelembung itu pulang ke pemilik aslinya.",
+   "start": 46.164,
+   "speechStart": 46.214,
+   "end": 48.843,
+   "words": [
+    {
+     "word": "Satu-satu",
+     "start": 46.214,
+     "end": 46.743
+    },
+    {
+     "word": "gelembung",
+     "start": 46.743,
+     "end": 47.171
+    },
+    {
+     "word": "itu",
+     "start": 47.171,
+     "end": 47.429
+    },
+    {
+     "word": "pulang",
+     "start": 47.429,
+     "end": 47.722
+    },
+    {
+     "word": "ke",
+     "start": 47.722,
+     "end": 47.868
+    },
+    {
+     "word": "pemilik",
+     "start": 47.868,
+     "end": 48.273
+    },
+    {
+     "word": "aslinya.",
+     "start": 48.273,
+     "end": 48.793
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Pagi itu, kota kami bangun lebih ramah.",
+   "start": 48.993,
+   "speechStart": 49.043,
+   "end": 51.312,
+   "words": [
+    {
+     "word": "Pagi",
+     "start": 49.043,
+     "end": 49.328
+    },
+    {
+     "word": "itu,",
+     "start": 49.328,
+     "end": 49.669
+    },
+    {
+     "word": "kota",
+     "start": 49.669,
+     "end": 49.954
+    },
+    {
+     "word": "kami",
+     "start": 49.954,
+     "end": 50.238
+    },
+    {
+     "word": "bangun",
+     "start": 50.238,
+     "end": 50.547
+    },
+    {
+     "word": "lebih",
+     "start": 50.547,
+     "end": 50.843
+    },
+    {
+     "word": "ramah.",
+     "start": 50.843,
+     "end": 51.262
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "text": "Bu Tini memberi gue bakso ekstra gratis.",
+   "start": 51.462,
+   "speechStart": 51.512,
+   "end": 54.014,
+   "words": [
+    {
+     "word": "Bu",
+     "start": 51.512,
+     "end": 51.694
+    },
+    {
+     "word": "Tini",
+     "start": 51.694,
+     "end": 52.032
+    },
+    {
+     "word": "memberi",
+     "start": 52.032,
+     "end": 52.538
+    },
+    {
+     "word": "gue",
+     "start": 52.538,
+     "end": 52.735
+    },
+    {
+     "word": "bakso",
+     "start": 52.735,
+     "end": 53.087
+    },
+    {
+     "word": "ekstra",
+     "start": 53.087,
+     "end": 53.453
+    },
+    {
+     "word": "gratis.",
+     "start": 53.453,
+     "end": 53.964
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "text": "Sopir angkot istirahat, warga saling menyapa hangat.",
+   "start": 54.164,
+   "speechStart": 54.214,
+   "end": 56.833,
+   "words": [
+    {
+     "word": "Sopir",
+     "start": 54.214,
+     "end": 54.496
+    },
+    {
+     "word": "angkot",
+     "start": 54.496,
+     "end": 54.791
+    },
+    {
+     "word": "istirahat,",
+     "start": 54.791,
+     "end": 55.388
+    },
+    {
+     "word": "warga",
+     "start": 55.388,
+     "end": 55.671
+    },
+    {
+     "word": "saling",
+     "start": 55.671,
+     "end": 55.965
+    },
+    {
+     "word": "menyapa",
+     "start": 55.965,
+     "end": 56.373
+    },
+    {
+     "word": "hangat.",
+     "start": 56.373,
+     "end": 56.783
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "text": "Malam berikutnya, gue tidur sangat nyenyak sekali.",
+   "start": 56.983,
+   "speechStart": 57.033,
+   "end": 59.539,
+   "words": [
+    {
+     "word": "Malam",
+     "start": 57.033,
+     "end": 57.319
+    },
+    {
+     "word": "berikutnya,",
+     "start": 57.319,
+     "end": 57.921
+    },
+    {
+     "word": "gue",
+     "start": 57.921,
+     "end": 58.081
+    },
+    {
+     "word": "tidur",
+     "start": 58.081,
+     "end": 58.366
+    },
+    {
+     "word": "sangat",
+     "start": 58.366,
+     "end": 58.663
+    },
+    {
+     "word": "nyenyak",
+     "start": 58.663,
+     "end": 58.972
+    },
+    {
+     "word": "sekali.",
+     "start": 58.972,
+     "end": 59.489
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "text": "Paginya gue bangun, semua warga menatap gue.",
+   "start": 59.689,
+   "speechStart": 59.739,
+   "end": 62.397,
+   "words": [
+    {
+     "word": "Paginya",
+     "start": 59.739,
+     "end": 60.228
+    },
+    {
+     "word": "gue",
+     "start": 60.228,
+     "end": 60.418
+    },
+    {
+     "word": "bangun,",
+     "start": 60.418,
+     "end": 60.849
+    },
+    {
+     "word": "semua",
+     "start": 60.849,
+     "end": 61.189
+    },
+    {
+     "word": "warga",
+     "start": 61.189,
+     "end": 61.528
+    },
+    {
+     "word": "menatap",
+     "start": 61.528,
+     "end": 62.017
+    },
+    {
+     "word": "gue.",
+     "start": 62.017,
+     "end": 62.347
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "text": "Ternyata semalam mereka semua menonton mimpi gue.",
+   "start": 62.547,
+   "speechStart": 62.597,
+   "end": 65.189,
+   "words": [
+    {
+     "word": "Ternyata",
+     "start": 62.597,
+     "end": 63.026
+    },
+    {
+     "word": "semalam",
+     "start": 63.026,
+     "end": 63.443
+    },
+    {
+     "word": "mereka",
+     "start": 63.443,
+     "end": 63.849
+    },
+    {
+     "word": "semua",
+     "start": 63.849,
+     "end": 64.139
+    },
+    {
+     "word": "menonton",
+     "start": 64.139,
+     "end": 64.568
+    },
+    {
+     "word": "mimpi",
+     "start": 64.568,
+     "end": 64.858
+    },
+    {
+     "word": "gue.",
+     "start": 64.858,
+     "end": 65.139
+    }
+   ]
+  }
+ ]
+}
