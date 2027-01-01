@@ -59,11 +59,11 @@ const N = {
       tR: [560, 700, 1, 150, 680], tL: [440, 706, 1, 145, 686] }))] }),
   // 2A 26-31 interior mobil: dasbor, spion, jam 22.58, liontin bintang berayun, Mamad blur di luar
   '2A': (f, l, s) => { const ayun = sin(s * 1.9) * 0.09; return {
-    cam: K(s, [[26, cam([-3.55, 1.34, -8.7], [-3.35, 1.15, -6], 46, 0)],
-      [31, cam([-3.48, 1.32, -8.85], [-3.35, 1.12, -6], 46, 0), 'lin']]),
-    foc: [-3.05, 1.2, -7.45], ap: 0.002, sh: [-3.4, 0, -6], light: CAHAYA,
-    world: dunia(s, { interior: { p: [-3.4, 0.05, -7.75], r: [0, Math.PI, 0] },
-      bintang: { p: [-3.02 + ayun, 1.16, -7.45], r: [0, 0, ayun * 1.6], s: 0.52 } }),
+    cam: K(s, [[26, cam([-3.5, 1.46, -8.45], [-3.35, 1.22, -6], 46, 0)],
+      [31, cam([-3.44, 1.44, -8.6], [-3.35, 1.2, -6], 46, 0), 'lin']]),
+    foc: [-3.12, 1.24, -7.5], ap: 0.002, sh: [-3.4, 0, -6], light: CAHAYA,
+    world: dunia(s, { interior: { p: [-3.4, -0.28, -7.75], r: [0, Math.PI, 0] },
+      bintang: { p: [-3.12 + ayun, 1.24, -7.5], r: [0, 0, ayun * 1.6], s: 0.68 } }),
     act: [mamad(s, diam('sad_', { nd: 16, hr: 'hpGelap' }))] }; },
   // 2B 31-36 genggam liontin bintang di depan wajah sedih
   '2B': (f, l, s) => ({ cam: K(s, [[31, cam([-4.25, 1.52, -4.2], [-3.4, 1.42, -6], 42, 0)],
@@ -92,7 +92,7 @@ const N = {
     foc: [x, 0.8, -7.5], ap: 0.0014, sh: [-3.4, 0, -6], light: CAHAYA,
     world: dunia(s, { mobilC: { p: [x, 0, -8.3], r: [0, Math.PI / 2, 0] },
       bintang: { p: [-3.62, 0.05, -3.7], r: [Math.PI / 2, 0, 0.4], s: 0.62 } }),
-    act: [mamad(s, diam('sad_', { nd: 18, facing: -0.5, look: -0.6 }), [-5.35, 0, -4.7], 0.85)] }; },
+    act: [mamad(s, diam('sad_', { nd: 18, facing: -0.5, look: -0.6 }), [-4.85, 0, -4.9], 0.85)] }; },
   // 2F 50-55 close-up samping mobil: mata terpejam sedih, cahaya oranye menyapu wajah
   '2F': (f, l, s) => ({ cam: K(s, [[50, cam([-4.55, 1.58, -4.3], [-3.4, 1.5, -6], 42, 0)],
       [55, cam([-4.3, 1.54, -4.6], [-3.4, 1.48, -6], 42, 0), 'halus']]),
