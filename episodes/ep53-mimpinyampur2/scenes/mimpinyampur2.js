@@ -462,9 +462,9 @@ export default {
       S.weker.userData.hammer.rotation.z=Math.sin(t*18)*0.7
       S.weker.userData.legs[0].rotation.x=Math.sin(t*11)*0.55
       S.weker.userData.legs[1].rotation.x=Math.sin(t*11+Math.PI)*0.55
-      show(S.mamad,-3.2+bp*7.6,Math.abs(Math.sin(t*11))*0.4,6.2,-18,F(n,['scared','shock','scared'])); run(S.mamad,-16)
+      show(S.mamad,-3.0+bp*6.8,Math.abs(Math.sin(t*11))*0.4,5.8,-18,F(n,['scared','shock','scared'])); run(S.mamad,-16)
       S.mamad.airborne=true; S.mamad.touching=true
-      wide(-1)
+      cam([-1.6-bp*0.4,7.8-bp*0.3,24.5-bp*1.0],[-0.8,5.8,-1.5],62)
     }else if(k===17){base()
       floatBubbles([[0,-6,11,1,0.95],[1,0.5,13,-1,0.9],[2,6.5,11.5,2,0.85],[3,9.5,13.5,0,0.75]])
       show(S.mamad,-3.4,0,6.8,16,F(n,['determined','oh','smile'])); up(S.mamad,14)
