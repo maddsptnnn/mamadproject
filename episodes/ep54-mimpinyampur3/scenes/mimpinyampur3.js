@@ -186,7 +186,7 @@ function interiorPerpus(){
   // rak buku + gelembung kiri kanan padat
   const bookCols=['#e8392c','#3d8bfd','#57d977','#f2c14e','#ef5da8','#f28c28','#7b5ea7','#0e7c86']
   const bubbles=[]
-  for(const rx of[-15.5,15.5]){
+  for(const rx of[-11.8,11.8]){
     box(g,11,17,2.4,'#5a3a22',rx,8.5,-7.2)
     for(let r=0;r<5;r++){box(g,10.4,0.45,2.6,'#7a5230',rx,2.2+r*3.3,-7.0)
       for(let c=0;c<8;c++){
@@ -197,7 +197,7 @@ function interiorPerpus(){
         } else box(g,0.85,2.2,1.7,bookCols[(r*3+c)%8],rx-4.2+c*1.2,3.6+r*3.3,-7.0)}}
   }
   // rak tengah bawah belakang
-  box(g,13,7.5,2.2,'#5a3a22',0,3.75,-7.4)
+  box(g,13,5.6,2.2,'#5a3a22',0,2.8,-7.4)
   for(let r=0;r<2;r++){box(g,12.4,0.4,2.4,'#7a5230',0,2.4+r*3.2,-7.2)
     for(let c=0;c<9;c++) box(g,0.9,2.1,1.6,bookCols[(r+c*2)%8],-5+c*1.25,3.7+r*3.2,-7.2)}
   // lampu gantung hangat
@@ -340,9 +340,9 @@ export default {
     S.confetti.userData.bits.forEach(b=>{const u=b.userData
       b.position.set(u.x+Math.sin(t*1.4+u.ph)*0.8,20-((u.ph+t*u.sp)%19),u.z)
       b.rotation.set(t*2.2+u.rot,t*1.7+u.rot,u.rot)})
-    const wide=(side=1)=>cam([side*2.2-bp*0.6*side,7.4-bp*0.5,22-bp*1.6],[-0.8,5.8,-1.5],62)
-    const inCam=(side=1)=>cam([side*1.0-bp*0.5*side-0.8,7.6-bp*0.3,24.5-bp*1.3],[-0.9,7.0,-2],62)
-    const perpus=(sg)=>{put(S.perpus,0,0,0); if(sg)put(sg,-1.2,14.3,-4.5,0,1.0)}
+    const wide=(side=1)=>cam([side*1.1-bp*0.4*side,7.2-bp*0.4,23.5-bp*1.2],[-0.4,6.0,-1.5],62)
+    const inCam=(side=1)=>cam([side*0.7-bp*0.4*side-0.4,7.0-bp*0.3,20.5-bp*1.0],[-0.5,6.4,-2],62)
+    const perpus=(sg)=>{put(S.perpus,0,0,0); if(sg)put(sg,-0.8,13.2,-4.5,0,0.95)}
     const bobY=Math.sin(t*2.2)*0.25
     if(k===0){perpus(S.s0)
       put(S.bub1,5.2,8.6+bobY,0.5,0,1.05); put(S.bub2,-6.4,10.2-bobY,-0.5,0,0.85)
@@ -362,8 +362,8 @@ export default {
       show(S.mamad,-2.6,0,7.2,16,F(n,['oh','shock','oh'])); gest(S.mamad,14)
       inCam(1)
     }else if(k===4){perpus(S.s4)
-      put(S.bub1,-5.5+bp*9,10.4+Math.sin(bp*3.14)*1.6,0.5,0,1.0)
-      put(S.bub2,5.5-bp*9,8.6+Math.cos(bp*3.14)*1.2,0.8,0,1.0)
+      put(S.bub1,-5.5+bp*9,9.2+Math.sin(bp*3.14)*1.2,0.5,0,1.0)
+      put(S.bub2,5.5-bp*9,7.8+Math.cos(bp*3.14)*1.0,0.8,0,1.0)
       show(S.nenek,0.6,0,6.2,-8,F(n,['smile','smirk','smile'])); up(S.nenek,-6)
       show(S.mamad,-5.6,0,7.4,16,F(n,['oh','shock','scared'])); shrug(S.mamad,14)
       inCam(-1)
@@ -439,10 +439,10 @@ export default {
       show(S.sinta,7.2,0,7.2,-16,F(n,['happy','laugh','happy'])); wave(S.sinta,-14)
       wide(-1)
     }else if(k===18){put(S.kota,0,0,0); put(S.s18,0,15.6,-4)
-      show(S.tini,-4.4,0,6.2,16,F(n,['happy','smile','happy'])); carry(S.tini,14)
-      put(S.bakso,-4.4,2.0,7.4,0,0.95); S.bakso.userData.steam.position.y=2.6+Math.sin(t*3)*0.25
-      show(S.mamad,0.8,0,7.4,-12,F(n,['oh','happy','laugh'])); up(S.mamad,-10)
-      show(S.budi,6.2,0,5.6,-16,F(n,['smile','happy','smile'])); clap(S.budi,-14)
+      show(S.tini,-3.4,0,6.2,16,F(n,['happy','smile','happy'])); carry(S.tini,14)
+      put(S.bakso,-3.4,2.0,7.4,0,0.95); S.bakso.userData.steam.position.y=2.6+Math.sin(t*3)*0.25
+      show(S.mamad,1.6,0,7.4,-12,F(n,['oh','happy','laugh'])); up(S.mamad,-10)
+      show(S.budi,6.4,0,5.6,-16,F(n,['smile','happy','smile'])); clap(S.budi,-14)
       wide(1)
     }else if(k===19){put(S.kota,0,0,0); put(S.s19,0,15.6,-4)
       put(S.angkot,8.2,0,0.4,0,0.75)
@@ -462,7 +462,7 @@ export default {
       show(S.sinta,8.8,0,5.0,-18,F(n,['smile','smirk','smile'])); wave(S.sinta,-16)
       inCam(-1)
     }else{put(S.kamar,0,0,0); put(S.s22,1.4,14.6,-4.5,0,0.92); put(S.confetti,0,0,4.5)
-      put(S.bub1,-2.2,10.6+bobY,1.6,0,1.1); put(S.spark,-2.2,10.6,3.0,0,0.75)
+      put(S.bub1,-2.2,9.4+bobY,1.6,0,1.0); put(S.spark,-2.2,9.4,3.0,0,0.6)
       show(S.mamad,-2.2,0,7.2,12,F(n,['oh','smirk','happy'])); shrug(S.mamad,10)
       show(S.tini,2.8,0,5.2,-14,F(n,['smirk','laugh','happy'])); point(S.tini,-20)
       show(S.budi,7.4,0,7.2,-16,F(n,['smile','laugh','happy'])); clap(S.budi,-14)
