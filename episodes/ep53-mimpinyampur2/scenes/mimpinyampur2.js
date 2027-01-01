@@ -394,10 +394,10 @@ export default {
       show(S.mamad,8.8,0,6.6,-16,F(n,['oh','shock','oh'])); shrug(S.mamad,-14)
       wide(-1)
     }else if(k===7){base()
-      put(S.kucing,1.2,0,2.2,-24,3.1); S.kucing.rotation.z=0.06
+      put(S.kucing,3.4,0,0.8,-24,2.5); S.kucing.rotation.z=0.06
       floatBubbles([[3,7.5,11,0,0.9],[4,-7,12,-1,0.85]])
-      show(S.mamad,-5.0,0,7.6,18,F(n,['oh','shock','oh'])); lookUp(S.mamad,16)
-      show(S.budi,5.8,0,7.6,-16,F(n,['oh','smile','happy'])); gest(S.budi,-14)
+      show(S.mamad,-5.8,0,7.4,18,F(n,['oh','shock','oh'])); lookUp(S.mamad,16)
+      show(S.budi,-1.0,0,5.4,-12,F(n,['oh','smile','happy'])); gest(S.budi,-10)
       wide(1)
     }else if(k===8){base()
       put(S.angkot,5.2,0,1.4,0,0.9)
