@@ -1,0 +1,533 @@
+{
+ "title": "Mimpi Gue Ketukar Sama Bu Tini! (Bagian 1)",
+ "format": "vertical",
+ "fps": 30,
+ "captions": false,
+ "mode": "narrator",
+ "render": {
+  "preset": "cpu-vivid"
+ },
+ "voice": {
+  "provider": "import",
+  "language": "id-ID",
+  "align": "none",
+  "paceWpm": [
+   150,
+   165
+  ]
+ },
+ "music": "audio/lofi-beat-loop.mp3",
+ "musicVolume": 0.11,
+ "sound": {
+  "bed": "city",
+  "music": -15
+ },
+ "keys": [
+  "mimpi",
+  "ketukar",
+  "awan",
+  "bakso",
+  "gelembung",
+  "alarm"
+ ],
+ "caption": {
+  "words": 1,
+  "y": 0.7
+ },
+ "places": [
+  {
+   "name": "interior kamar Mamad padat, warung dan plaza kota cerah berlapis",
+   "lines": [
+    "1-23"
+   ],
+   "build": "hand",
+   "models": [],
+   "why": "arc mimpi nyampur bagian 1, Visual QC dan referensi zaylento"
+  }
+ ],
+ "beats": [
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "bangun"
+    },
+    {
+     "label": "a2",
+     "word": "lain"
+    }
+   ],
+   "line": "Pagi ini gue bangun sambil ingat mimpi orang lain.",
+   "scene": "mimpinyampur",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "bangun"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "melayang"
+    },
+    {
+     "label": "a2",
+     "word": "awan"
+    }
+   ],
+   "line": "Warung Bu Tini melayang jauh di atas awan.",
+   "scene": "mimpinyampur",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "melayang"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "terbang"
+    },
+    {
+     "label": "a2",
+     "word": "mangkuk"
+    }
+   ],
+   "line": "Bakso terbang masuk mangkuk tanpa disuruh.",
+   "scene": "mimpinyampur",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "mangkuk"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "hafal"
+    },
+    {
+     "label": "a2",
+     "word": "menu"
+    }
+   ],
+   "line": "Gue hafal semua menu warungnya pagi itu.",
+   "scene": "mimpinyampur",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "click",
+     "at": "menu"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "datang"
+    },
+    {
+     "label": "a2",
+     "word": "mengantuk"
+    }
+   ],
+   "line": "Bu Tini datang dengan mata merah mengantuk.",
+   "scene": "mimpinyampur",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "datang"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "lari"
+    },
+    {
+     "label": "a2",
+     "word": "raksasa"
+    }
+   ],
+   "line": "Semalam dia lari dikejar jam weker raksasa.",
+   "scene": "mimpinyampur",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "lari"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "mimpi"
+    },
+    {
+     "label": "a2",
+     "word": "kringnya"
+    }
+   ],
+   "line": "Itu mimpi gue, persis sampai bunyi kringnya.",
+   "scene": "mimpinyampur",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "click",
+     "at": "kringnya"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "tidur"
+    },
+    {
+     "label": "a2",
+     "word": "kap"
+    }
+   ],
+   "line": "Sopir angkot tidur di kap mobilnya sendiri.",
+   "scene": "mimpinyampur",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "kap"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "mimpi"
+    },
+    {
+     "label": "a2",
+     "word": "kucing"
+    }
+   ],
+   "line": "Dia mimpi jadi kucing seharian di sana.",
+   "scene": "mimpinyampur",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "cat_meow",
+     "at": "kucing"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "mimpi"
+    },
+    {
+     "label": "a2",
+     "word": "bayi"
+    }
+   ],
+   "line": "Satpam mimpi jadi bayi yang sedang digendong.",
+   "scene": "mimpinyampur",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "bayi"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menangis"
+    },
+    {
+     "label": "a2",
+     "word": "susu"
+    }
+   ],
+   "line": "Dia bangun sambil menangis minta susu hangat.",
+   "scene": "mimpinyampur",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "susu"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "mimpi"
+    },
+    {
+     "label": "a2",
+     "word": "ujian"
+    }
+   ],
+   "line": "Guru mimpi ujian matematika yang sangat sulit.",
+   "scene": "mimpinyampur",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "click",
+     "at": "ujian"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Semua"
+    },
+    {
+     "label": "a2",
+     "word": "ketukar"
+    }
+   ],
+   "line": "Semua warga kota mimpi ketukar semalam.",
+   "scene": "mimpinyampur",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "ketukar"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "ingat"
+    },
+    {
+     "label": "a2",
+     "word": "sendiri"
+    }
+   ],
+   "line": "Tidak ada yang ingat mimpi sendiri lagi.",
+   "scene": "mimpinyampur",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "sendiri"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "catat"
+    },
+    {
+     "label": "a2",
+     "word": "harian"
+    }
+   ],
+   "line": "Gue catat semuanya di buku harian pagi.",
+   "scene": "mimpinyampur",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "click",
+     "at": "catat"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "cerita"
+    },
+    {
+     "label": "a2",
+     "word": "percaya"
+    }
+   ],
+   "line": "Warga saling cerita, semua saling tidak percaya.",
+   "scene": "mimpinyampur",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "group_laugh",
+     "at": "percaya"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "takut"
+    },
+    {
+     "label": "a2",
+     "word": "tidur"
+    }
+   ],
+   "line": "Malam berikutnya semua warga takut tidur lagi.",
+   "scene": "mimpinyampur",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "tidur"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menyala"
+    },
+    {
+     "label": "a2",
+     "word": "malam"
+    }
+   ],
+   "line": "Lampu rumah menyala sampai lewat tengah malam.",
+   "scene": "mimpinyampur",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "menyala"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "pasang"
+    },
+    {
+     "label": "a2",
+     "word": "alarm"
+    }
+   ],
+   "line": "Gue pasang alarm supaya bangun tepat waktu.",
+   "scene": "mimpinyampur",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "click",
+     "at": "alarm"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "jendela"
+    },
+    {
+     "label": "a2",
+     "word": "bergerak"
+    }
+   ],
+   "line": "Tapi dari jendela sesuatu mulai bergerak pelan.",
+   "scene": "mimpinyampur",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "bergerak"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Gelembung"
+    },
+    {
+     "label": "a2",
+     "word": "keluar"
+    }
+   ],
+   "line": "Gelembung mimpi keluar dari rumah-rumah warga.",
+   "scene": "mimpinyampur",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "keluar"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "melayang"
+    },
+    {
+     "label": "a2",
+     "word": "langit"
+    }
+   ],
+   "line": "Gelembung itu melayang naik ke langit kota.",
+   "scene": "mimpinyampur",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "melayang"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Besok"
+    },
+    {
+     "label": "a2",
+     "word": "siapa"
+    }
+   ],
+   "line": "Besok gue bangun jadi siapa lagi?",
+   "scene": "mimpinyampur",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "siapa"
+    }
+   ]
+  }
+ ]
+}
