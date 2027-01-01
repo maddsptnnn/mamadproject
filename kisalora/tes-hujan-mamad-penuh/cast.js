@@ -10,10 +10,10 @@ HOOK.hpChat = (p, x, y, s, o) => { const u = o.chat ?? 1; hpBentuk(p, x, y - 40,
   p.poly(rrect(x - 76, y - 186, x + 76, y - 138, 10), '#22355e', 0);
   txt(p, '22.58', x, y - 162, 30, '#ffffff', 0, 0);
   const gelembung = (yy, teks, w) => { p.poly(rrect(x - 66, yy - 30, x - 66 + w, yy + 30, 16), '#ffffff', 5);
-    teks.forEach((t, i) => txt(p, t, x - 66 + w / 2, yy + (i - (teks.length - 1) / 2) * 34, 31, '#1d2436', 0, 0)); };
-  if (u > 0.05) gelembung(y - 92, ['Mad, maaf ya...'], 138);
-  if (u > 0.45) gelembung(y - 18, ['aku harus', 'pergi malam ini'], 142);
-  if (u > 0.8) gelembung(y + 62, ['jaga dirimu', 'baik-baik'], 128);
+    teks.forEach((t, i) => txt(p, t, x - 66 + w / 2, yy + (i - (teks.length - 1) / 2) * 30, 25, '#1d2436', 0, 0)); };
+  if (u > 0.05) gelembung(y - 96, ['Mad,', 'maaf ya...'], 124);
+  if (u > 0.45) gelembung(y - 22, ['aku harus', 'pergi malam', 'ini'], 130);
+  if (u > 0.8) gelembung(y + 58, ['jaga dirimu', 'baik-baik'], 130);
   p.poly(rrect(x - 60, y + 96, x + 60, y + 128, 16), '#d7e2ee', 4);
   txt(p, 'Ketik pesan', x, y + 112, 24, '#7c8aa0', 0, 0); };
 // Liontin bintang emas di genggaman: rantai melengkung + bintang.
