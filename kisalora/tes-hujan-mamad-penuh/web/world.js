@@ -28,8 +28,8 @@ function bintang(A) {
   e.translate(0, 0, -0.017); add(lembutkan(e), emas, 0, 0, 0, g);
   add(new THREE.TorusGeometry(0.04, 0.012, 10, 24), emas, 0, 0.21, 0, g);
   const pts = []; for (let i = 0; i <= 16; i++) { const t = i / 16;
-    pts.push(new THREE.Vector3(-0.34 + 0.68 * t, 0.24 + 0.3 * Math.sin(Math.PI * t) ** 1.4, 0)); }
-  add(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 48, 0.011, 8), emas, 0, 0, 0, g);
+    pts.push(new THREE.Vector3(-0.3 + 0.6 * t, 0.23 + 0.2 * Math.sin(Math.PI * t) ** 1.4, 0)); }
+  add(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 48, 0.007, 8), emas, 0, 0, 0, g);
   gab(g);
 }
 /** Interior mobil sederhana: dasbor, spion tengah, jam digital, setir. */
