@@ -7,18 +7,18 @@ const ST = [['1A',0],['1B',150],['1C',300],['1D',480],['1E',630],['2A',780],['2B
 const TR = {};
 const MAMAD = { ...UTAMA };
 // Badan TINGGI seperti referensi: kartu direntangkan vertikal, dirampingkan horizontal.
-const TINGGI = { sx: 0.88, sy: 1.3 };
-const SK = 0.95;
+const TINGGI = { sx: 0.82, sy: 1.45 };
+const SK = 0.9;
 const POS = [-3.4, 0, -6];
 const PARKIR = { motorA: { p: [-6.2, 0, -9.5], r: [0, 0.3, 0] }, mobilB: { p: [-7.6, 0, -16] },
   mobilG: { p: [1.8, 0, -13], r: [0, Math.PI, 0] }, angkot: { p: [-9.5, 0, -20], r: [0, Math.PI, 0] } };
-const CAHAYA = { ...MALAM_NEON, az: 252, el: 18, sun: '#ff9a3c', sunI: 2.6, hemi: 0.42, rim: 1.35, rimC: '#ffb060',
+const CAHAYA = { ...MALAM_NEON, az: 252, el: 18, sun: '#ff9a3c', sunI: 2.15, hemi: 0.3, rim: 1.35, rimC: '#ffb060',
   mutu: { basah: 1, genang: 0.95, geser: [-3.4, -5.2], sinar: 0.4, pendar: 1.25, neon: 3.4, env: 1.15 },
   titik: [{ c: '#ff9a3c', i: 40, p: [-6.0, 2.6, -4.4], d: 12 },
     { c: '#5ad0ff', i: 15, p: [2.2, 2.4, -10], d: 12 }, lampuMuka(-3.4, -6, 0, 3)] };
 const dunia = (s, p = {}, extra = {}) => ({ p: { ...PARKIR,
     mobilC: { p: [-3.4, 0, -10.6], r: [0, 0, 0] }, ...p },
-  t: s, hujan: 1, pusat: [-3.4, 0, -5], malam: 1.6, lampu: ['mobilC'], ...extra });
+  t: s, hujan: 1, pusat: [-3.4, 0, -5], malam: 2.2, lampu: ['mobilC'], ...extra });
 const diam = (expr, extra = {}) => ({ expr, facing: 0.06, look: 0.08, nd: 4, headTilt: 2,
   tR: [612, 712, 0, 120, 650], tL: [398, 712, 0, 100, 650], ...extra });
 const pegangHP = (expr, chat, extra = {}) => diam(expr, { nd: 14, look: -0.25, chat,
@@ -59,11 +59,11 @@ const N = {
       tR: [560, 700, 1, 150, 680], tL: [440, 706, 1, 145, 686] }))] }),
   // 2A 26-31 interior mobil: dasbor, spion, jam 22.58, liontin bintang berayun, Mamad blur di luar
   '2A': (f, l, s) => { const ayun = sin(s * 1.9) * 0.09; return {
-    cam: K(s, [[26, cam([-3.4, 1.32, -8.15], [-3.4, 1.15, -6], 46, 0)],
-      [31, cam([-3.32, 1.3, -8.3], [-3.4, 1.12, -6], 46, 0), 'lin']]),
-    foc: [-3.4, 1.25, -7.55], ap: 0.002, sh: [-3.4, 0, -6], light: CAHAYA,
-    world: dunia(s, { interior: { p: [-3.4, 0.12, -7.9], r: [0, Math.PI, 0] },
-      bintang: { p: [-3.4 + ayun, 1.18, -7.62], r: [0, 0, ayun * 1.6], s: 0.85 } }),
+    cam: K(s, [[26, cam([-3.55, 1.34, -8.7], [-3.35, 1.15, -6], 46, 0)],
+      [31, cam([-3.48, 1.32, -8.85], [-3.35, 1.12, -6], 46, 0), 'lin']]),
+    foc: [-3.05, 1.2, -7.45], ap: 0.002, sh: [-3.4, 0, -6], light: CAHAYA,
+    world: dunia(s, { interior: { p: [-3.4, 0.05, -7.75], r: [0, Math.PI, 0] },
+      bintang: { p: [-3.02 + ayun, 1.16, -7.45], r: [0, 0, ayun * 1.6], s: 0.52 } }),
     act: [mamad(s, diam('sad_', { nd: 16, hr: 'hpGelap' }))] }; },
   // 2B 31-36 genggam liontin bintang di depan wajah sedih
   '2B': (f, l, s) => ({ cam: K(s, [[31, cam([-4.25, 1.52, -4.2], [-3.4, 1.42, -6], 42, 0)],
@@ -84,20 +84,20 @@ const N = {
       [45, cam([-2.05, 1.3, -2.6], [-3.4, 0.95, -14], 42, 0), 'lin']]),
     foc: [-3.4, 1.0, z + 2], ap: 0.0014, sh: [-3.4, 0, -6], light: CAHAYA,
     world: dunia(s, { mobilC: { p: [-3.4, 0, z], r: [0, Math.PI, 0] } }),
-    act: [mamad(s, diam('sad_', { back: true, nd: 12 }), [-2.35, 0, -5.2])] }; },
+    act: [mamad(s, diam('sad_', { back: true, nd: 12 }), [-1.85, 0, -5.0], 0.85)] }; },
   // 2E 45-50 tracking samping rendah: mobil melaju, cipratan genangan, Mamad di tepi jalan
   '2E': (f, l, s) => { const u = E(s, 45.2, 50), x = lerp(-8.5, 2.5, u); return {
     cam: K(s, [[45, cam([-3.4, 0.75, -1.6], [-3.4, 0.85, -7.5], 44, 0)],
       [50, cam([-3.0, 0.8, -1.9], [-2.6, 0.85, -7.5], 44, 0), 'lin']]),
     foc: [x, 0.8, -7.5], ap: 0.0014, sh: [-3.4, 0, -6], light: CAHAYA,
-    world: dunia(s, { mobilC: { p: [x, 0, -7.5], r: [0, Math.PI / 2, 0] },
-      bintang: { p: [-3.62, 0.06, -3.7], r: [Math.PI / 2, 0, 0.4], s: 0.9 } }),
-    act: [mamad(s, diam('sad_', { nd: 18, facing: -0.5, look: -0.6 }), [-4.6, 0, -5.6], 0.88)] }; },
+    world: dunia(s, { mobilC: { p: [x, 0, -8.3], r: [0, Math.PI / 2, 0] },
+      bintang: { p: [-3.62, 0.05, -3.7], r: [Math.PI / 2, 0, 0.4], s: 0.62 } }),
+    act: [mamad(s, diam('sad_', { nd: 18, facing: -0.5, look: -0.6 }), [-5.35, 0, -4.7], 0.85)] }; },
   // 2F 50-55 close-up samping mobil: mata terpejam sedih, cahaya oranye menyapu wajah
   '2F': (f, l, s) => ({ cam: K(s, [[50, cam([-4.55, 1.58, -4.3], [-3.4, 1.5, -6], 42, 0)],
       [55, cam([-4.3, 1.54, -4.6], [-3.4, 1.48, -6], 42, 0), 'halus']]),
     foc: [-3.4, 1.5, -6], ap: 0.0018, sh: [-3.4, 0, -6],
-    light: { ...CAHAYA, az: 252 + (s - 50) * 7 },
+    light: CAHAYA,
     world: dunia(s, { mobilC: { p: [-1.7, 0, -7.6], r: [0, Math.PI / 2, 0] } }),
     act: [mamad(s, diam('jaim', { nd: 20, blink: 1, f0: 'airDikit', pj: q(E(s, 51, 54.4)) }))] }),
   // 2G 55-60 penutup: liontin bintang di genangan tajam, mobil blur menjauh, Mamad jauh
@@ -106,7 +106,7 @@ const N = {
       [60, cam([-3.74, 0.38, -2.0], [-3.55, 0.28, -5.8], 44, 0), 'lin']]),
     foc: [-3.62, 0.06, -3.7], ap: 0.0024, sh: [-3.4, 0, -6], light: CAHAYA,
     world: dunia(s, { mobilC: { p: [-2.6, 0, z], r: [0, Math.PI, 0] },
-      bintang: { p: [-3.62, 0.06, -3.7], r: [Math.PI / 2, 0, 0.4], s: 0.95 } }),
+      bintang: { p: [-3.62, 0.05, -3.7], r: [Math.PI / 2, 0, 0.4], s: 0.62 } }),
     act: [mamad(s, diam('sad_', { nd: 16 }), [-3.05, 0, -6.6], 0.9)] }; },
 };
 const LAIN = { THUMB: () => N['1D'](540, 150, 18), UTAMA: () => N['1B'](240, 150, 8) };
