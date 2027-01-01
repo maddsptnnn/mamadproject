@@ -1,0 +1,515 @@
+{
+ "title": "Yang Menukar Mimpi Ternyata... (Bagian 3)",
+ "format": "vertical",
+ "fps": 30,
+ "captions": false,
+ "mode": "narrator",
+ "render": {
+  "preset": "cpu-vivid"
+ },
+ "voice": {
+  "provider": "import",
+  "language": "id-ID",
+  "align": "none",
+  "paceWpm": [
+   150,
+   165
+  ]
+ },
+ "music": "audio/lofi-beat-loop.mp3",
+ "musicVolume": 0.11,
+ "sound": {
+  "bed": "city",
+  "music": -15
+ },
+ "keys": [
+  "mimpi",
+  "gelembung",
+  "perpustakaan",
+  "nenek",
+  "fajar",
+  "bakso"
+ ],
+ "caption": {
+  "words": 1,
+  "y": 0.7
+ },
+ "places": [
+  {
+   "name": "interior perpustakaan mimpi padat, lalu plaza kota fajar/pagi dan kamar Mamad",
+   "lines": [
+    "1-23"
+   ],
+   "build": "hand",
+   "models": [],
+   "why": "reveal tukar mimpi, Visual QC dan referensi zaylento"
+  }
+ ],
+ "beats": [
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "masuk"
+    },
+    {
+     "label": "a2",
+     "word": "perpustakaan"
+    }
+   ],
+   "line": "Gue masuk perpustakaan itu sendirian tengah malam.",
+   "scene": "mimpinyampur3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "masuk"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Rak-rak"
+    },
+    {
+     "label": "a2",
+     "word": "gelembung"
+    }
+   ],
+   "line": "Rak-rak kayunya penuh gelembung mimpi yang bercahaya.",
+   "scene": "mimpinyampur3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "bercahaya"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "berlabel"
+    },
+    {
+     "label": "a2",
+     "word": "nama"
+    }
+   ],
+   "line": "Tiap gelembung berlabel nama warga kota ini.",
+   "scene": "mimpinyampur3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "click",
+     "at": "berlabel"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Nenek"
+    },
+    {
+     "label": "a2",
+     "word": "tersenyum"
+    }
+   ],
+   "line": "Di ujung rak, Nenek penjaga tersenyum tenang.",
+   "scene": "mimpinyampur3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "tersenyum"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "semalam"
+    },
+    {
+     "label": "a2",
+     "word": "menukar"
+    }
+   ],
+   "line": "Ternyata semalam beliau sengaja menukar mimpi kami.",
+   "scene": "mimpinyampur3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "menukar"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "memahami"
+    },
+    {
+     "label": "a2",
+     "word": "tetangga"
+    }
+   ],
+   "line": "Supaya kami memahami hidup tetangga kami sendiri.",
+   "scene": "mimpinyampur3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "capek"
+    },
+    {
+     "label": "a2",
+     "word": "waktu"
+    }
+   ],
+   "line": "Bu Tini merasakan capek gue dikejar waktu.",
+   "scene": "mimpinyampur3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "waktu"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "melihat"
+    },
+    {
+     "label": "a2",
+     "word": "mimpi"
+    }
+   ],
+   "line": "Sedangkan gue melihat mimpi Bu Tini semalam.",
+   "scene": "mimpinyampur3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "melihat"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "ramai"
+    },
+    {
+     "label": "a2",
+     "word": "pelanggan"
+    }
+   ],
+   "line": "Warungnya ramai sekali, semua kursi penuh pelanggan.",
+   "scene": "mimpinyampur3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "group_laugh",
+     "at": "ramai"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "istirahat"
+    },
+    {
+     "label": "a2",
+     "word": "kucing"
+    }
+   ],
+   "line": "Sopir angkot bermimpi istirahat panjang seperti kucing.",
+   "scene": "mimpinyampur3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "cat_meow",
+     "at": "kucing"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menyetir"
+    },
+    {
+     "label": "a2",
+     "word": "angkot"
+    }
+   ],
+   "line": "Kucing oranye bermimpi menyetir angkot keliling kota.",
+   "scene": "mimpinyampur3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "car_horn",
+     "at": "angkot"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "lelah"
+    },
+    {
+     "label": "a2",
+     "word": "malam"
+    }
+   ],
+   "line": "Guru merasakan lelah satpam yang jaga malam.",
+   "scene": "mimpinyampur3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "mengajar"
+    },
+    {
+     "label": "a2",
+     "word": "ramai"
+    }
+   ],
+   "line": "Satpam bermimpi mengajar kelas yang sangat ramai.",
+   "scene": "mimpinyampur3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "mengajar"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "mimpi"
+    },
+    {
+     "label": "a2",
+     "word": "cerita"
+    }
+   ],
+   "line": "Ternyata semua mimpi itu menyimpan cerita sendiri.",
+   "scene": "mimpinyampur3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "cerita"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "membantu"
+    },
+    {
+     "label": "a2",
+     "word": "gelembungnya"
+    }
+   ],
+   "line": "Nenek meminta gue membantu mengembalikan semua gelembungnya.",
+   "scene": "mimpinyampur3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "membantu"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "fajar"
+    },
+    {
+     "label": "a2",
+     "word": "berkeliling"
+    }
+   ],
+   "line": "Sebelum fajar, kami berkeliling ke rumah-rumah warga.",
+   "scene": "mimpinyampur3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "berkeliling"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Satu-satu"
+    },
+    {
+     "label": "a2",
+     "word": "pulang"
+    }
+   ],
+   "line": "Satu-satu gelembung itu pulang ke pemilik aslinya.",
+   "scene": "mimpinyampur3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "pulang"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Pagi"
+    },
+    {
+     "label": "a2",
+     "word": "ramah"
+    }
+   ],
+   "line": "Pagi itu, kota kami bangun lebih ramah.",
+   "scene": "mimpinyampur3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "ramah"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "bakso"
+    },
+    {
+     "label": "a2",
+     "word": "ekstra"
+    }
+   ],
+   "line": "Bu Tini memberi gue bakso ekstra gratis.",
+   "scene": "mimpinyampur3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "bakso"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "istirahat"
+    },
+    {
+     "label": "a2",
+     "word": "menyapa"
+    }
+   ],
+   "line": "Sopir angkot istirahat, warga saling menyapa hangat.",
+   "scene": "mimpinyampur3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "group_laugh",
+     "at": "menyapa"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "tidur"
+    },
+    {
+     "label": "a2",
+     "word": "nyenyak"
+    }
+   ],
+   "line": "Malam berikutnya, gue tidur sangat nyenyak sekali.",
+   "scene": "mimpinyampur3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "bangun"
+    },
+    {
+     "label": "a2",
+     "word": "menatap"
+    }
+   ],
+   "line": "Paginya gue bangun, semua warga menatap gue.",
+   "scene": "mimpinyampur3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "menatap"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "semalam"
+    },
+    {
+     "label": "a2",
+     "word": "menonton"
+    }
+   ],
+   "line": "Ternyata semalam mereka semua menonton mimpi gue.",
+   "scene": "mimpinyampur3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "menonton"
+    }
+   ]
+  }
+ ]
+}
