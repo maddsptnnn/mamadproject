@@ -390,8 +390,8 @@ export default {
     }else if(k===6){base()
       put(S.kucing,3.2,0,1.0,-55,2.4); S.kucing.rotation.z=0.05
       put(S.angkot,-5.6,0,2.4,0,0.75)
-      show(S.budi,-1.4,0,5.2,16,F(n,['oh','shock','oh'])); gest(S.budi,14)
-      show(S.mamad,-6.6,0,6.8,16,F(n,['oh','shock','oh'])); shrug(S.mamad,-14)
+      show(S.budi,-0.6,0,4.8,16,F(n,['oh','shock','oh'])); gest(S.budi,14)
+      show(S.mamad,-6.8,0,7.2,16,F(n,['oh','shock','oh'])); shrug(S.mamad,14)
       wide(-1)
     }else if(k===7){base()
       put(S.kucing,2.8,0,0.8,-55,2.5); S.kucing.rotation.z=0.06
@@ -437,7 +437,7 @@ export default {
       put(S.ikan1,-5.5,11.6+Math.sin(t*3)*0.6,1.2,-10,0.85)
       show(S.pedagang,-1.8,0,6.6,14,F(n,['determined','smile','happy'])); gest(S.pedagang,12)
       show(S.mamad,3.8,0,5.4,-14,F(n,['oh','smile','happy'])); point(S.mamad,-20)
-      show(S.tini,-5.6,0,6.8,16,F(n,['smile','happy','smile'])); wave(S.tini,14)
+      show(S.tini,-6.6,0,7.6,16,F(n,['smile','happy','smile'])); wave(S.tini,14)
       wide(1)
     }else if(k===14){base()
       put(S.weker,4.4,0,1.6,-6,1.05)
@@ -468,9 +468,8 @@ export default {
     }else if(k===17){base()
       floatBubbles([[0,-6,11,1,0.95],[1,0.5,13,-1,0.9],[2,6.5,11.5,2,0.85],[3,9.5,13.5,0,0.75]])
       show(S.mamad,-3.4,0,6.8,16,F(n,['determined','oh','smile'])); up(S.mamad,14)
-      show(S.tini,0.6,0,5.2,-12,F(n,['determined','smile','happy'])); gest(S.tini,-10)
-      show(S.budi,4.0,0,6.8,-16,F(n,['oh','smile','happy'])); wave(S.budi,-14)
-      show(S.sinta,-5.6,0,4.6,18,F(n,['smile','happy','smile'])); clap(S.sinta,16)
+      show(S.tini,0.2,0,5.0,-12,F(n,['determined','smile','happy'])); gest(S.tini,-10)
+      show(S.budi,4.6,0,7.4,-16,F(n,['oh','smile','happy'])); wave(S.budi,-14)
       wide(1)
     }else if(k===18){base()
       put(S.jaring,-2.4,0,5.6,0,1.0); S.jaring.rotation.z=Math.sin(t*3.2)*0.14
