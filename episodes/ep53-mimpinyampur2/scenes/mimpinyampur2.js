@@ -383,9 +383,9 @@ export default {
     }else if(k===5){base()
       put(S.bakso1,-1.5+bp*6.5,7.6+Math.sin(t*5)*0.6,3.6,0,1.15)
       put(S.bakso2,-4.5+bp*6.0,9.4+Math.cos(t*4.4)*0.5,1.6,0,0.85)
-      show(S.mamad,4.8,Math.abs(Math.sin(t*10))*0.35,6.8,-18,F(n,['scared','shock','scared'])); run(S.mamad,-16)
+      show(S.mamad,3.4,Math.abs(Math.sin(t*10))*0.35,6.0,-18,F(n,['scared','shock','scared'])); run(S.mamad,-16)
       S.mamad.airborne=true; S.mamad.touching=true
-      show(S.tini,-6.8,0,5.4,16,F(n,['oh','laugh','happy'])); clap(S.tini,14)
+      show(S.tini,-4.6,0,5.6,16,F(n,['oh','laugh','happy'])); clap(S.tini,14)
       wide(1)
     }else if(k===6){base()
       put(S.kucing,3.6,0,1.2,-18,2.6); S.kucing.rotation.z=0.05
@@ -396,8 +396,8 @@ export default {
     }else if(k===7){base()
       put(S.kucing,1.2,0,2.2,-24,3.1); S.kucing.rotation.z=0.06
       floatBubbles([[3,7.5,11,0,0.9],[4,-7,12,-1,0.85]])
-      show(S.mamad,-6.6,0,6.6,18,F(n,['oh','shock','oh'])); lookUp(S.mamad,16)
-      show(S.budi,7.6,0,6.8,-16,F(n,['oh','smile','happy'])); gest(S.budi,-14)
+      show(S.mamad,-5.0,0,7.6,18,F(n,['oh','shock','oh'])); lookUp(S.mamad,16)
+      show(S.budi,5.8,0,7.6,-16,F(n,['oh','smile','happy'])); gest(S.budi,-14)
       wide(1)
     }else if(k===8){base()
       put(S.angkot,5.2,0,1.4,0,0.9)
@@ -458,14 +458,14 @@ export default {
       S.mamad.airborne=true; S.mamad.touching=true
       wide(1)
     }else if(k===16){base()
-      put(S.weker,-6.8+bp*9.5,0,0.8,-8,0.95)
+      put(S.weker,-7.6+bp*7.6,0,0.8,-8,0.95)
       S.weker.rotation.z=Math.sin(t*14)*0.05
       S.weker.userData.hammer.rotation.z=Math.sin(t*18)*0.7
       S.weker.userData.legs[0].rotation.x=Math.sin(t*11)*0.55
       S.weker.userData.legs[1].rotation.x=Math.sin(t*11+Math.PI)*0.55
-      show(S.mamad,-1.8+bp*9.5,Math.abs(Math.sin(t*11))*0.4,6.6,-18,F(n,['scared','shock','scared'])); run(S.mamad,-16)
+      show(S.mamad,-3.2+bp*7.6,Math.abs(Math.sin(t*11))*0.4,6.2,-18,F(n,['scared','shock','scared'])); run(S.mamad,-16)
       S.mamad.airborne=true; S.mamad.touching=true
-      show(S.pedagang,-8.8,0,5.6,16,F(n,['oh','shock','oh'])); gest(S.pedagang,14)
+      show(S.pedagang,7.8,0,5.2,-16,F(n,['oh','shock','oh'])); gest(S.pedagang,-14)
       wide(-1)
     }else if(k===17){base()
       floatBubbles([[0,-6,11,1,0.95],[1,0.5,13,-1,0.9],[2,6.5,11.5,2,0.85],[3,9.5,13.5,0,0.75]])
