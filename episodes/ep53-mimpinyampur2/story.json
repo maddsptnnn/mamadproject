@@ -1,0 +1,532 @@
+{
+ "title": "Mimpi Warga Bocor ke Jalanan! (Bagian 2)",
+ "format": "vertical",
+ "fps": 30,
+ "captions": false,
+ "mode": "narrator",
+ "render": {
+  "preset": "cpu-vivid"
+ },
+ "voice": {
+  "provider": "import",
+  "language": "id-ID",
+  "align": "none",
+  "paceWpm": [
+   150,
+   165
+  ]
+ },
+ "music": "audio/lofi-beat-loop.mp3",
+ "musicVolume": 0.11,
+ "sound": {
+  "bed": "city",
+  "music": -15
+ },
+ "keys": [
+  "mimpi",
+  "gelembung",
+  "bocor",
+  "perpustakaan",
+  "weker"
+ ],
+ "caption": {
+  "words": 1,
+  "y": 0.7
+ },
+ "places": [
+  {
+   "name": "plaza dan pasar malam kota berbintang, perpustakaan tua",
+   "lines": [
+    "1-23"
+   ],
+   "build": "hand",
+   "models": [],
+   "why": "eskalasi mimpi bocor, Visual QC dan referensi zaylento"
+  }
+ ],
+ "beats": [
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "mimpi"
+    },
+    {
+     "label": "a2",
+     "word": "bocor"
+    }
+   ],
+   "line": "Semalam mimpi warga bocor ke jalanan kota.",
+   "scene": "mimpinyampur2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "bocor"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Gelembung"
+    },
+    {
+     "label": "a2",
+     "word": "melayang"
+    }
+   ],
+   "line": "Gelembung mimpi berwarna melayang di atas kota.",
+   "scene": "mimpinyampur2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "melayang"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Bintang-bintang"
+    },
+    {
+     "label": "a2",
+     "word": "bingung"
+    }
+   ],
+   "line": "Bintang-bintang di langit kelihatan bingung melihat semuanya.",
+   "scene": "mimpinyampur2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "bingung"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "mendarat"
+    },
+    {
+     "label": "a2",
+     "word": "plaza"
+    }
+   ],
+   "line": "Mimpi Bu Tini mendarat pelan di plaza.",
+   "scene": "mimpinyampur2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "mendarat"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Warung"
+    },
+    {
+     "label": "a2",
+     "word": "terbang"
+    }
+   ],
+   "line": "Warung awannya menjual bakso yang bisa terbang.",
+   "scene": "mimpinyampur2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "terbang"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Bakso"
+    },
+    {
+     "label": "a2",
+     "word": "mengejar"
+    }
+   ],
+   "line": "Bakso terbang itu mengejar sendok gue terus.",
+   "scene": "mimpinyampur2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "mengejar"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "sopir"
+    },
+    {
+     "label": "a2",
+     "word": "menutup"
+    }
+   ],
+   "line": "Mimpi sopir angkot menutup jalan raya kota.",
+   "scene": "mimpinyampur2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "menutup"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Kucing"
+    },
+    {
+     "label": "a2",
+     "word": "tidur"
+    }
+   ],
+   "line": "Kucing raksasa tidur nyenyak di tengah jalan.",
+   "scene": "mimpinyampur2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "cat_meow",
+     "at": "Kucing"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "berhenti"
+    },
+    {
+     "label": "a2",
+     "word": "mendengkur"
+    }
+   ],
+   "line": "Angkot berhenti mendadak, sopirnya ikut mendengkur pelan.",
+   "scene": "mimpinyampur2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "brake_squeal",
+     "at": "berhenti"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Tangga"
+    },
+    {
+     "label": "a2",
+     "word": "awan"
+    }
+   ],
+   "line": "Tangga mimpi guru naik lurus menuju awan.",
+   "scene": "mimpinyampur2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "awan"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "mengajar"
+    },
+    {
+     "label": "a2",
+     "word": "bulan"
+    }
+   ],
+   "line": "Guru mengajar bulan supaya tidak ikut mengantuk.",
+   "scene": "mimpinyampur2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "bulan"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Ikan"
+    },
+    {
+     "label": "a2",
+     "word": "keluar"
+    }
+   ],
+   "line": "Ikan terbang keluar dari mimpi nelayan tua.",
+   "scene": "mimpinyampur2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "keluar"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "berenang"
+    },
+    {
+     "label": "a2",
+     "word": "pasar"
+    }
+   ],
+   "line": "Ikan itu berenang mengelilingi pasar malam kota.",
+   "scene": "mimpinyampur2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "berenang"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menjual"
+    },
+    {
+     "label": "a2",
+     "word": "bintang"
+    }
+   ],
+   "line": "Pedagang pasar menjual umpan dari cahaya bintang.",
+   "scene": "mimpinyampur2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "bintang"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "weker"
+    },
+    {
+     "label": "a2",
+     "word": "berdering"
+    }
+   ],
+   "line": "Lalu jam weker raksasa muncul sambil berdering.",
+   "scene": "mimpinyampur2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "click",
+     "at": "berdering"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "mimpi"
+    },
+    {
+     "label": "a2",
+     "word": "mengejar"
+    }
+   ],
+   "line": "Itu mimpi gue, dan dia mengejar gue.",
+   "scene": "mimpinyampur2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "mengejar"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "lari"
+    },
+    {
+     "label": "a2",
+     "word": "berteriak"
+    }
+   ],
+   "line": "Gue lari keliling pasar sambil berteriak kencang.",
+   "scene": "mimpinyampur2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "lari"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "membantu"
+    },
+    {
+     "label": "a2",
+     "word": "menangkap"
+    }
+   ],
+   "line": "Warga kota membantu menangkap gelembung mimpi itu.",
+   "scene": "mimpinyampur2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "menangkap"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "jaring"
+    },
+    {
+     "label": "a2",
+     "word": "kantong"
+    }
+   ],
+   "line": "Gue pakai jaring, Bu Tini pakai kantong.",
+   "scene": "mimpinyampur2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "jaring"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "masuk"
+    },
+    {
+     "label": "a2",
+     "word": "tenang"
+    }
+   ],
+   "line": "Satu-satu gelembung masuk, kota mulai terasa tenang.",
+   "scene": "mimpinyampur2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "tenang"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "mengalir"
+    },
+    {
+     "label": "a2",
+     "word": "perpustakaan"
+    }
+   ],
+   "line": "Tapi semua gelembung mengalir menuju perpustakaan tua.",
+   "scene": "mimpinyampur2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "mengalir"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "lampunya"
+    },
+    {
+     "label": "a2",
+     "word": "menyala"
+    }
+   ],
+   "line": "Perpustakaan tua itu lampunya menyala sendiri tengah malam.",
+   "scene": "mimpinyampur2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "menyala"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "terbuka"
+    },
+    {
+     "label": "a2",
+     "word": "memanggil"
+    }
+   ],
+   "line": "Pintunya terbuka, seseorang memanggil nama gue.",
+   "scene": "mimpinyampur2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "click",
+     "at": "terbuka"
+    }
+   ]
+  }
+ ]
+}
