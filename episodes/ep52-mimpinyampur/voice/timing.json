@@ -1,0 +1,1014 @@
+{
+ "provider": "imported-lines",
+ "voice": "23 per-line files",
+ "duration": 64.749,
+ "lines": [
+  {
+   "index": 0,
+   "text": "Pagi ini gue bangun sambil ingat mimpi orang lain.",
+   "start": 0,
+   "speechStart": 0.05,
+   "end": 2.899,
+   "words": [
+    {
+     "word": "Pagi",
+     "start": 0.05,
+     "end": 0.365
+    },
+    {
+     "word": "ini",
+     "start": 0.365,
+     "end": 0.667
+    },
+    {
+     "word": "gue",
+     "start": 0.667,
+     "end": 0.85
+    },
+    {
+     "word": "bangun",
+     "start": 0.85,
+     "end": 1.192
+    },
+    {
+     "word": "sambil",
+     "start": 1.192,
+     "end": 1.533
+    },
+    {
+     "word": "ingat",
+     "start": 1.533,
+     "end": 1.861
+    },
+    {
+     "word": "mimpi",
+     "start": 1.861,
+     "end": 2.189
+    },
+    {
+     "word": "orang",
+     "start": 2.189,
+     "end": 2.517
+    },
+    {
+     "word": "lain.",
+     "start": 2.517,
+     "end": 2.849
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "text": "Warung Bu Tini melayang jauh di atas awan.",
+   "start": 3.049,
+   "speechStart": 3.099,
+   "end": 5.53,
+   "words": [
+    {
+     "word": "Warung",
+     "start": 3.099,
+     "end": 3.432
+    },
+    {
+     "word": "Bu",
+     "start": 3.432,
+     "end": 3.598
+    },
+    {
+     "word": "Tini",
+     "start": 3.598,
+     "end": 3.904
+    },
+    {
+     "word": "melayang",
+     "start": 3.904,
+     "end": 4.378
+    },
+    {
+     "word": "jauh",
+     "start": 4.378,
+     "end": 4.57
+    },
+    {
+     "word": "di",
+     "start": 4.57,
+     "end": 4.735
+    },
+    {
+     "word": "atas",
+     "start": 4.735,
+     "end": 5.042
+    },
+    {
+     "word": "awan.",
+     "start": 5.042,
+     "end": 5.48
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Bakso terbang masuk mangkuk tanpa disuruh.",
+   "start": 5.68,
+   "speechStart": 5.73,
+   "end": 8.173,
+   "words": [
+    {
+     "word": "Bakso",
+     "start": 5.73,
+     "end": 6.071
+    },
+    {
+     "word": "terbang",
+     "start": 6.071,
+     "end": 6.44
+    },
+    {
+     "word": "masuk",
+     "start": 6.44,
+     "end": 6.781
+    },
+    {
+     "word": "mangkuk",
+     "start": 6.781,
+     "end": 7.15
+    },
+    {
+     "word": "tanpa",
+     "start": 7.15,
+     "end": 7.491
+    },
+    {
+     "word": "disuruh.",
+     "start": 7.491,
+     "end": 8.123
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Gue hafal semua menu warungnya pagi itu.",
+   "start": 8.323,
+   "speechStart": 8.373,
+   "end": 10.873,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 8.373,
+     "end": 8.56
+    },
+    {
+     "word": "hafal",
+     "start": 8.56,
+     "end": 8.894
+    },
+    {
+     "word": "semua",
+     "start": 8.894,
+     "end": 9.229
+    },
+    {
+     "word": "menu",
+     "start": 9.229,
+     "end": 9.549
+    },
+    {
+     "word": "warungnya",
+     "start": 9.549,
+     "end": 10.058
+    },
+    {
+     "word": "pagi",
+     "start": 10.058,
+     "end": 10.379
+    },
+    {
+     "word": "itu.",
+     "start": 10.379,
+     "end": 10.823
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Bu Tini datang dengan mata merah mengantuk.",
+   "start": 11.023,
+   "speechStart": 11.073,
+   "end": 14.101,
+   "words": [
+    {
+     "word": "Bu",
+     "start": 11.073,
+     "end": 11.281
+    },
+    {
+     "word": "Tini",
+     "start": 11.281,
+     "end": 11.664
+    },
+    {
+     "word": "datang",
+     "start": 11.664,
+     "end": 12.08
+    },
+    {
+     "word": "dengan",
+     "start": 12.08,
+     "end": 12.496
+    },
+    {
+     "word": "mata",
+     "start": 12.496,
+     "end": 12.879
+    },
+    {
+     "word": "merah",
+     "start": 12.879,
+     "end": 13.279
+    },
+    {
+     "word": "mengantuk.",
+     "start": 13.279,
+     "end": 14.051
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Semalam dia lari dikejar jam weker raksasa.",
+   "start": 14.251,
+   "speechStart": 14.301,
+   "end": 17.094,
+   "words": [
+    {
+     "word": "Semalam",
+     "start": 14.301,
+     "end": 14.807
+    },
+    {
+     "word": "dia",
+     "start": 14.807,
+     "end": 15.003
+    },
+    {
+     "word": "lari",
+     "start": 15.003,
+     "end": 15.34
+    },
+    {
+     "word": "dikejar",
+     "start": 15.34,
+     "end": 15.846
+    },
+    {
+     "word": "jam",
+     "start": 15.846,
+     "end": 16.043
+    },
+    {
+     "word": "weker",
+     "start": 16.043,
+     "end": 16.394
+    },
+    {
+     "word": "raksasa.",
+     "start": 16.394,
+     "end": 17.044
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Itu mimpi gue, persis sampai bunyi kringnya.",
+   "start": 17.244,
+   "speechStart": 17.294,
+   "end": 19.823,
+   "words": [
+    {
+     "word": "Itu",
+     "start": 17.294,
+     "end": 17.605
+    },
+    {
+     "word": "mimpi",
+     "start": 17.605,
+     "end": 17.944
+    },
+    {
+     "word": "gue,",
+     "start": 17.944,
+     "end": 18.211
+    },
+    {
+     "word": "persis",
+     "start": 18.211,
+     "end": 18.564
+    },
+    {
+     "word": "sampai",
+     "start": 18.564,
+     "end": 18.916
+    },
+    {
+     "word": "bunyi",
+     "start": 18.916,
+     "end": 19.254
+    },
+    {
+     "word": "kringnya.",
+     "start": 19.254,
+     "end": 19.773
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Sopir angkot tidur di kap mobilnya sendiri.",
+   "start": 19.973,
+   "speechStart": 20.023,
+   "end": 22.556,
+   "words": [
+    {
+     "word": "Sopir",
+     "start": 20.023,
+     "end": 20.356
+    },
+    {
+     "word": "angkot",
+     "start": 20.356,
+     "end": 20.703
+    },
+    {
+     "word": "tidur",
+     "start": 20.703,
+     "end": 21.036
+    },
+    {
+     "word": "di",
+     "start": 21.036,
+     "end": 21.209
+    },
+    {
+     "word": "kap",
+     "start": 21.209,
+     "end": 21.396
+    },
+    {
+     "word": "mobilnya",
+     "start": 21.396,
+     "end": 21.889
+    },
+    {
+     "word": "sendiri.",
+     "start": 21.889,
+     "end": 22.506
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Dia mimpi jadi kucing seharian di sana.",
+   "start": 22.706,
+   "speechStart": 22.756,
+   "end": 25.261,
+   "words": [
+    {
+     "word": "Dia",
+     "start": 22.756,
+     "end": 22.955
+    },
+    {
+     "word": "mimpi",
+     "start": 22.955,
+     "end": 23.309
+    },
+    {
+     "word": "jadi",
+     "start": 23.309,
+     "end": 23.649
+    },
+    {
+     "word": "kucing",
+     "start": 23.649,
+     "end": 24.017
+    },
+    {
+     "word": "seharian",
+     "start": 24.017,
+     "end": 24.542
+    },
+    {
+     "word": "di",
+     "start": 24.542,
+     "end": 24.726
+    },
+    {
+     "word": "sana.",
+     "start": 24.726,
+     "end": 25.211
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Satpam mimpi jadi bayi yang sedang digendong.",
+   "start": 25.411,
+   "speechStart": 25.461,
+   "end": 27.926,
+   "words": [
+    {
+     "word": "Satpam",
+     "start": 25.461,
+     "end": 25.795
+    },
+    {
+     "word": "mimpi",
+     "start": 25.795,
+     "end": 26.116
+    },
+    {
+     "word": "jadi",
+     "start": 26.116,
+     "end": 26.423
+    },
+    {
+     "word": "bayi",
+     "start": 26.423,
+     "end": 26.731
+    },
+    {
+     "word": "yang",
+     "start": 26.731,
+     "end": 26.923
+    },
+    {
+     "word": "sedang",
+     "start": 26.923,
+     "end": 27.257
+    },
+    {
+     "word": "digendong.",
+     "start": 27.257,
+     "end": 27.876
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Dia bangun sambil menangis minta susu hangat.",
+   "start": 28.076,
+   "speechStart": 28.126,
+   "end": 30.813,
+   "words": [
+    {
+     "word": "Dia",
+     "start": 28.126,
+     "end": 28.322
+    },
+    {
+     "word": "bangun",
+     "start": 28.322,
+     "end": 28.686
+    },
+    {
+     "word": "sambil",
+     "start": 28.686,
+     "end": 29.05
+    },
+    {
+     "word": "menangis",
+     "start": 29.05,
+     "end": 29.569
+    },
+    {
+     "word": "minta",
+     "start": 29.569,
+     "end": 29.919
+    },
+    {
+     "word": "susu",
+     "start": 29.919,
+     "end": 30.255
+    },
+    {
+     "word": "hangat.",
+     "start": 30.255,
+     "end": 30.763
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Guru mimpi ujian matematika yang sangat sulit.",
+   "start": 30.963,
+   "speechStart": 31.013,
+   "end": 33.785,
+   "words": [
+    {
+     "word": "Guru",
+     "start": 31.013,
+     "end": 31.328
+    },
+    {
+     "word": "mimpi",
+     "start": 31.328,
+     "end": 31.656
+    },
+    {
+     "word": "ujian",
+     "start": 31.656,
+     "end": 31.984
+    },
+    {
+     "word": "matematika",
+     "start": 31.984,
+     "end": 32.733
+    },
+    {
+     "word": "yang",
+     "start": 32.733,
+     "end": 32.93
+    },
+    {
+     "word": "sangat",
+     "start": 32.93,
+     "end": 33.272
+    },
+    {
+     "word": "sulit.",
+     "start": 33.272,
+     "end": 33.735
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Semua warga kota mimpi ketukar semalam.",
+   "start": 33.935,
+   "speechStart": 33.985,
+   "end": 36.72,
+   "words": [
+    {
+     "word": "Semua",
+     "start": 33.985,
+     "end": 34.355
+    },
+    {
+     "word": "warga",
+     "start": 34.355,
+     "end": 34.726
+    },
+    {
+     "word": "kota",
+     "start": 34.726,
+     "end": 35.081
+    },
+    {
+     "word": "mimpi",
+     "start": 35.081,
+     "end": 35.451
+    },
+    {
+     "word": "ketukar",
+     "start": 35.451,
+     "end": 35.984
+    },
+    {
+     "word": "semalam.",
+     "start": 35.984,
+     "end": 36.67
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Tidak ada yang ingat mimpi sendiri lagi.",
+   "start": 36.87,
+   "speechStart": 36.92,
+   "end": 38.927,
+   "words": [
+    {
+     "word": "Tidak",
+     "start": 36.92,
+     "end": 37.187
+    },
+    {
+     "word": "ada",
+     "start": 37.187,
+     "end": 37.432
+    },
+    {
+     "word": "yang",
+     "start": 37.432,
+     "end": 37.593
+    },
+    {
+     "word": "ingat",
+     "start": 37.593,
+     "end": 37.86
+    },
+    {
+     "word": "mimpi",
+     "start": 37.86,
+     "end": 38.127
+    },
+    {
+     "word": "sendiri",
+     "start": 38.127,
+     "end": 38.511
+    },
+    {
+     "word": "lagi.",
+     "start": 38.511,
+     "end": 38.877
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Gue catat semuanya di buku harian pagi.",
+   "start": 39.077,
+   "speechStart": 39.127,
+   "end": 41.53,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 39.127,
+     "end": 39.317
+    },
+    {
+     "word": "catat",
+     "start": 39.317,
+     "end": 39.657
+    },
+    {
+     "word": "semuanya",
+     "start": 39.657,
+     "end": 40.16
+    },
+    {
+     "word": "di",
+     "start": 40.16,
+     "end": 40.336
+    },
+    {
+     "word": "buku",
+     "start": 40.336,
+     "end": 40.662
+    },
+    {
+     "word": "harian",
+     "start": 40.662,
+     "end": 41.015
+    },
+    {
+     "word": "pagi.",
+     "start": 41.015,
+     "end": 41.48
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Warga saling cerita, semua saling tidak percaya.",
+   "start": 41.68,
+   "speechStart": 41.73,
+   "end": 44.536,
+   "words": [
+    {
+     "word": "Warga",
+     "start": 41.73,
+     "end": 42.052
+    },
+    {
+     "word": "saling",
+     "start": 42.052,
+     "end": 42.387
+    },
+    {
+     "word": "cerita,",
+     "start": 42.387,
+     "end": 42.912
+    },
+    {
+     "word": "semua",
+     "start": 42.912,
+     "end": 43.234
+    },
+    {
+     "word": "saling",
+     "start": 43.234,
+     "end": 43.568
+    },
+    {
+     "word": "tidak",
+     "start": 43.568,
+     "end": 43.89
+    },
+    {
+     "word": "percaya.",
+     "start": 43.89,
+     "end": 44.486
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Malam berikutnya semua warga takut tidur lagi.",
+   "start": 44.686,
+   "speechStart": 44.736,
+   "end": 47.503,
+   "words": [
+    {
+     "word": "Malam",
+     "start": 44.736,
+     "end": 45.064
+    },
+    {
+     "word": "berikutnya",
+     "start": 45.064,
+     "end": 45.693
+    },
+    {
+     "word": "semua",
+     "start": 45.693,
+     "end": 46.021
+    },
+    {
+     "word": "warga",
+     "start": 46.021,
+     "end": 46.349
+    },
+    {
+     "word": "takut",
+     "start": 46.349,
+     "end": 46.676
+    },
+    {
+     "word": "tidur",
+     "start": 46.676,
+     "end": 47.004
+    },
+    {
+     "word": "lagi.",
+     "start": 47.004,
+     "end": 47.453
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Lampu rumah menyala sampai lewat tengah malam.",
+   "start": 47.653,
+   "speechStart": 47.703,
+   "end": 50.518,
+   "words": [
+    {
+     "word": "Lampu",
+     "start": 47.703,
+     "end": 48.052
+    },
+    {
+     "word": "rumah",
+     "start": 48.052,
+     "end": 48.4
+    },
+    {
+     "word": "menyala",
+     "start": 48.4,
+     "end": 48.902
+    },
+    {
+     "word": "sampai",
+     "start": 48.902,
+     "end": 49.265
+    },
+    {
+     "word": "lewat",
+     "start": 49.265,
+     "end": 49.614
+    },
+    {
+     "word": "tengah",
+     "start": 49.614,
+     "end": 49.976
+    },
+    {
+     "word": "malam.",
+     "start": 49.976,
+     "end": 50.468
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "text": "Gue pasang alarm supaya bangun tepat waktu.",
+   "start": 50.668,
+   "speechStart": 50.718,
+   "end": 53.408,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 50.718,
+     "end": 50.917
+    },
+    {
+     "word": "pasang",
+     "start": 50.917,
+     "end": 51.285
+    },
+    {
+     "word": "alarm",
+     "start": 51.285,
+     "end": 51.64
+    },
+    {
+     "word": "supaya",
+     "start": 51.64,
+     "end": 52.136
+    },
+    {
+     "word": "bangun",
+     "start": 52.136,
+     "end": 52.504
+    },
+    {
+     "word": "tepat",
+     "start": 52.504,
+     "end": 52.859
+    },
+    {
+     "word": "waktu.",
+     "start": 52.859,
+     "end": 53.358
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "text": "Tapi dari jendela sesuatu mulai bergerak pelan.",
+   "start": 53.558,
+   "speechStart": 53.608,
+   "end": 56.19,
+   "words": [
+    {
+     "word": "Tapi",
+     "start": 53.608,
+     "end": 53.888
+    },
+    {
+     "word": "dari",
+     "start": 53.888,
+     "end": 54.167
+    },
+    {
+     "word": "jendela",
+     "start": 54.167,
+     "end": 54.587
+    },
+    {
+     "word": "sesuatu",
+     "start": 54.587,
+     "end": 55.007
+    },
+    {
+     "word": "mulai",
+     "start": 55.007,
+     "end": 55.298
+    },
+    {
+     "word": "bergerak",
+     "start": 55.298,
+     "end": 55.729
+    },
+    {
+     "word": "pelan.",
+     "start": 55.729,
+     "end": 56.14
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "text": "Gelembung mimpi keluar dari rumah-rumah warga.",
+   "start": 56.34,
+   "speechStart": 56.39,
+   "end": 59.009,
+   "words": [
+    {
+     "word": "Gelembung",
+     "start": 56.39,
+     "end": 56.888
+    },
+    {
+     "word": "mimpi",
+     "start": 56.888,
+     "end": 57.215
+    },
+    {
+     "word": "keluar",
+     "start": 57.215,
+     "end": 57.555
+    },
+    {
+     "word": "dari",
+     "start": 57.555,
+     "end": 57.869
+    },
+    {
+     "word": "rumah-rumah",
+     "start": 57.869,
+     "end": 58.497
+    },
+    {
+     "word": "warga.",
+     "start": 58.497,
+     "end": 58.959
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "text": "Gelembung itu melayang naik ke langit kota.",
+   "start": 59.159,
+   "speechStart": 59.209,
+   "end": 61.876,
+   "words": [
+    {
+     "word": "Gelembung",
+     "start": 59.209,
+     "end": 59.743
+    },
+    {
+     "word": "itu",
+     "start": 59.743,
+     "end": 60.066
+    },
+    {
+     "word": "melayang",
+     "start": 60.066,
+     "end": 60.586
+    },
+    {
+     "word": "naik",
+     "start": 60.586,
+     "end": 60.797
+    },
+    {
+     "word": "ke",
+     "start": 60.797,
+     "end": 60.979
+    },
+    {
+     "word": "langit",
+     "start": 60.979,
+     "end": 61.345
+    },
+    {
+     "word": "kota.",
+     "start": 61.345,
+     "end": 61.826
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "text": "Besok gue bangun jadi siapa lagi?",
+   "start": 62.026,
+   "speechStart": 62.076,
+   "end": 64.149,
+   "words": [
+    {
+     "word": "Besok",
+     "start": 62.076,
+     "end": 62.417
+    },
+    {
+     "word": "gue",
+     "start": 62.417,
+     "end": 62.608
+    },
+    {
+     "word": "bangun",
+     "start": 62.608,
+     "end": 62.963
+    },
+    {
+     "word": "jadi",
+     "start": 62.963,
+     "end": 63.29
+    },
+    {
+     "word": "siapa",
+     "start": 63.29,
+     "end": 63.631
+    },
+    {
+     "word": "lagi?",
+     "start": 63.631,
+     "end": 64.099
+    }
+   ]
+  }
+ ]
+}
