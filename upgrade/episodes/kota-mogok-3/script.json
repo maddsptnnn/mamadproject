@@ -1,0 +1,115 @@
+{
+ "title": "Bensin Kotaku Jadi Sirup! 😱🍓 (Bagian 3)",
+ "beats": [
+  {
+   "text": "Pagi ketiga, kami dorong kendaraan ke SPBU bareng-bareng pelan-pelan pagi ini.",
+   "expr": "normal",
+   "sfx": []
+  },
+  {
+   "text": "Antrinya panjang sekali, tapi semua jalan pelan dan sabar.",
+   "expr": "normal",
+   "sfx": []
+  },
+  {
+   "text": "Petugas SPBU buka tangki motor gue, wajahnya langsung bingung.",
+   "expr": "confused",
+   "sfx": []
+  },
+  {
+   "text": "Isi tangkinya merah muda, baunya manis kayak sirup stroberi.",
+   "expr": "shocked",
+   "sfx": []
+  },
+  {
+   "text": "Ternyata truk tangki kemarin salah kirim, isinya sirup merah.",
+   "expr": "shocked",
+   "sfx": []
+  },
+  {
+   "text": "Satu kota ngisi bensin sirup, pantas motornya mogok semua.",
+   "expr": "confused",
+   "sfx": []
+  },
+  {
+   "text": "Warga ketawa haha, motor gue baunya kayak es campur.",
+   "expr": "laughing",
+   "sfx": [
+    {
+     "atWord": "haha",
+     "sound": "haha"
+    }
+   ]
+  },
+  {
+   "text": "Petugas kuras tangki satu-satu, sirupnya ditampung di drum.",
+   "expr": "normal",
+   "sfx": []
+  },
+  {
+   "text": "Drum pink berjejer rapi, anak-anak menatap kayak harta karun.",
+   "expr": "happy",
+   "sfx": []
+  },
+  {
+   "text": "Bensin asli akhirnya datang, selang SPBU bunyi ssshhh panjang.",
+   "expr": "happy",
+   "sfx": [
+    {
+     "atWord": "ssshhh",
+     "sound": "ssshhh"
+    }
+   ]
+  },
+  {
+   "text": "Motor pertama nyala, bunyinya brum brum, semua bersorak senang.",
+   "expr": "happy",
+   "sfx": [
+    {
+     "atWord": "brum",
+     "sound": "brum"
+    }
+   ]
+  },
+  {
+   "text": "Angkot nyala, mobil nyala, klakson bunyi tin tin lagi.",
+   "expr": "happy",
+   "sfx": [
+    {
+     "atWord": "tin",
+     "sound": "tin"
+    }
+   ]
+  },
+  {
+   "text": "Jalanan ramai lagi sekarang, tapi orang-orang masih jalan santai saja kayak kemarin.",
+   "expr": "happy",
+   "sfx": []
+  },
+  {
+   "text": "Motor gue nyala terakhir, gue senyum lega banget akhirnya.",
+   "expr": "happy",
+   "sfx": []
+  },
+  {
+   "text": "Tiba-tiba Pak Pos berhenti, rantai sepedanya lepas bunyi klang.",
+   "expr": "shocked",
+   "sfx": [
+    {
+     "atWord": "klang",
+     "sound": "klang"
+    }
+   ]
+  },
+  {
+   "text": "Sekarang gantian gue dorong sepeda Pak Pos pulang pelan-pelan.",
+   "expr": "normal",
+   "sfx": []
+  },
+  {
+   "text": "Kota jalan lagi, tapi kaki gue yang sekarang mogok.",
+   "expr": "laughing",
+   "sfx": []
+  }
+ ]
+}
