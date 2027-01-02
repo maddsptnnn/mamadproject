@@ -1,0 +1,928 @@
+{
+ "title": "Gerobak dan Motor Naik Makin Tinggi! 😱🛵 (Bagian 2)",
+ "gapSeconds": 0.12,
+ "voiceDuration": 59.685,
+ "totalDuration": 61.725,
+ "wordCount": 151,
+ "wpmVoiceOnly": 151.8,
+ "wpmWithGaps": 146.8,
+ "beats": [
+  {
+   "index": 1,
+   "text": "Siang ini benda melayang naik setinggi pinggang gue.",
+   "start": 0.0,
+   "end": 2.624,
+   "duration": 2.624,
+   "words": [
+    {
+     "word": "Siang",
+     "start": 0.0,
+     "end": 0.175
+    },
+    {
+     "word": "ini",
+     "start": 0.175,
+     "end": 0.525
+    },
+    {
+     "word": "benda",
+     "start": 0.525,
+     "end": 0.875
+    },
+    {
+     "word": "melayang",
+     "start": 0.875,
+     "end": 1.399
+    },
+    {
+     "word": "naik",
+     "start": 1.399,
+     "end": 1.574
+    },
+    {
+     "word": "setinggi",
+     "start": 1.574,
+     "end": 2.099
+    },
+    {
+     "word": "pinggang",
+     "start": 2.099,
+     "end": 2.449
+    },
+    {
+     "word": "gue.",
+     "start": 2.449,
+     "end": 2.624
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Sandal gue sejajar perut, talinya tetap melayang santai.",
+   "start": 2.744,
+   "end": 6.219,
+   "duration": 3.476,
+   "words": [
+    {
+     "word": "Sandal",
+     "start": 2.744,
+     "end": 3.13
+    },
+    {
+     "word": "gue",
+     "start": 3.13,
+     "end": 3.323
+    },
+    {
+     "word": "sejajar",
+     "start": 3.323,
+     "end": 3.902
+    },
+    {
+     "word": "perut,",
+     "start": 3.902,
+     "end": 4.288
+    },
+    {
+     "word": "talinya",
+     "start": 4.288,
+     "end": 4.868
+    },
+    {
+     "word": "tetap",
+     "start": 4.868,
+     "end": 5.254
+    },
+    {
+     "word": "melayang",
+     "start": 5.254,
+     "end": 5.833
+    },
+    {
+     "word": "santai.",
+     "start": 5.833,
+     "end": 6.219
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Gerobak bakso naik tinggi, kuahnya bergoyang pelan sekali.",
+   "start": 6.339,
+   "end": 10.045,
+   "duration": 3.706,
+   "words": [
+    {
+     "word": "Gerobak",
+     "start": 6.339,
+     "end": 6.957
+    },
+    {
+     "word": "bakso",
+     "start": 6.957,
+     "end": 7.369
+    },
+    {
+     "word": "naik",
+     "start": 7.369,
+     "end": 7.575
+    },
+    {
+     "word": "tinggi,",
+     "start": 7.575,
+     "end": 7.986
+    },
+    {
+     "word": "kuahnya",
+     "start": 7.986,
+     "end": 8.398
+    },
+    {
+     "word": "bergoyang",
+     "start": 8.398,
+     "end": 9.016
+    },
+    {
+     "word": "pelan",
+     "start": 9.016,
+     "end": 9.428
+    },
+    {
+     "word": "sekali.",
+     "start": 9.428,
+     "end": 10.045
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Penjualnya naik tangga buat mengambil mangkok bakso sendiri.",
+   "start": 10.165,
+   "end": 13.608,
+   "duration": 3.443,
+   "words": [
+    {
+     "word": "Penjualnya",
+     "start": 10.165,
+     "end": 10.773
+    },
+    {
+     "word": "naik",
+     "start": 10.773,
+     "end": 10.975
+    },
+    {
+     "word": "tangga",
+     "start": 10.975,
+     "end": 11.38
+    },
+    {
+     "word": "buat",
+     "start": 11.38,
+     "end": 11.583
+    },
+    {
+     "word": "mengambil",
+     "start": 11.583,
+     "end": 12.191
+    },
+    {
+     "word": "mangkok",
+     "start": 12.191,
+     "end": 12.596
+    },
+    {
+     "word": "bakso",
+     "start": 12.596,
+     "end": 13.001
+    },
+    {
+     "word": "sendiri.",
+     "start": 13.001,
+     "end": 13.608
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Motor Bang Ojek setinggi dada, klaksonnya bunyi tin sendiri.",
+   "start": 13.728,
+   "end": 17.332,
+   "duration": 3.603,
+   "words": [
+    {
+     "word": "Motor",
+     "start": 13.728,
+     "end": 14.108
+    },
+    {
+     "word": "Bang",
+     "start": 14.108,
+     "end": 14.297
+    },
+    {
+     "word": "Ojek",
+     "start": 14.297,
+     "end": 14.676
+    },
+    {
+     "word": "setinggi",
+     "start": 14.676,
+     "end": 15.245
+    },
+    {
+     "word": "dada,",
+     "start": 15.245,
+     "end": 15.625
+    },
+    {
+     "word": "klaksonnya",
+     "start": 15.625,
+     "end": 16.194
+    },
+    {
+     "word": "bunyi",
+     "start": 16.194,
+     "end": 16.573
+    },
+    {
+     "word": "tin",
+     "start": 16.573,
+     "end": 16.763
+    },
+    {
+     "word": "sendiri.",
+     "start": 16.763,
+     "end": 17.332
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Bang Ojek teriak minta turun, warga menyiapkan tangga.",
+   "start": 17.452,
+   "end": 20.33,
+   "duration": 2.879,
+   "words": [
+    {
+     "word": "Bang",
+     "start": 17.452,
+     "end": 17.631
+    },
+    {
+     "word": "Ojek",
+     "start": 17.631,
+     "end": 17.991
+    },
+    {
+     "word": "teriak",
+     "start": 17.991,
+     "end": 18.351
+    },
+    {
+     "word": "minta",
+     "start": 18.351,
+     "end": 18.711
+    },
+    {
+     "word": "turun,",
+     "start": 18.711,
+     "end": 19.071
+    },
+    {
+     "word": "warga",
+     "start": 19.071,
+     "end": 19.431
+    },
+    {
+     "word": "menyiapkan",
+     "start": 19.431,
+     "end": 19.971
+    },
+    {
+     "word": "tangga.",
+     "start": 19.971,
+     "end": 20.33
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Meja warung naik, gorengan Bu Lastri hampir menyentuh kanopi.",
+   "start": 20.45,
+   "end": 23.867,
+   "duration": 3.416,
+   "words": [
+    {
+     "word": "Meja",
+     "start": 20.45,
+     "end": 20.81
+    },
+    {
+     "word": "warung",
+     "start": 20.81,
+     "end": 21.17
+    },
+    {
+     "word": "naik,",
+     "start": 21.17,
+     "end": 21.349
+    },
+    {
+     "word": "gorengan",
+     "start": 21.349,
+     "end": 21.889
+    },
+    {
+     "word": "Bu",
+     "start": 21.889,
+     "end": 22.069
+    },
+    {
+     "word": "Lastri",
+     "start": 22.069,
+     "end": 22.428
+    },
+    {
+     "word": "hampir",
+     "start": 22.428,
+     "end": 22.788
+    },
+    {
+     "word": "menyentuh",
+     "start": 22.788,
+     "end": 23.327
+    },
+    {
+     "word": "kanopi.",
+     "start": 23.327,
+     "end": 23.867
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Kucing oranye bangun, meong sekali, lalu tidur lagi sambil melayang.",
+   "start": 23.987,
+   "end": 27.835,
+   "duration": 3.848,
+   "words": [
+    {
+     "word": "Kucing",
+     "start": 23.987,
+     "end": 24.337
+    },
+    {
+     "word": "oranye",
+     "start": 24.337,
+     "end": 24.861
+    },
+    {
+     "word": "bangun,",
+     "start": 24.861,
+     "end": 25.211
+    },
+    {
+     "word": "meong",
+     "start": 25.211,
+     "end": 25.386
+    },
+    {
+     "word": "sekali,",
+     "start": 25.386,
+     "end": 25.911
+    },
+    {
+     "word": "lalu",
+     "start": 25.911,
+     "end": 26.261
+    },
+    {
+     "word": "tidur",
+     "start": 26.261,
+     "end": 26.61
+    },
+    {
+     "word": "lagi",
+     "start": 26.61,
+     "end": 26.96
+    },
+    {
+     "word": "sambil",
+     "start": 26.96,
+     "end": 27.31
+    },
+    {
+     "word": "melayang.",
+     "start": 27.31,
+     "end": 27.835
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Warga mengikat barang pakai tambang dan rantai sepeda.",
+   "start": 27.955,
+   "end": 30.875,
+   "duration": 2.92,
+   "words": [
+    {
+     "word": "Warga",
+     "start": 27.955,
+     "end": 28.298
+    },
+    {
+     "word": "mengikat",
+     "start": 28.298,
+     "end": 28.813
+    },
+    {
+     "word": "barang",
+     "start": 28.813,
+     "end": 29.157
+    },
+    {
+     "word": "pakai",
+     "start": 29.157,
+     "end": 29.501
+    },
+    {
+     "word": "tambang",
+     "start": 29.501,
+     "end": 29.844
+    },
+    {
+     "word": "dan",
+     "start": 29.844,
+     "end": 30.016
+    },
+    {
+     "word": "rantai",
+     "start": 30.016,
+     "end": 30.359
+    },
+    {
+     "word": "sepeda.",
+     "start": 30.359,
+     "end": 30.875
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Ada yang mengikat kulkas, ada yang mengikat kandang ayam.",
+   "start": 30.995,
+   "end": 33.909,
+   "duration": 2.915,
+   "words": [
+    {
+     "word": "Ada",
+     "start": 30.995,
+     "end": 31.318
+    },
+    {
+     "word": "yang",
+     "start": 31.318,
+     "end": 31.48
+    },
+    {
+     "word": "mengikat",
+     "start": 31.48,
+     "end": 31.966
+    },
+    {
+     "word": "kulkas,",
+     "start": 31.966,
+     "end": 32.29
+    },
+    {
+     "word": "ada",
+     "start": 32.29,
+     "end": 32.614
+    },
+    {
+     "word": "yang",
+     "start": 32.614,
+     "end": 32.776
+    },
+    {
+     "word": "mengikat",
+     "start": 32.776,
+     "end": 33.262
+    },
+    {
+     "word": "kandang",
+     "start": 33.262,
+     "end": 33.585
+    },
+    {
+     "word": "ayam.",
+     "start": 33.585,
+     "end": 33.909
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Ayamnya tenang, kandangnya melayang seperti apartemen kecil.",
+   "start": 34.029,
+   "end": 37.383,
+   "duration": 3.354,
+   "words": [
+    {
+     "word": "Ayamnya",
+     "start": 34.029,
+     "end": 34.532
+    },
+    {
+     "word": "tenang,",
+     "start": 34.532,
+     "end": 34.868
+    },
+    {
+     "word": "kandangnya",
+     "start": 34.868,
+     "end": 35.371
+    },
+    {
+     "word": "melayang",
+     "start": 35.371,
+     "end": 35.874
+    },
+    {
+     "word": "seperti",
+     "start": 35.874,
+     "end": 36.377
+    },
+    {
+     "word": "apartemen",
+     "start": 36.377,
+     "end": 37.048
+    },
+    {
+     "word": "kecil.",
+     "start": 37.048,
+     "end": 37.383
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Gue lompat mengambil sandal gue, eh sandalnya malah menjauh naik.",
+   "start": 37.503,
+   "end": 41.167,
+   "duration": 3.664,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 37.503,
+     "end": 37.706
+    },
+    {
+     "word": "lompat",
+     "start": 37.706,
+     "end": 38.114
+    },
+    {
+     "word": "mengambil",
+     "start": 38.114,
+     "end": 38.724
+    },
+    {
+     "word": "sandal",
+     "start": 38.724,
+     "end": 39.131
+    },
+    {
+     "word": "gue,",
+     "start": 39.131,
+     "end": 39.335
+    },
+    {
+     "word": "eh",
+     "start": 39.335,
+     "end": 39.539
+    },
+    {
+     "word": "sandalnya",
+     "start": 39.539,
+     "end": 40.149
+    },
+    {
+     "word": "malah",
+     "start": 40.149,
+     "end": 40.556
+    },
+    {
+     "word": "menjauh",
+     "start": 40.556,
+     "end": 40.964
+    },
+    {
+     "word": "naik.",
+     "start": 40.964,
+     "end": 41.167
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Setiap gue mendekat, bendanya naik sedikit lagi.",
+   "start": 41.287,
+   "end": 44.115,
+   "duration": 2.828,
+   "words": [
+    {
+     "word": "Setiap",
+     "start": 41.287,
+     "end": 41.664
+    },
+    {
+     "word": "gue",
+     "start": 41.664,
+     "end": 41.853
+    },
+    {
+     "word": "mendekat,",
+     "start": 41.853,
+     "end": 42.418
+    },
+    {
+     "word": "bendanya",
+     "start": 42.418,
+     "end": 42.984
+    },
+    {
+     "word": "naik",
+     "start": 42.984,
+     "end": 43.173
+    },
+    {
+     "word": "sedikit",
+     "start": 43.173,
+     "end": 43.738
+    },
+    {
+     "word": "lagi.",
+     "start": 43.738,
+     "end": 44.115
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Satpam meniup prit lagi, tidak ada benda yang mau turun.",
+   "start": 44.235,
+   "end": 47.455,
+   "duration": 3.22,
+   "words": [
+    {
+     "word": "Satpam",
+     "start": 44.235,
+     "end": 44.614
+    },
+    {
+     "word": "meniup",
+     "start": 44.614,
+     "end": 44.993
+    },
+    {
+     "word": "prit",
+     "start": 44.993,
+     "end": 45.182
+    },
+    {
+     "word": "lagi,",
+     "start": 45.182,
+     "end": 45.561
+    },
+    {
+     "word": "tidak",
+     "start": 45.561,
+     "end": 45.94
+    },
+    {
+     "word": "ada",
+     "start": 45.94,
+     "end": 46.319
+    },
+    {
+     "word": "benda",
+     "start": 46.319,
+     "end": 46.697
+    },
+    {
+     "word": "yang",
+     "start": 46.697,
+     "end": 46.887
+    },
+    {
+     "word": "mau",
+     "start": 46.887,
+     "end": 47.076
+    },
+    {
+     "word": "turun.",
+     "start": 47.076,
+     "end": 47.455
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Angin dari gorong-gorong makin kencang, bunyinya whoosh panjang.",
+   "start": 47.575,
+   "end": 51.37,
+   "duration": 3.795,
+   "words": [
+    {
+     "word": "Angin",
+     "start": 47.575,
+     "end": 47.997
+    },
+    {
+     "word": "dari",
+     "start": 47.997,
+     "end": 48.418
+    },
+    {
+     "word": "gorong-gorong",
+     "start": 48.418,
+     "end": 49.262
+    },
+    {
+     "word": "makin",
+     "start": 49.262,
+     "end": 49.683
+    },
+    {
+     "word": "kencang,",
+     "start": 49.683,
+     "end": 50.105
+    },
+    {
+     "word": "bunyinya",
+     "start": 50.105,
+     "end": 50.737
+    },
+    {
+     "word": "whoosh",
+     "start": 50.737,
+     "end": 50.948
+    },
+    {
+     "word": "panjang.",
+     "start": 50.948,
+     "end": 51.37
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Daun dan kertas berputar naik di atas gang kami.",
+   "start": 51.49,
+   "end": 54.254,
+   "duration": 2.764,
+   "words": [
+    {
+     "word": "Daun",
+     "start": 51.49,
+     "end": 51.687
+    },
+    {
+     "word": "dan",
+     "start": 51.687,
+     "end": 51.885
+    },
+    {
+     "word": "kertas",
+     "start": 51.885,
+     "end": 52.28
+    },
+    {
+     "word": "berputar",
+     "start": 52.28,
+     "end": 52.872
+    },
+    {
+     "word": "naik",
+     "start": 52.872,
+     "end": 53.069
+    },
+    {
+     "word": "di",
+     "start": 53.069,
+     "end": 53.267
+    },
+    {
+     "word": "atas",
+     "start": 53.267,
+     "end": 53.662
+    },
+    {
+     "word": "gang",
+     "start": 53.662,
+     "end": 53.859
+    },
+    {
+     "word": "kami.",
+     "start": 53.859,
+     "end": 54.254
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Tutup gorong-gorong terangkat, bunyinya klang keras sekali.",
+   "start": 54.374,
+   "end": 57.817,
+   "duration": 3.443,
+   "words": [
+    {
+     "word": "Tutup",
+     "start": 54.374,
+     "end": 54.756
+    },
+    {
+     "word": "gorong-gorong",
+     "start": 54.756,
+     "end": 55.521
+    },
+    {
+     "word": "terangkat,",
+     "start": 55.521,
+     "end": 56.095
+    },
+    {
+     "word": "bunyinya",
+     "start": 56.095,
+     "end": 56.669
+    },
+    {
+     "word": "klang",
+     "start": 56.669,
+     "end": 56.86
+    },
+    {
+     "word": "keras",
+     "start": 56.86,
+     "end": 57.243
+    },
+    {
+     "word": "sekali.",
+     "start": 57.243,
+     "end": 57.817
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "text": "Dari lubang gelap, muncul baling-baling raksasa berputar kencang.",
+   "start": 57.937,
+   "end": 61.725,
+   "duration": 3.788,
+   "words": [
+    {
+     "word": "Dari",
+     "start": 57.937,
+     "end": 58.316
+    },
+    {
+     "word": "lubang",
+     "start": 58.316,
+     "end": 58.694
+    },
+    {
+     "word": "gelap,",
+     "start": 58.694,
+     "end": 59.073
+    },
+    {
+     "word": "muncul",
+     "start": 59.073,
+     "end": 59.452
+    },
+    {
+     "word": "baling-baling",
+     "start": 59.452,
+     "end": 60.209
+    },
+    {
+     "word": "raksasa",
+     "start": 60.209,
+     "end": 60.778
+    },
+    {
+     "word": "berputar",
+     "start": 60.778,
+     "end": 61.346
+    },
+    {
+     "word": "kencang.",
+     "start": 61.346,
+     "end": 61.725
+    }
+   ]
+  }
+ ]
+}
