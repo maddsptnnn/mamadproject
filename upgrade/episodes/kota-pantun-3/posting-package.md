@@ -48,4 +48,4 @@ cerita kota mamad, animasi lucu, cerita lucu indonesia, pantun, kota pantun, war
 
 ## File hasil render
 - Master: `out/master.mp4` (1080x1920), Lite: `out/lite.mp4` (<=3MB), Contact sheet: `out/contact-sheet.jpg`, QC: `out/qc-report.json`.
-- Render: GitHub Actions upgrade-render (10 shard, internal 720x1280, upscale lanczos). Detail run menyusul di laporan produksi.
+- Render: GitHub Actions upgrade-render (10 shard, internal 720x1280, upscale lanczos). GitHub Actions run #10 (53277833333) sukses.
