@@ -1,0 +1,966 @@
+{
+ "title": "Tangga Gang Naik Jadi 200 Anak Tangga! 😱🪜 (Bagian 2)",
+ "gapSeconds": 0.08,
+ "voiceDuration": 60.03,
+ "totalDuration": 61.31,
+ "wordCount": 154,
+ "wpmVoiceOnly": 153.9,
+ "wpmWithGaps": 150.7,
+ "sfx": [
+  {
+   "sound": "whistle",
+   "atWord": "prit",
+   "beat": 8,
+   "time": 27.463
+  },
+  {
+   "sound": "panting",
+   "atWord": "ngos-ngosan",
+   "beat": 12,
+   "time": 40.415
+  },
+  {
+   "sound": "winch",
+   "atWord": "engkol",
+   "beat": 14,
+   "time": 48.543
+  },
+  {
+   "sound": "creak",
+   "atWord": "goyang",
+   "beat": 15,
+   "time": 51.859
+  },
+  {
+   "sound": "winch",
+   "atWord": "engkolnya",
+   "beat": 17,
+   "time": 57.912
+  }
+ ],
+ "beats": [
+  {
+   "index": 1,
+   "text": "Kemarin lima puluh, pagi ini tangga gang jadi dua ratus.",
+   "start": 0,
+   "end": 3.449,
+   "duration": 3.449,
+   "words": [
+    {
+     "word": "Kemarin",
+     "start": 0,
+     "end": 0.513
+    },
+    {
+     "word": "lima",
+     "start": 0.513,
+     "end": 0.874
+    },
+    {
+     "word": "puluh,",
+     "start": 0.874,
+     "end": 1.234
+    },
+    {
+     "word": "pagi",
+     "start": 1.234,
+     "end": 1.594
+    },
+    {
+     "word": "ini",
+     "start": 1.594,
+     "end": 1.954
+    },
+    {
+     "word": "tangga",
+     "start": 1.954,
+     "end": 2.315
+    },
+    {
+     "word": "gang",
+     "start": 2.315,
+     "end": 2.521
+    },
+    {
+     "word": "jadi",
+     "start": 2.521,
+     "end": 2.882
+    },
+    {
+     "word": "dua",
+     "start": 2.882,
+     "end": 3.089
+    },
+    {
+     "word": "ratus.",
+     "start": 3.089,
+     "end": 3.449
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Kabut tipis nutupin ujung tangga, warungnya hilang dari pandangan.",
+   "start": 3.529,
+   "end": 7.578,
+   "duration": 4.049,
+   "words": [
+    {
+     "word": "Kabut",
+     "start": 3.529,
+     "end": 3.923
+    },
+    {
+     "word": "tipis",
+     "start": 3.923,
+     "end": 4.317
+    },
+    {
+     "word": "nutupin",
+     "start": 4.317,
+     "end": 4.878
+    },
+    {
+     "word": "ujung",
+     "start": 4.878,
+     "end": 5.272
+    },
+    {
+     "word": "tangga,",
+     "start": 5.272,
+     "end": 5.666
+    },
+    {
+     "word": "warungnya",
+     "start": 5.666,
+     "end": 6.228
+    },
+    {
+     "word": "hilang",
+     "start": 6.228,
+     "end": 6.622
+    },
+    {
+     "word": "dari",
+     "start": 6.622,
+     "end": 7.016
+    },
+    {
+     "word": "pandangan.",
+     "start": 7.016,
+     "end": 7.578
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Warga langsung bikin ojek tangga, tarifnya per lima puluh anak.",
+   "start": 7.658,
+   "end": 11.34,
+   "duration": 3.682,
+   "words": [
+    {
+     "word": "Warga",
+     "start": 7.658,
+     "end": 8.026
+    },
+    {
+     "word": "langsung",
+     "start": 8.026,
+     "end": 8.394
+    },
+    {
+     "word": "bikin",
+     "start": 8.394,
+     "end": 8.762
+    },
+    {
+     "word": "ojek",
+     "start": 8.762,
+     "end": 9.131
+    },
+    {
+     "word": "tangga,",
+     "start": 9.131,
+     "end": 9.499
+    },
+    {
+     "word": "tarifnya",
+     "start": 9.499,
+     "end": 10.024
+    },
+    {
+     "word": "per",
+     "start": 10.024,
+     "end": 10.235
+    },
+    {
+     "word": "lima",
+     "start": 10.235,
+     "end": 10.603
+    },
+    {
+     "word": "puluh",
+     "start": 10.603,
+     "end": 10.972
+    },
+    {
+     "word": "anak.",
+     "start": 10.972,
+     "end": 11.34
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Tukang ojeknya gendong penumpang, naiknya santai kayak jalan datar.",
+   "start": 11.42,
+   "end": 15.335,
+   "duration": 3.916,
+   "words": [
+    {
+     "word": "Tukang",
+     "start": 11.42,
+     "end": 11.817
+    },
+    {
+     "word": "ojeknya",
+     "start": 11.817,
+     "end": 12.384
+    },
+    {
+     "word": "gendong",
+     "start": 12.384,
+     "end": 12.781
+    },
+    {
+     "word": "penumpang,",
+     "start": 12.781,
+     "end": 13.348
+    },
+    {
+     "word": "naiknya",
+     "start": 13.348,
+     "end": 13.745
+    },
+    {
+     "word": "santai",
+     "start": 13.745,
+     "end": 14.143
+    },
+    {
+     "word": "kayak",
+     "start": 14.143,
+     "end": 14.54
+    },
+    {
+     "word": "jalan",
+     "start": 14.54,
+     "end": 14.938
+    },
+    {
+     "word": "datar.",
+     "start": 14.938,
+     "end": 15.335
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Gue menolak, gengsi gue lebih tinggi dari tangganya sendiri.",
+   "start": 15.415,
+   "end": 18.464,
+   "duration": 3.049,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 15.415,
+     "end": 15.601
+    },
+    {
+     "word": "menolak,",
+     "start": 15.601,
+     "end": 16.062
+    },
+    {
+     "word": "gengsi",
+     "start": 16.062,
+     "end": 16.386
+    },
+    {
+     "word": "gue",
+     "start": 16.386,
+     "end": 16.572
+    },
+    {
+     "word": "lebih",
+     "start": 16.572,
+     "end": 16.895
+    },
+    {
+     "word": "tinggi",
+     "start": 16.895,
+     "end": 17.218
+    },
+    {
+     "word": "dari",
+     "start": 17.218,
+     "end": 17.542
+    },
+    {
+     "word": "tangganya",
+     "start": 17.542,
+     "end": 18.003
+    },
+    {
+     "word": "sendiri.",
+     "start": 18.003,
+     "end": 18.464
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Bu Lastri buka cabang tengah tangga, jualan es teh dingin.",
+   "start": 18.544,
+   "end": 21.96,
+   "duration": 3.416,
+   "words": [
+    {
+     "word": "Bu",
+     "start": 18.544,
+     "end": 18.769
+    },
+    {
+     "word": "Lastri",
+     "start": 18.769,
+     "end": 19.161
+    },
+    {
+     "word": "buka",
+     "start": 19.161,
+     "end": 19.552
+    },
+    {
+     "word": "cabang",
+     "start": 19.552,
+     "end": 19.944
+    },
+    {
+     "word": "tengah",
+     "start": 19.944,
+     "end": 20.335
+    },
+    {
+     "word": "tangga,",
+     "start": 20.335,
+     "end": 20.727
+    },
+    {
+     "word": "jualan",
+     "start": 20.727,
+     "end": 21.118
+    },
+    {
+     "word": "es",
+     "start": 21.118,
+     "end": 21.343
+    },
+    {
+     "word": "teh",
+     "start": 21.343,
+     "end": 21.568
+    },
+    {
+     "word": "dingin.",
+     "start": 21.568,
+     "end": 21.96
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Antreannya panjang, semua pendaki berhenti buat beli gorengan hangat.",
+   "start": 22.04,
+   "end": 25.788,
+   "duration": 3.749,
+   "words": [
+    {
+     "word": "Antreannya",
+     "start": 22.04,
+     "end": 22.56
+    },
+    {
+     "word": "panjang,",
+     "start": 22.56,
+     "end": 22.924
+    },
+    {
+     "word": "semua",
+     "start": 22.924,
+     "end": 23.289
+    },
+    {
+     "word": "pendaki",
+     "start": 23.289,
+     "end": 23.809
+    },
+    {
+     "word": "berhenti",
+     "start": 23.809,
+     "end": 24.329
+    },
+    {
+     "word": "buat",
+     "start": 24.329,
+     "end": 24.539
+    },
+    {
+     "word": "beli",
+     "start": 24.539,
+     "end": 24.904
+    },
+    {
+     "word": "gorengan",
+     "start": 24.904,
+     "end": 25.424
+    },
+    {
+     "word": "hangat.",
+     "start": 25.424,
+     "end": 25.788
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Satpam pemandu bunyiin peluit prit, rombongan disuruh jalan lagi.",
+   "start": 25.868,
+   "end": 29.417,
+   "duration": 3.549,
+   "words": [
+    {
+     "word": "Satpam",
+     "start": 25.868,
+     "end": 26.229
+    },
+    {
+     "word": "pemandu",
+     "start": 26.229,
+     "end": 26.742
+    },
+    {
+     "word": "bunyiin",
+     "start": 26.742,
+     "end": 27.103
+    },
+    {
+     "word": "peluit",
+     "start": 27.103,
+     "end": 27.463
+    },
+    {
+     "word": "prit,",
+     "start": 27.463,
+     "end": 27.67
+    },
+    {
+     "word": "rombongan",
+     "start": 27.67,
+     "end": 28.183
+    },
+    {
+     "word": "disuruh",
+     "start": 28.183,
+     "end": 28.697
+    },
+    {
+     "word": "jalan",
+     "start": 28.697,
+     "end": 29.057
+    },
+    {
+     "word": "lagi.",
+     "start": 29.057,
+     "end": 29.417
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Gue bawa bendera kecil, katanya biar kayak pendaki beneran.",
+   "start": 29.497,
+   "end": 32.913,
+   "duration": 3.416,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 29.497,
+     "end": 29.697
+    },
+    {
+     "word": "bawa",
+     "start": 29.697,
+     "end": 30.043
+    },
+    {
+     "word": "bendera",
+     "start": 30.043,
+     "end": 30.537
+    },
+    {
+     "word": "kecil,",
+     "start": 30.537,
+     "end": 30.884
+    },
+    {
+     "word": "katanya",
+     "start": 30.884,
+     "end": 31.378
+    },
+    {
+     "word": "biar",
+     "start": 31.378,
+     "end": 31.578
+    },
+    {
+     "word": "kayak",
+     "start": 31.578,
+     "end": 31.924
+    },
+    {
+     "word": "pendaki",
+     "start": 31.924,
+     "end": 32.419
+    },
+    {
+     "word": "beneran.",
+     "start": 32.419,
+     "end": 32.913
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Di tangga seratus, ada papan, pos dua, jangan menyerah.",
+   "start": 32.993,
+   "end": 36.675,
+   "duration": 3.682,
+   "words": [
+    {
+     "word": "Di",
+     "start": 32.993,
+     "end": 33.24
+    },
+    {
+     "word": "tangga",
+     "start": 33.24,
+     "end": 33.669
+    },
+    {
+     "word": "seratus,",
+     "start": 33.669,
+     "end": 34.281
+    },
+    {
+     "word": "ada",
+     "start": 34.281,
+     "end": 34.711
+    },
+    {
+     "word": "papan,",
+     "start": 34.711,
+     "end": 35.14
+    },
+    {
+     "word": "pos",
+     "start": 35.14,
+     "end": 35.387
+    },
+    {
+     "word": "dua,",
+     "start": 35.387,
+     "end": 35.633
+    },
+    {
+     "word": "jangan",
+     "start": 35.633,
+     "end": 36.063
+    },
+    {
+     "word": "menyerah.",
+     "start": 36.063,
+     "end": 36.675
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Ibu-ibu bagi bekal, gue dapat telur rebus satu.",
+   "start": 36.755,
+   "end": 39.504,
+   "duration": 2.749,
+   "words": [
+    {
+     "word": "Ibu-ibu",
+     "start": 36.755,
+     "end": 37.359
+    },
+    {
+     "word": "bagi",
+     "start": 37.359,
+     "end": 37.685
+    },
+    {
+     "word": "bekal,",
+     "start": 37.685,
+     "end": 38.011
+    },
+    {
+     "word": "gue",
+     "start": 38.011,
+     "end": 38.199
+    },
+    {
+     "word": "dapat",
+     "start": 38.199,
+     "end": 38.525
+    },
+    {
+     "word": "telur",
+     "start": 38.525,
+     "end": 38.851
+    },
+    {
+     "word": "rebus",
+     "start": 38.851,
+     "end": 39.178
+    },
+    {
+     "word": "satu.",
+     "start": 39.178,
+     "end": 39.504
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Gue naik sambil ngos-ngosan, bendera gue lemas kena kabut.",
+   "start": 39.584,
+   "end": 42.899,
+   "duration": 3.316,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 39.584,
+     "end": 39.806
+    },
+    {
+     "word": "naik",
+     "start": 39.806,
+     "end": 40.028
+    },
+    {
+     "word": "sambil",
+     "start": 40.028,
+     "end": 40.415
+    },
+    {
+     "word": "ngos-ngosan,",
+     "start": 40.415,
+     "end": 40.966
+    },
+    {
+     "word": "bendera",
+     "start": 40.966,
+     "end": 41.517
+    },
+    {
+     "word": "gue",
+     "start": 41.517,
+     "end": 41.739
+    },
+    {
+     "word": "lemas",
+     "start": 41.739,
+     "end": 42.126
+    },
+    {
+     "word": "kena",
+     "start": 42.126,
+     "end": 42.513
+    },
+    {
+     "word": "kabut.",
+     "start": 42.513,
+     "end": 42.899
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Anak kecil kemarin nyalip lagi, sekarang bawa rombongan teman.",
+   "start": 42.979,
+   "end": 46.528,
+   "duration": 3.549,
+   "words": [
+    {
+     "word": "Anak",
+     "start": 42.979,
+     "end": 43.325
+    },
+    {
+     "word": "kecil",
+     "start": 43.325,
+     "end": 43.67
+    },
+    {
+     "word": "kemarin",
+     "start": 43.67,
+     "end": 44.162
+    },
+    {
+     "word": "nyalip",
+     "start": 44.162,
+     "end": 44.508
+    },
+    {
+     "word": "lagi,",
+     "start": 44.508,
+     "end": 44.853
+    },
+    {
+     "word": "sekarang",
+     "start": 44.853,
+     "end": 45.345
+    },
+    {
+     "word": "bawa",
+     "start": 45.345,
+     "end": 45.691
+    },
+    {
+     "word": "rombongan",
+     "start": 45.691,
+     "end": 46.183
+    },
+    {
+     "word": "teman.",
+     "start": 46.183,
+     "end": 46.528
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Dari atas terdengar bunyi engkol, kreek kreek, pelan banget.",
+   "start": 46.608,
+   "end": 50.357,
+   "duration": 3.749,
+   "words": [
+    {
+     "word": "Dari",
+     "start": 46.608,
+     "end": 47.045
+    },
+    {
+     "word": "atas",
+     "start": 47.045,
+     "end": 47.483
+    },
+    {
+     "word": "terdengar",
+     "start": 47.483,
+     "end": 48.106
+    },
+    {
+     "word": "bunyi",
+     "start": 48.106,
+     "end": 48.543
+    },
+    {
+     "word": "engkol,",
+     "start": 48.543,
+     "end": 48.98
+    },
+    {
+     "word": "kreek",
+     "start": 48.98,
+     "end": 49.231
+    },
+    {
+     "word": "kreek,",
+     "start": 49.231,
+     "end": 49.483
+    },
+    {
+     "word": "pelan",
+     "start": 49.483,
+     "end": 49.92
+    },
+    {
+     "word": "banget.",
+     "start": 49.92,
+     "end": 50.357
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Semua berhenti, tangganya goyang dikit kayak ditarik sesuatu.",
+   "start": 50.437,
+   "end": 54.019,
+   "duration": 3.582,
+   "words": [
+    {
+     "word": "Semua",
+     "start": 50.437,
+     "end": 50.806
+    },
+    {
+     "word": "berhenti,",
+     "start": 50.806,
+     "end": 51.333
+    },
+    {
+     "word": "tangganya",
+     "start": 51.333,
+     "end": 51.859
+    },
+    {
+     "word": "goyang",
+     "start": 51.859,
+     "end": 52.228
+    },
+    {
+     "word": "dikit",
+     "start": 52.228,
+     "end": 52.597
+    },
+    {
+     "word": "kayak",
+     "start": 52.597,
+     "end": 52.967
+    },
+    {
+     "word": "ditarik",
+     "start": 52.967,
+     "end": 53.493
+    },
+    {
+     "word": "sesuatu.",
+     "start": 53.493,
+     "end": 54.019
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Gue pegang pegangan erat, bendera gue hampir terbang kabur.",
+   "start": 54.099,
+   "end": 57.481,
+   "duration": 3.382,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 54.099,
+     "end": 54.315
+    },
+    {
+     "word": "pegang",
+     "start": 54.315,
+     "end": 54.691
+    },
+    {
+     "word": "pegangan",
+     "start": 54.691,
+     "end": 55.227
+    },
+    {
+     "word": "erat,",
+     "start": 55.227,
+     "end": 55.602
+    },
+    {
+     "word": "bendera",
+     "start": 55.602,
+     "end": 56.138
+    },
+    {
+     "word": "gue",
+     "start": 56.138,
+     "end": 56.354
+    },
+    {
+     "word": "hampir",
+     "start": 56.354,
+     "end": 56.73
+    },
+    {
+     "word": "terbang",
+     "start": 56.73,
+     "end": 57.106
+    },
+    {
+     "word": "kabur.",
+     "start": 57.106,
+     "end": 57.481
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Bunyi engkolnya makin dekat, tapi kabut nutupin siapa pelakunya.",
+   "start": 57.561,
+   "end": 61.31,
+   "duration": 3.749,
+   "words": [
+    {
+     "word": "Bunyi",
+     "start": 57.561,
+     "end": 57.912
+    },
+    {
+     "word": "engkolnya",
+     "start": 57.912,
+     "end": 58.411
+    },
+    {
+     "word": "makin",
+     "start": 58.411,
+     "end": 58.761
+    },
+    {
+     "word": "dekat,",
+     "start": 58.761,
+     "end": 59.112
+    },
+    {
+     "word": "tapi",
+     "start": 59.112,
+     "end": 59.462
+    },
+    {
+     "word": "kabut",
+     "start": 59.462,
+     "end": 59.812
+    },
+    {
+     "word": "nutupin",
+     "start": 59.812,
+     "end": 60.311
+    },
+    {
+     "word": "siapa",
+     "start": 60.311,
+     "end": 60.662
+    },
+    {
+     "word": "pelakunya.",
+     "start": 60.662,
+     "end": 61.31
+    }
+   ]
+  }
+ ]
+}
