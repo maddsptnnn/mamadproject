@@ -1,0 +1,1004 @@
+{
+ "provider": "imported-lines",
+ "voice": "23 per-line files",
+ "duration": 64.893,
+ "lines": [
+  {
+   "index": 0,
+   "text": "Ketukan dari dalam pohon makin keras.",
+   "start": 0,
+   "speechStart": 0.05,
+   "end": 2.336,
+   "words": [
+    {
+     "word": "Ketukan",
+     "start": 0.05,
+     "end": 0.523
+    },
+    {
+     "word": "dari",
+     "start": 0.523,
+     "end": 0.838
+    },
+    {
+     "word": "dalam",
+     "start": 0.838,
+     "end": 1.166
+    },
+    {
+     "word": "pohon",
+     "start": 1.166,
+     "end": 1.494
+    },
+    {
+     "word": "makin",
+     "start": 1.494,
+     "end": 1.822
+    },
+    {
+     "word": "keras.",
+     "start": 1.822,
+     "end": 2.286
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "text": "Semua rumah berhenti, atapnya menunduk pelan.",
+   "start": 2.486,
+   "speechStart": 2.536,
+   "end": 5.302,
+   "words": [
+    {
+     "word": "Semua",
+     "start": 2.536,
+     "end": 2.873
+    },
+    {
+     "word": "rumah",
+     "start": 2.873,
+     "end": 3.211
+    },
+    {
+     "word": "berhenti,",
+     "start": 3.211,
+     "end": 3.789
+    },
+    {
+     "word": "atapnya",
+     "start": 3.789,
+     "end": 4.276
+    },
+    {
+     "word": "menunduk",
+     "start": 4.276,
+     "end": 4.776
+    },
+    {
+     "word": "pelan.",
+     "start": 4.776,
+     "end": 5.252
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Pohon raksasa itu rumah pertama kota kami.",
+   "start": 5.452,
+   "speechStart": 5.502,
+   "end": 8.095,
+   "words": [
+    {
+     "word": "Pohon",
+     "start": 5.502,
+     "end": 5.815
+    },
+    {
+     "word": "raksasa",
+     "start": 5.815,
+     "end": 6.266
+    },
+    {
+     "word": "itu",
+     "start": 6.266,
+     "end": 6.553
+    },
+    {
+     "word": "rumah",
+     "start": 6.553,
+     "end": 6.866
+    },
+    {
+     "word": "pertama",
+     "start": 6.866,
+     "end": 7.316
+    },
+    {
+     "word": "kota",
+     "start": 7.316,
+     "end": 7.616
+    },
+    {
+     "word": "kami.",
+     "start": 7.616,
+     "end": 8.045
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Dulu semua rumah tumbuh dari bijinya.",
+   "start": 8.245,
+   "speechStart": 8.295,
+   "end": 10.757,
+   "words": [
+    {
+     "word": "Dulu",
+     "start": 8.295,
+     "end": 8.635
+    },
+    {
+     "word": "semua",
+     "start": 8.635,
+     "end": 8.989
+    },
+    {
+     "word": "rumah",
+     "start": 8.989,
+     "end": 9.343
+    },
+    {
+     "word": "tumbuh",
+     "start": 9.343,
+     "end": 9.712
+    },
+    {
+     "word": "dari",
+     "start": 9.712,
+     "end": 10.052
+    },
+    {
+     "word": "bijinya.",
+     "start": 10.052,
+     "end": 10.707
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Sekali setahun mereka pulang untuk reuni.",
+   "start": 10.907,
+   "speechStart": 10.957,
+   "end": 13.557,
+   "words": [
+    {
+     "word": "Sekali",
+     "start": 10.957,
+     "end": 11.421
+    },
+    {
+     "word": "setahun",
+     "start": 11.421,
+     "end": 11.899
+    },
+    {
+     "word": "mereka",
+     "start": 11.899,
+     "end": 12.363
+    },
+    {
+     "word": "pulang",
+     "start": 12.363,
+     "end": 12.708
+    },
+    {
+     "word": "untuk",
+     "start": 12.708,
+     "end": 13.039
+    },
+    {
+     "word": "reuni.",
+     "start": 13.039,
+     "end": 13.507
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Jendela mereka berkedip seperti lagi ngobrol.",
+   "start": 13.707,
+   "speechStart": 13.757,
+   "end": 16.174,
+   "words": [
+    {
+     "word": "Jendela",
+     "start": 13.757,
+     "end": 14.172
+    },
+    {
+     "word": "mereka",
+     "start": 14.172,
+     "end": 14.575
+    },
+    {
+     "word": "berkedip",
+     "start": 14.575,
+     "end": 15.002
+    },
+    {
+     "word": "seperti",
+     "start": 15.002,
+     "end": 15.417
+    },
+    {
+     "word": "lagi",
+     "start": 15.417,
+     "end": 15.694
+    },
+    {
+     "word": "ngobrol.",
+     "start": 15.694,
+     "end": 16.124
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Rumah kecil dipeluk rumah besar sebelahnya.",
+   "start": 16.324,
+   "speechStart": 16.374,
+   "end": 18.667,
+   "words": [
+    {
+     "word": "Rumah",
+     "start": 16.374,
+     "end": 16.664
+    },
+    {
+     "word": "kecil",
+     "start": 16.664,
+     "end": 16.954
+    },
+    {
+     "word": "dipeluk",
+     "start": 16.954,
+     "end": 17.372
+    },
+    {
+     "word": "rumah",
+     "start": 17.372,
+     "end": 17.662
+    },
+    {
+     "word": "besar",
+     "start": 17.662,
+     "end": 17.952
+    },
+    {
+     "word": "sebelahnya.",
+     "start": 17.952,
+     "end": 18.617
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Dinding mereka condong, saling menyapa hangat.",
+   "start": 18.817,
+   "speechStart": 18.867,
+   "end": 21.328,
+   "words": [
+    {
+     "word": "Dinding",
+     "start": 18.867,
+     "end": 19.204
+    },
+    {
+     "word": "mereka",
+     "start": 19.204,
+     "end": 19.641
+    },
+    {
+     "word": "condong,",
+     "start": 19.641,
+     "end": 20.051
+    },
+    {
+     "word": "saling",
+     "start": 20.051,
+     "end": 20.376
+    },
+    {
+     "word": "menyapa",
+     "start": 20.376,
+     "end": 20.825
+    },
+    {
+     "word": "hangat.",
+     "start": 20.825,
+     "end": 21.278
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Pohon menjatuhkan biji bercahaya tiap halaman.",
+   "start": 21.478,
+   "speechStart": 21.528,
+   "end": 24.061,
+   "words": [
+    {
+     "word": "Pohon",
+     "start": 21.528,
+     "end": 21.831
+    },
+    {
+     "word": "menjatuhkan",
+     "start": 21.831,
+     "end": 22.411
+    },
+    {
+     "word": "biji",
+     "start": 22.411,
+     "end": 22.701
+    },
+    {
+     "word": "bercahaya",
+     "start": 22.701,
+     "end": 23.27
+    },
+    {
+     "word": "tiap",
+     "start": 23.27,
+     "end": 23.451
+    },
+    {
+     "word": "halaman.",
+     "start": 23.451,
+     "end": 24.011
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Biji halaman gue berdenyut seperti jantung.",
+   "start": 24.211,
+   "speechStart": 24.261,
+   "end": 26.658,
+   "words": [
+    {
+     "word": "Biji",
+     "start": 24.261,
+     "end": 24.564
+    },
+    {
+     "word": "halaman",
+     "start": 24.564,
+     "end": 25.02
+    },
+    {
+     "word": "gue",
+     "start": 25.02,
+     "end": 25.198
+    },
+    {
+     "word": "berdenyut",
+     "start": 25.198,
+     "end": 25.679
+    },
+    {
+     "word": "seperti",
+     "start": 25.679,
+     "end": 26.135
+    },
+    {
+     "word": "jantung.",
+     "start": 26.135,
+     "end": 26.608
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Rumah gue paling lama tidak pernah pulang reuni.",
+   "start": 26.808,
+   "speechStart": 26.858,
+   "end": 29.352,
+   "words": [
+    {
+     "word": "Rumah",
+     "start": 26.858,
+     "end": 27.161
+    },
+    {
+     "word": "gue",
+     "start": 27.161,
+     "end": 27.331
+    },
+    {
+     "word": "paling",
+     "start": 27.331,
+     "end": 27.647
+    },
+    {
+     "word": "lama",
+     "start": 27.647,
+     "end": 27.938
+    },
+    {
+     "word": "tidak",
+     "start": 27.938,
+     "end": 28.242
+    },
+    {
+     "word": "pernah",
+     "start": 28.242,
+     "end": 28.558
+    },
+    {
+     "word": "pulang",
+     "start": 28.558,
+     "end": 28.874
+    },
+    {
+     "word": "reuni.",
+     "start": 28.874,
+     "end": 29.302
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Makanya kali ini dia mengajak gue sekalian jalan.",
+   "start": 29.502,
+   "speechStart": 29.552,
+   "end": 32.304,
+   "words": [
+    {
+     "word": "Makanya",
+     "start": 29.552,
+     "end": 29.994
+    },
+    {
+     "word": "kali",
+     "start": 29.994,
+     "end": 30.288
+    },
+    {
+     "word": "ini",
+     "start": 30.288,
+     "end": 30.57
+    },
+    {
+     "word": "dia",
+     "start": 30.57,
+     "end": 30.741
+    },
+    {
+     "word": "mengajak",
+     "start": 30.741,
+     "end": 31.195
+    },
+    {
+     "word": "gue",
+     "start": 31.195,
+     "end": 31.367
+    },
+    {
+     "word": "sekalian",
+     "start": 31.367,
+     "end": 31.821
+    },
+    {
+     "word": "jalan.",
+     "start": 31.821,
+     "end": 32.254
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Gue duduk di atapnya, ikut mendengar cerita mereka.",
+   "start": 32.454,
+   "speechStart": 32.504,
+   "end": 35.241,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 32.504,
+     "end": 32.663
+    },
+    {
+     "word": "duduk",
+     "start": 32.663,
+     "end": 32.948
+    },
+    {
+     "word": "di",
+     "start": 32.948,
+     "end": 33.095
+    },
+    {
+     "word": "atapnya,",
+     "start": 33.095,
+     "end": 33.571
+    },
+    {
+     "word": "ikut",
+     "start": 33.571,
+     "end": 33.844
+    },
+    {
+     "word": "mendengar",
+     "start": 33.844,
+     "end": 34.277
+    },
+    {
+     "word": "cerita",
+     "start": 34.277,
+     "end": 34.676
+    },
+    {
+     "word": "mereka.",
+     "start": 34.676,
+     "end": 35.191
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Sore harinya, rombongan rumah mulai jalan pulang bersama.",
+   "start": 35.391,
+   "speechStart": 35.441,
+   "end": 38.4,
+   "words": [
+    {
+     "word": "Sore",
+     "start": 35.441,
+     "end": 35.719
+    },
+    {
+     "word": "harinya,",
+     "start": 35.719,
+     "end": 36.203
+    },
+    {
+     "word": "rombongan",
+     "start": 36.203,
+     "end": 36.644
+    },
+    {
+     "word": "rumah",
+     "start": 36.644,
+     "end": 36.933
+    },
+    {
+     "word": "mulai",
+     "start": 36.933,
+     "end": 37.223
+    },
+    {
+     "word": "jalan",
+     "start": 37.223,
+     "end": 37.513
+    },
+    {
+     "word": "pulang",
+     "start": 37.513,
+     "end": 37.814
+    },
+    {
+     "word": "bersama.",
+     "start": 37.814,
+     "end": 38.35
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Warga melambai dari atap sambil tertawa-tawa riang.",
+   "start": 38.55,
+   "speechStart": 38.6,
+   "end": 41.555,
+   "words": [
+    {
+     "word": "Warga",
+     "start": 38.6,
+     "end": 38.931
+    },
+    {
+     "word": "melambai",
+     "start": 38.931,
+     "end": 39.421
+    },
+    {
+     "word": "dari",
+     "start": 39.421,
+     "end": 39.739
+    },
+    {
+     "word": "atap",
+     "start": 39.739,
+     "end": 40.057
+    },
+    {
+     "word": "sambil",
+     "start": 40.057,
+     "end": 40.401
+    },
+    {
+     "word": "tertawa-tawa",
+     "start": 40.401,
+     "end": 41.157
+    },
+    {
+     "word": "riang.",
+     "start": 41.157,
+     "end": 41.505
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Kaki-kaki kayu mereka mengetuk jalan seperti drum.",
+   "start": 41.705,
+   "speechStart": 41.755,
+   "end": 44.578,
+   "words": [
+    {
+     "word": "Kaki-kaki",
+     "start": 41.755,
+     "end": 42.323
+    },
+    {
+     "word": "kayu",
+     "start": 42.323,
+     "end": 42.613
+    },
+    {
+     "word": "mereka",
+     "start": 42.613,
+     "end": 43.037
+    },
+    {
+     "word": "mengetuk",
+     "start": 43.037,
+     "end": 43.484
+    },
+    {
+     "word": "jalan",
+     "start": 43.484,
+     "end": 43.787
+    },
+    {
+     "word": "seperti",
+     "start": 43.787,
+     "end": 44.222
+    },
+    {
+     "word": "drum.",
+     "start": 44.222,
+     "end": 44.528
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Sebelum magrib, kota kami kembali utuh seperti semula.",
+   "start": 44.728,
+   "speechStart": 44.778,
+   "end": 47.491,
+   "words": [
+    {
+     "word": "Sebelum",
+     "start": 44.778,
+     "end": 45.151
+    },
+    {
+     "word": "magrib,",
+     "start": 45.151,
+     "end": 45.48
+    },
+    {
+     "word": "kota",
+     "start": 45.48,
+     "end": 45.729
+    },
+    {
+     "word": "kami",
+     "start": 45.729,
+     "end": 45.977
+    },
+    {
+     "word": "kembali",
+     "start": 45.977,
+     "end": 46.35
+    },
+    {
+     "word": "utuh",
+     "start": 46.35,
+     "end": 46.599
+    },
+    {
+     "word": "seperti",
+     "start": 46.599,
+     "end": 46.972
+    },
+    {
+     "word": "semula.",
+     "start": 46.972,
+     "end": 47.441
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Rumah gue berhenti persis di tempatnya yang lama.",
+   "start": 47.641,
+   "speechStart": 47.691,
+   "end": 50.114,
+   "words": [
+    {
+     "word": "Rumah",
+     "start": 47.691,
+     "end": 47.984
+    },
+    {
+     "word": "gue",
+     "start": 47.984,
+     "end": 48.148
+    },
+    {
+     "word": "berhenti",
+     "start": 48.148,
+     "end": 48.583
+    },
+    {
+     "word": "persis",
+     "start": 48.583,
+     "end": 48.888
+    },
+    {
+     "word": "di",
+     "start": 48.888,
+     "end": 49.04
+    },
+    {
+     "word": "tempatnya",
+     "start": 49.04,
+     "end": 49.486
+    },
+    {
+     "word": "yang",
+     "start": 49.486,
+     "end": 49.662
+    },
+    {
+     "word": "lama.",
+     "start": 49.662,
+     "end": 50.064
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "text": "Malamnya gue tidur nyenyak, tanpa mimpi aneh.",
+   "start": 50.264,
+   "speechStart": 50.314,
+   "end": 52.902,
+   "words": [
+    {
+     "word": "Malamnya",
+     "start": 50.314,
+     "end": 50.801
+    },
+    {
+     "word": "gue",
+     "start": 50.801,
+     "end": 50.984
+    },
+    {
+     "word": "tidur",
+     "start": 50.984,
+     "end": 51.313
+    },
+    {
+     "word": "nyenyak,",
+     "start": 51.313,
+     "end": 51.744
+    },
+    {
+     "word": "tanpa",
+     "start": 51.744,
+     "end": 52.073
+    },
+    {
+     "word": "mimpi",
+     "start": 52.073,
+     "end": 52.401
+    },
+    {
+     "word": "aneh.",
+     "start": 52.401,
+     "end": 52.852
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "text": "Paginya, di halaman gue tumbuh rumah mungil.",
+   "start": 53.052,
+   "speechStart": 53.102,
+   "end": 55.748,
+   "words": [
+    {
+     "word": "Paginya,",
+     "start": 53.102,
+     "end": 53.667
+    },
+    {
+     "word": "di",
+     "start": 53.667,
+     "end": 53.842
+    },
+    {
+     "word": "halaman",
+     "start": 53.842,
+     "end": 54.329
+    },
+    {
+     "word": "gue",
+     "start": 54.329,
+     "end": 54.518
+    },
+    {
+     "word": "tumbuh",
+     "start": 54.518,
+     "end": 54.87
+    },
+    {
+     "word": "rumah",
+     "start": 54.87,
+     "end": 55.208
+    },
+    {
+     "word": "mungil.",
+     "start": 55.208,
+     "end": 55.698
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "text": "Rumah itu seukuran kucing, pintunya terbuka sendiri.",
+   "start": 55.898,
+   "speechStart": 55.948,
+   "end": 59.362,
+   "words": [
+    {
+     "word": "Rumah",
+     "start": 55.948,
+     "end": 56.304
+    },
+    {
+     "word": "itu",
+     "start": 56.304,
+     "end": 56.632
+    },
+    {
+     "word": "seukuran",
+     "start": 56.632,
+     "end": 57.159
+    },
+    {
+     "word": "kucing,",
+     "start": 57.159,
+     "end": 57.612
+    },
+    {
+     "word": "pintunya",
+     "start": 57.612,
+     "end": 58.139
+    },
+    {
+     "word": "terbuka",
+     "start": 58.139,
+     "end": 58.652
+    },
+    {
+     "word": "sendiri.",
+     "start": 58.652,
+     "end": 59.312
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "text": "Kucing oranye sudah pindah masuk ke dalamnya.",
+   "start": 59.512,
+   "speechStart": 59.562,
+   "end": 61.988,
+   "words": [
+    {
+     "word": "Kucing",
+     "start": 59.562,
+     "end": 59.875
+    },
+    {
+     "word": "oranye",
+     "start": 59.875,
+     "end": 60.297
+    },
+    {
+     "word": "sudah",
+     "start": 60.297,
+     "end": 60.598
+    },
+    {
+     "word": "pindah",
+     "start": 60.598,
+     "end": 60.911
+    },
+    {
+     "word": "masuk",
+     "start": 60.911,
+     "end": 61.212
+    },
+    {
+     "word": "ke",
+     "start": 61.212,
+     "end": 61.368
+    },
+    {
+     "word": "dalamnya.",
+     "start": 61.368,
+     "end": 61.938
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "text": "Sekarang dia menagih uang sewa ke gue.",
+   "start": 62.138,
+   "speechStart": 62.188,
+   "end": 64.293,
+   "words": [
+    {
+     "word": "Sekarang",
+     "start": 62.188,
+     "end": 62.654
+    },
+    {
+     "word": "dia",
+     "start": 62.654,
+     "end": 62.83
+    },
+    {
+     "word": "menagih",
+     "start": 62.83,
+     "end": 63.283
+    },
+    {
+     "word": "uang",
+     "start": 63.283,
+     "end": 63.472
+    },
+    {
+     "word": "sewa",
+     "start": 63.472,
+     "end": 63.774
+    },
+    {
+     "word": "ke",
+     "start": 63.774,
+     "end": 63.937
+    },
+    {
+     "word": "gue.",
+     "start": 63.937,
+     "end": 64.243
+    }
+   ]
+  }
+ ]
+}
