@@ -1,0 +1,120 @@
+{
+ "title": "Ternyata Pakan Burung Beo! 😱🦜 (Bagian 3)",
+ "beats": [
+  {
+   "text": "Pagi ketiga, gue baca bungkus pakan itu pelan-pelan lagi.",
+   "expr": "thinking",
+   "sfx": []
+  },
+  {
+   "text": "Tulisannya jelas, pakan beo, bikin burung rajin meniru suara.",
+   "expr": "shocked",
+   "sfx": []
+  },
+  {
+   "text": "Petshop gang salah kirim, semua hewan dikasih pakan beo.",
+   "expr": "confused",
+   "sfx": []
+  },
+  {
+   "text": "Pantas kucingnya nagih ikan kayak pelanggan tetap warung sebelah.",
+   "expr": "normal",
+   "sfx": []
+  },
+  {
+   "text": "Ayamnya protes terus, meniru suara ibu-ibu di pasar pagi.",
+   "expr": "confused",
+   "sfx": []
+  },
+  {
+   "text": "Anjingnya menagih tulang, meniru satpam nagih iuran ronda malam.",
+   "expr": "normal",
+   "sfx": []
+  },
+  {
+   "text": "Burungnya mengeluh jemuran, meniru pengumuman toa gang kemarin sore.",
+   "expr": "thinking",
+   "sfx": []
+  },
+  {
+   "text": "Jadi hewan-hewan itu meniru semua suara yang didengar bertahun-tahun.",
+   "expr": "thinking",
+   "sfx": []
+  },
+  {
+   "text": "Pak RT minta maaf, tuntutan hewan tetap dicatat rapi.",
+   "expr": "normal",
+   "sfx": []
+  },
+  {
+   "text": "Warga kasih makan beneran, ikan, jagung, tulang, semua lengkap.",
+   "expr": "happy",
+   "sfx": []
+  },
+  {
+   "text": "Kucing makan ikan segar, bunyinya nyam nyam, wajahnya puas.",
+   "expr": "happy",
+   "sfx": [
+    {
+     "atWord": "nyam",
+     "sound": "bite_crunch"
+    }
+   ]
+  },
+  {
+   "text": "Ayam makan jagung, kokoknya pelan, tidak protes lagi sekarang.",
+   "expr": "happy",
+   "sfx": [
+    {
+     "atWord": "kokoknya",
+     "sound": "rooster_crow"
+    }
+   ]
+  },
+  {
+   "text": "Anjing dapat tulang besar, gonggongnya sekali, lalu diam senang.",
+   "expr": "happy",
+   "sfx": [
+    {
+     "atWord": "gonggongnya",
+     "sound": "dog_bark"
+    }
+   ]
+  },
+  {
+   "text": "Sore harinya pakan beo habis, gang kembali bunyi biasa.",
+   "expr": "normal",
+   "sfx": []
+  },
+  {
+   "text": "Kucing cuma meong lagi, gue jawab, iya, ikan besok.",
+   "expr": "happy",
+   "sfx": [
+    {
+     "atWord": "meong",
+     "sound": "cat_meow"
+    }
+   ]
+  },
+  {
+   "text": "Tiba-tiba beo warung bicara, gue dari kemarin ngomong terus.",
+   "expr": "shocked",
+   "sfx": [
+    {
+     "atWord": "bicara",
+     "sound": "bird_chirp"
+    }
+   ]
+  },
+  {
+   "text": "Semua kaget, beo itu ketawa haha, memang dia bisa.",
+   "expr": "laughing",
+   "sfx": [
+    {
+     "atWord": "haha",
+     "sound": "laugh_small"
+    }
+   ]
+  }
+ ]
+}
