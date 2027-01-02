@@ -1,0 +1,143 @@
+{
+ "title": "Ternyata Ada Kipas Raksasa di Bawah Gang! 😱🌀 (Bagian 3)",
+ "beats": [
+  {
+   "text": "Ternyata di bawah gang ada kipas raksasa berputar kencang.",
+   "expr": "shocked",
+   "sfx": [],
+   "action": "point dari (0.8, -12.5) ke (0.8, -12.5), crowd=loop, ojek=caught, seller=idle, float=3.0, grate=2, remote=0"
+  },
+  {
+   "text": "Kipas itu blower pengering gang, baru dipasang Pak RT.",
+   "expr": "thinking",
+   "sfx": [],
+   "action": "idle dari (0.8, -12.5) ke (0.8, -12.5), crowd=loop, ojek=rotate, seller=idle, float=3.0, grate=2, remote=0"
+  },
+  {
+   "text": "Habis hujan, Pak RT menyalakannya supaya paving cepat kering.",
+   "expr": "normal",
+   "sfx": [],
+   "action": "walk dari (0.8, -12.5) ke (0.2, -7.0), crowd=loop, ojek=rotate, seller=idle, float=2.95, grate=2, remote=0"
+  },
+  {
+   "text": "Semalam tombol remotenya kepencet mode turbo paling kencang.",
+   "expr": "confused",
+   "sfx": [],
+   "action": "walk dari (0.2, -7.0) ke (-0.2, -2.0), crowd=loop, ojek=peek, seller=idle, float=2.9, grate=2, remote=1"
+  },
+  {
+   "text": "Anginnya keluar dari celah paving dan gorong-gorong gang.",
+   "expr": "suspicious",
+   "sfx": [],
+   "action": "walk dari (-0.2, -2.0) ke (-0.4, 3.0), crowd=loop, ojek=peek, seller=idle, float=2.85, grate=2, remote=1"
+  },
+  {
+   "text": "Benda ringan naik dulu, gerobak dan motor menyusul.",
+   "expr": "normal",
+   "sfx": [],
+   "action": "walk dari (-0.4, 3.0) ke (0.0, 7.0), crowd=loop, ojek=parked, seller=wave, float=2.8, grate=2, remote=1"
+  },
+  {
+   "text": "Pak RT panik, remotenya ikut melayang makin tinggi.",
+   "expr": "panic",
+   "sfx": [],
+   "action": "idle dari (0.2, 7.2) ke (0.2, 7.2), crowd=loop, ojek=parked, seller=happy, float=2.75, grate=2, remote=1"
+  },
+  {
+   "text": "Gue lompat menangkap remote, bunyinya pop di tangan.",
+   "expr": "panic",
+   "sfx": [
+    {
+     "atWord": "pop",
+     "sound": "pop"
+    }
+   ],
+   "action": "jump dari (0.2, 7.2) ke (0.2, 7.2), crowd=loop, ojek=parked, seller=idle, float=2.6, grate=2, remote=2"
+  },
+  {
+   "text": "Gue tekan tombol merah, kipasnya pelan bunyi nging menurun.",
+   "expr": "thinking",
+   "sfx": [
+    {
+     "atWord": "nging",
+     "sound": "engine_whine"
+    }
+   ],
+   "action": "point dari (0.2, 7.2) ke (0.2, 7.2), crowd=loop, ojek=parked, seller=idle, float=1.8, grate=2, remote=2"
+  },
+  {
+   "text": "Semua benda turun pelan, sandal gue mendarat terakhir.",
+   "expr": "normal",
+   "sfx": [],
+   "action": "walk dari (0.2, 7.0) ke (0.0, 2.0), crowd=normal, ojek=parked, seller=wave, float=0.7, grate=1, remote=2"
+  },
+  {
+   "text": "Gerobak bakso mendarat bunyi bruk, kuahnya tetap aman semua.",
+   "expr": "confused",
+   "sfx": [
+    {
+     "atWord": "bruk",
+     "sound": "thud"
+    }
+   ],
+   "action": "walk dari (0.0, 2.0) ke (-0.4, -3.0), crowd=normal, ojek=parked, seller=idle, float=0.15, grate=0, remote=2"
+  },
+  {
+   "text": "Motor Bang Ojek mendarat, dia langsung angkat tangan bersyukur.",
+   "expr": "normal",
+   "sfx": [],
+   "action": "idle dari (-0.4, -3.0) ke (-0.4, -3.0), crowd=normal, ojek=parked, seller=idle, float=0.0, grate=0, remote=2"
+  },
+  {
+   "text": "Meja warung turun lagi, Bu Lastri ketawa haha lega sekali.",
+   "expr": "happy",
+   "sfx": [
+    {
+     "atWord": "haha",
+     "sound": "laugh_small"
+    }
+   ],
+   "action": "walk dari (-0.4, -3.0) ke (-0.2, 2.0), crowd=normal, ojek=parked, seller=laugh, float=0.0, grate=0, remote=2"
+  },
+  {
+   "text": "Warga melepas tali ikatan sambil bersorak senang bersama.",
+   "expr": "happy",
+   "sfx": [],
+   "action": "walk dari (-0.2, 2.0) ke (0.0, 6.0), crowd=normal, ojek=parked, seller=happy, float=0.0, grate=0, remote=3"
+  },
+  {
+   "text": "Kucing oranye mendarat tepat di atas remote Pak RT.",
+   "expr": "confused",
+   "sfx": [],
+   "action": "idle dari (0.2, 6.5) ke (0.2, 6.5), crowd=normal, ojek=parked, seller=idle, float=0.0, grate=0, remote=3"
+  },
+  {
+   "text": "Kakinya menekan tombol turbo, bunyinya klik kecil sekali.",
+   "expr": "shocked",
+   "sfx": [
+    {
+     "atWord": "klik",
+     "sound": "click"
+    }
+   ],
+   "action": "surprise dari (0.2, 6.5) ke (0.2, 6.5), crowd=normal, ojek=parked, seller=idle, float=0.2, grate=1, remote=3"
+  },
+  {
+   "text": "Whoosh, semua benda naik lagi setinggi lutut kami.",
+   "expr": "panic",
+   "sfx": [
+    {
+     "atWord": "Whoosh",
+     "sound": "whoosh"
+    }
+   ],
+   "action": "surprise dari (0.2, 6.5) ke (0.2, 6.5), crowd=loop, ojek=parked, seller=wave, float=1.2, grate=2, remote=3"
+  },
+  {
+   "text": "Besok remote gue ikat di tiang, kucingnya gue kasih gorengan.",
+   "expr": "happy",
+   "sfx": [],
+   "action": "laugh dari (0.2, 6.5) ke (0.2, 6.5), crowd=loop, ojek=parked, seller=laugh, float=1.3, grate=2, remote=3"
+  }
+ ]
+}
