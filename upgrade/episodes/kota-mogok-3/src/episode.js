@@ -161,20 +161,20 @@ if(MODE===2){
 }
 if(MODE===3){
   signBoard('SPBU','BENSIN ASLI DI SINI',3.0,-1,'#c23a30');
-  pump=new THREE.Group();pump.position.set(2.85,0,-3.2);scene.add(pump);
+  pump=new THREE.Group();pump.position.set(-3.0,0,-3.2);scene.add(pump);
   box(pump,1.1,2.6,.8,mat('#c23a30'),0,1.3,0,{cast:true});
   box(pump,.85,.8,.06,mat('#f4ead2'),0,2.0,.43);
   box(pump,.6,.35,.06,mat('#22242c'),0,1.35,.43);
   cyl(pump,.07,.07,1.6,mat('#22242c'),.68,1.2,.2,{seg:7});
   for(let i=0;i<5;i++){
-    const d=new THREE.Group();d.position.set(2.8,0,-8.5+i*2.1);scene.add(d);
+    const d=new THREE.Group();d.position.set(-3.05,0,-8.5+i*2.1);scene.add(d);
     cyl(d,.62,.62,1.7,mat('#e87fb0'),0,.85,0,{seg:16,cast:true});
     cyl(d,.64,.64,.14,mat('#c23a6a'),0,1.74,0,{seg:16});
     const lab=new THREE.Mesh(new THREE.PlaneGeometry(.95,.5),
       new THREE.MeshLambertMaterial({map:TEX.sign('SIRUP','#ffffff','#c23a6a')}));
     lab.position.set(0,.95,.64);d.add(lab);drums.push(d);
   }
-  sirupBottle=new THREE.Group();sirupBottle.position.set(2.85,2.6,-3.2);scene.add(sirupBottle);
+  sirupBottle=new THREE.Group();sirupBottle.position.set(-3.0,2.6,-3.2);scene.add(sirupBottle);
   cyl(sirupBottle,.34,.4,1.15,new THREE.MeshLambertMaterial({color:'#e83a6a',transparent:true,opacity:.85}),0,.58,0,{seg:14,cast:true});
   cyl(sirupBottle,.13,.2,.4,mat('#c23a6a'),0,1.32,0,{seg:10});
   cyl(sirupBottle,.15,.15,.16,mat('#ffd94a'),0,1.58,0,{seg:10});
