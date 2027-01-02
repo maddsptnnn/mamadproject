@@ -1,0 +1,130 @@
+{
+ "title": "Ternyata Pak RT Tidur di Depan Mikrofon! 😱🎤 (Bagian 3)",
+ "beats": [
+  {
+   "text": "Gue buka pintu balai warga pelan-pelan, engselnya bunyi kriit.",
+   "expr": "panic",
+   "sfx": [
+    {
+     "atWord": "kriit",
+     "sound": "door_creak"
+    }
+   ]
+  },
+  {
+   "text": "Di dalam gelap, dengkuran raksasa bunyi grook grook lagi.",
+   "expr": "shocked",
+   "sfx": [
+    {
+     "atWord": "dengkuran",
+     "sound": "snore_big"
+    }
+   ]
+  },
+  {
+   "text": "Warga masuk jinjit bareng, senter hape menyala satu-satu pelan.",
+   "expr": "thinking",
+   "sfx": []
+  },
+  {
+   "text": "Di panggung ada kursi, meja juri, dan mikrofon karaoke menyala.",
+   "expr": "confused",
+   "sfx": []
+  },
+  {
+   "text": "Pak RT ketiduran di kursi, mulutnya dekat banget sama mikrofon.",
+   "expr": "shocked",
+   "sfx": []
+  },
+  {
+   "text": "Setiap dia mendengkur, toa gang menyiarkannya ke seluruh kota.",
+   "expr": "confused",
+   "sfx": [
+    {
+     "atWord": "mendengkur",
+     "sound": "snore_big"
+    }
+   ]
+  },
+  {
+   "text": "Kabel mikrofon tersambung ke toa, lampunya masih berkedip merah.",
+   "expr": "thinking",
+   "sfx": [
+    {
+     "atWord": "berkedip",
+     "sound": "flicker_buzz"
+    }
+   ]
+  },
+  {
+   "text": "Ternyata semalam ada lomba karaoke, Pak RT jadi jurinya.",
+   "expr": "normal",
+   "sfx": []
+  },
+  {
+   "text": "Dia ketiduran sebelum lomba selesai, mikrofonnya lupa dimatikan semalaman.",
+   "expr": "confused",
+   "sfx": []
+  },
+  {
+   "text": "Ibu warung bisik, pantesan kota kita ikut mendengkur semalaman.",
+   "expr": "happy",
+   "sfx": []
+  },
+  {
+   "text": "Gue jalan jinjit ke panggung, takut banget membangunkan Pak RT.",
+   "expr": "panic",
+   "sfx": []
+  },
+  {
+   "text": "Tangan gue gemetar, tombol mikrofon akhirnya gue matikan, klik.",
+   "expr": "panic",
+   "sfx": [
+    {
+     "atWord": "klik",
+     "sound": "click"
+    }
+   ]
+  },
+  {
+   "text": "Kota langsung normal, motor klakson keras lagi, tin tin.",
+   "expr": "happy",
+   "sfx": [
+    {
+     "atWord": "klakson",
+     "sound": "car_horn"
+    }
+   ]
+  },
+  {
+   "text": "Warga teriak hore bareng, lampu gang berhenti berkedip selamanya.",
+   "expr": "happy",
+   "sfx": [
+    {
+     "atWord": "hore",
+     "sound": "crowd_cheer"
+    }
+   ]
+  },
+  {
+   "text": "Hidung gue gatal lagi, kali ini bersinnya beneran mau keluar.",
+   "expr": "panic",
+   "sfx": []
+  },
+  {
+   "text": "Hatsyi! Gue bersin keras banget, semua lampu padam sedetik.",
+   "expr": "shocked",
+   "sfx": [
+    {
+     "atWord": "Hatsyi",
+     "sound": "sneeze_big"
+    }
+   ]
+  },
+  {
+   "text": "Pak RT bangun kaget, nanya, udah mulai lombanya belum?",
+   "expr": "shocked",
+   "sfx": []
+  }
+ ]
+}
