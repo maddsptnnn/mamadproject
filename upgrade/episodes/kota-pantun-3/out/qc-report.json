@@ -1,0 +1,33 @@
+{
+ "metrics": {
+  "maxStanceFootSpeed": 1.701,
+  "maxFootFloat": 0.213,
+  "framingMin": 0.289,
+  "framingMax": 0.429,
+  "cameraClips": 0,
+  "crowdMoved": 8,
+  "shadowContactMax": 0,
+  "samples": 969,
+  "headPenetrations": 0,
+  "minHeadClearance": 0.719,
+  "heroHeadTopMax": 5.554,
+  "minOverheadBottom": 6.27,
+  "beats": 17,
+  "words": 158,
+  "duration": 64.572
+ },
+ "issues": [
+  {
+   "t": 2.6,
+   "type": "foot-sliding",
+   "detail": "L stance foot 1.65 u/s"
+  },
+  {
+   "t": 2.67,
+   "type": "foot-sliding",
+   "detail": "L stance foot 1.70 u/s"
+  }
+ ],
+ "headIssues": [],
+ "issueCount": 2
+}
