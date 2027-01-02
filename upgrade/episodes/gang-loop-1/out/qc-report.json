@@ -1,0 +1,22 @@
+{
+ "metrics": {
+  "maxStanceFootSpeed": 0.155,
+  "maxFootFloat": 0,
+  "framingMin": 0.396,
+  "framingMax": 0.603,
+  "cameraClips": 0,
+  "crowdMoved": 8,
+  "shadowContactMax": 0,
+  "samples": 944,
+  "headPenetrations": 0,
+  "minHeadClearance": 0.305,
+  "heroHeadTopMax": 5.782,
+  "minOverheadBottom": 5.86,
+  "beats": 18,
+  "words": 155,
+  "duration": 62.933
+ },
+ "issues": [],
+ "headIssues": [],
+ "issueCount": 0
+}
