@@ -410,14 +410,14 @@ const balloons=new THREE.Group();balloons.position.set(2.9,0,4.6);scene.add(ball
 const stage=new THREE.Group();stage.position.set(-0.9,0,5.4);scene.add(stage);
 {box(stage,4.6,.7,2.6,mat('#8a5f36'),0,.35,0,{cast:true});
  box(stage,4.8,.14,2.8,mat('#c23a8a'),0,.77,0,{cast:true});
- for(const sx of[-1,1])cyl(stage,.09,.09,5.6,mat('#5c4630'),sx*2.2,2.8,-1.1,{cast:true,seg:8});
+ for(const sx of[-1,1])cyl(stage,.09,.09,8.6,mat('#5c4630'),sx*2.2,4.3,-1.1,{cast:true,seg:8});
  const c=document.createElement('canvas');c.width=640;c.height=200;const g2=c.getContext('2d');
  g2.fillStyle='#14532d';g2.fillRect(0,0,640,200);g2.strokeStyle='#ffd94a';g2.lineWidth=10;g2.strokeRect(10,10,620,180);
  g2.fillStyle='#ffd94a';g2.textAlign='center';g2.font='900 72px Arial';g2.fillText('FESTIVAL KAMPUNG',320,122);
  const tex=new THREE.CanvasTexture(c);tex.colorSpace=THREE.SRGBColorSpace;
  const ban=new THREE.Mesh(new THREE.PlaneGeometry(4.5,1.4),new THREE.MeshLambertMaterial({map:tex,side:THREE.DoubleSide}));
- ban.position.set(0,5.0,-1.1);stage.add(ban);
- env.clearance.push({min:new THREE.Vector3(-3.3,4.25,4.0),max:new THREE.Vector3(1.5,5.75,4.6),label:'banner festival'});}
+ ban.position.set(0,7.7,-1.1);stage.add(ban);
+ env.clearance.push({min:new THREE.Vector3(-3.3,6.95,4.0),max:new THREE.Vector3(1.5,8.45,4.6),label:'banner festival'});}
 // sembunyikan hewan contoh yang tidak dipakai arc ini
 for(const o of[ayam.g,anjing.g,beo.g,sangkar,karung,...burungs.map(b=>b.g)])o.visible=false;
 
