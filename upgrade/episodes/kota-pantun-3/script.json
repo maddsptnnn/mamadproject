@@ -1,0 +1,120 @@
+{
+ "title": "Sumber Pantunnya Ketemu! (Bagian 3) 😱📢",
+ "beats": [
+  {
+   "text": "Pagi ini gue datangi sumber toa sebelum semua warga bangun tidur.",
+   "expr": "suspicious",
+   "sfx": []
+  },
+  {
+   "text": "Suaranya dari balai warga, pintunya kebuka bunyi klik pelan.",
+   "expr": "thinking",
+   "sfx": [
+    {
+     "atWord": "klik",
+     "sound": "click"
+    }
+   ]
+  },
+  {
+   "text": "Di dalam, Pak RT tidur, mic lomba nempel di pipinya.",
+   "expr": "shocked",
+   "sfx": []
+  },
+  {
+   "text": "Ternyata semalam Pak RT latihan lomba pantun kelurahan sendirian.",
+   "expr": "thinking",
+   "sfx": []
+  },
+  {
+   "text": "Mic-nya nyangkut ke toa, latihannya disiarkan satu kota.",
+   "expr": "shocked",
+   "sfx": []
+  },
+  {
+   "text": "Rekamannya muter terus, warga kebangun sudah kebawa berima.",
+   "expr": "confused",
+   "sfx": []
+  },
+  {
+   "text": "Gue cabut kabelnya bunyi pop, toa langsung diam total.",
+   "expr": "normal",
+   "sfx": [
+    {
+     "atWord": "pop",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "text": "Pak RT bangun ngomong normal, lalu malu ketawa haha.",
+   "expr": "happy",
+   "sfx": [
+    {
+     "atWord": "haha",
+     "sound": "laugh_small"
+    }
+   ]
+  },
+  {
+   "text": "Di luar, warga satu-satu mulai ngomong biasa lagi.",
+   "expr": "happy",
+   "sfx": []
+  },
+  {
+   "text": "Ibu warung nawarin nasi ayam beneran, tanpa rima sama sekali.",
+   "expr": "happy",
+   "sfx": []
+  },
+  {
+   "text": "Gue makan lahap bunyi kriuk, sarapan terenak minggu ini.",
+   "expr": "happy",
+   "sfx": [
+    {
+     "atWord": "kriuk",
+     "sound": "bite_crunch"
+    }
+   ]
+  },
+  {
+   "text": "Tapi warga nagih janji traktir dan masak se-RT kemarin.",
+   "expr": "panic",
+   "sfx": []
+  },
+  {
+   "text": "Pak RT bilang janji pantun tetap janji, warga angguk semua.",
+   "expr": "shocked",
+   "sfx": []
+  },
+  {
+   "text": "Akhirnya gue masak nasi goreng raksasa dibantu warga satu gang penuh.",
+   "expr": "normal",
+   "sfx": []
+  },
+  {
+   "text": "Warga makan bareng, satpam niup peluit prit tanda mulai.",
+   "expr": "happy",
+   "sfx": [
+    {
+     "atWord": "prit",
+     "sound": "police_whistle"
+    }
+   ]
+  },
+  {
+   "text": "Gue kira semua normal, sampai kucing oranye meong berima.",
+   "expr": "shocked",
+   "sfx": [
+    {
+     "atWord": "meong",
+     "sound": "cat_meow"
+    }
+   ]
+  },
+  {
+   "text": "Jalan-jalan ke kota Blitar, jangan tagih gue lagi ya, bubar.",
+   "expr": "laughing",
+   "sfx": []
+  }
+ ]
+}
