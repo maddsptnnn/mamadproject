@@ -1,0 +1,949 @@
+{
+ "title": "Gue Jadi Ojek Dorong Dadakan! 😱🛵 (Bagian 2)",
+ "gapSeconds": 0.12,
+ "voiceDuration": 61.539,
+ "totalDuration": 63.459,
+ "wordCount": 157,
+ "wpmVoiceOnly": 153.1,
+ "wpmWithGaps": 148.4,
+ "beats": [
+  {
+   "index": 1,
+   "text": "Hari kedua, kendaraan kotaku masih mogok semua, tetap sunyi banget pagi ini.",
+   "start": 0.0,
+   "end": 4.537,
+   "duration": 4.537,
+   "words": [
+    {
+     "word": "Hari",
+     "start": 0.0,
+     "end": 0.349
+    },
+    {
+     "word": "kedua,",
+     "start": 0.349,
+     "end": 0.698
+    },
+    {
+     "word": "kendaraan",
+     "start": 0.698,
+     "end": 1.221
+    },
+    {
+     "word": "kotaku",
+     "start": 1.221,
+     "end": 1.745
+    },
+    {
+     "word": "masih",
+     "start": 1.745,
+     "end": 2.094
+    },
+    {
+     "word": "mogok",
+     "start": 2.094,
+     "end": 2.443
+    },
+    {
+     "word": "semua,",
+     "start": 2.443,
+     "end": 2.792
+    },
+    {
+     "word": "tetap",
+     "start": 2.792,
+     "end": 3.141
+    },
+    {
+     "word": "sunyi",
+     "start": 3.141,
+     "end": 3.49
+    },
+    {
+     "word": "banget",
+     "start": 3.49,
+     "end": 3.839
+    },
+    {
+     "word": "pagi",
+     "start": 3.839,
+     "end": 4.188
+    },
+    {
+     "word": "ini.",
+     "start": 4.188,
+     "end": 4.537
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Bengkel di ujung gang antriannya panjang sampai tikungan sana.",
+   "start": 4.657,
+   "end": 8.567,
+   "duration": 3.91,
+   "words": [
+    {
+     "word": "Bengkel",
+     "start": 4.657,
+     "end": 5.091
+    },
+    {
+     "word": "di",
+     "start": 5.091,
+     "end": 5.308
+    },
+    {
+     "word": "ujung",
+     "start": 5.308,
+     "end": 5.743
+    },
+    {
+     "word": "gang",
+     "start": 5.743,
+     "end": 5.96
+    },
+    {
+     "word": "antriannya",
+     "start": 5.96,
+     "end": 6.612
+    },
+    {
+     "word": "panjang",
+     "start": 6.612,
+     "end": 7.046
+    },
+    {
+     "word": "sampai",
+     "start": 7.046,
+     "end": 7.481
+    },
+    {
+     "word": "tikungan",
+     "start": 7.481,
+     "end": 8.133
+    },
+    {
+     "word": "sana.",
+     "start": 8.133,
+     "end": 8.567
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Motor-motor antri rapi, pemiliknya duduk di trotoar semua.",
+   "start": 8.687,
+   "end": 12.285,
+   "duration": 3.597,
+   "words": [
+    {
+     "word": "Motor-motor",
+     "start": 8.687,
+     "end": 9.444
+    },
+    {
+     "word": "antri",
+     "start": 9.444,
+     "end": 9.823
+    },
+    {
+     "word": "rapi,",
+     "start": 9.823,
+     "end": 10.202
+    },
+    {
+     "word": "pemiliknya",
+     "start": 10.202,
+     "end": 10.959
+    },
+    {
+     "word": "duduk",
+     "start": 10.959,
+     "end": 11.338
+    },
+    {
+     "word": "di",
+     "start": 11.338,
+     "end": 11.527
+    },
+    {
+     "word": "trotoar",
+     "start": 11.527,
+     "end": 11.906
+    },
+    {
+     "word": "semua.",
+     "start": 11.906,
+     "end": 12.285
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Montir geleng-geleng, kunci inggrisnya bunyi klang klang terus.",
+   "start": 12.405,
+   "end": 16.211,
+   "duration": 3.806,
+   "words": [
+    {
+     "word": "Montir",
+     "start": 12.405,
+     "end": 12.852
+    },
+    {
+     "word": "geleng-geleng,",
+     "start": 12.852,
+     "end": 13.748
+    },
+    {
+     "word": "kunci",
+     "start": 13.748,
+     "end": 14.196
+    },
+    {
+     "word": "inggrisnya",
+     "start": 14.196,
+     "end": 14.867
+    },
+    {
+     "word": "bunyi",
+     "start": 14.867,
+     "end": 15.315
+    },
+    {
+     "word": "klang",
+     "start": 15.315,
+     "end": 15.539
+    },
+    {
+     "word": "klang",
+     "start": 15.539,
+     "end": 15.763
+    },
+    {
+     "word": "terus.",
+     "start": 15.763,
+     "end": 16.211
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Warga mulai tukar jasa, gue dorong motormu, kamu dorong motorku.",
+   "start": 16.331,
+   "end": 20.38,
+   "duration": 4.05,
+   "words": [
+    {
+     "word": "Warga",
+     "start": 16.331,
+     "end": 16.716
+    },
+    {
+     "word": "mulai",
+     "start": 16.716,
+     "end": 17.102
+    },
+    {
+     "word": "tukar",
+     "start": 17.102,
+     "end": 17.488
+    },
+    {
+     "word": "jasa,",
+     "start": 17.488,
+     "end": 17.873
+    },
+    {
+     "word": "gue",
+     "start": 17.873,
+     "end": 18.066
+    },
+    {
+     "word": "dorong",
+     "start": 18.066,
+     "end": 18.452
+    },
+    {
+     "word": "motormu,",
+     "start": 18.452,
+     "end": 19.03
+    },
+    {
+     "word": "kamu",
+     "start": 19.03,
+     "end": 19.416
+    },
+    {
+     "word": "dorong",
+     "start": 19.416,
+     "end": 19.802
+    },
+    {
+     "word": "motorku.",
+     "start": 19.802,
+     "end": 20.38
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Ibu warung tukar gorengan kriuk buat yang bantu dorong.",
+   "start": 20.5,
+   "end": 23.507,
+   "duration": 3.006,
+   "words": [
+    {
+     "word": "Ibu",
+     "start": 20.5,
+     "end": 20.876
+    },
+    {
+     "word": "warung",
+     "start": 20.876,
+     "end": 21.252
+    },
+    {
+     "word": "tukar",
+     "start": 21.252,
+     "end": 21.628
+    },
+    {
+     "word": "gorengan",
+     "start": 21.628,
+     "end": 22.191
+    },
+    {
+     "word": "kriuk",
+     "start": 22.191,
+     "end": 22.379
+    },
+    {
+     "word": "buat",
+     "start": 22.379,
+     "end": 22.567
+    },
+    {
+     "word": "yang",
+     "start": 22.567,
+     "end": 22.755
+    },
+    {
+     "word": "bantu",
+     "start": 22.755,
+     "end": 23.131
+    },
+    {
+     "word": "dorong.",
+     "start": 23.131,
+     "end": 23.507
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Terus ada ibu-ibu manggil gue, minta diantar ke pasar.",
+   "start": 23.627,
+   "end": 26.702,
+   "duration": 3.076,
+   "words": [
+    {
+     "word": "Terus",
+     "start": 23.627,
+     "end": 23.968
+    },
+    {
+     "word": "ada",
+     "start": 23.968,
+     "end": 24.31
+    },
+    {
+     "word": "ibu-ibu",
+     "start": 24.31,
+     "end": 24.993
+    },
+    {
+     "word": "manggil",
+     "start": 24.993,
+     "end": 25.335
+    },
+    {
+     "word": "gue,",
+     "start": 25.335,
+     "end": 25.506
+    },
+    {
+     "word": "minta",
+     "start": 25.506,
+     "end": 25.848
+    },
+    {
+     "word": "diantar",
+     "start": 25.848,
+     "end": 26.19
+    },
+    {
+     "word": "ke",
+     "start": 26.19,
+     "end": 26.36
+    },
+    {
+     "word": "pasar.",
+     "start": 26.36,
+     "end": 26.702
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Katanya ojek biasa mogok, jadi gue ojek dorong dadakan.",
+   "start": 26.822,
+   "end": 30.42,
+   "duration": 3.597,
+   "words": [
+    {
+     "word": "Katanya",
+     "start": 26.822,
+     "end": 27.39
+    },
+    {
+     "word": "ojek",
+     "start": 27.39,
+     "end": 27.769
+    },
+    {
+     "word": "biasa",
+     "start": 27.769,
+     "end": 28.148
+    },
+    {
+     "word": "mogok,",
+     "start": 28.148,
+     "end": 28.526
+    },
+    {
+     "word": "jadi",
+     "start": 28.526,
+     "end": 28.905
+    },
+    {
+     "word": "gue",
+     "start": 28.905,
+     "end": 29.094
+    },
+    {
+     "word": "ojek",
+     "start": 29.094,
+     "end": 29.473
+    },
+    {
+     "word": "dorong",
+     "start": 29.473,
+     "end": 29.852
+    },
+    {
+     "word": "dadakan.",
+     "start": 29.852,
+     "end": 30.42
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Penumpangnya duduk di motor, gue yang dorong dari belakang.",
+   "start": 30.54,
+   "end": 33.65,
+   "duration": 3.111,
+   "words": [
+    {
+     "word": "Penumpangnya",
+     "start": 30.54,
+     "end": 31.231
+    },
+    {
+     "word": "duduk",
+     "start": 31.231,
+     "end": 31.576
+    },
+    {
+     "word": "di",
+     "start": 31.576,
+     "end": 31.749
+    },
+    {
+     "word": "motor,",
+     "start": 31.749,
+     "end": 32.095
+    },
+    {
+     "word": "gue",
+     "start": 32.095,
+     "end": 32.268
+    },
+    {
+     "word": "yang",
+     "start": 32.268,
+     "end": 32.441
+    },
+    {
+     "word": "dorong",
+     "start": 32.441,
+     "end": 32.786
+    },
+    {
+     "word": "dari",
+     "start": 32.786,
+     "end": 33.132
+    },
+    {
+     "word": "belakang.",
+     "start": 33.132,
+     "end": 33.65
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Dia pegang tas belanja, gue pegang setang sambil ngos-ngosan.",
+   "start": 33.77,
+   "end": 37.02,
+   "duration": 3.25,
+   "words": [
+    {
+     "word": "Dia",
+     "start": 33.77,
+     "end": 33.961
+    },
+    {
+     "word": "pegang",
+     "start": 33.961,
+     "end": 34.344
+    },
+    {
+     "word": "tas",
+     "start": 34.344,
+     "end": 34.535
+    },
+    {
+     "word": "belanja,",
+     "start": 34.535,
+     "end": 35.108
+    },
+    {
+     "word": "gue",
+     "start": 35.108,
+     "end": 35.299
+    },
+    {
+     "word": "pegang",
+     "start": 35.299,
+     "end": 35.682
+    },
+    {
+     "word": "setang",
+     "start": 35.682,
+     "end": 36.064
+    },
+    {
+     "word": "sambil",
+     "start": 36.064,
+     "end": 36.446
+    },
+    {
+     "word": "ngos-ngosan.",
+     "start": 36.446,
+     "end": 37.02
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Di tanjakan kecil kami berhenti, ketawa haha bareng-bareng.",
+   "start": 37.14,
+   "end": 40.807,
+   "duration": 3.667,
+   "words": [
+    {
+     "word": "Di",
+     "start": 37.14,
+     "end": 37.323
+    },
+    {
+     "word": "tanjakan",
+     "start": 37.323,
+     "end": 37.873
+    },
+    {
+     "word": "kecil",
+     "start": 37.873,
+     "end": 38.24
+    },
+    {
+     "word": "kami",
+     "start": 38.24,
+     "end": 38.607
+    },
+    {
+     "word": "berhenti,",
+     "start": 38.607,
+     "end": 39.157
+    },
+    {
+     "word": "ketawa",
+     "start": 39.157,
+     "end": 39.707
+    },
+    {
+     "word": "haha",
+     "start": 39.707,
+     "end": 40.073
+    },
+    {
+     "word": "bareng-bareng.",
+     "start": 40.073,
+     "end": 40.807
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Anak kecil nawarin bantu dorong, bayarannya permen satu saja.",
+   "start": 40.927,
+   "end": 44.524,
+   "duration": 3.597,
+   "words": [
+    {
+     "word": "Anak",
+     "start": 40.927,
+     "end": 41.269
+    },
+    {
+     "word": "kecil",
+     "start": 41.269,
+     "end": 41.612
+    },
+    {
+     "word": "nawarin",
+     "start": 41.612,
+     "end": 42.126
+    },
+    {
+     "word": "bantu",
+     "start": 42.126,
+     "end": 42.469
+    },
+    {
+     "word": "dorong,",
+     "start": 42.469,
+     "end": 42.811
+    },
+    {
+     "word": "bayarannya",
+     "start": 42.811,
+     "end": 43.496
+    },
+    {
+     "word": "permen",
+     "start": 43.496,
+     "end": 43.839
+    },
+    {
+     "word": "satu",
+     "start": 43.839,
+     "end": 44.182
+    },
+    {
+     "word": "saja.",
+     "start": 44.182,
+     "end": 44.524
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Satpam atur lalu lintas pejalan kaki, peluitnya bunyi prit.",
+   "start": 44.644,
+   "end": 48.59,
+   "duration": 3.945,
+   "words": [
+    {
+     "word": "Satpam",
+     "start": 44.644,
+     "end": 45.06
+    },
+    {
+     "word": "atur",
+     "start": 45.06,
+     "end": 45.475
+    },
+    {
+     "word": "lalu",
+     "start": 45.475,
+     "end": 45.89
+    },
+    {
+     "word": "lintas",
+     "start": 45.89,
+     "end": 46.305
+    },
+    {
+     "word": "pejalan",
+     "start": 46.305,
+     "end": 46.928
+    },
+    {
+     "word": "kaki,",
+     "start": 46.928,
+     "end": 47.344
+    },
+    {
+     "word": "peluitnya",
+     "start": 47.344,
+     "end": 47.967
+    },
+    {
+     "word": "bunyi",
+     "start": 47.967,
+     "end": 48.382
+    },
+    {
+     "word": "prit.",
+     "start": 48.382,
+     "end": 48.59
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Orang jalan di kiri, orang dorong kendaraan di kanan.",
+   "start": 48.71,
+   "end": 52.272,
+   "duration": 3.563,
+   "words": [
+    {
+     "word": "Orang",
+     "start": 48.71,
+     "end": 49.129
+    },
+    {
+     "word": "jalan",
+     "start": 49.129,
+     "end": 49.548
+    },
+    {
+     "word": "di",
+     "start": 49.548,
+     "end": 49.757
+    },
+    {
+     "word": "kiri,",
+     "start": 49.757,
+     "end": 50.177
+    },
+    {
+     "word": "orang",
+     "start": 50.177,
+     "end": 50.596
+    },
+    {
+     "word": "dorong",
+     "start": 50.596,
+     "end": 51.015
+    },
+    {
+     "word": "kendaraan",
+     "start": 51.015,
+     "end": 51.644
+    },
+    {
+     "word": "di",
+     "start": 51.644,
+     "end": 51.853
+    },
+    {
+     "word": "kanan.",
+     "start": 51.853,
+     "end": 52.272
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Sore hari kaki gue pegal banget, tapi kantong gue isi gorengan hangat.",
+   "start": 52.392,
+   "end": 56.581,
+   "duration": 4.189,
+   "words": [
+    {
+     "word": "Sore",
+     "start": 52.392,
+     "end": 52.756
+    },
+    {
+     "word": "hari",
+     "start": 52.756,
+     "end": 53.121
+    },
+    {
+     "word": "kaki",
+     "start": 53.121,
+     "end": 53.485
+    },
+    {
+     "word": "gue",
+     "start": 53.485,
+     "end": 53.667
+    },
+    {
+     "word": "pegal",
+     "start": 53.667,
+     "end": 54.031
+    },
+    {
+     "word": "banget,",
+     "start": 54.031,
+     "end": 54.396
+    },
+    {
+     "word": "tapi",
+     "start": 54.396,
+     "end": 54.76
+    },
+    {
+     "word": "kantong",
+     "start": 54.76,
+     "end": 55.124
+    },
+    {
+     "word": "gue",
+     "start": 55.124,
+     "end": 55.306
+    },
+    {
+     "word": "isi",
+     "start": 55.306,
+     "end": 55.67
+    },
+    {
+     "word": "gorengan",
+     "start": 55.67,
+     "end": 56.217
+    },
+    {
+     "word": "hangat.",
+     "start": 56.217,
+     "end": 56.581
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Pak Pos lewat lagi naik sepeda, belnya kring kring.",
+   "start": 56.701,
+   "end": 59.568,
+   "duration": 2.867,
+   "words": [
+    {
+     "word": "Pak",
+     "start": 56.701,
+     "end": 56.906
+    },
+    {
+     "word": "Pos",
+     "start": 56.906,
+     "end": 57.111
+    },
+    {
+     "word": "lewat",
+     "start": 57.111,
+     "end": 57.52
+    },
+    {
+     "word": "lagi",
+     "start": 57.52,
+     "end": 57.93
+    },
+    {
+     "word": "naik",
+     "start": 57.93,
+     "end": 58.134
+    },
+    {
+     "word": "sepeda,",
+     "start": 58.134,
+     "end": 58.749
+    },
+    {
+     "word": "belnya",
+     "start": 58.749,
+     "end": 59.158
+    },
+    {
+     "word": "kring",
+     "start": 59.158,
+     "end": 59.363
+    },
+    {
+     "word": "kring.",
+     "start": 59.363,
+     "end": 59.568
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Besok kami ke SPBU, mau cek bensinnya kenapa sebenarnya.",
+   "start": 59.688,
+   "end": 63.459,
+   "duration": 3.771,
+   "words": [
+    {
+     "word": "Besok",
+     "start": 59.688,
+     "end": 60.107
+    },
+    {
+     "word": "kami",
+     "start": 60.107,
+     "end": 60.526
+    },
+    {
+     "word": "ke",
+     "start": 60.526,
+     "end": 60.736
+    },
+    {
+     "word": "SPBU,",
+     "start": 60.736,
+     "end": 60.945
+    },
+    {
+     "word": "mau",
+     "start": 60.945,
+     "end": 61.155
+    },
+    {
+     "word": "cek",
+     "start": 61.155,
+     "end": 61.364
+    },
+    {
+     "word": "bensinnya",
+     "start": 61.364,
+     "end": 61.993
+    },
+    {
+     "word": "kenapa",
+     "start": 61.993,
+     "end": 62.621
+    },
+    {
+     "word": "sebenarnya.",
+     "start": 62.621,
+     "end": 63.459
+    }
+   ]
+  }
+ ]
+}
