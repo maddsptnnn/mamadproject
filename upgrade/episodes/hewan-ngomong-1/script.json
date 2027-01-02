@@ -1,0 +1,120 @@
+{
+ "title": "Kucing Ini Nagih Ikan ke Gue! 😱🐱 (Bagian 1)",
+ "beats": [
+  {
+   "text": "Pagi ini kucing gang meong, terus bilang, ikan gue mana?",
+   "expr": "shocked",
+   "sfx": [
+    {
+     "atWord": "meong",
+     "sound": "cat_meow"
+    }
+   ]
+  },
+  {
+   "text": "Gue berhenti di tengah gang, gorengan di tangan gue dingin.",
+   "expr": "confused",
+   "sfx": []
+  },
+  {
+   "text": "Ayam Bu Lastri kokok kencang, protes dibangunkan jam empat pagi.",
+   "expr": "shocked",
+   "sfx": [
+    {
+     "atWord": "kokok",
+     "sound": "rooster_crow"
+    }
+   ]
+  },
+  {
+   "text": "Anjing satpam gonggong sekali, lalu menagih tulang kemarin sore.",
+   "expr": "confused",
+   "sfx": [
+    {
+     "atWord": "gonggong",
+     "sound": "dog_bark"
+    }
+   ]
+  },
+  {
+   "text": "Burung di kabel cuit-cuit, katanya sarangnya digeser jemuran warga.",
+   "expr": "confused",
+   "sfx": [
+    {
+     "atWord": "cuit-cuit",
+     "sound": "bird_chirp"
+    }
+   ]
+  },
+  {
+   "text": "Gue tanya warga lain, ternyata semua hewan bisa bicara.",
+   "expr": "thinking",
+   "sfx": []
+  },
+  {
+   "text": "Ibu warung ketawa haha, kucingnya menagih ikan tiga hari.",
+   "expr": "confused",
+   "sfx": [
+    {
+     "atWord": "haha",
+     "sound": "laugh_small"
+    }
+   ]
+  },
+  {
+   "text": "Kucing itu duduk rapi, menunggu jawaban kayak pelanggan warung.",
+   "expr": "normal",
+   "sfx": []
+  },
+  {
+   "text": "Gue kasih gorengan, dia bilang maunya ikan, bukan gorengan.",
+   "expr": "shocked",
+   "sfx": []
+  },
+  {
+   "text": "Ayamnya ikut antre, minta jagung, bukan sisa nasi kemarin.",
+   "expr": "confused",
+   "sfx": []
+  },
+  {
+   "text": "Anjing satpam duduk manis, ekornya bunyi duk duk duk.",
+   "expr": "normal",
+   "sfx": [
+    {
+     "atWord": "duk",
+     "sound": "thud_big"
+    }
+   ]
+  },
+  {
+   "text": "Burung-burung turun bareng, semuanya mengeluh soal jemuran dan kabel.",
+   "expr": "panic",
+   "sfx": []
+  },
+  {
+   "text": "Warga mulai kumpul, hewan-hewan antre kayak loket pengaduan pagi.",
+   "expr": "thinking",
+   "sfx": []
+  },
+  {
+   "text": "Pak RT datang bawa buku, hewan langsung berebut giliran bicara.",
+   "expr": "panic",
+   "sfx": []
+  },
+  {
+   "text": "Kucing naik ke gerobak, katanya dia punya daftar keluhan warga.",
+   "expr": "shocked",
+   "sfx": []
+  },
+  {
+   "text": "Dia menatap Pak RT, lalu bilang, rahasia gang gue bongkar.",
+   "expr": "panic",
+   "sfx": []
+  },
+  {
+   "text": "Semua warga diam, kucing itu membuka mulutnya pelan-pelan.",
+   "expr": "shocked",
+   "sfx": []
+  }
+ ]
+}
