@@ -1,0 +1,954 @@
+{
+ "title": "Semua Kendaraan Kotaku Mogok! 😱🛵 (Bagian 1)",
+ "gapSeconds": 0.12,
+ "voiceDuration": 62.895,
+ "totalDuration": 64.816,
+ "wordCount": 158,
+ "wpmVoiceOnly": 150.7,
+ "wpmWithGaps": 146.3,
+ "beats": [
+  {
+   "index": 1,
+   "text": "Pagi ini semua kendaraan di kotaku mogok bersamaan, tanpa kecuali.",
+   "start": 0.0,
+   "end": 4.154,
+   "duration": 4.154,
+   "words": [
+    {
+     "word": "Pagi",
+     "start": 0.0,
+     "end": 0.361
+    },
+    {
+     "word": "ini",
+     "start": 0.361,
+     "end": 0.722
+    },
+    {
+     "word": "semua",
+     "start": 0.722,
+     "end": 1.084
+    },
+    {
+     "word": "kendaraan",
+     "start": 1.084,
+     "end": 1.625
+    },
+    {
+     "word": "di",
+     "start": 1.625,
+     "end": 1.806
+    },
+    {
+     "word": "kotaku",
+     "start": 1.806,
+     "end": 2.348
+    },
+    {
+     "word": "mogok",
+     "start": 2.348,
+     "end": 2.709
+    },
+    {
+     "word": "bersamaan,",
+     "start": 2.709,
+     "end": 3.251
+    },
+    {
+     "word": "tanpa",
+     "start": 3.251,
+     "end": 3.612
+    },
+    {
+     "word": "kecuali.",
+     "start": 3.612,
+     "end": 4.154
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Motor gue mati di tengah gang, bunyinya cuma tek tek.",
+   "start": 4.274,
+   "end": 7.732,
+   "duration": 3.458,
+   "words": [
+    {
+     "word": "Motor",
+     "start": 4.274,
+     "end": 4.706
+    },
+    {
+     "word": "gue",
+     "start": 4.706,
+     "end": 4.922
+    },
+    {
+     "word": "mati",
+     "start": 4.922,
+     "end": 5.355
+    },
+    {
+     "word": "di",
+     "start": 5.355,
+     "end": 5.571
+    },
+    {
+     "word": "tengah",
+     "start": 5.571,
+     "end": 6.003
+    },
+    {
+     "word": "gang,",
+     "start": 6.003,
+     "end": 6.219
+    },
+    {
+     "word": "bunyinya",
+     "start": 6.219,
+     "end": 6.868
+    },
+    {
+     "word": "cuma",
+     "start": 6.868,
+     "end": 7.3
+    },
+    {
+     "word": "tek",
+     "start": 7.3,
+     "end": 7.516
+    },
+    {
+     "word": "tek.",
+     "start": 7.516,
+     "end": 7.732
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Gue dorong motor pelan-pelan, keringat langsung keluar semua.",
+   "start": 7.852,
+   "end": 11.311,
+   "duration": 3.458,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 7.852,
+     "end": 8.044
+    },
+    {
+     "word": "dorong",
+     "start": 8.044,
+     "end": 8.429
+    },
+    {
+     "word": "motor",
+     "start": 8.429,
+     "end": 8.813
+    },
+    {
+     "word": "pelan-pelan,",
+     "start": 8.813,
+     "end": 9.581
+    },
+    {
+     "word": "keringat",
+     "start": 9.581,
+     "end": 10.158
+    },
+    {
+     "word": "langsung",
+     "start": 10.158,
+     "end": 10.542
+    },
+    {
+     "word": "keluar",
+     "start": 10.542,
+     "end": 10.926
+    },
+    {
+     "word": "semua.",
+     "start": 10.926,
+     "end": 11.311
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Ternyata tetangga juga dorong motor, mobil, sama angkot kuning.",
+   "start": 11.431,
+   "end": 15.306,
+   "duration": 3.876,
+   "words": [
+    {
+     "word": "Ternyata",
+     "start": 11.431,
+     "end": 12.012
+    },
+    {
+     "word": "tetangga",
+     "start": 12.012,
+     "end": 12.593
+    },
+    {
+     "word": "juga",
+     "start": 12.593,
+     "end": 12.981
+    },
+    {
+     "word": "dorong",
+     "start": 12.981,
+     "end": 13.368
+    },
+    {
+     "word": "motor,",
+     "start": 13.368,
+     "end": 13.756
+    },
+    {
+     "word": "mobil,",
+     "start": 13.756,
+     "end": 14.144
+    },
+    {
+     "word": "sama",
+     "start": 14.144,
+     "end": 14.531
+    },
+    {
+     "word": "angkot",
+     "start": 14.531,
+     "end": 14.919
+    },
+    {
+     "word": "kuning.",
+     "start": 14.919,
+     "end": 15.306
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Jalanan penuh orang dorong kendaraan, tapi suasananya sunyi banget.",
+   "start": 15.426,
+   "end": 19.337,
+   "duration": 3.91,
+   "words": [
+    {
+     "word": "Jalanan",
+     "start": 15.426,
+     "end": 15.96
+    },
+    {
+     "word": "penuh",
+     "start": 15.96,
+     "end": 16.315
+    },
+    {
+     "word": "orang",
+     "start": 16.315,
+     "end": 16.671
+    },
+    {
+     "word": "dorong",
+     "start": 16.671,
+     "end": 17.026
+    },
+    {
+     "word": "kendaraan,",
+     "start": 17.026,
+     "end": 17.559
+    },
+    {
+     "word": "tapi",
+     "start": 17.559,
+     "end": 17.915
+    },
+    {
+     "word": "suasananya",
+     "start": 17.915,
+     "end": 18.626
+    },
+    {
+     "word": "sunyi",
+     "start": 18.626,
+     "end": 18.981
+    },
+    {
+     "word": "banget.",
+     "start": 18.981,
+     "end": 19.337
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Biasanya klakson bunyi tin tin, sekarang cuma suara sandal.",
+   "start": 19.457,
+   "end": 23.333,
+   "duration": 3.876,
+   "words": [
+    {
+     "word": "Biasanya",
+     "start": 19.457,
+     "end": 20.103
+    },
+    {
+     "word": "klakson",
+     "start": 20.103,
+     "end": 20.533
+    },
+    {
+     "word": "bunyi",
+     "start": 20.533,
+     "end": 20.964
+    },
+    {
+     "word": "tin",
+     "start": 20.964,
+     "end": 21.179
+    },
+    {
+     "word": "tin,",
+     "start": 21.179,
+     "end": 21.395
+    },
+    {
+     "word": "sekarang",
+     "start": 21.395,
+     "end": 22.041
+    },
+    {
+     "word": "cuma",
+     "start": 22.041,
+     "end": 22.471
+    },
+    {
+     "word": "suara",
+     "start": 22.471,
+     "end": 22.902
+    },
+    {
+     "word": "sandal.",
+     "start": 22.902,
+     "end": 23.333
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Ibu-ibu jalan kaki bawa belanjaan, santai kayak lagi piknik.",
+   "start": 23.453,
+   "end": 27.433,
+   "duration": 3.98,
+   "words": [
+    {
+     "word": "Ibu-ibu",
+     "start": 23.453,
+     "end": 24.211
+    },
+    {
+     "word": "jalan",
+     "start": 24.211,
+     "end": 24.59
+    },
+    {
+     "word": "kaki",
+     "start": 24.59,
+     "end": 24.969
+    },
+    {
+     "word": "bawa",
+     "start": 24.969,
+     "end": 25.348
+    },
+    {
+     "word": "belanjaan,",
+     "start": 25.348,
+     "end": 25.916
+    },
+    {
+     "word": "santai",
+     "start": 25.916,
+     "end": 26.295
+    },
+    {
+     "word": "kayak",
+     "start": 26.295,
+     "end": 26.674
+    },
+    {
+     "word": "lagi",
+     "start": 26.674,
+     "end": 27.054
+    },
+    {
+     "word": "piknik.",
+     "start": 27.054,
+     "end": 27.433
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Anak sekolah jalan bareng, sepatunya bunyi cit cit terus.",
+   "start": 27.553,
+   "end": 31.22,
+   "duration": 3.667,
+   "words": [
+    {
+     "word": "Anak",
+     "start": 27.553,
+     "end": 27.939
+    },
+    {
+     "word": "sekolah",
+     "start": 27.939,
+     "end": 28.518
+    },
+    {
+     "word": "jalan",
+     "start": 28.518,
+     "end": 28.904
+    },
+    {
+     "word": "bareng,",
+     "start": 28.904,
+     "end": 29.29
+    },
+    {
+     "word": "sepatunya",
+     "start": 29.29,
+     "end": 30.062
+    },
+    {
+     "word": "bunyi",
+     "start": 30.062,
+     "end": 30.448
+    },
+    {
+     "word": "cit",
+     "start": 30.448,
+     "end": 30.641
+    },
+    {
+     "word": "cit",
+     "start": 30.641,
+     "end": 30.834
+    },
+    {
+     "word": "terus.",
+     "start": 30.834,
+     "end": 31.22
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Sopir angkot dorong angkotnya, penumpangnya ikut dorong dari belakang.",
+   "start": 31.34,
+   "end": 35.111,
+   "duration": 3.771,
+   "words": [
+    {
+     "word": "Sopir",
+     "start": 31.34,
+     "end": 31.682
+    },
+    {
+     "word": "angkot",
+     "start": 31.682,
+     "end": 32.025
+    },
+    {
+     "word": "dorong",
+     "start": 32.025,
+     "end": 32.368
+    },
+    {
+     "word": "angkotnya,",
+     "start": 32.368,
+     "end": 32.882
+    },
+    {
+     "word": "penumpangnya",
+     "start": 32.882,
+     "end": 33.568
+    },
+    {
+     "word": "ikut",
+     "start": 33.568,
+     "end": 33.911
+    },
+    {
+     "word": "dorong",
+     "start": 33.911,
+     "end": 34.254
+    },
+    {
+     "word": "dari",
+     "start": 34.254,
+     "end": 34.597
+    },
+    {
+     "word": "belakang.",
+     "start": 34.597,
+     "end": 35.111
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Bapak-bapak dorong mobil, anaknya duduk di kap sambil dadah.",
+   "start": 35.231,
+   "end": 38.968,
+   "duration": 3.737,
+   "words": [
+    {
+     "word": "Bapak-bapak",
+     "start": 35.231,
+     "end": 36.018
+    },
+    {
+     "word": "dorong",
+     "start": 36.018,
+     "end": 36.411
+    },
+    {
+     "word": "mobil,",
+     "start": 36.411,
+     "end": 36.804
+    },
+    {
+     "word": "anaknya",
+     "start": 36.804,
+     "end": 37.394
+    },
+    {
+     "word": "duduk",
+     "start": 37.394,
+     "end": 37.788
+    },
+    {
+     "word": "di",
+     "start": 37.788,
+     "end": 37.984
+    },
+    {
+     "word": "kap",
+     "start": 37.984,
+     "end": 38.181
+    },
+    {
+     "word": "sambil",
+     "start": 38.181,
+     "end": 38.574
+    },
+    {
+     "word": "dadah.",
+     "start": 38.574,
+     "end": 38.968
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Kucing oranye tidur di tengah jalan, nggak ada yang klakson.",
+   "start": 39.088,
+   "end": 42.581,
+   "duration": 3.493,
+   "words": [
+    {
+     "word": "Kucing",
+     "start": 39.088,
+     "end": 39.476
+    },
+    {
+     "word": "oranye",
+     "start": 39.476,
+     "end": 40.058
+    },
+    {
+     "word": "tidur",
+     "start": 40.058,
+     "end": 40.446
+    },
+    {
+     "word": "di",
+     "start": 40.446,
+     "end": 40.64
+    },
+    {
+     "word": "tengah",
+     "start": 40.64,
+     "end": 41.028
+    },
+    {
+     "word": "jalan,",
+     "start": 41.028,
+     "end": 41.416
+    },
+    {
+     "word": "nggak",
+     "start": 41.416,
+     "end": 41.61
+    },
+    {
+     "word": "ada",
+     "start": 41.61,
+     "end": 41.998
+    },
+    {
+     "word": "yang",
+     "start": 41.998,
+     "end": 42.193
+    },
+    {
+     "word": "klakson.",
+     "start": 42.193,
+     "end": 42.581
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Gue berhenti sebentar, minum es teh, motor gue tetap diam.",
+   "start": 42.701,
+   "end": 46.194,
+   "duration": 3.493,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 42.701,
+     "end": 42.906
+    },
+    {
+     "word": "berhenti",
+     "start": 42.906,
+     "end": 43.523
+    },
+    {
+     "word": "sebentar,",
+     "start": 43.523,
+     "end": 44.139
+    },
+    {
+     "word": "minum",
+     "start": 44.139,
+     "end": 44.55
+    },
+    {
+     "word": "es",
+     "start": 44.55,
+     "end": 44.755
+    },
+    {
+     "word": "teh,",
+     "start": 44.755,
+     "end": 44.961
+    },
+    {
+     "word": "motor",
+     "start": 44.961,
+     "end": 45.372
+    },
+    {
+     "word": "gue",
+     "start": 45.372,
+     "end": 45.577
+    },
+    {
+     "word": "tetap",
+     "start": 45.577,
+     "end": 45.988
+    },
+    {
+     "word": "diam.",
+     "start": 45.988,
+     "end": 46.194
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Tiba-tiba terdengar bunyi kring kring dari ujung gang sana.",
+   "start": 46.314,
+   "end": 49.737,
+   "duration": 3.424,
+   "words": [
+    {
+     "word": "Tiba-tiba",
+     "start": 46.314,
+     "end": 47.074
+    },
+    {
+     "word": "terdengar",
+     "start": 47.074,
+     "end": 47.645
+    },
+    {
+     "word": "bunyi",
+     "start": 47.645,
+     "end": 48.025
+    },
+    {
+     "word": "kring",
+     "start": 48.025,
+     "end": 48.216
+    },
+    {
+     "word": "kring",
+     "start": 48.216,
+     "end": 48.406
+    },
+    {
+     "word": "dari",
+     "start": 48.406,
+     "end": 48.786
+    },
+    {
+     "word": "ujung",
+     "start": 48.786,
+     "end": 49.167
+    },
+    {
+     "word": "gang",
+     "start": 49.167,
+     "end": 49.357
+    },
+    {
+     "word": "sana.",
+     "start": 49.357,
+     "end": 49.737
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Pak Pos lewat naik sepeda tua, sepedanya jalan sendiri santai.",
+   "start": 49.857,
+   "end": 53.803,
+   "duration": 3.945,
+   "words": [
+    {
+     "word": "Pak",
+     "start": 49.857,
+     "end": 50.055
+    },
+    {
+     "word": "Pos",
+     "start": 50.055,
+     "end": 50.252
+    },
+    {
+     "word": "lewat",
+     "start": 50.252,
+     "end": 50.646
+    },
+    {
+     "word": "naik",
+     "start": 50.646,
+     "end": 50.844
+    },
+    {
+     "word": "sepeda",
+     "start": 50.844,
+     "end": 51.435
+    },
+    {
+     "word": "tua,",
+     "start": 51.435,
+     "end": 51.633
+    },
+    {
+     "word": "sepedanya",
+     "start": 51.633,
+     "end": 52.422
+    },
+    {
+     "word": "jalan",
+     "start": 52.422,
+     "end": 52.816
+    },
+    {
+     "word": "sendiri",
+     "start": 52.816,
+     "end": 53.408
+    },
+    {
+     "word": "santai.",
+     "start": 53.408,
+     "end": 53.803
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Semua warga berhenti dorong, menatap sepeda Pak Pos itu.",
+   "start": 53.923,
+   "end": 57.311,
+   "duration": 3.389,
+   "words": [
+    {
+     "word": "Semua",
+     "start": 53.923,
+     "end": 54.279
+    },
+    {
+     "word": "warga",
+     "start": 54.279,
+     "end": 54.636
+    },
+    {
+     "word": "berhenti",
+     "start": 54.636,
+     "end": 55.171
+    },
+    {
+     "word": "dorong,",
+     "start": 55.171,
+     "end": 55.528
+    },
+    {
+     "word": "menatap",
+     "start": 55.528,
+     "end": 56.063
+    },
+    {
+     "word": "sepeda",
+     "start": 56.063,
+     "end": 56.598
+    },
+    {
+     "word": "Pak",
+     "start": 56.598,
+     "end": 56.776
+    },
+    {
+     "word": "Pos",
+     "start": 56.776,
+     "end": 56.955
+    },
+    {
+     "word": "itu.",
+     "start": 56.955,
+     "end": 57.311
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Pak Pos dadah santai, bel sepedanya bunyi kring lagi.",
+   "start": 57.431,
+   "end": 60.924,
+   "duration": 3.493,
+   "words": [
+    {
+     "word": "Pak",
+     "start": 57.431,
+     "end": 57.65
+    },
+    {
+     "word": "Pos",
+     "start": 57.65,
+     "end": 57.868
+    },
+    {
+     "word": "dadah",
+     "start": 57.868,
+     "end": 58.305
+    },
+    {
+     "word": "santai,",
+     "start": 58.305,
+     "end": 58.741
+    },
+    {
+     "word": "bel",
+     "start": 58.741,
+     "end": 58.96
+    },
+    {
+     "word": "sepedanya",
+     "start": 58.96,
+     "end": 59.833
+    },
+    {
+     "word": "bunyi",
+     "start": 59.833,
+     "end": 60.269
+    },
+    {
+     "word": "kring",
+     "start": 60.269,
+     "end": 60.488
+    },
+    {
+     "word": "lagi.",
+     "start": 60.488,
+     "end": 60.924
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Besok gue harus cari tahu, kenapa cuma sepeda itu jalan.",
+   "start": 61.044,
+   "end": 64.816,
+   "duration": 3.771,
+   "words": [
+    {
+     "word": "Besok",
+     "start": 61.044,
+     "end": 61.404
+    },
+    {
+     "word": "gue",
+     "start": 61.404,
+     "end": 61.583
+    },
+    {
+     "word": "harus",
+     "start": 61.583,
+     "end": 61.942
+    },
+    {
+     "word": "cari",
+     "start": 61.942,
+     "end": 62.301
+    },
+    {
+     "word": "tahu,",
+     "start": 62.301,
+     "end": 62.661
+    },
+    {
+     "word": "kenapa",
+     "start": 62.661,
+     "end": 63.199
+    },
+    {
+     "word": "cuma",
+     "start": 63.199,
+     "end": 63.559
+    },
+    {
+     "word": "sepeda",
+     "start": 63.559,
+     "end": 64.097
+    },
+    {
+     "word": "itu",
+     "start": 64.097,
+     "end": 64.457
+    },
+    {
+     "word": "jalan.",
+     "start": 64.457,
+     "end": 64.816
+    }
+   ]
+  }
+ ]
+}
