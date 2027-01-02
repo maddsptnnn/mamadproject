@@ -1,0 +1,130 @@
+{
+ "title": "Ternyata Di Bawah Paving Ada Matras Raksasa! 😱🎈 (Bagian 3)",
+ "beats": [
+  {
+   "text": "Pagi ini gue kumpulkan warga, kita bongkar paving tengah gang.",
+   "expr": "thinking",
+   "sfx": []
+  },
+  {
+   "text": "Di bawahnya ada matras biru raksasa, sebesar lapangan voli.",
+   "expr": "shocked",
+   "sfx": []
+  },
+  {
+   "text": "Ada tulisan kontraktor kelurahan, uji coba peredam gempa katanya.",
+   "expr": "confused",
+   "sfx": []
+  },
+  {
+   "text": "Ternyata semalam mereka pasang matras itu di bawah paving gang.",
+   "expr": "thinking",
+   "sfx": []
+  },
+  {
+   "text": "Katup udaranya lupa dikempiskan, jadi tanahnya elastis kayak trampolin.",
+   "expr": "confused",
+   "sfx": [
+    {
+     "atWord": "trampolin",
+     "sound": "boing"
+    }
+   ]
+  },
+  {
+   "text": "Satpam garuk kepala, pantas dia mantul masuk pos terus.",
+   "expr": "happy",
+   "sfx": []
+  },
+  {
+   "text": "Ibu warung ketawa haha, akhirnya nampannya bisa diam lagi.",
+   "expr": "happy",
+   "sfx": [
+    {
+     "atWord": "haha",
+     "sound": "laugh_small"
+    }
+   ]
+  },
+  {
+   "text": "Petugas kontraktor datang, dia minta maaf sambil memantul juga.",
+   "expr": "confused",
+   "sfx": [
+    {
+     "atWord": "memantul",
+     "sound": "boing"
+    }
+   ]
+  },
+  {
+   "text": "Dia putar katupnya pelan-pelan, bunyinya desis psssh panjang.",
+   "expr": "thinking",
+   "sfx": [
+    {
+     "atWord": "desis",
+     "sound": "hiss"
+    }
+   ]
+  },
+  {
+   "text": "Matrasnya kempis sedikit demi sedikit, pantulan warga makin rendah.",
+   "expr": "normal",
+   "sfx": []
+  },
+  {
+   "text": "Anak kecil sedih, taman bermain gratisnya mau tutup hari ini.",
+   "expr": "sad",
+   "sfx": []
+  },
+  {
+   "text": "Gue coba melangkah, tanahnya sudah keras seperti biasa lagi.",
+   "expr": "happy",
+   "sfx": []
+  },
+  {
+   "text": "Warga tepuk tangan plok plok, gang akhirnya normal kembali.",
+   "expr": "happy",
+   "sfx": [
+    {
+     "atWord": "plok",
+     "sound": "clap"
+    }
+   ]
+  },
+  {
+   "text": "Motor lewat mulus, klaksonnya bunyi tut sekali saja sekarang.",
+   "expr": "normal",
+   "sfx": [
+    {
+     "atWord": "klaksonnya",
+     "sound": "horn_tut"
+    }
+   ]
+  },
+  {
+   "text": "Gerobak bakso jalan pelan, mangkoknya diam tidak bunyi lagi.",
+   "expr": "happy",
+   "sfx": []
+  },
+  {
+   "text": "Tiba-tiba kucing gang mantul tinggi, bunyinya boing satu kali.",
+   "expr": "shocked",
+   "sfx": [
+    {
+     "atWord": "boing",
+     "sound": "boing"
+    }
+   ]
+  },
+  {
+   "text": "Ternyata dia lompat dari kasur jemuran, bukan tanahnya lagi.",
+   "expr": "laughing",
+   "sfx": [
+    {
+     "atWord": "Ternyata",
+     "sound": "laugh_small"
+    }
+   ]
+  }
+ ]
+}
