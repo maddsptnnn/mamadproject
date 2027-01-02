@@ -1,0 +1,949 @@
+{
+ "title": "Bensin Kotaku Jadi Sirup! 😱🍓 (Bagian 3)",
+ "gapSeconds": 0.12,
+ "voiceDuration": 60.662,
+ "totalDuration": 62.579,
+ "wordCount": 157,
+ "wpmVoiceOnly": 155.3,
+ "wpmWithGaps": 150.5,
+ "beats": [
+  {
+   "index": 1,
+   "text": "Pagi ketiga, kami dorong kendaraan ke SPBU bareng-bareng pelan-pelan pagi ini.",
+   "start": 0.0,
+   "end": 4.796,
+   "duration": 4.796,
+   "words": [
+    {
+     "word": "Pagi",
+     "start": 0.0,
+     "end": 0.369
+    },
+    {
+     "word": "ketiga,",
+     "start": 0.369,
+     "end": 0.922
+    },
+    {
+     "word": "kami",
+     "start": 0.922,
+     "end": 1.291
+    },
+    {
+     "word": "dorong",
+     "start": 1.291,
+     "end": 1.66
+    },
+    {
+     "word": "kendaraan",
+     "start": 1.66,
+     "end": 2.214
+    },
+    {
+     "word": "ke",
+     "start": 2.214,
+     "end": 2.398
+    },
+    {
+     "word": "SPBU",
+     "start": 2.398,
+     "end": 2.583
+    },
+    {
+     "word": "bareng-bareng",
+     "start": 2.583,
+     "end": 3.321
+    },
+    {
+     "word": "pelan-pelan",
+     "start": 3.321,
+     "end": 4.058
+    },
+    {
+     "word": "pagi",
+     "start": 4.058,
+     "end": 4.427
+    },
+    {
+     "word": "ini.",
+     "start": 4.427,
+     "end": 4.796
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Antrinya panjang sekali, tapi semua jalan pelan dan sabar.",
+   "start": 4.916,
+   "end": 8.444,
+   "duration": 3.528,
+   "words": [
+    {
+     "word": "Antrinya",
+     "start": 4.916,
+     "end": 5.473
+    },
+    {
+     "word": "panjang",
+     "start": 5.473,
+     "end": 5.845
+    },
+    {
+     "word": "sekali,",
+     "start": 5.845,
+     "end": 6.402
+    },
+    {
+     "word": "tapi",
+     "start": 6.402,
+     "end": 6.773
+    },
+    {
+     "word": "semua",
+     "start": 6.773,
+     "end": 7.145
+    },
+    {
+     "word": "jalan",
+     "start": 7.145,
+     "end": 7.516
+    },
+    {
+     "word": "pelan",
+     "start": 7.516,
+     "end": 7.887
+    },
+    {
+     "word": "dan",
+     "start": 7.887,
+     "end": 8.073
+    },
+    {
+     "word": "sabar.",
+     "start": 8.073,
+     "end": 8.444
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Petugas SPBU buka tangki motor gue, wajahnya langsung bingung.",
+   "start": 8.564,
+   "end": 12.125,
+   "duration": 3.561,
+   "words": [
+    {
+     "word": "Petugas",
+     "start": 8.564,
+     "end": 9.158
+    },
+    {
+     "word": "SPBU",
+     "start": 9.158,
+     "end": 9.356
+    },
+    {
+     "word": "buka",
+     "start": 9.356,
+     "end": 9.751
+    },
+    {
+     "word": "tangki",
+     "start": 9.751,
+     "end": 10.147
+    },
+    {
+     "word": "motor",
+     "start": 10.147,
+     "end": 10.542
+    },
+    {
+     "word": "gue,",
+     "start": 10.542,
+     "end": 10.74
+    },
+    {
+     "word": "wajahnya",
+     "start": 10.74,
+     "end": 11.334
+    },
+    {
+     "word": "langsung",
+     "start": 11.334,
+     "end": 11.729
+    },
+    {
+     "word": "bingung.",
+     "start": 11.729,
+     "end": 12.125
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Isi tangkinya merah muda, baunya manis kayak sirup stroberi.",
+   "start": 12.245,
+   "end": 15.903,
+   "duration": 3.658,
+   "words": [
+    {
+     "word": "Isi",
+     "start": 12.245,
+     "end": 12.611
+    },
+    {
+     "word": "tangkinya",
+     "start": 12.611,
+     "end": 13.159
+    },
+    {
+     "word": "merah",
+     "start": 13.159,
+     "end": 13.525
+    },
+    {
+     "word": "muda,",
+     "start": 13.525,
+     "end": 13.891
+    },
+    {
+     "word": "baunya",
+     "start": 13.891,
+     "end": 14.257
+    },
+    {
+     "word": "manis",
+     "start": 14.257,
+     "end": 14.623
+    },
+    {
+     "word": "kayak",
+     "start": 14.623,
+     "end": 14.988
+    },
+    {
+     "word": "sirup",
+     "start": 14.988,
+     "end": 15.354
+    },
+    {
+     "word": "stroberi.",
+     "start": 15.354,
+     "end": 15.903
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Ternyata truk tangki kemarin salah kirim, isinya sirup merah.",
+   "start": 16.023,
+   "end": 19.648,
+   "duration": 3.626,
+   "words": [
+    {
+     "word": "Ternyata",
+     "start": 16.023,
+     "end": 16.567
+    },
+    {
+     "word": "truk",
+     "start": 16.567,
+     "end": 16.748
+    },
+    {
+     "word": "tangki",
+     "start": 16.748,
+     "end": 17.111
+    },
+    {
+     "word": "kemarin",
+     "start": 17.111,
+     "end": 17.654
+    },
+    {
+     "word": "salah",
+     "start": 17.654,
+     "end": 18.017
+    },
+    {
+     "word": "kirim,",
+     "start": 18.017,
+     "end": 18.38
+    },
+    {
+     "word": "isinya",
+     "start": 18.38,
+     "end": 18.923
+    },
+    {
+     "word": "sirup",
+     "start": 18.923,
+     "end": 19.286
+    },
+    {
+     "word": "merah.",
+     "start": 19.286,
+     "end": 19.649
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Satu kota ngisi bensin sirup, pantas motornya mogok semua.",
+   "start": 19.768,
+   "end": 23.329,
+   "duration": 3.561,
+   "words": [
+    {
+     "word": "Satu",
+     "start": 19.768,
+     "end": 20.143
+    },
+    {
+     "word": "kota",
+     "start": 20.143,
+     "end": 20.518
+    },
+    {
+     "word": "ngisi",
+     "start": 20.518,
+     "end": 20.893
+    },
+    {
+     "word": "bensin",
+     "start": 20.893,
+     "end": 21.268
+    },
+    {
+     "word": "sirup,",
+     "start": 21.268,
+     "end": 21.642
+    },
+    {
+     "word": "pantas",
+     "start": 21.642,
+     "end": 22.017
+    },
+    {
+     "word": "motornya",
+     "start": 22.017,
+     "end": 22.579
+    },
+    {
+     "word": "mogok",
+     "start": 22.579,
+     "end": 22.954
+    },
+    {
+     "word": "semua.",
+     "start": 22.954,
+     "end": 23.329
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Warga ketawa haha, motor gue baunya kayak es campur.",
+   "start": 23.449,
+   "end": 26.457,
+   "duration": 3.008,
+   "words": [
+    {
+     "word": "Warga",
+     "start": 23.449,
+     "end": 23.803
+    },
+    {
+     "word": "ketawa",
+     "start": 23.803,
+     "end": 24.334
+    },
+    {
+     "word": "haha,",
+     "start": 24.334,
+     "end": 24.687
+    },
+    {
+     "word": "motor",
+     "start": 24.687,
+     "end": 25.041
+    },
+    {
+     "word": "gue",
+     "start": 25.041,
+     "end": 25.218
+    },
+    {
+     "word": "baunya",
+     "start": 25.218,
+     "end": 25.572
+    },
+    {
+     "word": "kayak",
+     "start": 25.572,
+     "end": 25.926
+    },
+    {
+     "word": "es",
+     "start": 25.926,
+     "end": 26.103
+    },
+    {
+     "word": "campur.",
+     "start": 26.103,
+     "end": 26.457
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Petugas kuras tangki satu-satu, sirupnya ditampung di drum.",
+   "start": 26.577,
+   "end": 30.137,
+   "duration": 3.561,
+   "words": [
+    {
+     "word": "Petugas",
+     "start": 26.577,
+     "end": 27.139
+    },
+    {
+     "word": "kuras",
+     "start": 27.139,
+     "end": 27.514
+    },
+    {
+     "word": "tangki",
+     "start": 27.514,
+     "end": 27.888
+    },
+    {
+     "word": "satu-satu,",
+     "start": 27.888,
+     "end": 28.638
+    },
+    {
+     "word": "sirupnya",
+     "start": 28.638,
+     "end": 29.2
+    },
+    {
+     "word": "ditampung",
+     "start": 29.2,
+     "end": 29.762
+    },
+    {
+     "word": "di",
+     "start": 29.762,
+     "end": 29.95
+    },
+    {
+     "word": "drum.",
+     "start": 29.95,
+     "end": 30.137
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Drum pink berjejer rapi, anak-anak menatap kayak harta karun.",
+   "start": 30.257,
+   "end": 33.883,
+   "duration": 3.626,
+   "words": [
+    {
+     "word": "Drum",
+     "start": 30.257,
+     "end": 30.439
+    },
+    {
+     "word": "pink",
+     "start": 30.439,
+     "end": 30.62
+    },
+    {
+     "word": "berjejer",
+     "start": 30.62,
+     "end": 31.164
+    },
+    {
+     "word": "rapi,",
+     "start": 31.164,
+     "end": 31.526
+    },
+    {
+     "word": "anak-anak",
+     "start": 31.526,
+     "end": 32.251
+    },
+    {
+     "word": "menatap",
+     "start": 32.251,
+     "end": 32.795
+    },
+    {
+     "word": "kayak",
+     "start": 32.795,
+     "end": 33.158
+    },
+    {
+     "word": "harta",
+     "start": 33.158,
+     "end": 33.52
+    },
+    {
+     "word": "karun.",
+     "start": 33.52,
+     "end": 33.883
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Bensin asli akhirnya datang, selang SPBU bunyi ssshhh panjang.",
+   "start": 34.003,
+   "end": 37.954,
+   "duration": 3.951,
+   "words": [
+    {
+     "word": "Bensin",
+     "start": 34.003,
+     "end": 34.468
+    },
+    {
+     "word": "asli",
+     "start": 34.468,
+     "end": 34.932
+    },
+    {
+     "word": "akhirnya",
+     "start": 34.932,
+     "end": 35.63
+    },
+    {
+     "word": "datang,",
+     "start": 35.63,
+     "end": 36.094
+    },
+    {
+     "word": "selang",
+     "start": 36.094,
+     "end": 36.559
+    },
+    {
+     "word": "SPBU",
+     "start": 36.559,
+     "end": 36.792
+    },
+    {
+     "word": "bunyi",
+     "start": 36.792,
+     "end": 37.256
+    },
+    {
+     "word": "ssshhh",
+     "start": 37.256,
+     "end": 37.489
+    },
+    {
+     "word": "panjang.",
+     "start": 37.489,
+     "end": 37.954
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Motor pertama nyala, bunyinya brum brum, semua bersorak senang.",
+   "start": 38.074,
+   "end": 41.634,
+   "duration": 3.561,
+   "words": [
+    {
+     "word": "Motor",
+     "start": 38.074,
+     "end": 38.448
+    },
+    {
+     "word": "pertama",
+     "start": 38.448,
+     "end": 39.011
+    },
+    {
+     "word": "nyala,",
+     "start": 39.011,
+     "end": 39.385
+    },
+    {
+     "word": "bunyinya",
+     "start": 39.385,
+     "end": 39.948
+    },
+    {
+     "word": "brum",
+     "start": 39.948,
+     "end": 40.135
+    },
+    {
+     "word": "brum,",
+     "start": 40.135,
+     "end": 40.322
+    },
+    {
+     "word": "semua",
+     "start": 40.322,
+     "end": 40.697
+    },
+    {
+     "word": "bersorak",
+     "start": 40.697,
+     "end": 41.259
+    },
+    {
+     "word": "senang.",
+     "start": 41.259,
+     "end": 41.634
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Angkot nyala, mobil nyala, klakson bunyi tin tin lagi.",
+   "start": 41.754,
+   "end": 45.087,
+   "duration": 3.333,
+   "words": [
+    {
+     "word": "Angkot",
+     "start": 41.754,
+     "end": 42.171
+    },
+    {
+     "word": "nyala,",
+     "start": 42.171,
+     "end": 42.587
+    },
+    {
+     "word": "mobil",
+     "start": 42.587,
+     "end": 43.004
+    },
+    {
+     "word": "nyala,",
+     "start": 43.004,
+     "end": 43.421
+    },
+    {
+     "word": "klakson",
+     "start": 43.421,
+     "end": 43.837
+    },
+    {
+     "word": "bunyi",
+     "start": 43.837,
+     "end": 44.254
+    },
+    {
+     "word": "tin",
+     "start": 44.254,
+     "end": 44.462
+    },
+    {
+     "word": "tin",
+     "start": 44.462,
+     "end": 44.67
+    },
+    {
+     "word": "lagi.",
+     "start": 44.67,
+     "end": 45.087
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Jalanan ramai lagi sekarang, tapi orang-orang masih jalan santai saja kayak kemarin.",
+   "start": 45.207,
+   "end": 49.483,
+   "duration": 4.276,
+   "words": [
+    {
+     "word": "Jalanan",
+     "start": 45.207,
+     "end": 45.649
+    },
+    {
+     "word": "ramai",
+     "start": 45.649,
+     "end": 45.944
+    },
+    {
+     "word": "lagi",
+     "start": 45.944,
+     "end": 46.239
+    },
+    {
+     "word": "sekarang,",
+     "start": 46.239,
+     "end": 46.682
+    },
+    {
+     "word": "tapi",
+     "start": 46.682,
+     "end": 46.976
+    },
+    {
+     "word": "orang-orang",
+     "start": 46.976,
+     "end": 47.566
+    },
+    {
+     "word": "masih",
+     "start": 47.566,
+     "end": 47.861
+    },
+    {
+     "word": "jalan",
+     "start": 47.861,
+     "end": 48.156
+    },
+    {
+     "word": "santai",
+     "start": 48.156,
+     "end": 48.451
+    },
+    {
+     "word": "saja",
+     "start": 48.451,
+     "end": 48.746
+    },
+    {
+     "word": "kayak",
+     "start": 48.746,
+     "end": 49.041
+    },
+    {
+     "word": "kemarin.",
+     "start": 49.041,
+     "end": 49.483
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Motor gue nyala terakhir, gue senyum lega banget akhirnya.",
+   "start": 49.603,
+   "end": 52.903,
+   "duration": 3.3,
+   "words": [
+    {
+     "word": "Motor",
+     "start": 49.603,
+     "end": 49.97
+    },
+    {
+     "word": "gue",
+     "start": 49.97,
+     "end": 50.153
+    },
+    {
+     "word": "nyala",
+     "start": 50.153,
+     "end": 50.52
+    },
+    {
+     "word": "terakhir,",
+     "start": 50.52,
+     "end": 51.07
+    },
+    {
+     "word": "gue",
+     "start": 51.07,
+     "end": 51.253
+    },
+    {
+     "word": "senyum",
+     "start": 51.253,
+     "end": 51.62
+    },
+    {
+     "word": "lega",
+     "start": 51.62,
+     "end": 51.987
+    },
+    {
+     "word": "banget",
+     "start": 51.987,
+     "end": 52.353
+    },
+    {
+     "word": "akhirnya.",
+     "start": 52.353,
+     "end": 52.903
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Tiba-tiba Pak Pos berhenti, rantai sepedanya lepas bunyi klang.",
+   "start": 53.023,
+   "end": 56.551,
+   "duration": 3.528,
+   "words": [
+    {
+     "word": "Tiba-tiba",
+     "start": 53.023,
+     "end": 53.729
+    },
+    {
+     "word": "Pak",
+     "start": 53.729,
+     "end": 53.905
+    },
+    {
+     "word": "Pos",
+     "start": 53.905,
+     "end": 54.082
+    },
+    {
+     "word": "berhenti,",
+     "start": 54.082,
+     "end": 54.611
+    },
+    {
+     "word": "rantai",
+     "start": 54.611,
+     "end": 54.964
+    },
+    {
+     "word": "sepedanya",
+     "start": 54.964,
+     "end": 55.669
+    },
+    {
+     "word": "lepas",
+     "start": 55.669,
+     "end": 56.022
+    },
+    {
+     "word": "bunyi",
+     "start": 56.022,
+     "end": 56.375
+    },
+    {
+     "word": "klang.",
+     "start": 56.375,
+     "end": 56.551
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Sekarang gantian gue dorong sepeda Pak Pos pulang pelan-pelan.",
+   "start": 56.671,
+   "end": 59.614,
+   "duration": 2.943,
+   "words": [
+    {
+     "word": "Sekarang",
+     "start": 56.671,
+     "end": 57.136
+    },
+    {
+     "word": "gantian",
+     "start": 57.136,
+     "end": 57.446
+    },
+    {
+     "word": "gue",
+     "start": 57.446,
+     "end": 57.601
+    },
+    {
+     "word": "dorong",
+     "start": 57.601,
+     "end": 57.91
+    },
+    {
+     "word": "sepeda",
+     "start": 57.91,
+     "end": 58.375
+    },
+    {
+     "word": "Pak",
+     "start": 58.375,
+     "end": 58.53
+    },
+    {
+     "word": "Pos",
+     "start": 58.53,
+     "end": 58.685
+    },
+    {
+     "word": "pulang",
+     "start": 58.685,
+     "end": 58.995
+    },
+    {
+     "word": "pelan-pelan.",
+     "start": 58.995,
+     "end": 59.614
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Kota jalan lagi, tapi kaki gue yang sekarang mogok.",
+   "start": 59.734,
+   "end": 62.579,
+   "duration": 2.845,
+   "words": [
+    {
+     "word": "Kota",
+     "start": 59.734,
+     "end": 60.069
+    },
+    {
+     "word": "jalan",
+     "start": 60.069,
+     "end": 60.403
+    },
+    {
+     "word": "lagi,",
+     "start": 60.403,
+     "end": 60.738
+    },
+    {
+     "word": "tapi",
+     "start": 60.738,
+     "end": 61.073
+    },
+    {
+     "word": "kaki",
+     "start": 61.073,
+     "end": 61.408
+    },
+    {
+     "word": "gue",
+     "start": 61.408,
+     "end": 61.575
+    },
+    {
+     "word": "yang",
+     "start": 61.575,
+     "end": 61.742
+    },
+    {
+     "word": "sekarang",
+     "start": 61.742,
+     "end": 62.244
+    },
+    {
+     "word": "mogok.",
+     "start": 62.244,
+     "end": 62.579
+    }
+   ]
+  }
+ ]
+}
