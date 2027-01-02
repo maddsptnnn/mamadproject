@@ -1,0 +1,148 @@
+{
+ "title": "Warga Nempel Jadi Rantai Manusia! 😱🍯 (Bagian 2)",
+ "beats": [
+  {
+   "text": "Bunyi tin tadi hilang, jalannya tertutup warga yang nempel.",
+   "expr": "confused",
+   "sfx": [],
+   "action": "idle dari (0.0, 10) ke (0.0, 10), crowd=stuck, ojek=sad, seller=stuck, goo=1, truck=0, spray=0"
+  },
+  {
+   "text": "Satpam meniup peluit bunyi prit, peluitnya nempel di bibirnya.",
+   "expr": "shocked",
+   "sfx": [
+    {
+     "atWord": "prit",
+     "sound": "police_whistle"
+    }
+   ],
+   "action": "point dari (0.0, 10) ke (0.0, 10), crowd=stuck, ojek=sad, seller=stuck, goo=1, truck=0, spray=0"
+  },
+  {
+   "text": "Gue tarik tangan tetangga, tetangga sebelah ikut ketarik semuanya.",
+   "expr": "panic",
+   "sfx": [],
+   "action": "pull dari (0.8, 7) ke (0.8, 7), crowd=stuck, ojek=sad, seller=idle, goo=1, truck=0, spray=0"
+  },
+  {
+   "text": "Sekarang kami jadi rantai manusia, sampai ujung gang sana.",
+   "expr": "confused",
+   "sfx": [],
+   "action": "chain dari (0.0, 4) ke (0.0, 4), crowd=chain, ojek=sad, seller=idle, goo=1, truck=0, spray=0"
+  },
+  {
+   "text": "Rantai manusia itu jalan serentak, tapi cuma maju selangkah.",
+   "expr": "thinking",
+   "sfx": [],
+   "action": "stuckwalk dari (0.0, 4) ke (0.0, 1), crowd=chain, ojek=sad, seller=idle, goo=1, truck=0, spray=0"
+  },
+  {
+   "text": "Ibu warung datang bawa ember, airnya disiram bunyi byur.",
+   "expr": "normal",
+   "sfx": [
+    {
+     "atWord": "byur",
+     "sound": "rain_patter"
+    }
+   ],
+   "action": "idle dari (-0.8, 1) ke (-0.8, 1), crowd=chain, ojek=sad, seller=wave, goo=1, truck=0, spray=1"
+  },
+  {
+   "text": "Airnya cuma bikin jalan licin, lengketnya tetap tidak mau hilang.",
+   "expr": "confused",
+   "sfx": [],
+   "action": "stuckwalk dari (-0.8, 1) ke (-0.4, -2), crowd=stuck, ojek=sad, seller=idle, goo=1, truck=0, spray=0"
+  },
+  {
+   "text": "Terus warga ditaburi tepung warung, jadi putih kayak hantu.",
+   "expr": "shocked",
+   "sfx": [],
+   "action": "shake dari (-0.4, -2) ke (-0.4, -2), crowd=stuck, ojek=sad, seller=stuck, goo=1, truck=0, spray=0"
+  },
+  {
+   "text": "Kucing oranye meong, bulunya putih kena tepung.",
+   "expr": "confused",
+   "sfx": [
+    {
+     "atWord": "meong",
+     "sound": "cat_meow"
+    }
+   ],
+   "action": "idle dari (-0.4, -2) ke (-0.4, -2), crowd=stuck, ojek=sad, seller=idle, goo=1, truck=0, spray=0"
+  },
+  {
+   "text": "Gue coba lompat, mendaratnya nempel dua kaki bunyi plok.",
+   "expr": "panic",
+   "sfx": [
+    {
+     "atWord": "plok",
+     "sound": "pop"
+    }
+   ],
+   "action": "jump dari (-0.4, -2) ke (-0.4, -4.5), crowd=stuck, ojek=sad, seller=idle, goo=1, truck=0, spray=0"
+  },
+  {
+   "text": "Abang ojek menarik gue pakai motor, motornya malah ikut nempel.",
+   "expr": "panic",
+   "sfx": [],
+   "action": "pull dari (0.6, -5) ke (0.6, -5), crowd=stuck, ojek=sad, seller=idle, goo=1, truck=0, spray=0"
+  },
+  {
+   "text": "Ban motornya berputar di tempat, bunyinya krek krek.",
+   "expr": "confused",
+   "sfx": [
+    {
+     "atWord": "krek",
+     "sound": "snap"
+    }
+   ],
+   "action": "point dari (0.6, -5) ke (0.6, -5), crowd=stuck, ojek=sad, seller=idle, goo=1, truck=0, spray=0"
+  },
+  {
+   "text": "Gue olesi sandal pakai minyak goreng, tetap nempel.",
+   "expr": "thinking",
+   "sfx": [],
+   "action": "crouch dari (0.2, -6) ke (0.2, -6), crowd=stuck, ojek=sad, seller=stuck, goo=1, truck=0, spray=0"
+  },
+  {
+   "text": "Minyaknya cuma bikin sandal gue wangi, kayak gorengan baru matang.",
+   "expr": "normal",
+   "sfx": [],
+   "action": "idle dari (0.2, -6) ke (0.2, -6), crowd=stuck, ojek=sad, seller=happy, goo=1, truck=0, spray=0"
+  },
+  {
+   "text": "Terus gue lihat jejak ban cokelat, mengikuti jalan gang.",
+   "expr": "suspicious",
+   "sfx": [],
+   "action": "point dari (0.8, -8) ke (0.8, -8), crowd=stuck, ojek=sad, seller=idle, goo=1, truck=0, spray=0"
+  },
+  {
+   "text": "Gue ikuti jejak lengket itu, langkah gue bunyi plok setiap kali.",
+   "expr": "suspicious",
+   "sfx": [
+    {
+     "atWord": "plok",
+     "sound": "pop"
+    }
+   ],
+   "action": "stuckwalk dari (0.8, -8) ke (0.4, -12), crowd=stuck, ojek=sad, seller=idle, goo=1, truck=0, spray=0"
+  },
+  {
+   "text": "Di ujung gang ada truk tangki besar parkir miring.",
+   "expr": "shocked",
+   "sfx": [],
+   "action": "surprise dari (0.4, -12) ke (0.4, -12), crowd=stuck, ojek=sad, seller=idle, goo=1, truck=1, spray=0"
+  },
+  {
+   "text": "Katup tangkinya menetes, bunyinya gluk gluk di aspal.",
+   "expr": "shocked",
+   "sfx": [
+    {
+     "atWord": "gluk",
+     "sound": "drop"
+    }
+   ],
+   "action": "point dari (0.4, -12) ke (0.4, -12), crowd=stuck, ojek=sad, seller=idle, goo=1, truck=1, spray=0"
+  }
+ ]
+}
