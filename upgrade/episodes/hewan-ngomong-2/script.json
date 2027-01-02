@@ -1,0 +1,120 @@
+{
+ "title": "Hewan Gang Bongkar Rahasia Warga! 😱🐔 (Bagian 2)",
+ "beats": [
+  {
+   "text": "Kucing itu meong dulu, baru membongkar rahasia pertama gang ini.",
+   "expr": "shocked",
+   "sfx": [
+    {
+     "atWord": "meong",
+     "sound": "cat_meow"
+    }
+   ]
+  },
+  {
+   "text": "Katanya Pak RT sembunyiin gorengan di laci meja ronda.",
+   "expr": "shocked",
+   "sfx": []
+  },
+  {
+   "text": "Pak RT batuk-batuk, wajahnya merah kayak sambal warung Bu Lastri.",
+   "expr": "confused",
+   "sfx": []
+  },
+  {
+   "text": "Ayam kokok lagi, katanya Bu Lastri ngutang jagung tiga karung.",
+   "expr": "shocked",
+   "sfx": [
+    {
+     "atWord": "kokok",
+     "sound": "rooster_crow"
+    }
+   ]
+  },
+  {
+   "text": "Bu Lastri langsung kasih jagung, ayamnya diam sambil makan jagung.",
+   "expr": "normal",
+   "sfx": []
+  },
+  {
+   "text": "Anjing satpam gonggong pelan, membongkar siapa tidur pas ronda.",
+   "expr": "confused",
+   "sfx": [
+    {
+     "atWord": "gonggong",
+     "sound": "dog_bark"
+    }
+   ]
+  },
+  {
+   "text": "Satpamnya pura-pura sibuk, peluitnya bunyi prit tanpa sengaja lagi.",
+   "expr": "confused",
+   "sfx": [
+    {
+     "atWord": "prit",
+     "sound": "police_whistle"
+    }
+   ]
+  },
+  {
+   "text": "Burung di atap cuit-cuit, katanya ada jemuran hilang kemarin.",
+   "expr": "thinking",
+   "sfx": [
+    {
+     "atWord": "cuit-cuit",
+     "sound": "bird_chirp"
+    }
+   ]
+  },
+  {
+   "text": "Ternyata jemurannya nyangkut di kabel, semua warga ketawa haha.",
+   "expr": "happy",
+   "sfx": [
+    {
+     "atWord": "haha",
+     "sound": "laugh_small"
+    }
+   ]
+  },
+  {
+   "text": "Hewan-hewan lalu kompak, menuntut makan tepat waktu setiap hari.",
+   "expr": "thinking",
+   "sfx": []
+  },
+  {
+   "text": "Kucing minta ikan segar, ayam minta jagung, anjing minta tulang.",
+   "expr": "normal",
+   "sfx": []
+  },
+  {
+   "text": "Burung minta kabelnya bersih, jangan ada layangan nyangkut lagi.",
+   "expr": "normal",
+   "sfx": []
+  },
+  {
+   "text": "Warga mulai negosiasi, Pak RT mencatat tuntutan di buku.",
+   "expr": "thinking",
+   "sfx": []
+  },
+  {
+   "text": "Tiba-tiba semua hewan diam, menatap mangkok makan mereka bareng.",
+   "expr": "shocked",
+   "sfx": []
+  },
+  {
+   "text": "Mangkoknya sama, bungkus pakannya baru, warnanya ungu terang mencolok.",
+   "expr": "confused",
+   "sfx": []
+  },
+  {
+   "text": "Kucing mengendus bungkus itu, lalu bilang, ini biang masalahnya.",
+   "expr": "shocked",
+   "sfx": []
+  },
+  {
+   "text": "Di bungkusnya tertulis besar, pakan khusus burung beo pintar.",
+   "expr": "panic",
+   "sfx": []
+  }
+ ]
+}
