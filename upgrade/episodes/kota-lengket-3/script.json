@@ -125,7 +125,7 @@
    "text": "Terus gue mau berdiri pulang, kursi warungnya ikut terangkat nempel.",
    "expr": "shocked",
    "sfx": [],
-   "action": "sitstuck dari (3.55, 5.3) ke (3.55, 5.3), crowd=normal, ojek=parked, seller=laugh, goo=0, truck=0, spray=0"
+   "action": "sitlift dari (3.55, 5.3) ke (3.55, 5.3), crowd=normal, ojek=parked, seller=laugh, goo=0, truck=0, spray=0"
   },
   {
    "text": "Ibu warung ketawa haha, katanya gue langganan tetap sini.",
