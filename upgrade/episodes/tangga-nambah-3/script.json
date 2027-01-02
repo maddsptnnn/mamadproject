@@ -1,0 +1,137 @@
+{
+ "title": "Ternyata Tangga Itu Punya Gedung Sebelah! 😱🪜 (Bagian 3)",
+ "beats": [
+  {
+   "text": "Bunyi engkol itu ternyata dari gedung sebelah gang kami.",
+   "expr": "shocked",
+   "pose": "point",
+   "sfx": [
+    {
+     "atWord": "engkol",
+     "sound": "winch"
+    }
+   ]
+  },
+  {
+   "text": "Tukang bangunan lagi benerin tangga lipat darurat gedung itu.",
+   "expr": "confused",
+   "pose": "point",
+   "sfx": []
+  },
+  {
+   "text": "Semalam tangga lipatnya melorot, memanjang menimpa tangga gang kami.",
+   "expr": "shocked",
+   "pose": "point",
+   "sfx": []
+  },
+  {
+   "text": "Jadi bukan tangga gang yang nambah, tangga gedung nyangkut.",
+   "expr": "thinking",
+   "pose": "idle",
+   "sfx": []
+  },
+  {
+   "text": "Tukangnya minta maaf, dia kira tangganya cuma turun dikit.",
+   "expr": "normal",
+   "pose": "idle",
+   "sfx": []
+  },
+  {
+   "text": "Satpam pemandu bunyiin peluit prit, warga disuruh minggir dulu.",
+   "expr": "confused",
+   "pose": "idle",
+   "sfx": [
+    {
+     "atWord": "prit",
+     "sound": "whistle"
+    }
+   ]
+  },
+  {
+   "text": "Engkolnya diputar pelan, kreek kreek, tangga lipat mulai naik.",
+   "expr": "panic",
+   "pose": "point",
+   "sfx": [
+    {
+     "atWord": "Engkolnya",
+     "sound": "winch"
+    }
+   ]
+  },
+  {
+   "text": "Warga tepuk tangan, ojek tangga langsung gulung tikar dadakan.",
+   "expr": "happy",
+   "pose": "idle",
+   "sfx": [
+    {
+     "atWord": "tepuk",
+     "sound": "clap"
+    }
+   ]
+  },
+  {
+   "text": "Bu Lastri tutup cabang tengah, balik jualan di warung.",
+   "expr": "normal",
+   "pose": "idle",
+   "sfx": []
+  },
+  {
+   "text": "Tangga gang kelihatan lagi, sepuluh anak tangga, normal banget.",
+   "expr": "happy",
+   "pose": "point",
+   "sfx": []
+  },
+  {
+   "text": "Gue turun pelan-pelan, lutut gue masih ingat kemarin capeknya.",
+   "expr": "confused",
+   "pose": "climbdown",
+   "sfx": []
+  },
+  {
+   "text": "Anak kecil itu sedih, arena latihan larinya hilang sudah.",
+   "expr": "sad",
+   "pose": "idle",
+   "sfx": []
+  },
+  {
+   "text": "Ibu-ibu tetap bawa bekal, katanya pikniknya lanjut di gang.",
+   "expr": "happy",
+   "pose": "idle",
+   "sfx": []
+  },
+  {
+   "text": "Besoknya gue naik tangga biasa sambil bawa bekal sendiri.",
+   "expr": "happy",
+   "pose": "flagclimb",
+   "sfx": []
+  },
+  {
+   "text": "Bendera kecil gue tancap di pot dekat warung Bu Lastri.",
+   "expr": "happy",
+   "pose": "pickup",
+   "sfx": []
+  },
+  {
+   "text": "Bu Lastri ketawa haha, terus kasih gue stiker pendaki tetap.",
+   "expr": "laughing",
+   "pose": "laugh",
+   "sfx": [
+    {
+     "atWord": "haha",
+     "sound": "laugh_small"
+    }
+   ]
+  },
+  {
+   "text": "Sepuluh anak tangga doang, tapi gue naiknya tetap ngos-ngosan.",
+   "expr": "panic",
+   "pose": "pant",
+   "sfx": [
+    {
+     "atWord": "ngos-ngosan",
+     "sound": "panting"
+    }
+   ]
+  }
+ ]
+}
