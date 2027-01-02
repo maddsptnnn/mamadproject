@@ -1,0 +1,968 @@
+{
+ "title": "Semua Benda di Kota Ini Lengket! 😱🍯 (Bagian 1)",
+ "gapSeconds": 0.08,
+ "voiceDuration": 62.841,
+ "totalDuration": 64.201,
+ "wordCount": 159,
+ "wpmVoiceOnly": 151.8,
+ "wpmWithGaps": 148.6,
+ "beats": [
+  {
+   "index": 1,
+   "text": "Pagi ini sandal gue nempel di aspal, bunyinya plok.",
+   "start": 0,
+   "end": 3.458,
+   "duration": 3.458,
+   "words": [
+    {
+     "word": "Pagi",
+     "start": 0,
+     "end": 0.432
+    },
+    {
+     "word": "ini",
+     "start": 0.432,
+     "end": 0.865
+    },
+    {
+     "word": "sandal",
+     "start": 0.865,
+     "end": 1.297
+    },
+    {
+     "word": "gue",
+     "start": 1.297,
+     "end": 1.513
+    },
+    {
+     "word": "nempel",
+     "start": 1.513,
+     "end": 1.945
+    },
+    {
+     "word": "di",
+     "start": 1.945,
+     "end": 2.161
+    },
+    {
+     "word": "aspal,",
+     "start": 2.161,
+     "end": 2.594
+    },
+    {
+     "word": "bunyinya",
+     "start": 2.594,
+     "end": 3.242
+    },
+    {
+     "word": "plok.",
+     "start": 3.242,
+     "end": 3.458
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Gue tarik, kaki gue yang malah ikut ketarik.",
+   "start": 3.538,
+   "end": 6.301,
+   "duration": 2.763,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 3.538,
+     "end": 3.736
+    },
+    {
+     "word": "tarik,",
+     "start": 3.736,
+     "end": 4.13
+    },
+    {
+     "word": "kaki",
+     "start": 4.13,
+     "end": 4.525
+    },
+    {
+     "word": "gue",
+     "start": 4.525,
+     "end": 4.722
+    },
+    {
+     "word": "yang",
+     "start": 4.722,
+     "end": 4.92
+    },
+    {
+     "word": "malah",
+     "start": 4.92,
+     "end": 5.314
+    },
+    {
+     "word": "ikut",
+     "start": 5.314,
+     "end": 5.709
+    },
+    {
+     "word": "ketarik.",
+     "start": 5.709,
+     "end": 6.301
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Sandal satunya nempel, gue jalan miring pelan-pelan.",
+   "start": 6.381,
+   "end": 9.318,
+   "duration": 2.937,
+   "words": [
+    {
+     "word": "Sandal",
+     "start": 6.381,
+     "end": 6.748
+    },
+    {
+     "word": "satunya",
+     "start": 6.748,
+     "end": 7.299
+    },
+    {
+     "word": "nempel,",
+     "start": 7.299,
+     "end": 7.666
+    },
+    {
+     "word": "gue",
+     "start": 7.666,
+     "end": 7.849
+    },
+    {
+     "word": "jalan",
+     "start": 7.849,
+     "end": 8.216
+    },
+    {
+     "word": "miring",
+     "start": 8.216,
+     "end": 8.583
+    },
+    {
+     "word": "pelan-pelan.",
+     "start": 8.583,
+     "end": 9.318
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Gue pegang gagang pintu rumah, tangan gue langsung ikut nempel.",
+   "start": 9.398,
+   "end": 12.925,
+   "duration": 3.528,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 9.398,
+     "end": 9.594
+    },
+    {
+     "word": "pegang",
+     "start": 9.594,
+     "end": 9.986
+    },
+    {
+     "word": "gagang",
+     "start": 9.986,
+     "end": 10.378
+    },
+    {
+     "word": "pintu",
+     "start": 10.378,
+     "end": 10.77
+    },
+    {
+     "word": "rumah,",
+     "start": 10.77,
+     "end": 11.162
+    },
+    {
+     "word": "tangan",
+     "start": 11.162,
+     "end": 11.554
+    },
+    {
+     "word": "gue",
+     "start": 11.554,
+     "end": 11.749
+    },
+    {
+     "word": "langsung",
+     "start": 11.749,
+     "end": 12.141
+    },
+    {
+     "word": "ikut",
+     "start": 12.141,
+     "end": 12.533
+    },
+    {
+     "word": "nempel.",
+     "start": 12.533,
+     "end": 12.925
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Gue tarik, pintunya malah ikut bergoyang bunyi krek.",
+   "start": 13.005,
+   "end": 15.977,
+   "duration": 2.971,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 13.005,
+     "end": 13.191
+    },
+    {
+     "word": "tarik,",
+     "start": 13.191,
+     "end": 13.563
+    },
+    {
+     "word": "pintunya",
+     "start": 13.563,
+     "end": 14.12
+    },
+    {
+     "word": "malah",
+     "start": 14.12,
+     "end": 14.491
+    },
+    {
+     "word": "ikut",
+     "start": 14.491,
+     "end": 14.863
+    },
+    {
+     "word": "bergoyang",
+     "start": 14.863,
+     "end": 15.42
+    },
+    {
+     "word": "bunyi",
+     "start": 15.42,
+     "end": 15.791
+    },
+    {
+     "word": "krek.",
+     "start": 15.791,
+     "end": 15.977
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Di tengah gang, dua tetangga nempel punggung sama punggung.",
+   "start": 16.057,
+   "end": 19.62,
+   "duration": 3.563,
+   "words": [
+    {
+     "word": "Di",
+     "start": 16.057,
+     "end": 16.279
+    },
+    {
+     "word": "tengah",
+     "start": 16.279,
+     "end": 16.725
+    },
+    {
+     "word": "gang,",
+     "start": 16.725,
+     "end": 16.947
+    },
+    {
+     "word": "dua",
+     "start": 16.947,
+     "end": 17.17
+    },
+    {
+     "word": "tetangga",
+     "start": 17.17,
+     "end": 17.838
+    },
+    {
+     "word": "nempel",
+     "start": 17.838,
+     "end": 18.283
+    },
+    {
+     "word": "punggung",
+     "start": 18.283,
+     "end": 18.729
+    },
+    {
+     "word": "sama",
+     "start": 18.729,
+     "end": 19.174
+    },
+    {
+     "word": "punggung.",
+     "start": 19.174,
+     "end": 19.619
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Mereka jalan berlawanan arah, tapi tetap diam di tempat.",
+   "start": 19.7,
+   "end": 23.401,
+   "duration": 3.702,
+   "words": [
+    {
+     "word": "Mereka",
+     "start": 19.7,
+     "end": 20.284
+    },
+    {
+     "word": "jalan",
+     "start": 20.284,
+     "end": 20.674
+    },
+    {
+     "word": "berlawanan",
+     "start": 20.674,
+     "end": 21.453
+    },
+    {
+     "word": "arah,",
+     "start": 21.453,
+     "end": 21.843
+    },
+    {
+     "word": "tapi",
+     "start": 21.843,
+     "end": 22.232
+    },
+    {
+     "word": "tetap",
+     "start": 22.232,
+     "end": 22.622
+    },
+    {
+     "word": "diam",
+     "start": 22.622,
+     "end": 22.817
+    },
+    {
+     "word": "di",
+     "start": 22.817,
+     "end": 23.012
+    },
+    {
+     "word": "tempat.",
+     "start": 23.012,
+     "end": 23.401
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Ibu warung melambai santai, tangannya nempel di toples kerupuk.",
+   "start": 23.481,
+   "end": 27.253,
+   "duration": 3.771,
+   "words": [
+    {
+     "word": "Ibu",
+     "start": 23.481,
+     "end": 23.858
+    },
+    {
+     "word": "warung",
+     "start": 23.858,
+     "end": 24.236
+    },
+    {
+     "word": "melambai",
+     "start": 24.236,
+     "end": 24.801
+    },
+    {
+     "word": "santai,",
+     "start": 24.801,
+     "end": 25.178
+    },
+    {
+     "word": "tangannya",
+     "start": 25.178,
+     "end": 25.744
+    },
+    {
+     "word": "nempel",
+     "start": 25.744,
+     "end": 26.121
+    },
+    {
+     "word": "di",
+     "start": 26.121,
+     "end": 26.31
+    },
+    {
+     "word": "toples",
+     "start": 26.31,
+     "end": 26.687
+    },
+    {
+     "word": "kerupuk.",
+     "start": 26.687,
+     "end": 27.253
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Toplesnya ikut terangkat, kerupuk di dalam bunyi krek krek.",
+   "start": 27.333,
+   "end": 30.895,
+   "duration": 3.563,
+   "words": [
+    {
+     "word": "Toplesnya",
+     "start": 27.333,
+     "end": 27.926
+    },
+    {
+     "word": "ikut",
+     "start": 27.926,
+     "end": 28.322
+    },
+    {
+     "word": "terangkat,",
+     "start": 28.322,
+     "end": 28.916
+    },
+    {
+     "word": "kerupuk",
+     "start": 28.916,
+     "end": 29.51
+    },
+    {
+     "word": "di",
+     "start": 29.51,
+     "end": 29.708
+    },
+    {
+     "word": "dalam",
+     "start": 29.708,
+     "end": 30.104
+    },
+    {
+     "word": "bunyi",
+     "start": 30.104,
+     "end": 30.499
+    },
+    {
+     "word": "krek",
+     "start": 30.499,
+     "end": 30.697
+    },
+    {
+     "word": "krek.",
+     "start": 30.697,
+     "end": 30.895
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Gue bantu tarik toplesnya, tangan kami bertiga langsung nempel.",
+   "start": 30.975,
+   "end": 34.642,
+   "duration": 3.667,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 30.975,
+     "end": 31.168
+    },
+    {
+     "word": "bantu",
+     "start": 31.168,
+     "end": 31.554
+    },
+    {
+     "word": "tarik",
+     "start": 31.554,
+     "end": 31.94
+    },
+    {
+     "word": "toplesnya,",
+     "start": 31.94,
+     "end": 32.519
+    },
+    {
+     "word": "tangan",
+     "start": 32.519,
+     "end": 32.905
+    },
+    {
+     "word": "kami",
+     "start": 32.905,
+     "end": 33.291
+    },
+    {
+     "word": "bertiga",
+     "start": 33.291,
+     "end": 33.87
+    },
+    {
+     "word": "langsung",
+     "start": 33.87,
+     "end": 34.256
+    },
+    {
+     "word": "nempel.",
+     "start": 34.256,
+     "end": 34.642
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Sekarang gue, ibu warung, dan toples jadi satu paket.",
+   "start": 34.722,
+   "end": 38.424,
+   "duration": 3.702,
+   "words": [
+    {
+     "word": "Sekarang",
+     "start": 34.722,
+     "end": 35.376
+    },
+    {
+     "word": "gue,",
+     "start": 35.376,
+     "end": 35.593
+    },
+    {
+     "word": "ibu",
+     "start": 35.593,
+     "end": 36.029
+    },
+    {
+     "word": "warung,",
+     "start": 36.029,
+     "end": 36.464
+    },
+    {
+     "word": "dan",
+     "start": 36.464,
+     "end": 36.682
+    },
+    {
+     "word": "toples",
+     "start": 36.682,
+     "end": 37.118
+    },
+    {
+     "word": "jadi",
+     "start": 37.118,
+     "end": 37.553
+    },
+    {
+     "word": "satu",
+     "start": 37.553,
+     "end": 37.989
+    },
+    {
+     "word": "paket.",
+     "start": 37.989,
+     "end": 38.424
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Motor ojek lewat, bannya nempel bunyi plok plok.",
+   "start": 38.504,
+   "end": 41.441,
+   "duration": 2.937,
+   "words": [
+    {
+     "word": "Motor",
+     "start": 38.504,
+     "end": 38.924
+    },
+    {
+     "word": "ojek",
+     "start": 38.924,
+     "end": 39.343
+    },
+    {
+     "word": "lewat,",
+     "start": 39.343,
+     "end": 39.763
+    },
+    {
+     "word": "bannya",
+     "start": 39.763,
+     "end": 40.182
+    },
+    {
+     "word": "nempel",
+     "start": 40.182,
+     "end": 40.602
+    },
+    {
+     "word": "bunyi",
+     "start": 40.602,
+     "end": 41.021
+    },
+    {
+     "word": "plok",
+     "start": 41.021,
+     "end": 41.231
+    },
+    {
+     "word": "plok.",
+     "start": 41.231,
+     "end": 41.441
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Abang ojek berhenti mendadak, kakinya nempel di aspal.",
+   "start": 41.521,
+   "end": 45.223,
+   "duration": 3.702,
+   "words": [
+    {
+     "word": "Abang",
+     "start": 41.521,
+     "end": 41.932
+    },
+    {
+     "word": "ojek",
+     "start": 41.932,
+     "end": 42.343
+    },
+    {
+     "word": "berhenti",
+     "start": 42.343,
+     "end": 42.96
+    },
+    {
+     "word": "mendadak,",
+     "start": 42.96,
+     "end": 43.577
+    },
+    {
+     "word": "kakinya",
+     "start": 43.577,
+     "end": 44.194
+    },
+    {
+     "word": "nempel",
+     "start": 44.194,
+     "end": 44.606
+    },
+    {
+     "word": "di",
+     "start": 44.606,
+     "end": 44.811
+    },
+    {
+     "word": "aspal.",
+     "start": 44.811,
+     "end": 45.223
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Kucing oranye lewat santai, ekornya nempel di gerobak bakso keliling.",
+   "start": 45.303,
+   "end": 49.317,
+   "duration": 4.015,
+   "words": [
+    {
+     "word": "Kucing",
+     "start": 45.303,
+     "end": 45.652
+    },
+    {
+     "word": "oranye",
+     "start": 45.652,
+     "end": 46.175
+    },
+    {
+     "word": "lewat",
+     "start": 46.175,
+     "end": 46.524
+    },
+    {
+     "word": "santai,",
+     "start": 46.524,
+     "end": 46.874
+    },
+    {
+     "word": "ekornya",
+     "start": 46.874,
+     "end": 47.397
+    },
+    {
+     "word": "nempel",
+     "start": 47.397,
+     "end": 47.746
+    },
+    {
+     "word": "di",
+     "start": 47.746,
+     "end": 47.921
+    },
+    {
+     "word": "gerobak",
+     "start": 47.921,
+     "end": 48.445
+    },
+    {
+     "word": "bakso",
+     "start": 48.445,
+     "end": 48.794
+    },
+    {
+     "word": "keliling.",
+     "start": 48.794,
+     "end": 49.317
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Kucing itu meong, gerobaknya ikut ketarik sekali.",
+   "start": 49.397,
+   "end": 52.369,
+   "duration": 2.971,
+   "words": [
+    {
+     "word": "Kucing",
+     "start": 49.397,
+     "end": 49.747
+    },
+    {
+     "word": "itu",
+     "start": 49.747,
+     "end": 50.096
+    },
+    {
+     "word": "meong,",
+     "start": 50.096,
+     "end": 50.271
+    },
+    {
+     "word": "gerobaknya",
+     "start": 50.271,
+     "end": 50.97
+    },
+    {
+     "word": "ikut",
+     "start": 50.97,
+     "end": 51.32
+    },
+    {
+     "word": "ketarik",
+     "start": 51.32,
+     "end": 51.844
+    },
+    {
+     "word": "sekali.",
+     "start": 51.844,
+     "end": 52.369
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Semua warga mulai nempel satu sama lain, gang ini kayak permen karet.",
+   "start": 52.449,
+   "end": 56.637,
+   "duration": 4.189,
+   "words": [
+    {
+     "word": "Semua",
+     "start": 52.449,
+     "end": 52.83
+    },
+    {
+     "word": "warga",
+     "start": 52.83,
+     "end": 53.21
+    },
+    {
+     "word": "mulai",
+     "start": 53.21,
+     "end": 53.591
+    },
+    {
+     "word": "nempel",
+     "start": 53.591,
+     "end": 53.972
+    },
+    {
+     "word": "satu",
+     "start": 53.972,
+     "end": 54.353
+    },
+    {
+     "word": "sama",
+     "start": 54.353,
+     "end": 54.733
+    },
+    {
+     "word": "lain,",
+     "start": 54.733,
+     "end": 54.924
+    },
+    {
+     "word": "gang",
+     "start": 54.924,
+     "end": 55.114
+    },
+    {
+     "word": "ini",
+     "start": 55.114,
+     "end": 55.495
+    },
+    {
+     "word": "kayak",
+     "start": 55.495,
+     "end": 55.876
+    },
+    {
+     "word": "permen",
+     "start": 55.876,
+     "end": 56.257
+    },
+    {
+     "word": "karet.",
+     "start": 56.257,
+     "end": 56.637
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Gue lihat jalanan berkilau cokelat, baunya manis kayak sirup.",
+   "start": 56.717,
+   "end": 60.419,
+   "duration": 3.702,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 56.717,
+     "end": 56.903
+    },
+    {
+     "word": "lihat",
+     "start": 56.903,
+     "end": 57.273
+    },
+    {
+     "word": "jalanan",
+     "start": 57.273,
+     "end": 57.828
+    },
+    {
+     "word": "berkilau",
+     "start": 57.828,
+     "end": 58.383
+    },
+    {
+     "word": "cokelat,",
+     "start": 58.383,
+     "end": 58.939
+    },
+    {
+     "word": "baunya",
+     "start": 58.939,
+     "end": 59.309
+    },
+    {
+     "word": "manis",
+     "start": 59.309,
+     "end": 59.679
+    },
+    {
+     "word": "kayak",
+     "start": 59.679,
+     "end": 60.049
+    },
+    {
+     "word": "sirup.",
+     "start": 60.049,
+     "end": 60.419
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "text": "Terus dari ujung gang sana, terdengar bunyi tin keras.",
+   "start": 60.499,
+   "end": 64.201,
+   "duration": 3.702,
+   "words": [
+    {
+     "word": "Terus",
+     "start": 60.499,
+     "end": 60.935
+    },
+    {
+     "word": "dari",
+     "start": 60.935,
+     "end": 61.37
+    },
+    {
+     "word": "ujung",
+     "start": 61.37,
+     "end": 61.806
+    },
+    {
+     "word": "gang",
+     "start": 61.806,
+     "end": 62.024
+    },
+    {
+     "word": "sana,",
+     "start": 62.024,
+     "end": 62.459
+    },
+    {
+     "word": "terdengar",
+     "start": 62.459,
+     "end": 63.112
+    },
+    {
+     "word": "bunyi",
+     "start": 63.112,
+     "end": 63.548
+    },
+    {
+     "word": "tin",
+     "start": 63.548,
+     "end": 63.766
+    },
+    {
+     "word": "keras.",
+     "start": 63.766,
+     "end": 64.201
+    }
+   ]
+  }
+ ]
+}
