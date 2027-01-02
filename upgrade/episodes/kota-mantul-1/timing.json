@@ -1,0 +1,1043 @@
+{
+ "title": "Tanah Kota Jadi Trampolin! 😱🦘 (Bagian 1)",
+ "gapSeconds": 0.12,
+ "voiceDuration": 58.948,
+ "totalDuration": 61.768,
+ "wordCount": 161,
+ "wpmVoiceOnly": 163.9,
+ "wpmWithGaps": 158.7,
+ "sfx": [
+  {
+   "sound": "boing",
+   "atWord": "trampolin",
+   "beat": 1,
+   "time": 1.965
+  },
+  {
+   "sound": "boing",
+   "atWord": "mantul",
+   "beat": 2,
+   "time": 4.864
+  },
+  {
+   "sound": "glass_ting",
+   "atWord": "ting",
+   "beat": 3,
+   "time": 9.36
+  },
+  {
+   "sound": "laugh_small",
+   "atWord": "haha",
+   "beat": 5,
+   "time": 15.059
+  },
+  {
+   "sound": "whistle",
+   "atWord": "peluit",
+   "beat": 6,
+   "time": 18.879
+  },
+  {
+   "sound": "boing",
+   "atWord": "mantul",
+   "beat": 7,
+   "time": 22.934
+  },
+  {
+   "sound": "horn_tut",
+   "atWord": "klaksonnya",
+   "beat": 8,
+   "time": 26.481
+  },
+  {
+   "sound": "clatter",
+   "atWord": "klotak",
+   "beat": 9,
+   "time": 31.665
+  },
+  {
+   "sound": "coin_ting",
+   "atWord": "koin",
+   "beat": 11,
+   "time": 37.222
+  },
+  {
+   "sound": "cat_meow",
+   "atWord": "meong",
+   "beat": 12,
+   "time": 40.766
+  },
+  {
+   "sound": "boing",
+   "atWord": "boing",
+   "beat": 13,
+   "time": 46.537
+  },
+  {
+   "sound": "hiss",
+   "atWord": "desis",
+   "beat": 15,
+   "time": 52.141
+  }
+ ],
+ "beats": [
+  {
+   "index": 1,
+   "text": "Pagi ini tanah gang gue berubah jadi trampolin raksasa.",
+   "start": 0.0,
+   "end": 2.951,
+   "duration": 2.951,
+   "words": [
+    {
+     "word": "Pagi",
+     "start": 0.0,
+     "end": 0.294
+    },
+    {
+     "word": "ini",
+     "start": 0.294,
+     "end": 0.589
+    },
+    {
+     "word": "tanah",
+     "start": 0.589,
+     "end": 0.883
+    },
+    {
+     "word": "gang",
+     "start": 0.883,
+     "end": 1.03
+    },
+    {
+     "word": "gue",
+     "start": 1.03,
+     "end": 1.178
+    },
+    {
+     "word": "berubah",
+     "start": 1.178,
+     "end": 1.671
+    },
+    {
+     "word": "jadi",
+     "start": 1.671,
+     "end": 1.965
+    },
+    {
+     "word": "trampolin",
+     "start": 1.965,
+     "end": 2.458
+    },
+    {
+     "word": "raksasa.",
+     "start": 2.458,
+     "end": 2.951
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Gue melangkah sekali, badan langsung mantul setinggi pagar.",
+   "start": 3.071,
+   "end": 5.991,
+   "duration": 2.919,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 3.071,
+     "end": 3.225
+    },
+    {
+     "word": "melangkah",
+     "start": 3.225,
+     "end": 3.738
+    },
+    {
+     "word": "sekali,",
+     "start": 3.738,
+     "end": 4.198
+    },
+    {
+     "word": "badan",
+     "start": 4.198,
+     "end": 4.504
+    },
+    {
+     "word": "langsung",
+     "start": 4.504,
+     "end": 4.864
+    },
+    {
+     "word": "mantul",
+     "start": 4.864,
+     "end": 5.171
+    },
+    {
+     "word": "setinggi",
+     "start": 5.171,
+     "end": 5.684
+    },
+    {
+     "word": "pagar.",
+     "start": 5.684,
+     "end": 5.99
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Ibu warung memantul sambil bawa nampan, gelasnya bunyi ting ting.",
+   "start": 6.111,
+   "end": 9.707,
+   "duration": 3.597,
+   "words": [
+    {
+     "word": "Ibu",
+     "start": 6.111,
+     "end": 6.458
+    },
+    {
+     "word": "warung",
+     "start": 6.458,
+     "end": 6.805
+    },
+    {
+     "word": "memantul",
+     "start": 6.805,
+     "end": 7.388
+    },
+    {
+     "word": "sambil",
+     "start": 7.388,
+     "end": 7.735
+    },
+    {
+     "word": "bawa",
+     "start": 7.735,
+     "end": 8.083
+    },
+    {
+     "word": "nampan,",
+     "start": 8.083,
+     "end": 8.43
+    },
+    {
+     "word": "gelasnya",
+     "start": 8.43,
+     "end": 9.012
+    },
+    {
+     "word": "bunyi",
+     "start": 9.012,
+     "end": 9.36
+    },
+    {
+     "word": "ting",
+     "start": 9.36,
+     "end": 9.533
+    },
+    {
+     "word": "ting.",
+     "start": 9.533,
+     "end": 9.707
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Warga keluar rumah, semua jalan sambil loncat-loncat tidak terkendali.",
+   "start": 9.827,
+   "end": 13.746,
+   "duration": 3.919,
+   "words": [
+    {
+     "word": "Warga",
+     "start": 9.827,
+     "end": 10.172
+    },
+    {
+     "word": "keluar",
+     "start": 10.172,
+     "end": 10.518
+    },
+    {
+     "word": "rumah,",
+     "start": 10.518,
+     "end": 10.863
+    },
+    {
+     "word": "semua",
+     "start": 10.863,
+     "end": 11.208
+    },
+    {
+     "word": "jalan",
+     "start": 11.208,
+     "end": 11.554
+    },
+    {
+     "word": "sambil",
+     "start": 11.554,
+     "end": 11.899
+    },
+    {
+     "word": "loncat-loncat",
+     "start": 11.899,
+     "end": 12.65
+    },
+    {
+     "word": "tidak",
+     "start": 12.65,
+     "end": 12.995
+    },
+    {
+     "word": "terkendali.",
+     "start": 12.995,
+     "end": 13.746
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Anak kecil ketawa haha, dia kira ini taman bermain gratis.",
+   "start": 13.866,
+   "end": 17.334,
+   "duration": 3.468,
+   "words": [
+    {
+     "word": "Anak",
+     "start": 13.866,
+     "end": 14.207
+    },
+    {
+     "word": "kecil",
+     "start": 14.207,
+     "end": 14.548
+    },
+    {
+     "word": "ketawa",
+     "start": 14.548,
+     "end": 15.059
+    },
+    {
+     "word": "haha,",
+     "start": 15.059,
+     "end": 15.4
+    },
+    {
+     "word": "dia",
+     "start": 15.4,
+     "end": 15.57
+    },
+    {
+     "word": "kira",
+     "start": 15.57,
+     "end": 15.911
+    },
+    {
+     "word": "ini",
+     "start": 15.911,
+     "end": 16.252
+    },
+    {
+     "word": "taman",
+     "start": 16.252,
+     "end": 16.592
+    },
+    {
+     "word": "bermain",
+     "start": 16.592,
+     "end": 16.993
+    },
+    {
+     "word": "gratis.",
+     "start": 16.993,
+     "end": 17.334
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Satpam datang mau meniup peluit, badannya mantul masuk pos.",
+   "start": 17.454,
+   "end": 20.986,
+   "duration": 3.532,
+   "words": [
+    {
+     "word": "Satpam",
+     "start": 17.454,
+     "end": 17.861
+    },
+    {
+     "word": "datang",
+     "start": 17.861,
+     "end": 18.268
+    },
+    {
+     "word": "mau",
+     "start": 18.268,
+     "end": 18.472
+    },
+    {
+     "word": "meniup",
+     "start": 18.472,
+     "end": 18.879
+    },
+    {
+     "word": "peluit,",
+     "start": 18.879,
+     "end": 19.286
+    },
+    {
+     "word": "badannya",
+     "start": 19.286,
+     "end": 19.968
+    },
+    {
+     "word": "mantul",
+     "start": 19.968,
+     "end": 20.375
+    },
+    {
+     "word": "masuk",
+     "start": 20.375,
+     "end": 20.782
+    },
+    {
+     "word": "pos.",
+     "start": 20.782,
+     "end": 20.986
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Dia keluar lagi pelan-pelan, eh mantul lagi ke dalam pos.",
+   "start": 21.106,
+   "end": 24.347,
+   "duration": 3.242,
+   "words": [
+    {
+     "word": "Dia",
+     "start": 21.106,
+     "end": 21.282
+    },
+    {
+     "word": "keluar",
+     "start": 21.282,
+     "end": 21.636
+    },
+    {
+     "word": "lagi",
+     "start": 21.636,
+     "end": 21.989
+    },
+    {
+     "word": "pelan-pelan,",
+     "start": 21.989,
+     "end": 22.758
+    },
+    {
+     "word": "eh",
+     "start": 22.758,
+     "end": 22.934
+    },
+    {
+     "word": "mantul",
+     "start": 22.934,
+     "end": 23.287
+    },
+    {
+     "word": "lagi",
+     "start": 23.287,
+     "end": 23.641
+    },
+    {
+     "word": "ke",
+     "start": 23.641,
+     "end": 23.817
+    },
+    {
+     "word": "dalam",
+     "start": 23.817,
+     "end": 24.171
+    },
+    {
+     "word": "pos.",
+     "start": 24.171,
+     "end": 24.347
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Motor lewat, rodanya mantul-mantul, klaksonnya bunyi tut tut sendiri.",
+   "start": 24.467,
+   "end": 28.322,
+   "duration": 3.855,
+   "words": [
+    {
+     "word": "Motor",
+     "start": 24.467,
+     "end": 24.812
+    },
+    {
+     "word": "lewat,",
+     "start": 24.812,
+     "end": 25.156
+    },
+    {
+     "word": "rodanya",
+     "start": 25.156,
+     "end": 25.732
+    },
+    {
+     "word": "mantul-mantul,",
+     "start": 25.732,
+     "end": 26.481
+    },
+    {
+     "word": "klaksonnya",
+     "start": 26.481,
+     "end": 27.057
+    },
+    {
+     "word": "bunyi",
+     "start": 27.057,
+     "end": 27.401
+    },
+    {
+     "word": "tut",
+     "start": 27.401,
+     "end": 27.574
+    },
+    {
+     "word": "tut",
+     "start": 27.574,
+     "end": 27.746
+    },
+    {
+     "word": "sendiri.",
+     "start": 27.746,
+     "end": 28.322
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Gerobak bakso ikut memantul, mangkok di dalamnya bunyi klotak klotak.",
+   "start": 28.442,
+   "end": 32.329,
+   "duration": 3.887,
+   "words": [
+    {
+     "word": "Gerobak",
+     "start": 28.442,
+     "end": 28.999
+    },
+    {
+     "word": "bakso",
+     "start": 28.999,
+     "end": 29.331
+    },
+    {
+     "word": "ikut",
+     "start": 29.331,
+     "end": 29.663
+    },
+    {
+     "word": "memantul,",
+     "start": 29.663,
+     "end": 30.219
+    },
+    {
+     "word": "mangkok",
+     "start": 30.219,
+     "end": 30.61
+    },
+    {
+     "word": "di",
+     "start": 30.61,
+     "end": 30.776
+    },
+    {
+     "word": "dalamnya",
+     "start": 30.776,
+     "end": 31.332
+    },
+    {
+     "word": "bunyi",
+     "start": 31.332,
+     "end": 31.665
+    },
+    {
+     "word": "klotak",
+     "start": 31.665,
+     "end": 31.997
+    },
+    {
+     "word": "klotak.",
+     "start": 31.997,
+     "end": 32.329
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Gue mau beli nasi, uang kembalian gue mantul hilang entah kemana.",
+   "start": 32.449,
+   "end": 36.013,
+   "duration": 3.564,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 32.449,
+     "end": 32.624
+    },
+    {
+     "word": "mau",
+     "start": 32.624,
+     "end": 32.799
+    },
+    {
+     "word": "beli",
+     "start": 32.799,
+     "end": 33.15
+    },
+    {
+     "word": "nasi,",
+     "start": 33.15,
+     "end": 33.5
+    },
+    {
+     "word": "uang",
+     "start": 33.5,
+     "end": 33.675
+    },
+    {
+     "word": "kembalian",
+     "start": 33.675,
+     "end": 34.262
+    },
+    {
+     "word": "gue",
+     "start": 34.262,
+     "end": 34.437
+    },
+    {
+     "word": "mantul",
+     "start": 34.437,
+     "end": 34.787
+    },
+    {
+     "word": "hilang",
+     "start": 34.787,
+     "end": 35.138
+    },
+    {
+     "word": "entah",
+     "start": 35.138,
+     "end": 35.488
+    },
+    {
+     "word": "kemana.",
+     "start": 35.488,
+     "end": 36.013
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Ibu warung menangkap koin itu sambil memantul di udara.",
+   "start": 36.133,
+   "end": 39.052,
+   "duration": 2.919,
+   "words": [
+    {
+     "word": "Ibu",
+     "start": 36.133,
+     "end": 36.43
+    },
+    {
+     "word": "warung",
+     "start": 36.43,
+     "end": 36.726
+    },
+    {
+     "word": "menangkap",
+     "start": 36.726,
+     "end": 37.222
+    },
+    {
+     "word": "koin",
+     "start": 37.222,
+     "end": 37.371
+    },
+    {
+     "word": "itu",
+     "start": 37.371,
+     "end": 37.667
+    },
+    {
+     "word": "sambil",
+     "start": 37.667,
+     "end": 37.963
+    },
+    {
+     "word": "memantul",
+     "start": 37.963,
+     "end": 38.46
+    },
+    {
+     "word": "di",
+     "start": 38.46,
+     "end": 38.608
+    },
+    {
+     "word": "udara.",
+     "start": 38.608,
+     "end": 39.052
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Kucing gang melompat sekali, meong kaget, mendarat di atas gerobak.",
+   "start": 39.172,
+   "end": 42.93,
+   "duration": 3.758,
+   "words": [
+    {
+     "word": "Kucing",
+     "start": 39.172,
+     "end": 39.513
+    },
+    {
+     "word": "gang",
+     "start": 39.513,
+     "end": 39.684
+    },
+    {
+     "word": "melompat",
+     "start": 39.684,
+     "end": 40.255
+    },
+    {
+     "word": "sekali,",
+     "start": 40.255,
+     "end": 40.766
+    },
+    {
+     "word": "meong",
+     "start": 40.766,
+     "end": 40.936
+    },
+    {
+     "word": "kaget,",
+     "start": 40.936,
+     "end": 41.277
+    },
+    {
+     "word": "mendarat",
+     "start": 41.277,
+     "end": 41.848
+    },
+    {
+     "word": "di",
+     "start": 41.848,
+     "end": 42.018
+    },
+    {
+     "word": "atas",
+     "start": 42.018,
+     "end": 42.359
+    },
+    {
+     "word": "gerobak.",
+     "start": 42.359,
+     "end": 42.93
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Semua orang pegangan pagar, tapi pagarnya ikut bergetar boing.",
+   "start": 43.05,
+   "end": 46.711,
+   "duration": 3.661,
+   "words": [
+    {
+     "word": "Semua",
+     "start": 43.05,
+     "end": 43.398
+    },
+    {
+     "word": "orang",
+     "start": 43.398,
+     "end": 43.746
+    },
+    {
+     "word": "pegangan",
+     "start": 43.746,
+     "end": 44.329
+    },
+    {
+     "word": "pagar,",
+     "start": 44.329,
+     "end": 44.676
+    },
+    {
+     "word": "tapi",
+     "start": 44.676,
+     "end": 45.024
+    },
+    {
+     "word": "pagarnya",
+     "start": 45.024,
+     "end": 45.607
+    },
+    {
+     "word": "ikut",
+     "start": 45.607,
+     "end": 45.955
+    },
+    {
+     "word": "bergetar",
+     "start": 45.955,
+     "end": 46.537
+    },
+    {
+     "word": "boing.",
+     "start": 46.537,
+     "end": 46.711
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Gue coba jalan jinjit, tetap saja mantul makin tinggi.",
+   "start": 46.831,
+   "end": 49.557,
+   "duration": 2.726,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 46.831,
+     "end": 46.992
+    },
+    {
+     "word": "coba",
+     "start": 46.992,
+     "end": 47.312
+    },
+    {
+     "word": "jalan",
+     "start": 47.312,
+     "end": 47.633
+    },
+    {
+     "word": "jinjit,",
+     "start": 47.633,
+     "end": 47.954
+    },
+    {
+     "word": "tetap",
+     "start": 47.954,
+     "end": 48.274
+    },
+    {
+     "word": "saja",
+     "start": 48.274,
+     "end": 48.595
+    },
+    {
+     "word": "mantul",
+     "start": 48.595,
+     "end": 48.916
+    },
+    {
+     "word": "makin",
+     "start": 48.916,
+     "end": 49.236
+    },
+    {
+     "word": "tinggi.",
+     "start": 49.236,
+     "end": 49.557
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Tiba-tiba tanah di tengah gang bunyi desis panjang, psssh.",
+   "start": 49.677,
+   "end": 53.209,
+   "duration": 3.532,
+   "words": [
+    {
+     "word": "Tiba-tiba",
+     "start": 49.677,
+     "end": 50.545
+    },
+    {
+     "word": "tanah",
+     "start": 50.545,
+     "end": 50.944
+    },
+    {
+     "word": "di",
+     "start": 50.944,
+     "end": 51.144
+    },
+    {
+     "word": "tengah",
+     "start": 51.144,
+     "end": 51.543
+    },
+    {
+     "word": "gang",
+     "start": 51.543,
+     "end": 51.742
+    },
+    {
+     "word": "bunyi",
+     "start": 51.742,
+     "end": 52.141
+    },
+    {
+     "word": "desis",
+     "start": 52.141,
+     "end": 52.54
+    },
+    {
+     "word": "panjang,",
+     "start": 52.54,
+     "end": 53.009
+    },
+    {
+     "word": "psssh.",
+     "start": 53.009,
+     "end": 53.209
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Pavingnya naik turun sendiri, kayak ada yang napas di bawahnya.",
+   "start": 53.329,
+   "end": 56.925,
+   "duration": 3.597,
+   "words": [
+    {
+     "word": "Pavingnya",
+     "start": 53.329,
+     "end": 53.901
+    },
+    {
+     "word": "naik",
+     "start": 53.901,
+     "end": 54.072
+    },
+    {
+     "word": "turun",
+     "start": 54.072,
+     "end": 54.414
+    },
+    {
+     "word": "sendiri,",
+     "start": 54.414,
+     "end": 54.986
+    },
+    {
+     "word": "kayak",
+     "start": 54.986,
+     "end": 55.328
+    },
+    {
+     "word": "ada",
+     "start": 55.328,
+     "end": 55.67
+    },
+    {
+     "word": "yang",
+     "start": 55.67,
+     "end": 55.841
+    },
+    {
+     "word": "napas",
+     "start": 55.841,
+     "end": 56.182
+    },
+    {
+     "word": "di",
+     "start": 56.182,
+     "end": 56.353
+    },
+    {
+     "word": "bawahnya.",
+     "start": 56.353,
+     "end": 56.925
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Gue bisik pelan, ini tanahnya hidup atau ada yang disembunyikan?",
+   "start": 57.045,
+   "end": 60.868,
+   "duration": 3.822,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 57.045,
+     "end": 57.214
+    },
+    {
+     "word": "bisik",
+     "start": 57.214,
+     "end": 57.551
+    },
+    {
+     "word": "pelan,",
+     "start": 57.551,
+     "end": 57.887
+    },
+    {
+     "word": "ini",
+     "start": 57.887,
+     "end": 58.224
+    },
+    {
+     "word": "tanahnya",
+     "start": 58.224,
+     "end": 58.788
+    },
+    {
+     "word": "hidup",
+     "start": 58.788,
+     "end": 59.125
+    },
+    {
+     "word": "atau",
+     "start": 59.125,
+     "end": 59.462
+    },
+    {
+     "word": "ada",
+     "start": 59.462,
+     "end": 59.799
+    },
+    {
+     "word": "yang",
+     "start": 59.799,
+     "end": 59.967
+    },
+    {
+     "word": "disembunyikan?",
+     "start": 59.967,
+     "end": 60.868
+    }
+   ]
+  }
+ ]
+}
