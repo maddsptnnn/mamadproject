@@ -45,4 +45,4 @@ cerita kota mamad, animasi lucu, cerita lucu indonesia, gang muter, warung, tand
 
 ## File hasil render
 - Master: `out/master.mp4` (1080x1920), Lite: `out/lite.mp4` (360x640, ≤3 MB), contact sheet `out/contact-sheet.jpg`, QC `out/qc-report.json`.
-- Render GitHub Actions upgrade-render (10 shard, internal 720x1280 upscale lanczos); detail run di laporan produksi.
+- Render GitHub Actions upgrade-render #5 run 53277502013 sukses (10 shard, internal 720x1280 upscale lanczos master 1080x1920 62,93 dtk, lite 360x640 ≤3 MB, QC headPenetrations 0/cameraClips 0, issueCount 0). Wall render ±11 menit termasuk antrean arc paralel.
