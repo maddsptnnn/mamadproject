@@ -1,0 +1,110 @@
+{
+ "title": "Warga Jualan Nasi Pelangi! 😱🌈 (Bagian 2)",
+ "beats": [
+  {
+   "text": "Besoknya warga malah foto-foto, bunyi klik di mana-mana.",
+   "expr": "confused",
+   "sfx": [
+    {
+     "atWord": "klik",
+     "sound": "camera_click"
+    }
+   ]
+  },
+  {
+   "text": "Ibu warung jualan nasi pelangi, antreannya panjang sampai gang sebelah.",
+   "expr": "shocked",
+   "sfx": []
+  },
+  {
+   "text": "Satu piring pink biru kuning, harganya naik dua kali lipat.",
+   "expr": "confused",
+   "sfx": []
+  },
+  {
+   "text": "Gue beli satu, rasanya nasi biasa, cuma tampilannya konser.",
+   "expr": "normal",
+   "sfx": []
+  },
+  {
+   "text": "Anak-anak jualan balon warna, gang gue kayak pasar malam.",
+   "expr": "happy",
+   "sfx": []
+  },
+  {
+   "text": "Rambu lalu lintas tertukar, lampu merah berubah hijau terang.",
+   "expr": "panic",
+   "sfx": []
+  },
+  {
+   "text": "Motor pada jalan bareng, klakson tin tin bunyinya ramai.",
+   "expr": "panic",
+   "sfx": [
+    {
+     "atWord": "tin",
+     "sound": "car_horn"
+    }
+   ]
+  },
+  {
+   "text": "Pak RT tiup peluit prit, semua berhenti di tengah gang.",
+   "expr": "shocked",
+   "sfx": [
+    {
+     "atWord": "prit",
+     "sound": "police_whistle"
+    }
+   ]
+  },
+  {
+   "text": "Gue hampir ketabrak gerobak, rodanya biru, muatannya pink.",
+   "expr": "panic",
+   "sfx": []
+  },
+  {
+   "text": "Warga ketawa haha, tidak ada yang mau warnanya balik normal.",
+   "expr": "confused",
+   "sfx": [
+    {
+     "atWord": "haha",
+     "sound": "laugh_small"
+    }
+   ]
+  },
+  {
+   "text": "Gue keliling gang, cari sumber kilau warna dari semalam.",
+   "expr": "thinking",
+   "sfx": []
+  },
+  {
+   "text": "Di ujung gang ada cahaya, mantul dari menara air tinggi.",
+   "expr": "shocked",
+   "sfx": []
+  },
+  {
+   "text": "Kilainya berubah tiap detik, merah kuning hijau bergantian terus.",
+   "expr": "confused",
+   "sfx": []
+  },
+  {
+   "text": "Gue ikuti cahayanya, arahnya ke balai warga dekat festival.",
+   "expr": "thinking",
+   "sfx": []
+  },
+  {
+   "text": "Di sana ada lampu sorot besar, masih menyala sejak semalam.",
+   "expr": "shocked",
+   "sfx": []
+  },
+  {
+   "text": "Gue mau matikan, tukang dekor bilang itu buat festival kampung.",
+   "expr": "confused",
+   "sfx": []
+  },
+  {
+   "text": "Tiba-tiba lampu itu berputar, warnanya menyapu seluruh gang lagi.",
+   "expr": "panic",
+   "sfx": []
+  }
+ ]
+}
