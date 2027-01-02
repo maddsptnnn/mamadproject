@@ -1,0 +1,115 @@
+{
+ "title": "Gue Jadi Detektif Tembus Pandang! 😱🔍 (Bagian 2)",
+ "beats": [
+  {
+   "text": "Kardus tersegel itu gue buka, kucing oranye tidur di dalamnya.",
+   "expr": "shocked",
+   "sfx": [
+    {
+     "atWord": "buka",
+     "sound": "pop"
+    }
+   ]
+  },
+  {
+   "text": "Kucing itu meong sekali, terus tidur lagi kayak tidak salah.",
+   "expr": "confused",
+   "sfx": [
+    {
+     "atWord": "meong",
+     "sound": "cat_meow"
+    }
+   ]
+  },
+  {
+   "text": "Warga makin percaya, antrean barang hilang sampai ujung gang.",
+   "expr": "panic",
+   "sfx": []
+  },
+  {
+   "text": "Ibu warung minta dicarikan gula, ternyata di lemari dapurnya sendiri.",
+   "expr": "thinking",
+   "sfx": []
+  },
+  {
+   "text": "Gue lihat lemari dapurnya, gulanya ngumpet di belakang toples sambal.",
+   "expr": "normal",
+   "sfx": []
+  },
+  {
+   "text": "Pak RT pura-pura santai, padahal gorengan cadangannya kelihatan semua.",
+   "expr": "thinking",
+   "sfx": []
+  },
+  {
+   "text": "Tumpukan gorengan di lemari Pak RT tingginya hampir setengah meter.",
+   "expr": "shocked",
+   "sfx": []
+  },
+  {
+   "text": "Pak RT batuk-batuk, bilang itu stok darurat buat ronda malam.",
+   "expr": "confused",
+   "sfx": [
+    {
+     "atWord": "batuk-batuk",
+     "sound": "cough"
+    }
+   ]
+  },
+  {
+   "text": "Anak gang ketawa haha, stok daruratnya habis dimakan sendiri kemarin.",
+   "expr": "happy",
+   "sfx": [
+    {
+     "atWord": "haha",
+     "sound": "laugh_small"
+    }
+   ]
+  },
+  {
+   "text": "Satpam minta dicarikan peluit cadangan, ternyata di laci pos ronda.",
+   "expr": "thinking",
+   "sfx": []
+  },
+  {
+   "text": "Gue tunjuk lacinya, peluitnya bunyi prit pas diambil satpam.",
+   "expr": "normal",
+   "sfx": [
+    {
+     "atWord": "prit",
+     "sound": "whistle"
+    }
+   ]
+  },
+  {
+   "text": "Warga mulai curiga, katanya gue punya kekuatan super beneran.",
+   "expr": "confused",
+   "sfx": []
+  },
+  {
+   "text": "Ada yang minta gue lihat isi dompetnya, gue langsung menolak.",
+   "expr": "panic",
+   "sfx": []
+  },
+  {
+   "text": "Gue bilang detektif gang cuma cari barang hilang, bukan rahasia.",
+   "expr": "normal",
+   "sfx": []
+  },
+  {
+   "text": "Tiba-tiba anak gang lari, dia kehilangan kacamata mainan kesayangannya.",
+   "expr": "shocked",
+   "sfx": []
+  },
+  {
+   "text": "Gue cari ke semua kardus, lemari, sofa, kacamata itu tidak ada.",
+   "expr": "thinking",
+   "sfx": []
+  },
+  {
+   "text": "Anak itu menatap wajah gue, terus bilang, Kak, itu di muka Kakak.",
+   "expr": "shocked",
+   "sfx": []
+  }
+ ]
+}
