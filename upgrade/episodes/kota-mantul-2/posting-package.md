@@ -30,8 +30,8 @@ cerita kota mamad, animasi lucu, cerita lucu indonesia, lomba lompat antar atap,
 - Pantulan trampolin disengaja: tokoh/motor/gerobak/kucing melayang mengikuti amplitudo per episode (ep2 tertinggi, ep3 mereda setelah katup dibuka); stance kaki mati saat melayang, foot planting saat kontak tanah; paving gang beriak elastis.
 - Narasi tanpa lip-sync; tertawa wajah saja, caption kata-per-kata, ekspresi per beat + close-up punchline/cliffhanger.
 - Mamad hoodie oranye #f06423, jeans #2b3a55, sepatu putih, rambut messy hitam; bangunan gang/warung/pos ronda lebih tinggi dari tokoh (atap pos 6,9 di atas kepala+bantulan satpam); crowd warga hidup bergerak; interior warung beneran dengan ibu warung di counter.
-- QC render: menyusul setelah render.
-- Blackdetect master: menyusul setelah render.
+- QC render: headPenetrations 0, cameraClips 0, issueCount 0, framing 0.381–0.59, crowdMoved 10 (out/qc-report.json).
+- Blackdetect master+lite (d=0.03:pix_th=0.10): bersih, tidak ada frame hitam; tidak ada backup blackframe.
 
 ## Ringkasan audio (terukur)
 - VO: `avocado_v2:vg_id_m21`, bahasa `id`, per beat di `voice-lines/01.mp3`–`17.mp3`, speed 124.
@@ -56,4 +56,4 @@ Catatan SFX: semua sintesis prosedural orisinal (boing/glass_ting/coin_ting/laug
 
 ## File hasil render
 - Master: `out/master.mp4` (1080x1920), Lite: `out/lite.mp4` (360x640, ≤3 MB), contact sheet `out/contact-sheet.jpg`, QC `out/qc-report.json`.
-- Render GitHub Actions upgrade-render: menyusul.
+- Render GitHub Actions upgrade-render: GitHub Actions upgrade-render #46 run 53304766700 sukses, 10 shard, internal 720x1280 upscale lanczos master 1080x1920, lite 360x640 ≤3 MB (lite hasil render 3,69 MB dikecilkan lokal crf30/maxrate300k jadi 2,95 MB, audio stream-copy identik MD5 sama, durasi/frame sama, blackdetect bersih).
