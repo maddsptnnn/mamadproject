@@ -1,0 +1,48 @@
+{
+ "metrics": {
+  "maxStanceFootSpeed": 0.182,
+  "maxFootFloat": 0.213,
+  "framingMin": 0.427,
+  "framingMax": 0.513,
+  "cameraClips": 0,
+  "crowdMoved": 6,
+  "shadowContactMax": 0,
+  "samples": 931,
+  "headPenetrations": 0,
+  "minHeadClearance": 0.832,
+  "heroHeadTopMax": 5.555,
+  "minOverheadBottom": 6.27,
+  "beats": 17,
+  "words": 158,
+  "duration": 62.061
+ },
+ "issues": [
+  {
+   "t": 0,
+   "type": "framing",
+   "detail": "head x=-1.02"
+  },
+  {
+   "t": 0.07,
+   "type": "framing",
+   "detail": "head x=-1.02"
+  },
+  {
+   "t": 0.13,
+   "type": "framing",
+   "detail": "head x=-1.02"
+  },
+  {
+   "t": 0.2,
+   "type": "framing",
+   "detail": "head x=-1.02"
+  },
+  {
+   "t": 0.27,
+   "type": "framing",
+   "detail": "head x=-1.02"
+  }
+ ],
+ "headIssues": [],
+ "issueCount": 5
+}
