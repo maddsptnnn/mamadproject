@@ -1,0 +1,968 @@
+{
+ "title": "Gang Ini Ujungnya Balik Lagi! 😱🧱 (Bagian 1)",
+ "gapSeconds": 0.12,
+ "voiceDuration": 60.895,
+ "totalDuration": 62.933,
+ "wordCount": 155,
+ "wpmVoiceOnly": 152.7,
+ "wpmWithGaps": 147.8,
+ "beats": [
+  {
+   "index": 1,
+   "text": "Pagi ini gue jalan lurus, ujungnya warung yang sama.",
+   "start": 0.0,
+   "end": 3.145,
+   "duration": 3.145,
+   "words": [
+    {
+     "word": "Pagi",
+     "start": 0.0,
+     "end": 0.37
+    },
+    {
+     "word": "ini",
+     "start": 0.37,
+     "end": 0.74
+    },
+    {
+     "word": "gue",
+     "start": 0.74,
+     "end": 0.925
+    },
+    {
+     "word": "jalan",
+     "start": 0.925,
+     "end": 1.295
+    },
+    {
+     "word": "lurus,",
+     "start": 1.295,
+     "end": 1.665
+    },
+    {
+     "word": "ujungnya",
+     "start": 1.665,
+     "end": 2.22
+    },
+    {
+     "word": "warung",
+     "start": 2.22,
+     "end": 2.59
+    },
+    {
+     "word": "yang",
+     "start": 2.59,
+     "end": 2.775
+    },
+    {
+     "word": "sama.",
+     "start": 2.775,
+     "end": 3.145
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Padahal warung Bu Lastri baru gue lewati tadi.",
+   "start": 3.265,
+   "end": 5.993,
+   "duration": 2.728,
+   "words": [
+    {
+     "word": "Padahal",
+     "start": 3.265,
+     "end": 3.777
+    },
+    {
+     "word": "warung",
+     "start": 3.777,
+     "end": 4.118
+    },
+    {
+     "word": "Bu",
+     "start": 4.118,
+     "end": 4.288
+    },
+    {
+     "word": "Lastri",
+     "start": 4.288,
+     "end": 4.629
+    },
+    {
+     "word": "baru",
+     "start": 4.629,
+     "end": 4.97
+    },
+    {
+     "word": "gue",
+     "start": 4.97,
+     "end": 5.141
+    },
+    {
+     "word": "lewati",
+     "start": 5.141,
+     "end": 5.652
+    },
+    {
+     "word": "tadi.",
+     "start": 5.652,
+     "end": 5.993
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Gue jalan lagi pelan-pelan, pura-pura tidak terjadi apa-apa.",
+   "start": 6.113,
+   "end": 9.85,
+   "duration": 3.737,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 6.113,
+     "end": 6.283
+    },
+    {
+     "word": "jalan",
+     "start": 6.283,
+     "end": 6.623
+    },
+    {
+     "word": "lagi",
+     "start": 6.623,
+     "end": 6.962
+    },
+    {
+     "word": "pelan-pelan,",
+     "start": 6.962,
+     "end": 7.642
+    },
+    {
+     "word": "pura-pura",
+     "start": 7.642,
+     "end": 8.321
+    },
+    {
+     "word": "tidak",
+     "start": 8.321,
+     "end": 8.661
+    },
+    {
+     "word": "terjadi",
+     "start": 8.661,
+     "end": 9.17
+    },
+    {
+     "word": "apa-apa.",
+     "start": 9.17,
+     "end": 9.85
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Ibu warung melambai santai, gorengan gue sudah dingin.",
+   "start": 9.97,
+   "end": 13.532,
+   "duration": 3.563,
+   "words": [
+    {
+     "word": "Ibu",
+     "start": 9.97,
+     "end": 10.389
+    },
+    {
+     "word": "warung",
+     "start": 10.389,
+     "end": 10.808
+    },
+    {
+     "word": "melambai",
+     "start": 10.808,
+     "end": 11.437
+    },
+    {
+     "word": "santai,",
+     "start": 11.437,
+     "end": 11.856
+    },
+    {
+     "word": "gorengan",
+     "start": 11.856,
+     "end": 12.485
+    },
+    {
+     "word": "gue",
+     "start": 12.485,
+     "end": 12.694
+    },
+    {
+     "word": "sudah",
+     "start": 12.694,
+     "end": 13.113
+    },
+    {
+     "word": "dingin.",
+     "start": 13.113,
+     "end": 13.532
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Motor lewat bunyi tin, sopirnya menunjuk warung sama.",
+   "start": 13.652,
+   "end": 17.18,
+   "duration": 3.528,
+   "words": [
+    {
+     "word": "Motor",
+     "start": 13.652,
+     "end": 14.067
+    },
+    {
+     "word": "lewat",
+     "start": 14.067,
+     "end": 14.483
+    },
+    {
+     "word": "bunyi",
+     "start": 14.483,
+     "end": 14.898
+    },
+    {
+     "word": "tin,",
+     "start": 14.898,
+     "end": 15.105
+    },
+    {
+     "word": "sopirnya",
+     "start": 15.105,
+     "end": 15.728
+    },
+    {
+     "word": "menunjuk",
+     "start": 15.728,
+     "end": 16.35
+    },
+    {
+     "word": "warung",
+     "start": 16.35,
+     "end": 16.765
+    },
+    {
+     "word": "sama.",
+     "start": 16.765,
+     "end": 17.18
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Gue berhenti di tikungan, menatap papan arah keluar gang.",
+   "start": 17.3,
+   "end": 20.62,
+   "duration": 3.319,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 17.3,
+     "end": 17.485
+    },
+    {
+     "word": "berhenti",
+     "start": 17.485,
+     "end": 18.038
+    },
+    {
+     "word": "di",
+     "start": 18.038,
+     "end": 18.222
+    },
+    {
+     "word": "tikungan,",
+     "start": 18.222,
+     "end": 18.775
+    },
+    {
+     "word": "menatap",
+     "start": 18.775,
+     "end": 19.329
+    },
+    {
+     "word": "papan",
+     "start": 19.329,
+     "end": 19.697
+    },
+    {
+     "word": "arah",
+     "start": 19.697,
+     "end": 20.066
+    },
+    {
+     "word": "keluar",
+     "start": 20.066,
+     "end": 20.435
+    },
+    {
+     "word": "gang.",
+     "start": 20.435,
+     "end": 20.62
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Papan itu menunjuk lurus, gue jalan lurus lagi.",
+   "start": 20.74,
+   "end": 23.572,
+   "duration": 2.832,
+   "words": [
+    {
+     "word": "Papan",
+     "start": 20.74,
+     "end": 21.094
+    },
+    {
+     "word": "itu",
+     "start": 21.094,
+     "end": 21.448
+    },
+    {
+     "word": "menunjuk",
+     "start": 21.448,
+     "end": 21.979
+    },
+    {
+     "word": "lurus,",
+     "start": 21.979,
+     "end": 22.333
+    },
+    {
+     "word": "gue",
+     "start": 22.333,
+     "end": 22.51
+    },
+    {
+     "word": "jalan",
+     "start": 22.51,
+     "end": 22.864
+    },
+    {
+     "word": "lurus",
+     "start": 22.864,
+     "end": 23.218
+    },
+    {
+     "word": "lagi.",
+     "start": 23.218,
+     "end": 23.572
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Tiga langkah kemudian, bau gorengan datang dari depan.",
+   "start": 23.692,
+   "end": 27.15,
+   "duration": 3.458,
+   "words": [
+    {
+     "word": "Tiga",
+     "start": 23.692,
+     "end": 24.099
+    },
+    {
+     "word": "langkah",
+     "start": 24.099,
+     "end": 24.505
+    },
+    {
+     "word": "kemudian,",
+     "start": 24.505,
+     "end": 25.116
+    },
+    {
+     "word": "bau",
+     "start": 25.116,
+     "end": 25.319
+    },
+    {
+     "word": "gorengan",
+     "start": 25.319,
+     "end": 25.929
+    },
+    {
+     "word": "datang",
+     "start": 25.929,
+     "end": 26.336
+    },
+    {
+     "word": "dari",
+     "start": 26.336,
+     "end": 26.743
+    },
+    {
+     "word": "depan.",
+     "start": 26.743,
+     "end": 27.15
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Ternyata warungnya sudah menunggu, ibu warungnya tersenyum.",
+   "start": 27.27,
+   "end": 30.207,
+   "duration": 2.937,
+   "words": [
+    {
+     "word": "Ternyata",
+     "start": 27.27,
+     "end": 27.734
+    },
+    {
+     "word": "warungnya",
+     "start": 27.734,
+     "end": 28.197
+    },
+    {
+     "word": "sudah",
+     "start": 28.197,
+     "end": 28.507
+    },
+    {
+     "word": "menunggu,",
+     "start": 28.507,
+     "end": 28.97
+    },
+    {
+     "word": "ibu",
+     "start": 28.97,
+     "end": 29.279
+    },
+    {
+     "word": "warungnya",
+     "start": 29.279,
+     "end": 29.743
+    },
+    {
+     "word": "tersenyum.",
+     "start": 29.743,
+     "end": 30.207
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Gue ambil kapur putih, lalu menggambar silang besar di tembok.",
+   "start": 30.327,
+   "end": 34.028,
+   "duration": 3.702,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 30.327,
+     "end": 30.521
+    },
+    {
+     "word": "ambil",
+     "start": 30.521,
+     "end": 30.911
+    },
+    {
+     "word": "kapur",
+     "start": 30.911,
+     "end": 31.301
+    },
+    {
+     "word": "putih,",
+     "start": 31.301,
+     "end": 31.69
+    },
+    {
+     "word": "lalu",
+     "start": 31.69,
+     "end": 32.08
+    },
+    {
+     "word": "menggambar",
+     "start": 32.08,
+     "end": 32.665
+    },
+    {
+     "word": "silang",
+     "start": 32.665,
+     "end": 33.054
+    },
+    {
+     "word": "besar",
+     "start": 33.054,
+     "end": 33.444
+    },
+    {
+     "word": "di",
+     "start": 33.444,
+     "end": 33.639
+    },
+    {
+     "word": "tembok.",
+     "start": 33.639,
+     "end": 34.028
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Tanda silang itu bukti gue pernah lewat sini.",
+   "start": 34.148,
+   "end": 36.668,
+   "duration": 2.519,
+   "words": [
+    {
+     "word": "Tanda",
+     "start": 34.148,
+     "end": 34.484
+    },
+    {
+     "word": "silang",
+     "start": 34.484,
+     "end": 34.82
+    },
+    {
+     "word": "itu",
+     "start": 34.82,
+     "end": 35.156
+    },
+    {
+     "word": "bukti",
+     "start": 35.156,
+     "end": 35.492
+    },
+    {
+     "word": "gue",
+     "start": 35.492,
+     "end": 35.66
+    },
+    {
+     "word": "pernah",
+     "start": 35.66,
+     "end": 35.996
+    },
+    {
+     "word": "lewat",
+     "start": 35.996,
+     "end": 36.332
+    },
+    {
+     "word": "sini.",
+     "start": 36.332,
+     "end": 36.668
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Gue jalan cepat hampir lari, lewat jemuran dan gerobak bakso.",
+   "start": 36.788,
+   "end": 40.663,
+   "duration": 3.876,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 36.788,
+     "end": 36.981
+    },
+    {
+     "word": "jalan",
+     "start": 36.981,
+     "end": 37.369
+    },
+    {
+     "word": "cepat",
+     "start": 37.369,
+     "end": 37.757
+    },
+    {
+     "word": "hampir",
+     "start": 37.757,
+     "end": 38.144
+    },
+    {
+     "word": "lari,",
+     "start": 38.144,
+     "end": 38.532
+    },
+    {
+     "word": "lewat",
+     "start": 38.532,
+     "end": 38.919
+    },
+    {
+     "word": "jemuran",
+     "start": 38.919,
+     "end": 39.501
+    },
+    {
+     "word": "dan",
+     "start": 39.501,
+     "end": 39.694
+    },
+    {
+     "word": "gerobak",
+     "start": 39.694,
+     "end": 40.276
+    },
+    {
+     "word": "bakso.",
+     "start": 40.276,
+     "end": 40.663
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Kucing oranye meong sekali, seperti memberi semangat mencurigakan.",
+   "start": 40.783,
+   "end": 44.903,
+   "duration": 4.119,
+   "words": [
+    {
+     "word": "Kucing",
+     "start": 40.783,
+     "end": 41.142
+    },
+    {
+     "word": "oranye",
+     "start": 41.142,
+     "end": 41.679
+    },
+    {
+     "word": "meong",
+     "start": 41.679,
+     "end": 41.858
+    },
+    {
+     "word": "sekali,",
+     "start": 41.858,
+     "end": 42.395
+    },
+    {
+     "word": "seperti",
+     "start": 42.395,
+     "end": 42.933
+    },
+    {
+     "word": "memberi",
+     "start": 42.933,
+     "end": 43.47
+    },
+    {
+     "word": "semangat",
+     "start": 43.47,
+     "end": 44.007
+    },
+    {
+     "word": "mencurigakan.",
+     "start": 44.007,
+     "end": 44.903
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Di ujung gang, papan arahnya masih menunjuk jalan sama.",
+   "start": 45.023,
+   "end": 48.585,
+   "duration": 3.563,
+   "words": [
+    {
+     "word": "Di",
+     "start": 45.023,
+     "end": 45.221
+    },
+    {
+     "word": "ujung",
+     "start": 45.221,
+     "end": 45.616
+    },
+    {
+     "word": "gang,",
+     "start": 45.616,
+     "end": 45.814
+    },
+    {
+     "word": "papan",
+     "start": 45.814,
+     "end": 46.21
+    },
+    {
+     "word": "arahnya",
+     "start": 46.21,
+     "end": 46.804
+    },
+    {
+     "word": "masih",
+     "start": 46.804,
+     "end": 47.2
+    },
+    {
+     "word": "menunjuk",
+     "start": 47.2,
+     "end": 47.794
+    },
+    {
+     "word": "jalan",
+     "start": 47.794,
+     "end": 48.189
+    },
+    {
+     "word": "sama.",
+     "start": 48.189,
+     "end": 48.585
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Gue belok mengikuti papan itu, terdengar suara ibu warung.",
+   "start": 48.705,
+   "end": 51.92,
+   "duration": 3.215,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 48.705,
+     "end": 48.866
+    },
+    {
+     "word": "belok",
+     "start": 48.866,
+     "end": 49.187
+    },
+    {
+     "word": "mengikuti",
+     "start": 49.187,
+     "end": 49.83
+    },
+    {
+     "word": "papan",
+     "start": 49.83,
+     "end": 50.152
+    },
+    {
+     "word": "itu,",
+     "start": 50.152,
+     "end": 50.473
+    },
+    {
+     "word": "terdengar",
+     "start": 50.473,
+     "end": 50.956
+    },
+    {
+     "word": "suara",
+     "start": 50.956,
+     "end": 51.277
+    },
+    {
+     "word": "ibu",
+     "start": 51.277,
+     "end": 51.599
+    },
+    {
+     "word": "warung.",
+     "start": 51.599,
+     "end": 51.92
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Warung yang sama muncul lagi, tanda silang gue masih jelas.",
+   "start": 52.04,
+   "end": 55.603,
+   "duration": 3.563,
+   "words": [
+    {
+     "word": "Warung",
+     "start": 52.04,
+     "end": 52.436
+    },
+    {
+     "word": "yang",
+     "start": 52.436,
+     "end": 52.634
+    },
+    {
+     "word": "sama",
+     "start": 52.634,
+     "end": 53.03
+    },
+    {
+     "word": "muncul",
+     "start": 53.03,
+     "end": 53.426
+    },
+    {
+     "word": "lagi,",
+     "start": 53.426,
+     "end": 53.821
+    },
+    {
+     "word": "tanda",
+     "start": 53.821,
+     "end": 54.217
+    },
+    {
+     "word": "silang",
+     "start": 54.217,
+     "end": 54.613
+    },
+    {
+     "word": "gue",
+     "start": 54.613,
+     "end": 54.811
+    },
+    {
+     "word": "masih",
+     "start": 54.811,
+     "end": 55.207
+    },
+    {
+     "word": "jelas.",
+     "start": 55.207,
+     "end": 55.603
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Ibu warung ketawa haha, katanya gue langganan tetap.",
+   "start": 55.723,
+   "end": 59.251,
+   "duration": 3.528,
+   "words": [
+    {
+     "word": "Ibu",
+     "start": 55.723,
+     "end": 56.115
+    },
+    {
+     "word": "warung",
+     "start": 56.115,
+     "end": 56.507
+    },
+    {
+     "word": "ketawa",
+     "start": 56.507,
+     "end": 57.095
+    },
+    {
+     "word": "haha,",
+     "start": 57.095,
+     "end": 57.487
+    },
+    {
+     "word": "katanya",
+     "start": 57.487,
+     "end": 58.075
+    },
+    {
+     "word": "gue",
+     "start": 58.075,
+     "end": 58.271
+    },
+    {
+     "word": "langganan",
+     "start": 58.271,
+     "end": 58.859
+    },
+    {
+     "word": "tetap.",
+     "start": 58.859,
+     "end": 59.251
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "text": "Gue menatap tanda silang itu, sore ini gangnya gue bongkar.",
+   "start": 59.371,
+   "end": 62.933,
+   "duration": 3.563,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 59.371,
+     "end": 59.558
+    },
+    {
+     "word": "menatap",
+     "start": 59.558,
+     "end": 60.121
+    },
+    {
+     "word": "tanda",
+     "start": 60.121,
+     "end": 60.496
+    },
+    {
+     "word": "silang",
+     "start": 60.496,
+     "end": 60.871
+    },
+    {
+     "word": "itu,",
+     "start": 60.871,
+     "end": 61.246
+    },
+    {
+     "word": "sore",
+     "start": 61.246,
+     "end": 61.621
+    },
+    {
+     "word": "ini",
+     "start": 61.621,
+     "end": 61.996
+    },
+    {
+     "word": "gangnya",
+     "start": 61.996,
+     "end": 62.371
+    },
+    {
+     "word": "gue",
+     "start": 62.371,
+     "end": 62.558
+    },
+    {
+     "word": "bongkar.",
+     "start": 62.558,
+     "end": 62.933
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "sound": "car_horn",
+   "atWord": "tin",
+   "beat": 5,
+   "time": 14.898
+  },
+  {
+   "sound": "cat_meow",
+   "atWord": "meong",
+   "beat": 13,
+   "time": 41.679
+  },
+  {
+   "sound": "laugh_small",
+   "atWord": "haha",
+   "beat": 17,
+   "time": 57.095
+  }
+ ]
+}
