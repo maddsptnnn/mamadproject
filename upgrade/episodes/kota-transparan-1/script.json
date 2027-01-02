@@ -1,0 +1,120 @@
+{
+ "title": "Semua Dinding Kota Jadi Transparan! 😱👀 (Bagian 1)",
+ "beats": [
+  {
+   "text": "Pagi ini semua dinding kota tiba-tiba jadi transparan, termasuk warung.",
+   "expr": "shocked",
+   "sfx": []
+  },
+  {
+   "text": "Gue lihat celengan ayam Ibu Sari, isinya koin semua kelihatan.",
+   "expr": "shocked",
+   "sfx": [
+    {
+     "atWord": "koin",
+     "sound": "coin"
+    }
+   ]
+  },
+  {
+   "text": "Di lemari warung, kue yang disembunyikan Ibu kelihatan jelas banget.",
+   "expr": "confused",
+   "sfx": []
+  },
+  {
+   "text": "Ibu warung melongo, dia kira gue ngintip dari celah pintu.",
+   "expr": "confused",
+   "sfx": []
+  },
+  {
+   "text": "Padahal pintunya ketutup rapat, dindingnya saja yang tembus pandang.",
+   "expr": "thinking",
+   "sfx": []
+  },
+  {
+   "text": "Warga panik, semua buru-buru menutup celengan pakai kain sarung.",
+   "expr": "panic",
+   "sfx": []
+  },
+  {
+   "text": "Pak RT datang, dia tanya kenapa gue bisa lihat isi rumah.",
+   "expr": "thinking",
+   "sfx": []
+  },
+  {
+   "text": "Gue jawab jujur, semua benda kelihatan kayak kaca bening.",
+   "expr": "normal",
+   "sfx": []
+  },
+  {
+   "text": "Tiba-tiba Ibu Sari teriak, kunci rumahnya hilang sejak subuh tadi.",
+   "expr": "shocked",
+   "sfx": [
+    {
+     "atWord": "teriak",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "text": "Gue lihat sofa rumahnya, kuncinya nyangkut di dalam bantalan.",
+   "expr": "thinking",
+   "sfx": []
+  },
+  {
+   "text": "Gue tunjuk sofanya, Ibu angkat bantalan, kuncinya beneran ada.",
+   "expr": "happy",
+   "sfx": [
+    {
+     "atWord": "kuncinya",
+     "sound": "jingle"
+    }
+   ]
+  },
+  {
+   "text": "Warga langsung heboh, antre minta gue cari barang hilang mereka.",
+   "expr": "confused",
+   "sfx": []
+  },
+  {
+   "text": "Satpam minta dicarikan senter, ternyata di dalam tasnya sendiri.",
+   "expr": "thinking",
+   "sfx": []
+  },
+  {
+   "text": "Tas satpam kelihatan transparan, senternya tidur di sebelah bekal.",
+   "expr": "normal",
+   "sfx": []
+  },
+  {
+   "text": "Anak gang ketawa haha, katanya gue detektif tembus pandang sekarang.",
+   "expr": "happy",
+   "sfx": [
+    {
+     "atWord": "haha",
+     "sound": "laugh_small"
+    }
+   ]
+  },
+  {
+   "text": "Gue mau pulang, tiba-tiba kardus tertutup di gang bergerak sendiri.",
+   "expr": "shocked",
+   "sfx": [
+    {
+     "atWord": "bergerak",
+     "sound": "rustle"
+    }
+   ]
+  },
+  {
+   "text": "Dari dalam kardus terdengar meong pelan, padahal kardusnya masih tersegel.",
+   "expr": "shocked",
+   "sfx": [
+    {
+     "atWord": "meong",
+     "sound": "cat_meow"
+    }
+   ]
+  }
+ ]
+}
