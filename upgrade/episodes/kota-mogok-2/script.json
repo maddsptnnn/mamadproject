@@ -1,0 +1,115 @@
+{
+ "title": "Gue Jadi Ojek Dorong Dadakan! 😱🛵 (Bagian 2)",
+ "beats": [
+  {
+   "text": "Hari kedua, kendaraan kotaku masih mogok semua, tetap sunyi banget pagi ini.",
+   "expr": "confused",
+   "sfx": []
+  },
+  {
+   "text": "Bengkel di ujung gang antriannya panjang sampai tikungan sana.",
+   "expr": "shocked",
+   "sfx": []
+  },
+  {
+   "text": "Motor-motor antri rapi, pemiliknya duduk di trotoar semua.",
+   "expr": "normal",
+   "sfx": []
+  },
+  {
+   "text": "Montir geleng-geleng, kunci inggrisnya bunyi klang klang terus.",
+   "expr": "confused",
+   "sfx": [
+    {
+     "atWord": "klang",
+     "sound": "klang"
+    }
+   ]
+  },
+  {
+   "text": "Warga mulai tukar jasa, gue dorong motormu, kamu dorong motorku.",
+   "expr": "happy",
+   "sfx": []
+  },
+  {
+   "text": "Ibu warung tukar gorengan kriuk buat yang bantu dorong.",
+   "expr": "happy",
+   "sfx": [
+    {
+     "atWord": "kriuk",
+     "sound": "kriuk"
+    }
+   ]
+  },
+  {
+   "text": "Terus ada ibu-ibu manggil gue, minta diantar ke pasar.",
+   "expr": "normal",
+   "sfx": []
+  },
+  {
+   "text": "Katanya ojek biasa mogok, jadi gue ojek dorong dadakan.",
+   "expr": "shocked",
+   "sfx": []
+  },
+  {
+   "text": "Penumpangnya duduk di motor, gue yang dorong dari belakang.",
+   "expr": "panic",
+   "sfx": []
+  },
+  {
+   "text": "Dia pegang tas belanja, gue pegang setang sambil ngos-ngosan.",
+   "expr": "panic",
+   "sfx": []
+  },
+  {
+   "text": "Di tanjakan kecil kami berhenti, ketawa haha bareng-bareng.",
+   "expr": "laughing",
+   "sfx": [
+    {
+     "atWord": "haha",
+     "sound": "haha"
+    }
+   ]
+  },
+  {
+   "text": "Anak kecil nawarin bantu dorong, bayarannya permen satu saja.",
+   "expr": "happy",
+   "sfx": []
+  },
+  {
+   "text": "Satpam atur lalu lintas pejalan kaki, peluitnya bunyi prit.",
+   "expr": "normal",
+   "sfx": [
+    {
+     "atWord": "prit",
+     "sound": "prit"
+    }
+   ]
+  },
+  {
+   "text": "Orang jalan di kiri, orang dorong kendaraan di kanan.",
+   "expr": "normal",
+   "sfx": []
+  },
+  {
+   "text": "Sore hari kaki gue pegal banget, tapi kantong gue isi gorengan hangat.",
+   "expr": "happy",
+   "sfx": []
+  },
+  {
+   "text": "Pak Pos lewat lagi naik sepeda, belnya kring kring.",
+   "expr": "confused",
+   "sfx": [
+    {
+     "atWord": "kring",
+     "sound": "kring"
+    }
+   ]
+  },
+  {
+   "text": "Besok kami ke SPBU, mau cek bensinnya kenapa sebenarnya.",
+   "expr": "thinking",
+   "sfx": []
+  }
+ ]
+}
