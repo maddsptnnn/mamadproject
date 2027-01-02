@@ -1,0 +1,100 @@
+{
+ "title": "Langit Kota Gue Jadi Hijau! 😱🌈 (Bagian 1)",
+ "beats": [
+  {
+   "text": "Pagi ini gue keluar gang, langitnya hijau kayak daun pisang.",
+   "expr": "shocked",
+   "sfx": []
+  },
+  {
+   "text": "Gue berhenti, daun pohon biru, aspalnya ungu terang banget.",
+   "expr": "confused",
+   "sfx": []
+  },
+  {
+   "text": "Motor merah Pak RT lewat, warnanya kuning kayak pisang matang.",
+   "expr": "shocked",
+   "sfx": []
+  },
+  {
+   "text": "Gue lihat hoodie gue, masih oranye, cuma gue yang normal.",
+   "expr": "thinking",
+   "sfx": []
+  },
+  {
+   "text": "Warga keluar rumah, semua menatap langit sambil melongo bareng.",
+   "expr": "panic",
+   "sfx": []
+  },
+  {
+   "text": "Ibu warung teriak, nasi di etalase berubah pink semua.",
+   "expr": "shocked",
+   "sfx": []
+  },
+  {
+   "text": "Gue pesan es teh, yang datang gelasnya biru menyala terang.",
+   "expr": "confused",
+   "sfx": []
+  },
+  {
+   "text": "Gue seruput pelan, rasanya tetap teh, warnanya saja ngaco.",
+   "expr": "normal",
+   "sfx": []
+  },
+  {
+   "text": "Anak gang ketawa haha, giginya hijau kayak permen mint.",
+   "expr": "confused",
+   "sfx": [
+    {
+     "atWord": "haha",
+     "sound": "laugh_small"
+    }
+   ]
+  },
+  {
+   "text": "Kucing oranye lewat, bulunya ungu, ekornya pink terang.",
+   "expr": "shocked",
+   "sfx": []
+  },
+  {
+   "text": "Kucing itu meong sekali, terus duduk kayak tidak terjadi apa-apa.",
+   "expr": "normal",
+   "sfx": [
+    {
+     "atWord": "meong",
+     "sound": "cat_meow"
+    }
+   ]
+  },
+  {
+   "text": "Pak RT datang bawa pengumuman, semua warna kota tertukar.",
+   "expr": "thinking",
+   "sfx": []
+  },
+  {
+   "text": "Dia bilang jangan panik, tapi celananya berubah merah muda.",
+   "expr": "confused",
+   "sfx": []
+  },
+  {
+   "text": "Gue tanya siapa yang menukar, semua warga cuma geleng kepala.",
+   "expr": "thinking",
+   "sfx": []
+  },
+  {
+   "text": "Tiba-tiba tangan Ibu warung biru, merembet sampai ke lengannya.",
+   "expr": "panic",
+   "sfx": []
+  },
+  {
+   "text": "Warna itu jalan pelan, kayak cat basah kena matahari pagi.",
+   "expr": "shocked",
+   "sfx": []
+  },
+  {
+   "text": "Gue mundur, kucing ungu itu menatap gue, terus senyum.",
+   "expr": "shocked",
+   "sfx": []
+  }
+ ]
+}
