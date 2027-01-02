@@ -1,0 +1,985 @@
+{
+ "title": "Satu Kota Harus Berbisik! 😱🤫 (Bagian 1)",
+ "gapSeconds": 0.12,
+ "voiceDuration": 57.658,
+ "totalDuration": 60.478,
+ "wordCount": 153,
+ "wpmVoiceOnly": 159.2,
+ "wpmWithGaps": 154.1,
+ "sfx": [
+  {
+   "sound": "flicker_buzz",
+   "atWord": "berkedip",
+   "beat": 2,
+   "time": 6.062
+  },
+  {
+   "sound": "glass_rattle",
+   "atWord": "bergetar",
+   "beat": 3,
+   "time": 7.477
+  },
+  {
+   "sound": "horn_whisper",
+   "atWord": "klaksonnya",
+   "beat": 4,
+   "time": 11.438
+  },
+  {
+   "sound": "psst",
+   "atWord": "psst",
+   "beat": 5,
+   "time": 16.949
+  },
+  {
+   "sound": "psst",
+   "atWord": "berbisik",
+   "beat": 6,
+   "time": 18.232
+  },
+  {
+   "sound": "laugh_small",
+   "atWord": "haha",
+   "beat": 11,
+   "time": 35.218
+  },
+  {
+   "sound": "cat_whisper",
+   "atWord": "meong",
+   "beat": 13,
+   "time": 42.115
+  },
+  {
+   "sound": "snore_big",
+   "atWord": "dengkuran",
+   "beat": 15,
+   "time": 51.1
+  },
+  {
+   "sound": "glass_rattle",
+   "atWord": "bergetar",
+   "beat": 16,
+   "time": 54.998
+  }
+ ],
+ "beats": [
+  {
+   "index": 1,
+   "text": "Pagi ini satu kota tiba-tiba harus berbisik, termasuk gue.",
+   "start": 0.0,
+   "end": 3.564,
+   "duration": 3.564,
+   "words": [
+    {
+     "word": "Pagi",
+     "start": 0.0,
+     "end": 0.339
+    },
+    {
+     "word": "ini",
+     "start": 0.339,
+     "end": 0.679
+    },
+    {
+     "word": "satu",
+     "start": 0.679,
+     "end": 1.018
+    },
+    {
+     "word": "kota",
+     "start": 1.018,
+     "end": 1.358
+    },
+    {
+     "word": "tiba-tiba",
+     "start": 1.358,
+     "end": 2.037
+    },
+    {
+     "word": "harus",
+     "start": 2.037,
+     "end": 2.376
+    },
+    {
+     "word": "berbisik,",
+     "start": 2.376,
+     "end": 2.885
+    },
+    {
+     "word": "termasuk",
+     "start": 2.885,
+     "end": 3.395
+    },
+    {
+     "word": "gue.",
+     "start": 3.395,
+     "end": 3.564
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Gue teriak manggil ibu warung, lampu gang langsung berkedip.",
+   "start": 3.684,
+   "end": 6.571,
+   "duration": 2.887,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 3.684,
+     "end": 3.854
+    },
+    {
+     "word": "teriak",
+     "start": 3.854,
+     "end": 4.194
+    },
+    {
+     "word": "manggil",
+     "start": 4.194,
+     "end": 4.533
+    },
+    {
+     "word": "ibu",
+     "start": 4.533,
+     "end": 4.873
+    },
+    {
+     "word": "warung,",
+     "start": 4.873,
+     "end": 5.213
+    },
+    {
+     "word": "lampu",
+     "start": 5.213,
+     "end": 5.552
+    },
+    {
+     "word": "gang",
+     "start": 5.552,
+     "end": 5.722
+    },
+    {
+     "word": "langsung",
+     "start": 5.722,
+     "end": 6.062
+    },
+    {
+     "word": "berkedip.",
+     "start": 6.062,
+     "end": 6.571
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Kaca warung bergetar, piring-piring di rak bunyi ting ting.",
+   "start": 6.691,
+   "end": 10.03,
+   "duration": 3.338,
+   "words": [
+    {
+     "word": "Kaca",
+     "start": 6.691,
+     "end": 7.084
+    },
+    {
+     "word": "warung",
+     "start": 7.084,
+     "end": 7.477
+    },
+    {
+     "word": "bergetar,",
+     "start": 7.477,
+     "end": 8.066
+    },
+    {
+     "word": "piring-piring",
+     "start": 8.066,
+     "end": 8.851
+    },
+    {
+     "word": "di",
+     "start": 8.851,
+     "end": 9.048
+    },
+    {
+     "word": "rak",
+     "start": 9.048,
+     "end": 9.244
+    },
+    {
+     "word": "bunyi",
+     "start": 9.244,
+     "end": 9.637
+    },
+    {
+     "word": "ting",
+     "start": 9.637,
+     "end": 9.833
+    },
+    {
+     "word": "ting.",
+     "start": 9.833,
+     "end": 10.03
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Motor lewat pelan, klaksonnya cuma bunyi psst psst doang.",
+   "start": 10.15,
+   "end": 13.585,
+   "duration": 3.435,
+   "words": [
+    {
+     "word": "Motor",
+     "start": 10.15,
+     "end": 10.579
+    },
+    {
+     "word": "lewat",
+     "start": 10.579,
+     "end": 11.008
+    },
+    {
+     "word": "pelan,",
+     "start": 11.008,
+     "end": 11.438
+    },
+    {
+     "word": "klaksonnya",
+     "start": 11.438,
+     "end": 12.082
+    },
+    {
+     "word": "cuma",
+     "start": 12.082,
+     "end": 12.511
+    },
+    {
+     "word": "bunyi",
+     "start": 12.511,
+     "end": 12.941
+    },
+    {
+     "word": "psst",
+     "start": 12.941,
+     "end": 13.156
+    },
+    {
+     "word": "psst",
+     "start": 13.156,
+     "end": 13.37
+    },
+    {
+     "word": "doang.",
+     "start": 13.37,
+     "end": 13.585
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Pengendara bingung, dia pencet klakson lagi, tetap bunyi psst.",
+   "start": 13.705,
+   "end": 17.14,
+   "duration": 3.435,
+   "words": [
+    {
+     "word": "Pengendara",
+     "start": 13.705,
+     "end": 14.468
+    },
+    {
+     "word": "bingung,",
+     "start": 14.468,
+     "end": 14.85
+    },
+    {
+     "word": "dia",
+     "start": 14.85,
+     "end": 15.041
+    },
+    {
+     "word": "pencet",
+     "start": 15.041,
+     "end": 15.423
+    },
+    {
+     "word": "klakson",
+     "start": 15.423,
+     "end": 15.804
+    },
+    {
+     "word": "lagi,",
+     "start": 15.804,
+     "end": 16.186
+    },
+    {
+     "word": "tetap",
+     "start": 16.186,
+     "end": 16.568
+    },
+    {
+     "word": "bunyi",
+     "start": 16.568,
+     "end": 16.949
+    },
+    {
+     "word": "psst.",
+     "start": 16.949,
+     "end": 17.14
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Toa pos ronda ikut berbisik, pengumuman jadi kayak rahasia negara.",
+   "start": 17.26,
+   "end": 20.986,
+   "duration": 3.726,
+   "words": [
+    {
+     "word": "Toa",
+     "start": 17.26,
+     "end": 17.422
+    },
+    {
+     "word": "pos",
+     "start": 17.422,
+     "end": 17.584
+    },
+    {
+     "word": "ronda",
+     "start": 17.584,
+     "end": 17.908
+    },
+    {
+     "word": "ikut",
+     "start": 17.908,
+     "end": 18.232
+    },
+    {
+     "word": "berbisik,",
+     "start": 18.232,
+     "end": 18.718
+    },
+    {
+     "word": "pengumuman",
+     "start": 18.718,
+     "end": 19.366
+    },
+    {
+     "word": "jadi",
+     "start": 19.366,
+     "end": 19.69
+    },
+    {
+     "word": "kayak",
+     "start": 19.69,
+     "end": 20.014
+    },
+    {
+     "word": "rahasia",
+     "start": 20.014,
+     "end": 20.5
+    },
+    {
+     "word": "negara.",
+     "start": 20.5,
+     "end": 20.986
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Warga keluar rumah satu-satu, semua ngomong pakai bisik-bisik pelan.",
+   "start": 21.106,
+   "end": 24.735,
+   "duration": 3.629,
+   "words": [
+    {
+     "word": "Warga",
+     "start": 21.106,
+     "end": 21.436
+    },
+    {
+     "word": "keluar",
+     "start": 21.436,
+     "end": 21.766
+    },
+    {
+     "word": "rumah",
+     "start": 21.766,
+     "end": 22.095
+    },
+    {
+     "word": "satu-satu,",
+     "start": 22.095,
+     "end": 22.755
+    },
+    {
+     "word": "semua",
+     "start": 22.755,
+     "end": 23.085
+    },
+    {
+     "word": "ngomong",
+     "start": 23.085,
+     "end": 23.415
+    },
+    {
+     "word": "pakai",
+     "start": 23.415,
+     "end": 23.745
+    },
+    {
+     "word": "bisik-bisik",
+     "start": 23.745,
+     "end": 24.405
+    },
+    {
+     "word": "pelan.",
+     "start": 24.405,
+     "end": 24.735
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Ibu warung terima pesanan pakai bahasa isyarat dadakan.",
+   "start": 24.855,
+   "end": 27.709,
+   "duration": 2.855,
+   "words": [
+    {
+     "word": "Ibu",
+     "start": 24.855,
+     "end": 25.126
+    },
+    {
+     "word": "warung",
+     "start": 25.126,
+     "end": 25.398
+    },
+    {
+     "word": "terima",
+     "start": 25.398,
+     "end": 25.806
+    },
+    {
+     "word": "pesanan",
+     "start": 25.806,
+     "end": 26.214
+    },
+    {
+     "word": "pakai",
+     "start": 26.214,
+     "end": 26.486
+    },
+    {
+     "word": "bahasa",
+     "start": 26.486,
+     "end": 26.894
+    },
+    {
+     "word": "isyarat",
+     "start": 26.894,
+     "end": 27.301
+    },
+    {
+     "word": "dadakan.",
+     "start": 27.301,
+     "end": 27.709
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Gue bisik pesan nasi ayam, dia dengarnya nasi bayam.",
+   "start": 27.829,
+   "end": 30.684,
+   "duration": 2.855,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 27.829,
+     "end": 27.997
+    },
+    {
+     "word": "bisik",
+     "start": 27.997,
+     "end": 28.333
+    },
+    {
+     "word": "pesan",
+     "start": 28.333,
+     "end": 28.669
+    },
+    {
+     "word": "nasi",
+     "start": 28.669,
+     "end": 29.005
+    },
+    {
+     "word": "ayam,",
+     "start": 29.005,
+     "end": 29.34
+    },
+    {
+     "word": "dia",
+     "start": 29.34,
+     "end": 29.508
+    },
+    {
+     "word": "dengarnya",
+     "start": 29.508,
+     "end": 30.012
+    },
+    {
+     "word": "nasi",
+     "start": 30.012,
+     "end": 30.348
+    },
+    {
+     "word": "bayam.",
+     "start": 30.348,
+     "end": 30.684
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Gue ulang lebih jelas, malah dikasih es teh anget.",
+   "start": 30.804,
+   "end": 33.691,
+   "duration": 2.887,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 30.804,
+     "end": 30.984
+    },
+    {
+     "word": "ulang",
+     "start": 30.984,
+     "end": 31.345
+    },
+    {
+     "word": "lebih",
+     "start": 31.345,
+     "end": 31.706
+    },
+    {
+     "word": "jelas,",
+     "start": 31.706,
+     "end": 32.067
+    },
+    {
+     "word": "malah",
+     "start": 32.067,
+     "end": 32.428
+    },
+    {
+     "word": "dikasih",
+     "start": 32.428,
+     "end": 32.969
+    },
+    {
+     "word": "es",
+     "start": 32.969,
+     "end": 33.149
+    },
+    {
+     "word": "teh",
+     "start": 33.149,
+     "end": 33.33
+    },
+    {
+     "word": "anget.",
+     "start": 33.33,
+     "end": 33.691
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Anak kecil mau ketawa haha, ibunya langsung menutup mulutnya.",
+   "start": 33.811,
+   "end": 37.504,
+   "duration": 3.693,
+   "words": [
+    {
+     "word": "Anak",
+     "start": 33.811,
+     "end": 34.162
+    },
+    {
+     "word": "kecil",
+     "start": 34.162,
+     "end": 34.514
+    },
+    {
+     "word": "mau",
+     "start": 34.514,
+     "end": 34.69
+    },
+    {
+     "word": "ketawa",
+     "start": 34.69,
+     "end": 35.218
+    },
+    {
+     "word": "haha,",
+     "start": 35.218,
+     "end": 35.569
+    },
+    {
+     "word": "ibunya",
+     "start": 35.569,
+     "end": 36.097
+    },
+    {
+     "word": "langsung",
+     "start": 36.097,
+     "end": 36.449
+    },
+    {
+     "word": "menutup",
+     "start": 36.449,
+     "end": 36.976
+    },
+    {
+     "word": "mulutnya.",
+     "start": 36.976,
+     "end": 37.504
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Satpam angkat peluitnya, terus mikir, terus diturunin lagi pelan.",
+   "start": 37.624,
+   "end": 41.156,
+   "duration": 3.532,
+   "words": [
+    {
+     "word": "Satpam",
+     "start": 37.624,
+     "end": 37.96
+    },
+    {
+     "word": "angkat",
+     "start": 37.96,
+     "end": 38.297
+    },
+    {
+     "word": "peluitnya,",
+     "start": 38.297,
+     "end": 38.801
+    },
+    {
+     "word": "terus",
+     "start": 38.801,
+     "end": 39.138
+    },
+    {
+     "word": "mikir,",
+     "start": 39.138,
+     "end": 39.474
+    },
+    {
+     "word": "terus",
+     "start": 39.474,
+     "end": 39.811
+    },
+    {
+     "word": "diturunin",
+     "start": 39.811,
+     "end": 40.483
+    },
+    {
+     "word": "lagi",
+     "start": 40.483,
+     "end": 40.82
+    },
+    {
+     "word": "pelan.",
+     "start": 40.82,
+     "end": 41.156
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Kucing gang mau meong keras, suaranya keluar cuma hembusan.",
+   "start": 41.276,
+   "end": 44.84,
+   "duration": 3.564,
+   "words": [
+    {
+     "word": "Kucing",
+     "start": 41.276,
+     "end": 41.695
+    },
+    {
+     "word": "gang",
+     "start": 41.695,
+     "end": 41.905
+    },
+    {
+     "word": "mau",
+     "start": 41.905,
+     "end": 42.115
+    },
+    {
+     "word": "meong",
+     "start": 42.115,
+     "end": 42.324
+    },
+    {
+     "word": "keras,",
+     "start": 42.324,
+     "end": 42.744
+    },
+    {
+     "word": "suaranya",
+     "start": 42.744,
+     "end": 43.373
+    },
+    {
+     "word": "keluar",
+     "start": 43.373,
+     "end": 43.792
+    },
+    {
+     "word": "cuma",
+     "start": 43.792,
+     "end": 44.211
+    },
+    {
+     "word": "hembusan.",
+     "start": 44.211,
+     "end": 44.84
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Semua orang jalan jinjit, takut sandalnya bunyi terlalu keras.",
+   "start": 44.96,
+   "end": 48.621,
+   "duration": 3.661,
+   "words": [
+    {
+     "word": "Semua",
+     "start": 44.96,
+     "end": 45.326
+    },
+    {
+     "word": "orang",
+     "start": 45.326,
+     "end": 45.693
+    },
+    {
+     "word": "jalan",
+     "start": 45.693,
+     "end": 46.059
+    },
+    {
+     "word": "jinjit,",
+     "start": 46.059,
+     "end": 46.425
+    },
+    {
+     "word": "takut",
+     "start": 46.425,
+     "end": 46.791
+    },
+    {
+     "word": "sandalnya",
+     "start": 46.791,
+     "end": 47.34
+    },
+    {
+     "word": "bunyi",
+     "start": 47.34,
+     "end": 47.706
+    },
+    {
+     "word": "terlalu",
+     "start": 47.706,
+     "end": 48.255
+    },
+    {
+     "word": "keras.",
+     "start": 48.255,
+     "end": 48.621
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Tiba-tiba dari balai warga terdengar dengkuran raksasa, grook.",
+   "start": 48.741,
+   "end": 52.37,
+   "duration": 3.629,
+   "words": [
+    {
+     "word": "Tiba-tiba",
+     "start": 48.741,
+     "end": 49.467
+    },
+    {
+     "word": "dari",
+     "start": 49.467,
+     "end": 49.83
+    },
+    {
+     "word": "balai",
+     "start": 49.83,
+     "end": 50.193
+    },
+    {
+     "word": "warga",
+     "start": 50.193,
+     "end": 50.556
+    },
+    {
+     "word": "terdengar",
+     "start": 50.556,
+     "end": 51.1
+    },
+    {
+     "word": "dengkuran",
+     "start": 51.1,
+     "end": 51.644
+    },
+    {
+     "word": "raksasa,",
+     "start": 51.644,
+     "end": 52.189
+    },
+    {
+     "word": "grook.",
+     "start": 52.189,
+     "end": 52.37
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Lampu gang berkedip lagi, kaca warung ikut bergetar keras.",
+   "start": 52.49,
+   "end": 55.893,
+   "duration": 3.403,
+   "words": [
+    {
+     "word": "Lampu",
+     "start": 52.49,
+     "end": 52.848
+    },
+    {
+     "word": "gang",
+     "start": 52.848,
+     "end": 53.028
+    },
+    {
+     "word": "berkedip",
+     "start": 53.028,
+     "end": 53.565
+    },
+    {
+     "word": "lagi,",
+     "start": 53.565,
+     "end": 53.923
+    },
+    {
+     "word": "kaca",
+     "start": 53.923,
+     "end": 54.281
+    },
+    {
+     "word": "warung",
+     "start": 54.281,
+     "end": 54.639
+    },
+    {
+     "word": "ikut",
+     "start": 54.639,
+     "end": 54.998
+    },
+    {
+     "word": "bergetar",
+     "start": 54.998,
+     "end": 55.535
+    },
+    {
+     "word": "keras.",
+     "start": 55.535,
+     "end": 55.893
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Gue bisik pelan, itu siapa yang berani tidur sekencang itu?",
+   "start": 56.013,
+   "end": 59.578,
+   "duration": 3.564,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 56.013,
+     "end": 56.191
+    },
+    {
+     "word": "bisik",
+     "start": 56.191,
+     "end": 56.548
+    },
+    {
+     "word": "pelan,",
+     "start": 56.548,
+     "end": 56.904
+    },
+    {
+     "word": "itu",
+     "start": 56.904,
+     "end": 57.261
+    },
+    {
+     "word": "siapa",
+     "start": 57.261,
+     "end": 57.617
+    },
+    {
+     "word": "yang",
+     "start": 57.617,
+     "end": 57.795
+    },
+    {
+     "word": "berani",
+     "start": 57.795,
+     "end": 58.33
+    },
+    {
+     "word": "tidur",
+     "start": 58.33,
+     "end": 58.686
+    },
+    {
+     "word": "sekencang",
+     "start": 58.686,
+     "end": 59.221
+    },
+    {
+     "word": "itu?",
+     "start": 59.221,
+     "end": 59.578
+    }
+   ]
+  }
+ ]
+}
