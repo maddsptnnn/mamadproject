@@ -1,0 +1,115 @@
+{
+ "title": "Semua Kendaraan Kotaku Mogok! 😱🛵 (Bagian 1)",
+ "beats": [
+  {
+   "text": "Pagi ini semua kendaraan di kotaku mogok bersamaan, tanpa kecuali.",
+   "expr": "shocked",
+   "sfx": []
+  },
+  {
+   "text": "Motor gue mati di tengah gang, bunyinya cuma tek tek.",
+   "expr": "confused",
+   "sfx": [
+    {
+     "atWord": "tek",
+     "sound": "tek"
+    }
+   ]
+  },
+  {
+   "text": "Gue dorong motor pelan-pelan, keringat langsung keluar semua.",
+   "expr": "panic",
+   "sfx": []
+  },
+  {
+   "text": "Ternyata tetangga juga dorong motor, mobil, sama angkot kuning.",
+   "expr": "shocked",
+   "sfx": []
+  },
+  {
+   "text": "Jalanan penuh orang dorong kendaraan, tapi suasananya sunyi banget.",
+   "expr": "confused",
+   "sfx": []
+  },
+  {
+   "text": "Biasanya klakson bunyi tin tin, sekarang cuma suara sandal.",
+   "expr": "normal",
+   "sfx": [
+    {
+     "atWord": "tin",
+     "sound": "tin"
+    }
+   ]
+  },
+  {
+   "text": "Ibu-ibu jalan kaki bawa belanjaan, santai kayak lagi piknik.",
+   "expr": "happy",
+   "sfx": []
+  },
+  {
+   "text": "Anak sekolah jalan bareng, sepatunya bunyi cit cit terus.",
+   "expr": "normal",
+   "sfx": [
+    {
+     "atWord": "cit",
+     "sound": "cit"
+    }
+   ]
+  },
+  {
+   "text": "Sopir angkot dorong angkotnya, penumpangnya ikut dorong dari belakang.",
+   "expr": "happy",
+   "sfx": []
+  },
+  {
+   "text": "Bapak-bapak dorong mobil, anaknya duduk di kap sambil dadah.",
+   "expr": "happy",
+   "sfx": []
+  },
+  {
+   "text": "Kucing oranye tidur di tengah jalan, nggak ada yang klakson.",
+   "expr": "normal",
+   "sfx": []
+  },
+  {
+   "text": "Gue berhenti sebentar, minum es teh, motor gue tetap diam.",
+   "expr": "thinking",
+   "sfx": []
+  },
+  {
+   "text": "Tiba-tiba terdengar bunyi kring kring dari ujung gang sana.",
+   "expr": "shocked",
+   "sfx": [
+    {
+     "atWord": "kring",
+     "sound": "kring"
+    }
+   ]
+  },
+  {
+   "text": "Pak Pos lewat naik sepeda tua, sepedanya jalan sendiri santai.",
+   "expr": "shocked",
+   "sfx": []
+  },
+  {
+   "text": "Semua warga berhenti dorong, menatap sepeda Pak Pos itu.",
+   "expr": "confused",
+   "sfx": []
+  },
+  {
+   "text": "Pak Pos dadah santai, bel sepedanya bunyi kring lagi.",
+   "expr": "normal",
+   "sfx": [
+    {
+     "atWord": "kring",
+     "sound": "kring"
+    }
+   ]
+  },
+  {
+   "text": "Besok gue harus cari tahu, kenapa cuma sepeda itu jalan.",
+   "expr": "thinking",
+   "sfx": []
+  }
+ ]
+}
