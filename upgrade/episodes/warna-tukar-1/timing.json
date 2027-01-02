@@ -1,0 +1,973 @@
+{
+ "title": "Langit Kota Gue Jadi Hijau! 😱🌈 (Bagian 1)",
+ "gapSeconds": 0.12,
+ "voiceDuration": 58.754,
+ "totalDuration": 60.674,
+ "wordCount": 159,
+ "wpmVoiceOnly": 162.4,
+ "wpmWithGaps": 157.2,
+ "sfx": [
+  {
+   "sound": "laugh_small",
+   "atWord": "haha",
+   "beat": 9,
+   "time": 29.329
+  },
+  {
+   "sound": "cat_meow",
+   "atWord": "meong",
+   "beat": 11,
+   "time": 36.007
+  }
+ ],
+ "beats": [
+  {
+   "index": 1,
+   "text": "Pagi ini gue keluar gang, langitnya hijau kayak daun pisang.",
+   "start": 0.0,
+   "end": 3.435,
+   "duration": 3.435,
+   "words": [
+    {
+     "word": "Pagi",
+     "start": 0.0,
+     "end": 0.373
+    },
+    {
+     "word": "ini",
+     "start": 0.373,
+     "end": 0.747
+    },
+    {
+     "word": "gue",
+     "start": 0.747,
+     "end": 0.933
+    },
+    {
+     "word": "keluar",
+     "start": 0.933,
+     "end": 1.307
+    },
+    {
+     "word": "gang,",
+     "start": 1.307,
+     "end": 1.494
+    },
+    {
+     "word": "langitnya",
+     "start": 1.494,
+     "end": 2.128
+    },
+    {
+     "word": "hijau",
+     "start": 2.128,
+     "end": 2.502
+    },
+    {
+     "word": "kayak",
+     "start": 2.502,
+     "end": 2.875
+    },
+    {
+     "word": "daun",
+     "start": 2.875,
+     "end": 3.062
+    },
+    {
+     "word": "pisang.",
+     "start": 3.062,
+     "end": 3.435
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Gue berhenti, daun pohon biru, aspalnya ungu terang banget.",
+   "start": 3.555,
+   "end": 7.12,
+   "duration": 3.564,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 3.555,
+     "end": 3.745
+    },
+    {
+     "word": "berhenti,",
+     "start": 3.745,
+     "end": 4.389
+    },
+    {
+     "word": "daun",
+     "start": 4.389,
+     "end": 4.579
+    },
+    {
+     "word": "pohon",
+     "start": 4.579,
+     "end": 4.958
+    },
+    {
+     "word": "biru,",
+     "start": 4.958,
+     "end": 5.337
+    },
+    {
+     "word": "aspalnya",
+     "start": 5.337,
+     "end": 5.982
+    },
+    {
+     "word": "ungu",
+     "start": 5.982,
+     "end": 6.361
+    },
+    {
+     "word": "terang",
+     "start": 6.361,
+     "end": 6.74
+    },
+    {
+     "word": "banget.",
+     "start": 6.74,
+     "end": 7.12
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Motor merah Pak RT lewat, warnanya kuning kayak pisang matang.",
+   "start": 7.24,
+   "end": 10.868,
+   "duration": 3.629,
+   "words": [
+    {
+     "word": "Motor",
+     "start": 7.24,
+     "end": 7.614
+    },
+    {
+     "word": "merah",
+     "start": 7.614,
+     "end": 7.988
+    },
+    {
+     "word": "Pak",
+     "start": 7.988,
+     "end": 8.175
+    },
+    {
+     "word": "RT",
+     "start": 8.175,
+     "end": 8.362
+    },
+    {
+     "word": "lewat,",
+     "start": 8.362,
+     "end": 8.736
+    },
+    {
+     "word": "warnanya",
+     "start": 8.736,
+     "end": 9.372
+    },
+    {
+     "word": "kuning",
+     "start": 9.372,
+     "end": 9.746
+    },
+    {
+     "word": "kayak",
+     "start": 9.746,
+     "end": 10.12
+    },
+    {
+     "word": "pisang",
+     "start": 10.12,
+     "end": 10.494
+    },
+    {
+     "word": "matang.",
+     "start": 10.494,
+     "end": 10.868
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Gue lihat hoodie gue, masih oranye, cuma gue yang normal.",
+   "start": 10.988,
+   "end": 13.875,
+   "duration": 2.887,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 10.988,
+     "end": 11.158
+    },
+    {
+     "word": "lihat",
+     "start": 11.158,
+     "end": 11.498
+    },
+    {
+     "word": "hoodie",
+     "start": 11.498,
+     "end": 11.837
+    },
+    {
+     "word": "gue,",
+     "start": 11.837,
+     "end": 12.007
+    },
+    {
+     "word": "masih",
+     "start": 12.007,
+     "end": 12.347
+    },
+    {
+     "word": "oranye,",
+     "start": 12.347,
+     "end": 12.856
+    },
+    {
+     "word": "cuma",
+     "start": 12.856,
+     "end": 13.196
+    },
+    {
+     "word": "gue",
+     "start": 13.196,
+     "end": 13.366
+    },
+    {
+     "word": "yang",
+     "start": 13.366,
+     "end": 13.536
+    },
+    {
+     "word": "normal.",
+     "start": 13.536,
+     "end": 13.875
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Warga keluar rumah, semua menatap langit sambil melongo bareng.",
+   "start": 13.995,
+   "end": 17.624,
+   "duration": 3.629,
+   "words": [
+    {
+     "word": "Warga",
+     "start": 13.995,
+     "end": 14.358
+    },
+    {
+     "word": "keluar",
+     "start": 14.358,
+     "end": 14.721
+    },
+    {
+     "word": "rumah,",
+     "start": 14.721,
+     "end": 15.084
+    },
+    {
+     "word": "semua",
+     "start": 15.084,
+     "end": 15.447
+    },
+    {
+     "word": "menatap",
+     "start": 15.447,
+     "end": 15.991
+    },
+    {
+     "word": "langit",
+     "start": 15.991,
+     "end": 16.354
+    },
+    {
+     "word": "sambil",
+     "start": 16.354,
+     "end": 16.717
+    },
+    {
+     "word": "melongo",
+     "start": 16.717,
+     "end": 17.261
+    },
+    {
+     "word": "bareng.",
+     "start": 17.261,
+     "end": 17.624
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Ibu warung teriak, nasi di etalase berubah pink semua.",
+   "start": 17.744,
+   "end": 21.115,
+   "duration": 3.371,
+   "words": [
+    {
+     "word": "Ibu",
+     "start": 17.744,
+     "end": 18.099
+    },
+    {
+     "word": "warung",
+     "start": 18.099,
+     "end": 18.454
+    },
+    {
+     "word": "teriak,",
+     "start": 18.454,
+     "end": 18.808
+    },
+    {
+     "word": "nasi",
+     "start": 18.808,
+     "end": 19.163
+    },
+    {
+     "word": "di",
+     "start": 19.163,
+     "end": 19.341
+    },
+    {
+     "word": "etalase",
+     "start": 19.341,
+     "end": 20.05
+    },
+    {
+     "word": "berubah",
+     "start": 20.05,
+     "end": 20.583
+    },
+    {
+     "word": "pink",
+     "start": 20.583,
+     "end": 20.76
+    },
+    {
+     "word": "semua.",
+     "start": 20.76,
+     "end": 21.115
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Gue pesan es teh, yang datang gelasnya biru menyala terang.",
+   "start": 21.235,
+   "end": 24.444,
+   "duration": 3.209,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 21.235,
+     "end": 21.409
+    },
+    {
+     "word": "pesan",
+     "start": 21.409,
+     "end": 21.758
+    },
+    {
+     "word": "es",
+     "start": 21.758,
+     "end": 21.932
+    },
+    {
+     "word": "teh,",
+     "start": 21.932,
+     "end": 22.107
+    },
+    {
+     "word": "yang",
+     "start": 22.107,
+     "end": 22.281
+    },
+    {
+     "word": "datang",
+     "start": 22.281,
+     "end": 22.63
+    },
+    {
+     "word": "gelasnya",
+     "start": 22.63,
+     "end": 23.223
+    },
+    {
+     "word": "biru",
+     "start": 23.223,
+     "end": 23.572
+    },
+    {
+     "word": "menyala",
+     "start": 23.572,
+     "end": 24.095
+    },
+    {
+     "word": "terang.",
+     "start": 24.095,
+     "end": 24.444
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Gue seruput pelan, rasanya tetap teh, warnanya saja ngaco.",
+   "start": 24.564,
+   "end": 28.032,
+   "duration": 3.468,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 24.564,
+     "end": 24.743
+    },
+    {
+     "word": "seruput",
+     "start": 24.743,
+     "end": 25.279
+    },
+    {
+     "word": "pelan,",
+     "start": 25.279,
+     "end": 25.637
+    },
+    {
+     "word": "rasanya",
+     "start": 25.637,
+     "end": 26.173
+    },
+    {
+     "word": "tetap",
+     "start": 26.173,
+     "end": 26.53
+    },
+    {
+     "word": "teh,",
+     "start": 26.53,
+     "end": 26.709
+    },
+    {
+     "word": "warnanya",
+     "start": 26.709,
+     "end": 27.317
+    },
+    {
+     "word": "saja",
+     "start": 27.317,
+     "end": 27.674
+    },
+    {
+     "word": "ngaco.",
+     "start": 27.674,
+     "end": 28.032
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Anak gang ketawa haha, giginya hijau kayak permen mint.",
+   "start": 28.152,
+   "end": 31.684,
+   "duration": 3.532,
+   "words": [
+    {
+     "word": "Anak",
+     "start": 28.152,
+     "end": 28.544
+    },
+    {
+     "word": "gang",
+     "start": 28.544,
+     "end": 28.74
+    },
+    {
+     "word": "ketawa",
+     "start": 28.74,
+     "end": 29.329
+    },
+    {
+     "word": "haha,",
+     "start": 29.329,
+     "end": 29.722
+    },
+    {
+     "word": "giginya",
+     "start": 29.722,
+     "end": 30.31
+    },
+    {
+     "word": "hijau",
+     "start": 30.31,
+     "end": 30.703
+    },
+    {
+     "word": "kayak",
+     "start": 30.703,
+     "end": 31.095
+    },
+    {
+     "word": "permen",
+     "start": 31.095,
+     "end": 31.488
+    },
+    {
+     "word": "mint.",
+     "start": 31.488,
+     "end": 31.684
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Kucing oranye lewat, bulunya ungu, ekornya pink terang.",
+   "start": 31.804,
+   "end": 35.239,
+   "duration": 3.435,
+   "words": [
+    {
+     "word": "Kucing",
+     "start": 31.804,
+     "end": 32.185
+    },
+    {
+     "word": "oranye",
+     "start": 32.185,
+     "end": 32.758
+    },
+    {
+     "word": "lewat,",
+     "start": 32.758,
+     "end": 33.14
+    },
+    {
+     "word": "bulunya",
+     "start": 33.14,
+     "end": 33.712
+    },
+    {
+     "word": "ungu,",
+     "start": 33.712,
+     "end": 34.094
+    },
+    {
+     "word": "ekornya",
+     "start": 34.094,
+     "end": 34.667
+    },
+    {
+     "word": "pink",
+     "start": 34.667,
+     "end": 34.857
+    },
+    {
+     "word": "terang.",
+     "start": 34.857,
+     "end": 35.239
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Kucing itu meong sekali, terus duduk kayak tidak terjadi apa-apa.",
+   "start": 35.359,
+   "end": 38.923,
+   "duration": 3.564,
+   "words": [
+    {
+     "word": "Kucing",
+     "start": 35.359,
+     "end": 35.683
+    },
+    {
+     "word": "itu",
+     "start": 35.683,
+     "end": 36.007
+    },
+    {
+     "word": "meong",
+     "start": 36.007,
+     "end": 36.169
+    },
+    {
+     "word": "sekali,",
+     "start": 36.169,
+     "end": 36.655
+    },
+    {
+     "word": "terus",
+     "start": 36.655,
+     "end": 36.979
+    },
+    {
+     "word": "duduk",
+     "start": 36.979,
+     "end": 37.303
+    },
+    {
+     "word": "kayak",
+     "start": 37.303,
+     "end": 37.627
+    },
+    {
+     "word": "tidak",
+     "start": 37.627,
+     "end": 37.951
+    },
+    {
+     "word": "terjadi",
+     "start": 37.951,
+     "end": 38.437
+    },
+    {
+     "word": "apa-apa.",
+     "start": 38.437,
+     "end": 38.923
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Pak RT datang bawa pengumuman, semua warna kota tertukar.",
+   "start": 39.043,
+   "end": 42.898,
+   "duration": 3.855,
+   "words": [
+    {
+     "word": "Pak",
+     "start": 39.043,
+     "end": 39.238
+    },
+    {
+     "word": "RT",
+     "start": 39.238,
+     "end": 39.433
+    },
+    {
+     "word": "datang",
+     "start": 39.433,
+     "end": 39.822
+    },
+    {
+     "word": "bawa",
+     "start": 39.822,
+     "end": 40.211
+    },
+    {
+     "word": "pengumuman,",
+     "start": 40.211,
+     "end": 41.068
+    },
+    {
+     "word": "semua",
+     "start": 41.068,
+     "end": 41.457
+    },
+    {
+     "word": "warna",
+     "start": 41.457,
+     "end": 41.847
+    },
+    {
+     "word": "kota",
+     "start": 41.847,
+     "end": 42.236
+    },
+    {
+     "word": "tertukar.",
+     "start": 42.236,
+     "end": 42.898
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Dia bilang jangan panik, tapi celananya berubah merah muda.",
+   "start": 43.018,
+   "end": 46.486,
+   "duration": 3.468,
+   "words": [
+    {
+     "word": "Dia",
+     "start": 43.018,
+     "end": 43.188
+    },
+    {
+     "word": "bilang",
+     "start": 43.188,
+     "end": 43.528
+    },
+    {
+     "word": "jangan",
+     "start": 43.528,
+     "end": 43.868
+    },
+    {
+     "word": "panik,",
+     "start": 43.868,
+     "end": 44.208
+    },
+    {
+     "word": "tapi",
+     "start": 44.208,
+     "end": 44.548
+    },
+    {
+     "word": "celananya",
+     "start": 44.548,
+     "end": 45.296
+    },
+    {
+     "word": "berubah",
+     "start": 45.296,
+     "end": 45.806
+    },
+    {
+     "word": "merah",
+     "start": 45.806,
+     "end": 46.146
+    },
+    {
+     "word": "muda.",
+     "start": 46.146,
+     "end": 46.486
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Gue tanya siapa yang menukar, semua warga cuma geleng kepala.",
+   "start": 46.606,
+   "end": 50.17,
+   "duration": 3.564,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 46.606,
+     "end": 46.784
+    },
+    {
+     "word": "tanya",
+     "start": 46.784,
+     "end": 47.14
+    },
+    {
+     "word": "siapa",
+     "start": 47.14,
+     "end": 47.497
+    },
+    {
+     "word": "yang",
+     "start": 47.497,
+     "end": 47.675
+    },
+    {
+     "word": "menukar,",
+     "start": 47.675,
+     "end": 48.209
+    },
+    {
+     "word": "semua",
+     "start": 48.209,
+     "end": 48.566
+    },
+    {
+     "word": "warga",
+     "start": 48.566,
+     "end": 48.922
+    },
+    {
+     "word": "cuma",
+     "start": 48.922,
+     "end": 49.279
+    },
+    {
+     "word": "geleng",
+     "start": 49.279,
+     "end": 49.635
+    },
+    {
+     "word": "kepala.",
+     "start": 49.635,
+     "end": 50.17
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Tiba-tiba tangan Ibu warung biru, merembet sampai ke lengannya.",
+   "start": 50.29,
+   "end": 53.79,
+   "duration": 3.5,
+   "words": [
+    {
+     "word": "Tiba-tiba",
+     "start": 50.29,
+     "end": 50.983
+    },
+    {
+     "word": "tangan",
+     "start": 50.983,
+     "end": 51.299
+    },
+    {
+     "word": "Ibu",
+     "start": 51.299,
+     "end": 51.614
+    },
+    {
+     "word": "warung",
+     "start": 51.614,
+     "end": 51.929
+    },
+    {
+     "word": "biru,",
+     "start": 51.929,
+     "end": 52.245
+    },
+    {
+     "word": "merembet",
+     "start": 52.245,
+     "end": 52.781
+    },
+    {
+     "word": "sampai",
+     "start": 52.781,
+     "end": 53.096
+    },
+    {
+     "word": "ke",
+     "start": 53.096,
+     "end": 53.254
+    },
+    {
+     "word": "lengannya.",
+     "start": 53.254,
+     "end": 53.79
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Warna itu jalan pelan, kayak cat basah kena matahari pagi.",
+   "start": 53.91,
+   "end": 57.474,
+   "duration": 3.564,
+   "words": [
+    {
+     "word": "Warna",
+     "start": 53.91,
+     "end": 54.243
+    },
+    {
+     "word": "itu",
+     "start": 54.243,
+     "end": 54.576
+    },
+    {
+     "word": "jalan",
+     "start": 54.576,
+     "end": 54.909
+    },
+    {
+     "word": "pelan,",
+     "start": 54.909,
+     "end": 55.242
+    },
+    {
+     "word": "kayak",
+     "start": 55.242,
+     "end": 55.575
+    },
+    {
+     "word": "cat",
+     "start": 55.575,
+     "end": 55.742
+    },
+    {
+     "word": "basah",
+     "start": 55.742,
+     "end": 56.075
+    },
+    {
+     "word": "kena",
+     "start": 56.075,
+     "end": 56.408
+    },
+    {
+     "word": "matahari",
+     "start": 56.408,
+     "end": 57.141
+    },
+    {
+     "word": "pagi.",
+     "start": 57.141,
+     "end": 57.474
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Gue mundur, kucing ungu itu menatap gue, terus senyum.",
+   "start": 57.594,
+   "end": 60.674,
+   "duration": 3.08,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 57.594,
+     "end": 57.775
+    },
+    {
+     "word": "mundur,",
+     "start": 57.775,
+     "end": 58.137
+    },
+    {
+     "word": "kucing",
+     "start": 58.137,
+     "end": 58.5
+    },
+    {
+     "word": "ungu",
+     "start": 58.5,
+     "end": 58.862
+    },
+    {
+     "word": "itu",
+     "start": 58.862,
+     "end": 59.225
+    },
+    {
+     "word": "menatap",
+     "start": 59.225,
+     "end": 59.768
+    },
+    {
+     "word": "gue,",
+     "start": 59.768,
+     "end": 59.949
+    },
+    {
+     "word": "terus",
+     "start": 59.949,
+     "end": 60.312
+    },
+    {
+     "word": "senyum.",
+     "start": 60.312,
+     "end": 60.674
+    }
+   ]
+  }
+ ]
+}
