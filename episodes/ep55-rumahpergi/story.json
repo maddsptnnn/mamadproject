@@ -1,0 +1,535 @@
+{
+ "title": "Rumah Gue Pergi Sendiri! (Bagian 1)",
+ "format": "vertical",
+ "fps": 30,
+ "captions": false,
+ "mode": "narrator",
+ "render": {
+  "preset": "cpu-vivid"
+ },
+ "voice": {
+  "provider": "import",
+  "language": "id-ID",
+  "align": "none",
+  "paceWpm": [
+   150,
+   165
+  ]
+ },
+ "music": "audio/lofi-beat-loop.mp3",
+ "musicVolume": 0.11,
+ "sound": {
+  "bed": "city",
+  "music": -15
+ },
+ "keys": [
+  "rumah",
+  "kasur",
+  "keset",
+  "sepeda",
+  "bakso",
+  "kunci",
+  "gerbang",
+  "peta"
+ ],
+ "caption": {
+  "words": 1,
+  "y": 0.7
+ },
+ "places": [
+  {
+   "name": "kamar di tengah jalan kota pagi, halaman kosong, warung Bu Tini, pasar tukang kunci, gerbang kota dan interior peta bercahaya",
+   "lines": [
+    "1-23"
+   ],
+   "build": "hand",
+   "models": [],
+   "why": "rumah berkaki kayu pergi sendiri, Visual QC dan referensi zaylento"
+  }
+ ],
+ "beats": [
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "bangun"
+    },
+    {
+     "label": "a2",
+     "word": "jalan"
+    }
+   ],
+   "line": "Pagi ini gue bangun di kasur di tengah jalan.",
+   "scene": "rumahpergi",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "jalan"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Motor"
+    },
+    {
+     "label": "a2",
+     "word": "jendela"
+    }
+   ],
+   "line": "Motor dan angkot lewat di luar jendela.",
+   "scene": "rumahpergi",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "car_horn",
+     "at": "angkot"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "jalan"
+    },
+    {
+     "label": "a2",
+     "word": "pamit"
+    }
+   ],
+   "line": "Rumah gue jalan sendiri semalam tanpa pamit.",
+   "scene": "rumahpergi",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "jalan"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Kaki-kaki"
+    },
+    {
+     "label": "a2",
+     "word": "fondasinya"
+    }
+   ],
+   "line": "Kaki-kaki kayu tumbuh di bawah fondasinya.",
+   "scene": "rumahpergi",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "tumbuh"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "kosong"
+    },
+    {
+     "label": "a2",
+     "word": "keset"
+    }
+   ],
+   "line": "Halamannya kosong, cuma keset yang tertinggal.",
+   "scene": "rumahpergi",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "keset"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "keset"
+    },
+    {
+     "label": "a2",
+     "word": "pergi"
+    }
+   ],
+   "line": "Di keset tertulis: pergi dulu, ya.",
+   "scene": "rumahpergi",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "click",
+     "at": "tertulis"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "lompat"
+    },
+    {
+     "label": "a2",
+     "word": "piyama"
+    }
+   ],
+   "line": "Gue lompat keluar pakai piyama dan sandal.",
+   "scene": "rumahpergi",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "lompat"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "melangkah"
+    },
+    {
+     "label": "a2",
+     "word": "gang"
+    }
+   ],
+   "line": "Rumah gue melangkah pelan ke ujung gang.",
+   "scene": "rumahpergi",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "melangkah"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "kejar"
+    },
+    {
+     "label": "a2",
+     "word": "teriak"
+    }
+   ],
+   "line": "Gue kejar pakai sepeda, teriak: tunggu, rumah!",
+   "scene": "rumahpergi",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "kejar"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "melambai"
+    },
+    {
+     "label": "a2",
+     "word": "biasa"
+    }
+   ],
+   "line": "Warga melambai santai, seolah ini biasa saja.",
+   "scene": "rumahpergi",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "group_laugh",
+     "at": "melambai"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "berhenti"
+    },
+    {
+     "label": "a2",
+     "word": "warung"
+    }
+   ],
+   "line": "Rumah gue berhenti di warung Bu Tini.",
+   "scene": "rumahpergi",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "berhenti"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "mampir"
+    },
+    {
+     "label": "a2",
+     "word": "bakso"
+    }
+   ],
+   "line": "Dia mampir cuma buat sarapan bakso raksasa.",
+   "scene": "rumahpergi",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "bakso"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menunduk"
+    },
+    {
+     "label": "a2",
+     "word": "mengunyah"
+    }
+   ],
+   "line": "Atapnya menunduk, jendelanya mengunyah bakso pelan-pelan.",
+   "scene": "rumahpergi",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "bite_crunch",
+     "at": "mengunyah"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "bilang"
+    },
+    {
+     "label": "a2",
+     "word": "lapar"
+    }
+   ],
+   "line": "Bu Tini bilang: rumahmu lapar, Mad.",
+   "scene": "rumahpergi",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "lapar"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "sarapan"
+    },
+    {
+     "label": "a2",
+     "word": "pasar"
+    }
+   ],
+   "line": "Habis sarapan, dia jalan lagi ke pasar.",
+   "scene": "rumahpergi",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "jalan"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "mengantre"
+    },
+    {
+     "label": "a2",
+     "word": "kunci"
+    }
+   ],
+   "line": "Di pasar, dia mengantre di tukang kunci.",
+   "scene": "rumahpergi",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "click",
+     "at": "mengantre"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "mengukur"
+    },
+    {
+     "label": "a2",
+     "word": "mengangguk"
+    }
+   ],
+   "line": "Tukang kunci mengukur pintunya, mengangguk serius.",
+   "scene": "rumahpergi",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "click",
+     "at": "mengukur"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "jendelanya"
+    },
+    {
+     "label": "a2",
+     "word": "berkedip"
+    }
+   ],
+   "line": "Tiba-tiba jendelanya berkedip ke arah gue.",
+   "scene": "rumahpergi",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "berkedip"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "berhenti"
+    },
+    {
+     "label": "a2",
+     "word": "napas"
+    }
+   ],
+   "line": "Gue berhenti mengayuh, napas tinggal setengah.",
+   "scene": "rumahpergi",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "berhenti"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "berhenti"
+    },
+    {
+     "label": "a2",
+     "word": "gerbang"
+    }
+   ],
+   "line": "Dia berhenti di gerbang kota besar.",
+   "scene": "rumahpergi",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "berhenti"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "terbuka"
+    },
+    {
+     "label": "a2",
+     "word": "gelap"
+    }
+   ],
+   "line": "Pintunya terbuka sendiri, dalamnya gelap sunyi.",
+   "scene": "rumahpergi",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "terbuka"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menyala"
+    },
+    {
+     "label": "a2",
+     "word": "menunjuk"
+    }
+   ],
+   "line": "Peta kota menyala, semua rumah ditandai, talangnya menunjuk titik jauh.",
+   "scene": "rumahpergi",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "menyala"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "kabur"
+    },
+    {
+     "label": "a2",
+     "word": "ngajak"
+    }
+   ],
+   "line": "Ternyata rumah gue nggak kabur, dia ngajak gue ke suatu tempat.",
+   "scene": "rumahpergi",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "ngajak"
+    }
+   ]
+  }
+ ]
+}
