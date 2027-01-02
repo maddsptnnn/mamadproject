@@ -1,0 +1,527 @@
+{
+ "title": "Rumah Gue Pulang Bawa Kejutan! (Bagian 3)",
+ "format": "vertical",
+ "fps": 30,
+ "captions": false,
+ "mode": "narrator",
+ "render": {
+  "preset": "cpu-vivid"
+ },
+ "voice": {
+  "provider": "import",
+  "language": "id-ID",
+  "align": "none",
+  "paceWpm": [
+   150,
+   165
+  ]
+ },
+ "music": "audio/lofi-beat-loop.mp3",
+ "musicVolume": 0.11,
+ "sound": {
+  "bed": "city",
+  "music": -15
+ },
+ "keys": [
+  "pohon",
+  "rumah",
+  "reuni",
+  "biji",
+  "kucing",
+  "sewa"
+ ],
+ "caption": {
+  "words": 1,
+  "y": 0.7
+ },
+ "places": [
+  {
+   "name": "lapangan pohon raksasa lingkaran rumah berkaki, jalan pulang sore, kamar malam, halaman pagi",
+   "lines": [
+    "1-23"
+   ],
+   "build": "hand",
+   "models": [],
+   "why": "reuni rumah pohon pertama, Visual QC dan referensi zaylento"
+  }
+ ],
+ "beats": [
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Ketukan"
+    },
+    {
+     "label": "a2",
+     "word": "pohon"
+    }
+   ],
+   "line": "Ketukan dari dalam pohon makin keras.",
+   "scene": "rumahpergi3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "Ketukan"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "berhenti"
+    },
+    {
+     "label": "a2",
+     "word": "menunduk"
+    }
+   ],
+   "line": "Semua rumah berhenti, atapnya menunduk pelan.",
+   "scene": "rumahpergi3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "menunduk"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Pohon"
+    },
+    {
+     "label": "a2",
+     "word": "pertama"
+    }
+   ],
+   "line": "Pohon raksasa itu rumah pertama kota kami.",
+   "scene": "rumahpergi3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "pertama"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "tumbuh"
+    },
+    {
+     "label": "a2",
+     "word": "bijinya"
+    }
+   ],
+   "line": "Dulu semua rumah tumbuh dari bijinya.",
+   "scene": "rumahpergi3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "bijinya"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "setahun"
+    },
+    {
+     "label": "a2",
+     "word": "reuni"
+    }
+   ],
+   "line": "Sekali setahun mereka pulang untuk reuni.",
+   "scene": "rumahpergi3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "group_laugh",
+     "at": "reuni"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Jendela"
+    },
+    {
+     "label": "a2",
+     "word": "berkedip"
+    }
+   ],
+   "line": "Jendela mereka berkedip seperti lagi ngobrol.",
+   "scene": "rumahpergi3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "click",
+     "at": "berkedip"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "kecil"
+    },
+    {
+     "label": "a2",
+     "word": "dipeluk"
+    }
+   ],
+   "line": "Rumah kecil dipeluk rumah besar sebelahnya.",
+   "scene": "rumahpergi3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "dipeluk"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "condong"
+    },
+    {
+     "label": "a2",
+     "word": "menyapa"
+    }
+   ],
+   "line": "Dinding mereka condong, saling menyapa hangat.",
+   "scene": "rumahpergi3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "menyapa"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menjatuhkan"
+    },
+    {
+     "label": "a2",
+     "word": "biji"
+    }
+   ],
+   "line": "Pohon menjatuhkan biji bercahaya tiap halaman.",
+   "scene": "rumahpergi3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "biji"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "halaman"
+    },
+    {
+     "label": "a2",
+     "word": "berdenyut"
+    }
+   ],
+   "line": "Biji halaman gue berdenyut seperti jantung.",
+   "scene": "rumahpergi3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "berdenyut"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "paling"
+    },
+    {
+     "label": "a2",
+     "word": "pulang"
+    }
+   ],
+   "line": "Rumah gue paling lama tidak pernah pulang reuni.",
+   "scene": "rumahpergi3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "pulang"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "mengajak"
+    },
+    {
+     "label": "a2",
+     "word": "sekalian"
+    }
+   ],
+   "line": "Makanya kali ini dia mengajak gue sekalian jalan.",
+   "scene": "rumahpergi3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "mengajak"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "duduk"
+    },
+    {
+     "label": "a2",
+     "word": "mendengar"
+    }
+   ],
+   "line": "Gue duduk di atapnya, ikut mendengar cerita mereka.",
+   "scene": "rumahpergi3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "duduk"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Sore"
+    },
+    {
+     "label": "a2",
+     "word": "pulang"
+    }
+   ],
+   "line": "Sore harinya, rombongan rumah mulai jalan pulang bersama.",
+   "scene": "rumahpergi3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "pulang"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "melambai"
+    },
+    {
+     "label": "a2",
+     "word": "tertawa-tawa"
+    }
+   ],
+   "line": "Warga melambai dari atap sambil tertawa-tawa riang.",
+   "scene": "rumahpergi3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "group_laugh",
+     "at": "tertawa-tawa"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Kaki-kaki"
+    },
+    {
+     "label": "a2",
+     "word": "mengetuk"
+    }
+   ],
+   "line": "Kaki-kaki kayu mereka mengetuk jalan seperti drum.",
+   "scene": "rumahpergi3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "mengetuk"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "magrib"
+    },
+    {
+     "label": "a2",
+     "word": "utuh"
+    }
+   ],
+   "line": "Sebelum magrib, kota kami kembali utuh seperti semula.",
+   "scene": "rumahpergi3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "utuh"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "berhenti"
+    },
+    {
+     "label": "a2",
+     "word": "tempatnya"
+    }
+   ],
+   "line": "Rumah gue berhenti persis di tempatnya yang lama.",
+   "scene": "rumahpergi3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "berhenti"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "tidur"
+    },
+    {
+     "label": "a2",
+     "word": "nyenyak"
+    }
+   ],
+   "line": "Malamnya gue tidur nyenyak, tanpa mimpi aneh.",
+   "scene": "rumahpergi3",
+   "style": "town"
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Paginya"
+    },
+    {
+     "label": "a2",
+     "word": "mungil"
+    }
+   ],
+   "line": "Paginya, di halaman gue tumbuh rumah mungil.",
+   "scene": "rumahpergi3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "mungil"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "seukuran"
+    },
+    {
+     "label": "a2",
+     "word": "terbuka"
+    }
+   ],
+   "line": "Rumah itu seukuran kucing, pintunya terbuka sendiri.",
+   "scene": "rumahpergi3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "terbuka"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Kucing"
+    },
+    {
+     "label": "a2",
+     "word": "masuk"
+    }
+   ],
+   "line": "Kucing oranye sudah pindah masuk ke dalamnya.",
+   "scene": "rumahpergi3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "cat_meow",
+     "at": "Kucing"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menagih"
+    },
+    {
+     "label": "a2",
+     "word": "sewa"
+    }
+   ],
+   "line": "Sekarang dia menagih uang sewa ke gue.",
+   "scene": "rumahpergi3",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "click",
+     "at": "sewa"
+    }
+   ]
+  }
+ ]
+}
