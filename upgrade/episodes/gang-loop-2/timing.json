@@ -1,0 +1,980 @@
+{
+ "title": "Tanda Kapurnya Nambah Sendiri! 😱✖️ (Bagian 2)",
+ "gapSeconds": 0.12,
+ "voiceDuration": 61.033,
+ "totalDuration": 63.072,
+ "wordCount": 155,
+ "wpmVoiceOnly": 152.4,
+ "wpmWithGaps": 147.4,
+ "beats": [
+  {
+   "index": 1,
+   "text": "Sore ini tanda kapur gue bertambah sendiri.",
+   "start": 0.0,
+   "end": 2.902,
+   "duration": 2.902,
+   "words": [
+    {
+     "word": "Sore",
+     "start": 0.0,
+     "end": 0.387
+    },
+    {
+     "word": "ini",
+     "start": 0.387,
+     "end": 0.774
+    },
+    {
+     "word": "tanda",
+     "start": 0.774,
+     "end": 1.161
+    },
+    {
+     "word": "kapur",
+     "start": 1.161,
+     "end": 1.548
+    },
+    {
+     "word": "gue",
+     "start": 1.548,
+     "end": 1.741
+    },
+    {
+     "word": "bertambah",
+     "start": 1.741,
+     "end": 2.321
+    },
+    {
+     "word": "sendiri.",
+     "start": 2.321,
+     "end": 2.902
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Kemarin cuma satu silang, sekarang empat silang berjejer.",
+   "start": 3.022,
+   "end": 6.689,
+   "duration": 3.667,
+   "words": [
+    {
+     "word": "Kemarin",
+     "start": 3.022,
+     "end": 3.601
+    },
+    {
+     "word": "cuma",
+     "start": 3.601,
+     "end": 3.987
+    },
+    {
+     "word": "satu",
+     "start": 3.987,
+     "end": 4.373
+    },
+    {
+     "word": "silang,",
+     "start": 4.373,
+     "end": 4.759
+    },
+    {
+     "word": "sekarang",
+     "start": 4.759,
+     "end": 5.338
+    },
+    {
+     "word": "empat",
+     "start": 5.338,
+     "end": 5.724
+    },
+    {
+     "word": "silang",
+     "start": 5.724,
+     "end": 6.11
+    },
+    {
+     "word": "berjejer.",
+     "start": 6.11,
+     "end": 6.689
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Gue tidak menggambar sisanya, tangan gue masih bersih.",
+   "start": 6.809,
+   "end": 9.537,
+   "duration": 2.728,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 6.809,
+     "end": 6.979
+    },
+    {
+     "word": "tidak",
+     "start": 6.979,
+     "end": 7.32
+    },
+    {
+     "word": "menggambar",
+     "start": 7.32,
+     "end": 7.832
+    },
+    {
+     "word": "sisanya,",
+     "start": 7.832,
+     "end": 8.343
+    },
+    {
+     "word": "tangan",
+     "start": 8.343,
+     "end": 8.684
+    },
+    {
+     "word": "gue",
+     "start": 8.684,
+     "end": 8.855
+    },
+    {
+     "word": "masih",
+     "start": 8.855,
+     "end": 9.196
+    },
+    {
+     "word": "bersih.",
+     "start": 9.196,
+     "end": 9.537
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Ibu-ibu bawa tas belanja lewat, muncul lagi dari belakang.",
+   "start": 9.657,
+   "end": 13.185,
+   "duration": 3.528,
+   "words": [
+    {
+     "word": "Ibu-ibu",
+     "start": 9.657,
+     "end": 10.329
+    },
+    {
+     "word": "bawa",
+     "start": 10.329,
+     "end": 10.665
+    },
+    {
+     "word": "tas",
+     "start": 10.665,
+     "end": 10.833
+    },
+    {
+     "word": "belanja",
+     "start": 10.833,
+     "end": 11.337
+    },
+    {
+     "word": "lewat,",
+     "start": 11.337,
+     "end": 11.673
+    },
+    {
+     "word": "muncul",
+     "start": 11.673,
+     "end": 12.009
+    },
+    {
+     "word": "lagi",
+     "start": 12.009,
+     "end": 12.345
+    },
+    {
+     "word": "dari",
+     "start": 12.345,
+     "end": 12.681
+    },
+    {
+     "word": "belakang.",
+     "start": 12.681,
+     "end": 13.185
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Penjual bakso dorong gerobak, bunyi ting ting, tetap balik.",
+   "start": 13.305,
+   "end": 17.111,
+   "duration": 3.806,
+   "words": [
+    {
+     "word": "Penjual",
+     "start": 13.305,
+     "end": 13.752
+    },
+    {
+     "word": "bakso",
+     "start": 13.752,
+     "end": 14.2
+    },
+    {
+     "word": "dorong",
+     "start": 14.2,
+     "end": 14.648
+    },
+    {
+     "word": "gerobak,",
+     "start": 14.648,
+     "end": 15.32
+    },
+    {
+     "word": "bunyi",
+     "start": 15.32,
+     "end": 15.767
+    },
+    {
+     "word": "ting",
+     "start": 15.767,
+     "end": 15.991
+    },
+    {
+     "word": "ting,",
+     "start": 15.991,
+     "end": 16.215
+    },
+    {
+     "word": "tetap",
+     "start": 16.215,
+     "end": 16.663
+    },
+    {
+     "word": "balik.",
+     "start": 16.663,
+     "end": 17.111
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Satpam niup peluit prit, dia sudah muter lima kali.",
+   "start": 17.231,
+   "end": 20.724,
+   "duration": 3.493,
+   "words": [
+    {
+     "word": "Satpam",
+     "start": 17.231,
+     "end": 17.696
+    },
+    {
+     "word": "niup",
+     "start": 17.696,
+     "end": 17.929
+    },
+    {
+     "word": "peluit",
+     "start": 17.929,
+     "end": 18.395
+    },
+    {
+     "word": "prit,",
+     "start": 18.395,
+     "end": 18.628
+    },
+    {
+     "word": "dia",
+     "start": 18.628,
+     "end": 18.861
+    },
+    {
+     "word": "sudah",
+     "start": 18.861,
+     "end": 19.327
+    },
+    {
+     "word": "muter",
+     "start": 19.327,
+     "end": 19.792
+    },
+    {
+     "word": "lima",
+     "start": 19.792,
+     "end": 20.258
+    },
+    {
+     "word": "kali.",
+     "start": 20.258,
+     "end": 20.724
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Jadi bukan cuma gue, satu gang ini muter-muter.",
+   "start": 20.844,
+   "end": 23.78,
+   "duration": 2.937,
+   "words": [
+    {
+     "word": "Jadi",
+     "start": 20.844,
+     "end": 21.211
+    },
+    {
+     "word": "bukan",
+     "start": 21.211,
+     "end": 21.578
+    },
+    {
+     "word": "cuma",
+     "start": 21.578,
+     "end": 21.945
+    },
+    {
+     "word": "gue,",
+     "start": 21.945,
+     "end": 22.129
+    },
+    {
+     "word": "satu",
+     "start": 22.129,
+     "end": 22.496
+    },
+    {
+     "word": "gang",
+     "start": 22.496,
+     "end": 22.679
+    },
+    {
+     "word": "ini",
+     "start": 22.679,
+     "end": 23.046
+    },
+    {
+     "word": "muter-muter.",
+     "start": 23.046,
+     "end": 23.78
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Gue coba jalan mundur pelan-pelan, mata menatap warung.",
+   "start": 23.9,
+   "end": 27.533,
+   "duration": 3.632,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 23.9,
+     "end": 24.102
+    },
+    {
+     "word": "coba",
+     "start": 24.102,
+     "end": 24.506
+    },
+    {
+     "word": "jalan",
+     "start": 24.506,
+     "end": 24.909
+    },
+    {
+     "word": "mundur",
+     "start": 24.909,
+     "end": 25.313
+    },
+    {
+     "word": "pelan-pelan,",
+     "start": 25.313,
+     "end": 26.12
+    },
+    {
+     "word": "mata",
+     "start": 26.12,
+     "end": 26.524
+    },
+    {
+     "word": "menatap",
+     "start": 26.524,
+     "end": 27.129
+    },
+    {
+     "word": "warung.",
+     "start": 27.129,
+     "end": 27.533
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Jalan mundur pun ujungnya warung, ibu warung hafal pesanan gue.",
+   "start": 27.653,
+   "end": 31.528,
+   "duration": 3.876,
+   "words": [
+    {
+     "word": "Jalan",
+     "start": 27.653,
+     "end": 28.04
+    },
+    {
+     "word": "mundur",
+     "start": 28.04,
+     "end": 28.428
+    },
+    {
+     "word": "pun",
+     "start": 28.428,
+     "end": 28.622
+    },
+    {
+     "word": "ujungnya",
+     "start": 28.622,
+     "end": 29.203
+    },
+    {
+     "word": "warung,",
+     "start": 29.203,
+     "end": 29.59
+    },
+    {
+     "word": "ibu",
+     "start": 29.59,
+     "end": 29.978
+    },
+    {
+     "word": "warung",
+     "start": 29.978,
+     "end": 30.366
+    },
+    {
+     "word": "hafal",
+     "start": 30.366,
+     "end": 30.753
+    },
+    {
+     "word": "pesanan",
+     "start": 30.753,
+     "end": 31.335
+    },
+    {
+     "word": "gue.",
+     "start": 31.335,
+     "end": 31.528
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Gue belok berlawanan arah papan, masuk gang sebelah jemuran.",
+   "start": 31.648,
+   "end": 35.176,
+   "duration": 3.528,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 31.648,
+     "end": 31.825
+    },
+    {
+     "word": "belok",
+     "start": 31.825,
+     "end": 32.178
+    },
+    {
+     "word": "berlawanan",
+     "start": 32.178,
+     "end": 32.883
+    },
+    {
+     "word": "arah",
+     "start": 32.883,
+     "end": 33.236
+    },
+    {
+     "word": "papan,",
+     "start": 33.236,
+     "end": 33.589
+    },
+    {
+     "word": "masuk",
+     "start": 33.589,
+     "end": 33.941
+    },
+    {
+     "word": "gang",
+     "start": 33.941,
+     "end": 34.118
+    },
+    {
+     "word": "sebelah",
+     "start": 34.118,
+     "end": 34.647
+    },
+    {
+     "word": "jemuran.",
+     "start": 34.647,
+     "end": 35.176
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Gang kecil itu gelap, kucing oranye meong dari atas tembok.",
+   "start": 35.296,
+   "end": 39.346,
+   "duration": 4.05,
+   "words": [
+    {
+     "word": "Gang",
+     "start": 35.296,
+     "end": 35.509
+    },
+    {
+     "word": "kecil",
+     "start": 35.509,
+     "end": 35.936
+    },
+    {
+     "word": "itu",
+     "start": 35.936,
+     "end": 36.362
+    },
+    {
+     "word": "gelap,",
+     "start": 36.362,
+     "end": 36.788
+    },
+    {
+     "word": "kucing",
+     "start": 36.788,
+     "end": 37.214
+    },
+    {
+     "word": "oranye",
+     "start": 37.214,
+     "end": 37.854
+    },
+    {
+     "word": "meong",
+     "start": 37.854,
+     "end": 38.067
+    },
+    {
+     "word": "dari",
+     "start": 38.067,
+     "end": 38.493
+    },
+    {
+     "word": "atas",
+     "start": 38.493,
+     "end": 38.92
+    },
+    {
+     "word": "tembok.",
+     "start": 38.92,
+     "end": 39.346
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Gue keluar gang kecil, warungnya muncul sisi satunya.",
+   "start": 39.466,
+   "end": 42.437,
+   "duration": 2.971,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 39.466,
+     "end": 39.652
+    },
+    {
+     "word": "keluar",
+     "start": 39.652,
+     "end": 40.023
+    },
+    {
+     "word": "gang",
+     "start": 40.023,
+     "end": 40.209
+    },
+    {
+     "word": "kecil,",
+     "start": 40.209,
+     "end": 40.58
+    },
+    {
+     "word": "warungnya",
+     "start": 40.58,
+     "end": 41.137
+    },
+    {
+     "word": "muncul",
+     "start": 41.137,
+     "end": 41.509
+    },
+    {
+     "word": "sisi",
+     "start": 41.509,
+     "end": 41.88
+    },
+    {
+     "word": "satunya.",
+     "start": 41.88,
+     "end": 42.437
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Kapur di kantong gue bunyi pop, patah jadi dua.",
+   "start": 42.557,
+   "end": 45.529,
+   "duration": 2.971,
+   "words": [
+    {
+     "word": "Kapur",
+     "start": 42.557,
+     "end": 42.982
+    },
+    {
+     "word": "di",
+     "start": 42.982,
+     "end": 43.194
+    },
+    {
+     "word": "kantong",
+     "start": 43.194,
+     "end": 43.618
+    },
+    {
+     "word": "gue",
+     "start": 43.618,
+     "end": 43.831
+    },
+    {
+     "word": "bunyi",
+     "start": 43.831,
+     "end": 44.255
+    },
+    {
+     "word": "pop,",
+     "start": 44.255,
+     "end": 44.467
+    },
+    {
+     "word": "patah",
+     "start": 44.467,
+     "end": 44.892
+    },
+    {
+     "word": "jadi",
+     "start": 44.892,
+     "end": 45.316
+    },
+    {
+     "word": "dua.",
+     "start": 45.316,
+     "end": 45.529
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Gue gambar silang kelima, besar-besar, biar gangnya tahu.",
+   "start": 45.649,
+   "end": 49.072,
+   "duration": 3.424,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 45.649,
+     "end": 45.85
+    },
+    {
+     "word": "gambar",
+     "start": 45.85,
+     "end": 46.253
+    },
+    {
+     "word": "silang",
+     "start": 46.253,
+     "end": 46.656
+    },
+    {
+     "word": "kelima,",
+     "start": 46.656,
+     "end": 47.26
+    },
+    {
+     "word": "besar-besar,",
+     "start": 47.26,
+     "end": 48.065
+    },
+    {
+     "word": "biar",
+     "start": 48.065,
+     "end": 48.267
+    },
+    {
+     "word": "gangnya",
+     "start": 48.267,
+     "end": 48.669
+    },
+    {
+     "word": "tahu.",
+     "start": 48.669,
+     "end": 49.072
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Warga mulai duduk di warung, capek muter, pesan es teh.",
+   "start": 49.192,
+   "end": 52.859,
+   "duration": 3.667,
+   "words": [
+    {
+     "word": "Warga",
+     "start": 49.192,
+     "end": 49.624
+    },
+    {
+     "word": "mulai",
+     "start": 49.624,
+     "end": 50.055
+    },
+    {
+     "word": "duduk",
+     "start": 50.055,
+     "end": 50.486
+    },
+    {
+     "word": "di",
+     "start": 50.486,
+     "end": 50.702
+    },
+    {
+     "word": "warung,",
+     "start": 50.702,
+     "end": 51.133
+    },
+    {
+     "word": "capek",
+     "start": 51.133,
+     "end": 51.565
+    },
+    {
+     "word": "muter,",
+     "start": 51.565,
+     "end": 51.996
+    },
+    {
+     "word": "pesan",
+     "start": 51.996,
+     "end": 52.428
+    },
+    {
+     "word": "es",
+     "start": 52.428,
+     "end": 52.643
+    },
+    {
+     "word": "teh.",
+     "start": 52.643,
+     "end": 52.859
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Ibu warung ketawa haha, warungnya ramai tanpa promosi.",
+   "start": 52.979,
+   "end": 56.577,
+   "duration": 3.597,
+   "words": [
+    {
+     "word": "Ibu",
+     "start": 52.979,
+     "end": 53.358
+    },
+    {
+     "word": "warung",
+     "start": 53.358,
+     "end": 53.736
+    },
+    {
+     "word": "ketawa",
+     "start": 53.736,
+     "end": 54.305
+    },
+    {
+     "word": "haha,",
+     "start": 54.305,
+     "end": 54.683
+    },
+    {
+     "word": "warungnya",
+     "start": 54.683,
+     "end": 55.251
+    },
+    {
+     "word": "ramai",
+     "start": 55.251,
+     "end": 55.63
+    },
+    {
+     "word": "tanpa",
+     "start": 55.63,
+     "end": 56.009
+    },
+    {
+     "word": "promosi.",
+     "start": 56.009,
+     "end": 56.577
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Gue sembunyi di balik gerobak, mengintai papan arah semalaman.",
+   "start": 56.697,
+   "end": 60.016,
+   "duration": 3.319,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 56.697,
+     "end": 56.855
+    },
+    {
+     "word": "sembunyi",
+     "start": 56.855,
+     "end": 57.329
+    },
+    {
+     "word": "di",
+     "start": 57.329,
+     "end": 57.487
+    },
+    {
+     "word": "balik",
+     "start": 57.487,
+     "end": 57.803
+    },
+    {
+     "word": "gerobak,",
+     "start": 57.803,
+     "end": 58.277
+    },
+    {
+     "word": "mengintai",
+     "start": 58.277,
+     "end": 58.751
+    },
+    {
+     "word": "papan",
+     "start": 58.751,
+     "end": 59.067
+    },
+    {
+     "word": "arah",
+     "start": 59.067,
+     "end": 59.384
+    },
+    {
+     "word": "semalaman.",
+     "start": 59.384,
+     "end": 60.016
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "text": "Besok pagi, yang memutar gang ini bakal ketahuan.",
+   "start": 60.136,
+   "end": 63.072,
+   "duration": 2.937,
+   "words": [
+    {
+     "word": "Besok",
+     "start": 60.136,
+     "end": 60.503
+    },
+    {
+     "word": "pagi,",
+     "start": 60.503,
+     "end": 60.87
+    },
+    {
+     "word": "yang",
+     "start": 60.87,
+     "end": 61.053
+    },
+    {
+     "word": "memutar",
+     "start": 61.053,
+     "end": 61.604
+    },
+    {
+     "word": "gang",
+     "start": 61.604,
+     "end": 61.788
+    },
+    {
+     "word": "ini",
+     "start": 61.788,
+     "end": 62.155
+    },
+    {
+     "word": "bakal",
+     "start": 62.155,
+     "end": 62.522
+    },
+    {
+     "word": "ketahuan.",
+     "start": 62.522,
+     "end": 63.072
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "sound": "ting",
+   "atWord": "ting",
+   "beat": 5,
+   "time": 15.767
+  },
+  {
+   "sound": "police_whistle",
+   "atWord": "prit",
+   "beat": 6,
+   "time": 18.395
+  },
+  {
+   "sound": "cat_meow",
+   "atWord": "meong",
+   "beat": 11,
+   "time": 37.854
+  },
+  {
+   "sound": "pop",
+   "atWord": "pop",
+   "beat": 13,
+   "time": 44.255
+  },
+  {
+   "sound": "laugh_small",
+   "atWord": "haha",
+   "beat": 16,
+   "time": 54.305
+  }
+ ]
+}
