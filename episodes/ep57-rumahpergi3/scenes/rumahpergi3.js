@@ -398,10 +398,10 @@ export default {
       wide(1)
     }else if(k===4){lap(S.s4); circle(0.08); put(S.confetti,0,0,4.5)
       put(S.rumahGue,0,0,-0.5,0,1.02); S.rumahGue.rotation.x=0.08
-      show(S.mamad,-5.6,0,7.4,16,F(n,['smile','happy','laugh'])); wave(S.mamad,14)
-      show(S.tini,-2.2,0,5.6,10,F(n,['happy','laugh','happy'])); clap(S.tini,8)
-      show(S.budi,2.6,0,7.4,-12,F(n,['happy','smile','happy'])); wave(S.budi,-10)
-      show(S.sinta,6.2,0,5.6,-16,F(n,['smile','happy','laugh'])); wave(S.sinta,-14)
+      show(S.mamad,-6.0,0,7.4,16,F(n,['smile','happy','laugh'])); wave(S.mamad,14)
+      show(S.tini,-1.8,0,5.6,10,F(n,['happy','laugh','happy'])); clap(S.tini,8)
+      show(S.budi,2.4,0,7.4,-12,F(n,['happy','smile','happy'])); wave(S.budi,-10)
+      show(S.sinta,6.4,0,5.6,-16,F(n,['smile','happy','laugh'])); wave(S.sinta,-14)
       wide(-1)
     }else if(k===5){lap(S.s5)
       put(S.rumahA,-7.2,0,-2.5,12,1.05); put(S.rumahB,0,0,-4.5,0,1.1); put(S.rumahC,7.2,0,-2.5,-12,1.05)
@@ -443,7 +443,7 @@ export default {
       put(S.rumahB,-10.5,0,-5.5,16,0.9)
       show(S.mamad,-2.8,0,7.4,16,F(n,['oh','shock','happy'])); point(S.mamad,22)
       wide(1)
-    }else if(k===12){lap(null); put(S.s12,7.6,16.8,-4.5,0,0.8); circle(0.07)
+    }else if(k===12){lap(null); put(S.s12,6.2,16.8,-4.5,0,0.75); circle(0.07)
       put(S.rumahGue,0,0,-1.0,0,1.12)
       show(S.mamad,0,11.6,0.6,6,F(n,['smile','happy','smile'])); gest(S.mamad,4); S.mamad.airborne=true; S.mamad.touching=true
       show(S.tini,-5.6,0,6.4,16,F(n,['smile','happy','smile'])); wave(S.tini,14)
@@ -455,7 +455,7 @@ export default {
       put(S.rumahB,8.5+bp*4,Math.abs(Math.sin(t*7+4))*0.3,1.2,72,0.9); walkLegs(S.rumahB,4)
       show(S.mamad,-3.6,0,7.6,16,F(n,['smile','happy','smile'])); wave(S.mamad,14)
       wide(1)
-    }else if(k===14){put(S.kota,0,0,0); put(S.s14,-5.2,16.4,-4,0,0.9); put(S.confetti,0,0,4.5)
+    }else if(k===14){put(S.kota,0,0,0); put(S.s14,-3.6,16.4,-4,0,0.85); put(S.confetti,0,0,4.5)
       put(S.rumahGue,-6.2,0,0.5,10,0.98); put(S.rumahA,1.5,0,-1.5,-6,0.95); put(S.rumahC,8.6,0,0.5,-14,0.9)
       show(S.mamad,-6.2,10.6,1.6,12,F(n,['happy','laugh','happy'])); wave(S.mamad,10); S.mamad.airborne=true; S.mamad.touching=true
       show(S.tini,1.5,10.2,-0.4,-8,F(n,['laugh','happy','laugh'])); wave(S.tini,-6); S.tini.airborne=true; S.tini.touching=true
@@ -480,14 +480,14 @@ export default {
       show(S.mamad,1.8,0,10.2,-12,F(n,['smile','happy','smile'])); gest(S.mamad,-10)
       wide(1)
     }else if(k===18){put(S.kamar,0,0,0); put(S.s18,1.4,14.8,-4.5,0,0.92)
-      show(S.mamad,-1.2,0,7.2,14,F(n,['oh','smile','happy'])); sleepy(S.mamad,12)
-      put(S.kucing,3.0,0,7.6,-30,1.15)
+      show(S.mamad,-1.8,0,7.4,14,F(n,['oh','smile','happy'])); sleepy(S.mamad,12)
+      put(S.kucing,2.2,0,8.6,-30,1.2)
       put(S.biji1,5.4,8.6+bobY,1.2,0,0.8)
       inCam(1)
     }else if(k===19){put(S.halaman,0,0,0); put(S.s19,0,15.6,-4)
       put(S.rumahGue,-7.6,0,-4.0,14,1.08)
       const grow=0.35+bp*0.75
-      put(S.mungil,4.6,0,7.4,-10,grow*1.35); put(S.spark,4.6,4.2,8.8,0,0.8)
+      put(S.mungil,4.2,0,8.2,-10,grow*1.45); put(S.spark,4.2,4.6,9.6,0,0.8)
       show(S.mamad,-2.4,0,10.0,16,F(n,['oh','shock','scared'])); up(S.mamad,14)
       wide(-1)
     }else if(k===20){put(S.halaman,0,0,0); put(S.s20,0,15.6,-4)
@@ -504,11 +504,11 @@ export default {
       wide(-1)
     }else{put(S.halaman,0,0,0); put(S.s22,0,15.6,-4); put(S.confetti,0,0,4.5)
       put(S.rumahGue,-7.8,0,-4.2,16,1.02)
-      put(S.mungil,5.6,0,6.0,-10,1.6); S.mungil.userData.doorPivot.rotation.y=-1.9
-      put(S.kucing,0.8,0,10.4,-20,1.55)
-      put(S.koin,-1.6,0,10.8,0,1.15)
-      show(S.mamad,-4.8,0,10.0,16,F(n,['oh','smirk','happy'])); shrug(S.mamad,14)
-      show(S.tini,8.6,0,9.4,-16,F(n,['smirk','laugh','happy'])); point(S.tini,-22)
+      put(S.mungil,5.8,0,5.6,-10,1.55); S.mungil.userData.doorPivot.rotation.y=-1.9
+      put(S.kucing,1.6,0,9.8,-20,1.35)
+      put(S.koin,-0.7,0,10.6,0,1.05)
+      show(S.mamad,-3.6,0,9.6,16,F(n,['oh','smirk','happy'])); shrug(S.mamad,14)
+      show(S.tini,7.6,0,8.8,-16,F(n,['smirk','laugh','happy'])); point(S.tini,-22)
       wide(1)
     }
     S.all.forEach((c,i)=>{if(c.root.visible&&c.blink)c.blink(((t+i*1.31)%3.7)<0.12)})
