@@ -1,0 +1,964 @@
+{
+  "title": "Satu Kota Antri di Belakang Gue! 😱🧍",
+  "gapSeconds": 0.12,
+  "voiceDuration": 62.826,
+  "totalDuration": 64.746,
+  "wordCount": 160,
+  "wpmVoiceOnly": 152.8,
+  "wpmWithGaps": 148.3,
+  "beats": [
+    {
+      "index": 1,
+      "text": "Pagi ini satu kota antri rapi banget di belakang gue.",
+      "start": 0.0,
+      "end": 3.041,
+      "duration": 3.041,
+      "words": [
+        {
+          "word": "Pagi",
+          "start": 0.0,
+          "end": 0.317
+        },
+        {
+          "word": "ini",
+          "start": 0.317,
+          "end": 0.634
+        },
+        {
+          "word": "satu",
+          "start": 0.634,
+          "end": 0.95
+        },
+        {
+          "word": "kota",
+          "start": 0.95,
+          "end": 1.267
+        },
+        {
+          "word": "antri",
+          "start": 1.267,
+          "end": 1.584
+        },
+        {
+          "word": "rapi",
+          "start": 1.584,
+          "end": 1.901
+        },
+        {
+          "word": "banget",
+          "start": 1.901,
+          "end": 2.217
+        },
+        {
+          "word": "di",
+          "start": 2.217,
+          "end": 2.376
+        },
+        {
+          "word": "belakang",
+          "start": 2.376,
+          "end": 2.851
+        },
+        {
+          "word": "gue.",
+          "start": 2.851,
+          "end": 3.041
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Gue jalan pelan di gang, ibu-ibu ikut jalan rapi.",
+      "start": 3.161,
+      "end": 6.132,
+      "duration": 2.971,
+      "words": [
+        {
+          "word": "Gue",
+          "start": 3.161,
+          "end": 3.34
+        },
+        {
+          "word": "jalan",
+          "start": 3.34,
+          "end": 3.7
+        },
+        {
+          "word": "pelan",
+          "start": 3.7,
+          "end": 4.059
+        },
+        {
+          "word": "di",
+          "start": 4.059,
+          "end": 4.238
+        },
+        {
+          "word": "gang,",
+          "start": 4.238,
+          "end": 4.481
+        },
+        {
+          "word": "ibu-ibu",
+          "start": 4.481,
+          "end": 5.019
+        },
+        {
+          "word": "ikut",
+          "start": 5.019,
+          "end": 5.378
+        },
+        {
+          "word": "jalan",
+          "start": 5.378,
+          "end": 5.737
+        },
+        {
+          "word": "rapi.",
+          "start": 5.737,
+          "end": 6.132
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Gue berhenti mendadak, semua berhenti. Gue belok, semua belok.",
+      "start": 6.252,
+      "end": 10.267,
+      "duration": 4.015,
+      "words": [
+        {
+          "word": "Gue",
+          "start": 6.252,
+          "end": 6.452
+        },
+        {
+          "word": "berhenti",
+          "start": 6.452,
+          "end": 7.051
+        },
+        {
+          "word": "mendadak,",
+          "start": 7.051,
+          "end": 7.72
+        },
+        {
+          "word": "semua",
+          "start": 7.72,
+          "end": 8.12
+        },
+        {
+          "word": "berhenti.",
+          "start": 8.12,
+          "end": 8.759
+        },
+        {
+          "word": "Gue",
+          "start": 8.759,
+          "end": 8.959
+        },
+        {
+          "word": "belok,",
+          "start": 8.959,
+          "end": 9.428
+        },
+        {
+          "word": "semua",
+          "start": 9.428,
+          "end": 9.828
+        },
+        {
+          "word": "belok.",
+          "start": 9.828,
+          "end": 10.267
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Satpam niup peluit prit, tapi tetap antri paling sopan.",
+      "start": 10.387,
+      "end": 14.019,
+      "duration": 3.632,
+      "words": [
+        {
+          "word": "Satpam",
+          "start": 10.387,
+          "end": 10.826
+        },
+        {
+          "word": "niup",
+          "start": 10.826,
+          "end": 11.046
+        },
+        {
+          "word": "peluit",
+          "start": 11.046,
+          "end": 11.484
+        },
+        {
+          "word": "prit,",
+          "start": 11.484,
+          "end": 11.781
+        },
+        {
+          "word": "tapi",
+          "start": 11.781,
+          "end": 12.22
+        },
+        {
+          "word": "tetap",
+          "start": 12.22,
+          "end": 12.659
+        },
+        {
+          "word": "antri",
+          "start": 12.659,
+          "end": 13.098
+        },
+        {
+          "word": "paling",
+          "start": 13.098,
+          "end": 13.537
+        },
+        {
+          "word": "sopan.",
+          "start": 13.537,
+          "end": 14.019
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Penjual bakso dorong gerobak, anak kecil bawa bangku plastik sendiri.",
+      "start": 14.139,
+      "end": 18.224,
+      "duration": 4.084,
+      "words": [
+        {
+          "word": "Penjual",
+          "start": 14.139,
+          "end": 14.502
+        },
+        {
+          "word": "bakso",
+          "start": 14.502,
+          "end": 14.864
+        },
+        {
+          "word": "dorong",
+          "start": 14.864,
+          "end": 15.226
+        },
+        {
+          "word": "gerobak,",
+          "start": 15.226,
+          "end": 15.833
+        },
+        {
+          "word": "anak",
+          "start": 15.833,
+          "end": 16.195
+        },
+        {
+          "word": "kecil",
+          "start": 16.195,
+          "end": 16.557
+        },
+        {
+          "word": "bawa",
+          "start": 16.557,
+          "end": 16.92
+        },
+        {
+          "word": "bangku",
+          "start": 16.92,
+          "end": 17.282
+        },
+        {
+          "word": "plastik",
+          "start": 17.282,
+          "end": 17.644
+        },
+        {
+          "word": "sendiri.",
+          "start": 17.644,
+          "end": 18.224
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Paling belakang kucing oranye meong sekali, lalu ikut antri.",
+      "start": 18.344,
+      "end": 21.941,
+      "duration": 3.597,
+      "words": [
+        {
+          "word": "Paling",
+          "start": 18.344,
+          "end": 18.694
+        },
+        {
+          "word": "belakang",
+          "start": 18.694,
+          "end": 19.219
+        },
+        {
+          "word": "kucing",
+          "start": 19.219,
+          "end": 19.569
+        },
+        {
+          "word": "oranye",
+          "start": 19.569,
+          "end": 20.094
+        },
+        {
+          "word": "meong",
+          "start": 20.094,
+          "end": 20.269
+        },
+        {
+          "word": "sekali,",
+          "start": 20.269,
+          "end": 20.856
+        },
+        {
+          "word": "lalu",
+          "start": 20.856,
+          "end": 21.206
+        },
+        {
+          "word": "ikut",
+          "start": 21.206,
+          "end": 21.556
+        },
+        {
+          "word": "antri.",
+          "start": 21.556,
+          "end": 21.941
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "Gue lari ke warung, klakson motor bunyi tin, antrian nempel.",
+      "start": 22.061,
+      "end": 25.694,
+      "duration": 3.632,
+      "words": [
+        {
+          "word": "Gue",
+          "start": 22.061,
+          "end": 22.264
+        },
+        {
+          "word": "lari",
+          "start": 22.264,
+          "end": 22.67
+        },
+        {
+          "word": "ke",
+          "start": 22.67,
+          "end": 22.873
+        },
+        {
+          "word": "warung,",
+          "start": 22.873,
+          "end": 23.35
+        },
+        {
+          "word": "klakson",
+          "start": 23.35,
+          "end": 23.756
+        },
+        {
+          "word": "motor",
+          "start": 23.756,
+          "end": 24.161
+        },
+        {
+          "word": "bunyi",
+          "start": 24.161,
+          "end": 24.567
+        },
+        {
+          "word": "tin,",
+          "start": 24.567,
+          "end": 24.841
+        },
+        {
+          "word": "antrian",
+          "start": 24.841,
+          "end": 25.247
+        },
+        {
+          "word": "nempel.",
+          "start": 25.247,
+          "end": 25.693
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "Gue sembunyi di balik etalase, warga antri menghadap etalase.",
+      "start": 25.814,
+      "end": 29.654,
+      "duration": 3.841,
+      "words": [
+        {
+          "word": "Gue",
+          "start": 25.814,
+          "end": 25.984
+        },
+        {
+          "word": "sembunyi",
+          "start": 25.984,
+          "end": 26.495
+        },
+        {
+          "word": "di",
+          "start": 26.495,
+          "end": 26.665
+        },
+        {
+          "word": "balik",
+          "start": 26.665,
+          "end": 27.006
+        },
+        {
+          "word": "etalase,",
+          "start": 27.006,
+          "end": 27.747
+        },
+        {
+          "word": "warga",
+          "start": 27.747,
+          "end": 28.087
+        },
+        {
+          "word": "antri",
+          "start": 28.087,
+          "end": 28.428
+        },
+        {
+          "word": "menghadap",
+          "start": 28.428,
+          "end": 28.939
+        },
+        {
+          "word": "etalase.",
+          "start": 28.939,
+          "end": 29.654
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "Ibu warung ketawa haha, katanya gue ini loket berjalan.",
+      "start": 29.774,
+      "end": 33.511,
+      "duration": 3.737,
+      "words": [
+        {
+          "word": "Ibu",
+          "start": 29.774,
+          "end": 30.138
+        },
+        {
+          "word": "warung",
+          "start": 30.138,
+          "end": 30.502
+        },
+        {
+          "word": "ketawa",
+          "start": 30.502,
+          "end": 31.047
+        },
+        {
+          "word": "haha,",
+          "start": 31.047,
+          "end": 31.475
+        },
+        {
+          "word": "katanya",
+          "start": 31.475,
+          "end": 32.02
+        },
+        {
+          "word": "gue",
+          "start": 32.02,
+          "end": 32.202
+        },
+        {
+          "word": "ini",
+          "start": 32.202,
+          "end": 32.565
+        },
+        {
+          "word": "loket",
+          "start": 32.565,
+          "end": 32.929
+        },
+        {
+          "word": "berjalan.",
+          "start": 32.929,
+          "end": 33.511
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "Gue raba punggung hoodie, ada stiker besar nempel di sana.",
+      "start": 33.631,
+      "end": 37.194,
+      "duration": 3.563,
+      "words": [
+        {
+          "word": "Gue",
+          "start": 33.631,
+          "end": 33.823
+        },
+        {
+          "word": "raba",
+          "start": 33.823,
+          "end": 34.207
+        },
+        {
+          "word": "punggung",
+          "start": 34.207,
+          "end": 34.591
+        },
+        {
+          "word": "hoodie,",
+          "start": 34.591,
+          "end": 35.043
+        },
+        {
+          "word": "ada",
+          "start": 35.043,
+          "end": 35.427
+        },
+        {
+          "word": "stiker",
+          "start": 35.427,
+          "end": 35.811
+        },
+        {
+          "word": "besar",
+          "start": 35.811,
+          "end": 36.195
+        },
+        {
+          "word": "nempel",
+          "start": 36.195,
+          "end": 36.579
+        },
+        {
+          "word": "di",
+          "start": 36.579,
+          "end": 36.771
+        },
+        {
+          "word": "sana.",
+          "start": 36.771,
+          "end": 37.194
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "Tulisannya nomor satu, sisa antri loket kelurahan kemarin sore.",
+      "start": 37.314,
+      "end": 41.189,
+      "duration": 3.876,
+      "words": [
+        {
+          "word": "Tulisannya",
+          "start": 37.314,
+          "end": 37.972
+        },
+        {
+          "word": "nomor",
+          "start": 37.972,
+          "end": 38.301
+        },
+        {
+          "word": "satu,",
+          "start": 38.301,
+          "end": 38.688
+        },
+        {
+          "word": "sisa",
+          "start": 38.688,
+          "end": 39.017
+        },
+        {
+          "word": "antri",
+          "start": 39.017,
+          "end": 39.346
+        },
+        {
+          "word": "loket",
+          "start": 39.346,
+          "end": 39.675
+        },
+        {
+          "word": "kelurahan",
+          "start": 39.675,
+          "end": 40.334
+        },
+        {
+          "word": "kemarin",
+          "start": 40.334,
+          "end": 40.827
+        },
+        {
+          "word": "sore.",
+          "start": 40.827,
+          "end": 41.189
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "Stikernya bunyi pop pas gue copot dari punggung gue.",
+      "start": 41.309,
+      "end": 44.768,
+      "duration": 3.458,
+      "words": [
+        {
+          "word": "Stikernya",
+          "start": 41.309,
+          "end": 41.992
+        },
+        {
+          "word": "bunyi",
+          "start": 41.992,
+          "end": 42.447
+        },
+        {
+          "word": "pop",
+          "start": 42.447,
+          "end": 42.675
+        },
+        {
+          "word": "pas",
+          "start": 42.675,
+          "end": 42.902
+        },
+        {
+          "word": "gue",
+          "start": 42.902,
+          "end": 43.13
+        },
+        {
+          "word": "copot",
+          "start": 43.13,
+          "end": 43.585
+        },
+        {
+          "word": "dari",
+          "start": 43.585,
+          "end": 44.04
+        },
+        {
+          "word": "punggung",
+          "start": 44.04,
+          "end": 44.495
+        },
+        {
+          "word": "gue.",
+          "start": 44.495,
+          "end": 44.768
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "Gue tempel stiker itu ke punggung kucing oranye tadi.",
+      "start": 44.888,
+      "end": 47.894,
+      "duration": 3.006,
+      "words": [
+        {
+          "word": "Gue",
+          "start": 44.888,
+          "end": 45.062
+        },
+        {
+          "word": "tempel",
+          "start": 45.062,
+          "end": 45.412
+        },
+        {
+          "word": "stiker",
+          "start": 45.412,
+          "end": 45.762
+        },
+        {
+          "word": "itu",
+          "start": 45.762,
+          "end": 46.111
+        },
+        {
+          "word": "ke",
+          "start": 46.111,
+          "end": 46.286
+        },
+        {
+          "word": "punggung",
+          "start": 46.286,
+          "end": 46.635
+        },
+        {
+          "word": "kucing",
+          "start": 46.635,
+          "end": 46.985
+        },
+        {
+          "word": "oranye",
+          "start": 46.985,
+          "end": 47.509
+        },
+        {
+          "word": "tadi.",
+          "start": 47.509,
+          "end": 47.894
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": "Antrian langsung pindah pelan-pelan, semua warga sekarang ngikutin kucing itu.",
+      "start": 48.014,
+      "end": 52.307,
+      "duration": 4.293,
+      "words": [
+        {
+          "word": "Antrian",
+          "start": 48.014,
+          "end": 48.364
+        },
+        {
+          "word": "langsung",
+          "start": 48.364,
+          "end": 48.713
+        },
+        {
+          "word": "pindah",
+          "start": 48.713,
+          "end": 49.063
+        },
+        {
+          "word": "pelan-pelan,",
+          "start": 49.063,
+          "end": 49.824
+        },
+        {
+          "word": "semua",
+          "start": 49.824,
+          "end": 50.174
+        },
+        {
+          "word": "warga",
+          "start": 50.174,
+          "end": 50.523
+        },
+        {
+          "word": "sekarang",
+          "start": 50.523,
+          "end": 51.048
+        },
+        {
+          "word": "ngikutin",
+          "start": 51.048,
+          "end": 51.572
+        },
+        {
+          "word": "kucing",
+          "start": 51.572,
+          "end": 51.922
+        },
+        {
+          "word": "itu.",
+          "start": 51.922,
+          "end": 52.307
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "text": "Gue duduk bebas sendirian di warung, makan gorengan bunyi kriuk.",
+      "start": 52.427,
+      "end": 56.303,
+      "duration": 3.876,
+      "words": [
+        {
+          "word": "Gue",
+          "start": 52.427,
+          "end": 52.625
+        },
+        {
+          "word": "duduk",
+          "start": 52.625,
+          "end": 53.022
+        },
+        {
+          "word": "bebas",
+          "start": 53.022,
+          "end": 53.418
+        },
+        {
+          "word": "sendirian",
+          "start": 53.418,
+          "end": 54.013
+        },
+        {
+          "word": "di",
+          "start": 54.013,
+          "end": 54.211
+        },
+        {
+          "word": "warung,",
+          "start": 54.211,
+          "end": 54.677
+        },
+        {
+          "word": "makan",
+          "start": 54.677,
+          "end": 55.074
+        },
+        {
+          "word": "gorengan",
+          "start": 55.074,
+          "end": 55.668
+        },
+        {
+          "word": "bunyi",
+          "start": 55.668,
+          "end": 56.065
+        },
+        {
+          "word": "kriuk.",
+          "start": 56.065,
+          "end": 56.303
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "text": "Kucingnya malah antri rapi di belakang gue, nunggu giliran dipanggil.",
+      "start": 56.423,
+      "end": 60.403,
+      "duration": 3.98,
+      "words": [
+        {
+          "word": "Kucingnya",
+          "start": 56.423,
+          "end": 56.952
+        },
+        {
+          "word": "malah",
+          "start": 56.952,
+          "end": 57.305
+        },
+        {
+          "word": "antri",
+          "start": 57.305,
+          "end": 57.658
+        },
+        {
+          "word": "rapi",
+          "start": 57.658,
+          "end": 58.011
+        },
+        {
+          "word": "di",
+          "start": 58.011,
+          "end": 58.188
+        },
+        {
+          "word": "belakang",
+          "start": 58.188,
+          "end": 58.717
+        },
+        {
+          "word": "gue,",
+          "start": 58.717,
+          "end": 58.955
+        },
+        {
+          "word": "nunggu",
+          "start": 58.955,
+          "end": 59.308
+        },
+        {
+          "word": "giliran",
+          "start": 59.308,
+          "end": 59.838
+        },
+        {
+          "word": "dipanggil.",
+          "start": 59.838,
+          "end": 60.403
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "text": "Warga bingung, lalu ketawa bareng hahaha, antriannya jadi lingkaran.",
+      "start": 60.523,
+      "end": 64.746,
+      "duration": 4.224,
+      "words": [
+        {
+          "word": "Warga",
+          "start": 60.523,
+          "end": 60.892
+        },
+        {
+          "word": "bingung,",
+          "start": 60.892,
+          "end": 61.325
+        },
+        {
+          "word": "lalu",
+          "start": 61.325,
+          "end": 61.694
+        },
+        {
+          "word": "ketawa",
+          "start": 61.694,
+          "end": 62.247
+        },
+        {
+          "word": "bareng",
+          "start": 62.247,
+          "end": 62.616
+        },
+        {
+          "word": "hahaha,",
+          "start": 62.616,
+          "end": 63.234
+        },
+        {
+          "word": "antriannya",
+          "start": 63.234,
+          "end": 63.787
+        },
+        {
+          "word": "jadi",
+          "start": 63.787,
+          "end": 64.156
+        },
+        {
+          "word": "lingkaran.",
+          "start": 64.156,
+          "end": 64.746
+        }
+      ]
+    }
+  ]
+}
