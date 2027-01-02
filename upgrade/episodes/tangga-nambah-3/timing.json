@@ -1,0 +1,977 @@
+{
+ "title": "Ternyata Tangga Itu Punya Gedung Sebelah! 😱🪜 (Bagian 3)",
+ "gapSeconds": 0.08,
+ "voiceDuration": 60.634,
+ "totalDuration": 61.914,
+ "wordCount": 155,
+ "wpmVoiceOnly": 153.4,
+ "wpmWithGaps": 150.2,
+ "sfx": [
+  {
+   "sound": "winch",
+   "atWord": "engkol",
+   "beat": 1,
+   "time": 0.316
+  },
+  {
+   "sound": "whistle",
+   "atWord": "prit",
+   "beat": 6,
+   "time": 19.141
+  },
+  {
+   "sound": "winch",
+   "atWord": "Engkolnya",
+   "beat": 7,
+   "time": 21.259
+  },
+  {
+   "sound": "clap",
+   "atWord": "tepuk",
+   "beat": 8,
+   "time": 25.361
+  },
+  {
+   "sound": "laugh_small",
+   "atWord": "haha",
+   "beat": 16,
+   "time": 55.191
+  },
+  {
+   "sound": "panting",
+   "atWord": "ngos-ngosan",
+   "beat": 17,
+   "time": 61.311
+  }
+ ],
+ "beats": [
+  {
+   "index": 1,
+   "text": "Bunyi engkol itu ternyata dari gedung sebelah gang kami.",
+   "start": 0,
+   "end": 2.981,
+   "duration": 2.981,
+   "words": [
+    {
+     "word": "Bunyi",
+     "start": 0,
+     "end": 0.316
+    },
+    {
+     "word": "engkol",
+     "start": 0.316,
+     "end": 0.632
+    },
+    {
+     "word": "itu",
+     "start": 0.632,
+     "end": 0.949
+    },
+    {
+     "word": "ternyata",
+     "start": 0.949,
+     "end": 1.399
+    },
+    {
+     "word": "dari",
+     "start": 1.399,
+     "end": 1.716
+    },
+    {
+     "word": "gedung",
+     "start": 1.716,
+     "end": 2.032
+    },
+    {
+     "word": "sebelah",
+     "start": 2.032,
+     "end": 2.483
+    },
+    {
+     "word": "gang",
+     "start": 2.483,
+     "end": 2.664
+    },
+    {
+     "word": "kami.",
+     "start": 2.664,
+     "end": 2.981
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Tukang bangunan lagi benerin tangga lipat darurat gedung itu.",
+   "start": 3.061,
+   "end": 6.351,
+   "duration": 3.291,
+   "words": [
+    {
+     "word": "Tukang",
+     "start": 3.061,
+     "end": 3.381
+    },
+    {
+     "word": "bangunan",
+     "start": 3.381,
+     "end": 3.837
+    },
+    {
+     "word": "lagi",
+     "start": 3.837,
+     "end": 4.157
+    },
+    {
+     "word": "benerin",
+     "start": 4.157,
+     "end": 4.614
+    },
+    {
+     "word": "tangga",
+     "start": 4.614,
+     "end": 4.934
+    },
+    {
+     "word": "lipat",
+     "start": 4.934,
+     "end": 5.254
+    },
+    {
+     "word": "darurat",
+     "start": 5.254,
+     "end": 5.711
+    },
+    {
+     "word": "gedung",
+     "start": 5.711,
+     "end": 6.031
+    },
+    {
+     "word": "itu.",
+     "start": 6.031,
+     "end": 6.351
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Semalam tangga lipatnya melorot, memanjang menimpa tangga gang kami.",
+   "start": 6.431,
+   "end": 10.274,
+   "duration": 3.843,
+   "words": [
+    {
+     "word": "Semalam",
+     "start": 6.431,
+     "end": 6.943
+    },
+    {
+     "word": "tangga",
+     "start": 6.943,
+     "end": 7.302
+    },
+    {
+     "word": "lipatnya",
+     "start": 7.302,
+     "end": 7.814
+    },
+    {
+     "word": "melorot,",
+     "start": 7.814,
+     "end": 8.326
+    },
+    {
+     "word": "memanjang",
+     "start": 8.326,
+     "end": 8.838
+    },
+    {
+     "word": "menimpa",
+     "start": 8.838,
+     "end": 9.35
+    },
+    {
+     "word": "tangga",
+     "start": 9.35,
+     "end": 9.709
+    },
+    {
+     "word": "gang",
+     "start": 9.709,
+     "end": 9.915
+    },
+    {
+     "word": "kami.",
+     "start": 9.915,
+     "end": 10.274
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Jadi bukan tangga gang yang nambah, tangga gedung nyangkut.",
+   "start": 10.354,
+   "end": 13.472,
+   "duration": 3.118,
+   "words": [
+    {
+     "word": "Jadi",
+     "start": 10.354,
+     "end": 10.737
+    },
+    {
+     "word": "bukan",
+     "start": 10.737,
+     "end": 11.119
+    },
+    {
+     "word": "tangga",
+     "start": 11.119,
+     "end": 11.502
+    },
+    {
+     "word": "gang",
+     "start": 11.502,
+     "end": 11.722
+    },
+    {
+     "word": "yang",
+     "start": 11.722,
+     "end": 11.942
+    },
+    {
+     "word": "nambah,",
+     "start": 11.942,
+     "end": 12.324
+    },
+    {
+     "word": "tangga",
+     "start": 12.324,
+     "end": 12.707
+    },
+    {
+     "word": "gedung",
+     "start": 12.707,
+     "end": 13.09
+    },
+    {
+     "word": "nyangkut.",
+     "start": 13.09,
+     "end": 13.472
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Tukangnya minta maaf, dia kira tangganya cuma turun dikit.",
+   "start": 13.552,
+   "end": 17.257,
+   "duration": 3.705,
+   "words": [
+    {
+     "word": "Tukangnya",
+     "start": 13.552,
+     "end": 14.139
+    },
+    {
+     "word": "minta",
+     "start": 14.139,
+     "end": 14.551
+    },
+    {
+     "word": "maaf,",
+     "start": 14.551,
+     "end": 14.787
+    },
+    {
+     "word": "dia",
+     "start": 14.787,
+     "end": 15.024
+    },
+    {
+     "word": "kira",
+     "start": 15.024,
+     "end": 15.435
+    },
+    {
+     "word": "tangganya",
+     "start": 15.435,
+     "end": 16.022
+    },
+    {
+     "word": "cuma",
+     "start": 16.022,
+     "end": 16.434
+    },
+    {
+     "word": "turun",
+     "start": 16.434,
+     "end": 16.845
+    },
+    {
+     "word": "dikit.",
+     "start": 16.845,
+     "end": 17.257
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Satpam pemandu bunyiin peluit prit, warga disuruh minggir dulu.",
+   "start": 17.337,
+   "end": 21.179,
+   "duration": 3.843,
+   "words": [
+    {
+     "word": "Satpam",
+     "start": 17.337,
+     "end": 17.745
+    },
+    {
+     "word": "pemandu",
+     "start": 17.745,
+     "end": 18.326
+    },
+    {
+     "word": "bunyiin",
+     "start": 18.326,
+     "end": 18.733
+    },
+    {
+     "word": "peluit",
+     "start": 18.733,
+     "end": 19.141
+    },
+    {
+     "word": "prit,",
+     "start": 19.141,
+     "end": 19.375
+    },
+    {
+     "word": "warga",
+     "start": 19.375,
+     "end": 19.783
+    },
+    {
+     "word": "disuruh",
+     "start": 19.783,
+     "end": 20.364
+    },
+    {
+     "word": "minggir",
+     "start": 20.364,
+     "end": 20.772
+    },
+    {
+     "word": "dulu.",
+     "start": 20.772,
+     "end": 21.179
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Engkolnya diputar pelan, kreek kreek, tangga lipat mulai naik.",
+   "start": 21.259,
+   "end": 24.895,
+   "duration": 3.636,
+   "words": [
+    {
+     "word": "Engkolnya",
+     "start": 21.259,
+     "end": 21.864
+    },
+    {
+     "word": "diputar",
+     "start": 21.864,
+     "end": 22.468
+    },
+    {
+     "word": "pelan,",
+     "start": 22.468,
+     "end": 22.892
+    },
+    {
+     "word": "kreek",
+     "start": 22.892,
+     "end": 23.136
+    },
+    {
+     "word": "kreek,",
+     "start": 23.136,
+     "end": 23.38
+    },
+    {
+     "word": "tangga",
+     "start": 23.38,
+     "end": 23.804
+    },
+    {
+     "word": "lipat",
+     "start": 23.804,
+     "end": 24.228
+    },
+    {
+     "word": "mulai",
+     "start": 24.228,
+     "end": 24.652
+    },
+    {
+     "word": "naik.",
+     "start": 24.652,
+     "end": 24.895
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Warga tepuk tangan, ojek tangga langsung gulung tikar dadakan.",
+   "start": 24.975,
+   "end": 28.611,
+   "duration": 3.636,
+   "words": [
+    {
+     "word": "Warga",
+     "start": 24.975,
+     "end": 25.361
+    },
+    {
+     "word": "tepuk",
+     "start": 25.361,
+     "end": 25.747
+    },
+    {
+     "word": "tangan,",
+     "start": 25.747,
+     "end": 26.132
+    },
+    {
+     "word": "ojek",
+     "start": 26.132,
+     "end": 26.518
+    },
+    {
+     "word": "tangga",
+     "start": 26.518,
+     "end": 26.904
+    },
+    {
+     "word": "langsung",
+     "start": 26.904,
+     "end": 27.289
+    },
+    {
+     "word": "gulung",
+     "start": 27.289,
+     "end": 27.675
+    },
+    {
+     "word": "tikar",
+     "start": 27.675,
+     "end": 28.061
+    },
+    {
+     "word": "dadakan.",
+     "start": 28.061,
+     "end": 28.611
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Bu Lastri tutup cabang tengah, balik jualan di warung.",
+   "start": 28.691,
+   "end": 31.74,
+   "duration": 3.049,
+   "words": [
+    {
+     "word": "Bu",
+     "start": 28.691,
+     "end": 28.906
+    },
+    {
+     "word": "Lastri",
+     "start": 28.906,
+     "end": 29.28
+    },
+    {
+     "word": "tutup",
+     "start": 29.28,
+     "end": 29.654
+    },
+    {
+     "word": "cabang",
+     "start": 29.654,
+     "end": 30.028
+    },
+    {
+     "word": "tengah,",
+     "start": 30.028,
+     "end": 30.403
+    },
+    {
+     "word": "balik",
+     "start": 30.403,
+     "end": 30.777
+    },
+    {
+     "word": "jualan",
+     "start": 30.777,
+     "end": 31.151
+    },
+    {
+     "word": "di",
+     "start": 31.151,
+     "end": 31.366
+    },
+    {
+     "word": "warung.",
+     "start": 31.366,
+     "end": 31.74
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Tangga gang kelihatan lagi, sepuluh anak tangga, normal banget.",
+   "start": 31.82,
+   "end": 35.456,
+   "duration": 3.636,
+   "words": [
+    {
+     "word": "Tangga",
+     "start": 31.82,
+     "end": 32.189
+    },
+    {
+     "word": "gang",
+     "start": 32.189,
+     "end": 32.401
+    },
+    {
+     "word": "kelihatan",
+     "start": 32.401,
+     "end": 33.084
+    },
+    {
+     "word": "lagi,",
+     "start": 33.084,
+     "end": 33.454
+    },
+    {
+     "word": "sepuluh",
+     "start": 33.454,
+     "end": 33.98
+    },
+    {
+     "word": "anak",
+     "start": 33.98,
+     "end": 34.349
+    },
+    {
+     "word": "tangga,",
+     "start": 34.349,
+     "end": 34.718
+    },
+    {
+     "word": "normal",
+     "start": 34.718,
+     "end": 35.087
+    },
+    {
+     "word": "banget.",
+     "start": 35.087,
+     "end": 35.456
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Gue turun pelan-pelan, lutut gue masih ingat kemarin capeknya.",
+   "start": 35.536,
+   "end": 39.137,
+   "duration": 3.601,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 35.536,
+     "end": 35.746
+    },
+    {
+     "word": "turun",
+     "start": 35.746,
+     "end": 36.111
+    },
+    {
+     "word": "pelan-pelan,",
+     "start": 36.111,
+     "end": 36.788
+    },
+    {
+     "word": "lutut",
+     "start": 36.788,
+     "end": 37.154
+    },
+    {
+     "word": "gue",
+     "start": 37.154,
+     "end": 37.364
+    },
+    {
+     "word": "masih",
+     "start": 37.364,
+     "end": 37.729
+    },
+    {
+     "word": "ingat",
+     "start": 37.729,
+     "end": 38.095
+    },
+    {
+     "word": "kemarin",
+     "start": 38.095,
+     "end": 38.616
+    },
+    {
+     "word": "capeknya.",
+     "start": 38.616,
+     "end": 39.137
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Anak kecil itu sedih, arena latihan larinya hilang sudah.",
+   "start": 39.217,
+   "end": 43.025,
+   "duration": 3.808,
+   "words": [
+    {
+     "word": "Anak",
+     "start": 39.217,
+     "end": 39.588
+    },
+    {
+     "word": "kecil",
+     "start": 39.588,
+     "end": 39.958
+    },
+    {
+     "word": "itu",
+     "start": 39.958,
+     "end": 40.329
+    },
+    {
+     "word": "sedih,",
+     "start": 40.329,
+     "end": 40.699
+    },
+    {
+     "word": "arena",
+     "start": 40.699,
+     "end": 41.228
+    },
+    {
+     "word": "latihan",
+     "start": 41.228,
+     "end": 41.756
+    },
+    {
+     "word": "larinya",
+     "start": 41.756,
+     "end": 42.284
+    },
+    {
+     "word": "hilang",
+     "start": 42.284,
+     "end": 42.655
+    },
+    {
+     "word": "sudah.",
+     "start": 42.655,
+     "end": 43.025
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Ibu-ibu tetap bawa bekal, katanya pikniknya lanjut di gang.",
+   "start": 43.105,
+   "end": 47.051,
+   "duration": 3.946,
+   "words": [
+    {
+     "word": "Ibu-ibu",
+     "start": 43.105,
+     "end": 43.847
+    },
+    {
+     "word": "tetap",
+     "start": 43.847,
+     "end": 44.247
+    },
+    {
+     "word": "bawa",
+     "start": 44.247,
+     "end": 44.648
+    },
+    {
+     "word": "bekal,",
+     "start": 44.648,
+     "end": 45.048
+    },
+    {
+     "word": "katanya",
+     "start": 45.048,
+     "end": 45.619
+    },
+    {
+     "word": "pikniknya",
+     "start": 45.619,
+     "end": 46.19
+    },
+    {
+     "word": "lanjut",
+     "start": 46.19,
+     "end": 46.591
+    },
+    {
+     "word": "di",
+     "start": 46.591,
+     "end": 46.821
+    },
+    {
+     "word": "gang.",
+     "start": 46.821,
+     "end": 47.051
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Besoknya gue naik tangga biasa sambil bawa bekal sendiri.",
+   "start": 47.131,
+   "end": 50.767,
+   "duration": 3.636,
+   "words": [
+    {
+     "word": "Besoknya",
+     "start": 47.131,
+     "end": 47.707
+    },
+    {
+     "word": "gue",
+     "start": 47.707,
+     "end": 47.939
+    },
+    {
+     "word": "naik",
+     "start": 47.939,
+     "end": 48.171
+    },
+    {
+     "word": "tangga",
+     "start": 48.171,
+     "end": 48.575
+    },
+    {
+     "word": "biasa",
+     "start": 48.575,
+     "end": 48.979
+    },
+    {
+     "word": "sambil",
+     "start": 48.979,
+     "end": 49.383
+    },
+    {
+     "word": "bawa",
+     "start": 49.383,
+     "end": 49.787
+    },
+    {
+     "word": "bekal",
+     "start": 49.787,
+     "end": 50.191
+    },
+    {
+     "word": "sendiri.",
+     "start": 50.191,
+     "end": 50.767
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Bendera kecil gue tancap di pot dekat warung Bu Lastri.",
+   "start": 50.847,
+   "end": 53.896,
+   "duration": 3.049,
+   "words": [
+    {
+     "word": "Bendera",
+     "start": 50.847,
+     "end": 51.345
+    },
+    {
+     "word": "kecil",
+     "start": 51.345,
+     "end": 51.695
+    },
+    {
+     "word": "gue",
+     "start": 51.695,
+     "end": 51.896
+    },
+    {
+     "word": "tancap",
+     "start": 51.896,
+     "end": 52.245
+    },
+    {
+     "word": "di",
+     "start": 52.245,
+     "end": 52.446
+    },
+    {
+     "word": "pot",
+     "start": 52.446,
+     "end": 52.647
+    },
+    {
+     "word": "dekat",
+     "start": 52.647,
+     "end": 52.996
+    },
+    {
+     "word": "warung",
+     "start": 52.996,
+     "end": 53.346
+    },
+    {
+     "word": "Bu",
+     "start": 53.346,
+     "end": 53.547
+    },
+    {
+     "word": "Lastri.",
+     "start": 53.547,
+     "end": 53.896
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Bu Lastri ketawa haha, terus kasih gue stiker pendaki tetap.",
+   "start": 53.976,
+   "end": 58.026,
+   "duration": 4.049,
+   "words": [
+    {
+     "word": "Bu",
+     "start": 53.976,
+     "end": 54.209
+    },
+    {
+     "word": "Lastri",
+     "start": 54.209,
+     "end": 54.614
+    },
+    {
+     "word": "ketawa",
+     "start": 54.614,
+     "end": 55.191
+    },
+    {
+     "word": "haha,",
+     "start": 55.191,
+     "end": 55.596
+    },
+    {
+     "word": "terus",
+     "start": 55.596,
+     "end": 56.001
+    },
+    {
+     "word": "kasih",
+     "start": 56.001,
+     "end": 56.406
+    },
+    {
+     "word": "gue",
+     "start": 56.406,
+     "end": 56.639
+    },
+    {
+     "word": "stiker",
+     "start": 56.639,
+     "end": 57.044
+    },
+    {
+     "word": "pendaki",
+     "start": 57.044,
+     "end": 57.621
+    },
+    {
+     "word": "tetap.",
+     "start": 57.621,
+     "end": 58.026
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Sepuluh anak tangga doang, tapi gue naiknya tetap ngos-ngosan.",
+   "start": 58.106,
+   "end": 61.914,
+   "duration": 3.808,
+   "words": [
+    {
+     "word": "Sepuluh",
+     "start": 58.106,
+     "end": 58.709
+    },
+    {
+     "word": "anak",
+     "start": 58.709,
+     "end": 59.132
+    },
+    {
+     "word": "tangga",
+     "start": 59.132,
+     "end": 59.555
+    },
+    {
+     "word": "doang,",
+     "start": 59.555,
+     "end": 59.798
+    },
+    {
+     "word": "tapi",
+     "start": 59.798,
+     "end": 60.221
+    },
+    {
+     "word": "gue",
+     "start": 60.221,
+     "end": 60.464
+    },
+    {
+     "word": "naiknya",
+     "start": 60.464,
+     "end": 60.888
+    },
+    {
+     "word": "tetap",
+     "start": 60.888,
+     "end": 61.311
+    },
+    {
+     "word": "ngos-ngosan.",
+     "start": 61.311,
+     "end": 61.914
+    }
+   ]
+  }
+ ]
+}
