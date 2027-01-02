@@ -1,0 +1,110 @@
+{
+ "title": "Ternyata Kacamata Ini Biangnya! 😱👓 (Bagian 3)",
+ "beats": [
+  {
+   "text": "Gue pegang wajah gue, beneran ada kacamata nempel sejak pagi.",
+   "expr": "shocked",
+   "sfx": []
+  },
+  {
+   "text": "Gue kira itu kacamata hitam biasa, ternyata kacamata rontgen mainan.",
+   "expr": "confused",
+   "sfx": []
+  },
+  {
+   "text": "Anak gang bilang mainan itu kemarin tertinggal di bangku warung.",
+   "expr": "thinking",
+   "sfx": []
+  },
+  {
+   "text": "Pagi tadi gue pakai asal saja, biar kelihatan keren dikit.",
+   "expr": "normal",
+   "sfx": []
+  },
+  {
+   "text": "Gue lepas kacamatanya klik, dinding kota langsung normal lagi.",
+   "expr": "shocked",
+   "sfx": [
+    {
+     "atWord": "klik",
+     "sound": "click"
+    }
+   ]
+  },
+  {
+   "text": "Celengan Ibu Sari balik buram, koinnya tidak kelihatan lagi.",
+   "expr": "normal",
+   "sfx": []
+  },
+  {
+   "text": "Lemari warung balik tertutup, kue rahasianya aman tersembunyi lagi.",
+   "expr": "happy",
+   "sfx": []
+  },
+  {
+   "text": "Pak RT bernapas lega, gorengan cadangannya selamat dari mata gue.",
+   "expr": "happy",
+   "sfx": []
+  },
+  {
+   "text": "Warga ketawa haha, detektif tembus pandang pensiun dalam sehari.",
+   "expr": "happy",
+   "sfx": [
+    {
+     "atWord": "haha",
+     "sound": "laugh_small"
+    }
+   ]
+  },
+  {
+   "text": "Satpam geleng-geleng, tasnya sekarang buram kayak tas biasa.",
+   "expr": "confused",
+   "sfx": []
+  },
+  {
+   "text": "Gue balikin kacamata mainan itu, anak gang senyum lebar banget.",
+   "expr": "happy",
+   "sfx": []
+  },
+  {
+   "text": "Dia pakai kacamatanya, terus menatap kardus kucing di gang.",
+   "expr": "thinking",
+   "sfx": []
+  },
+  {
+   "text": "Tiba-tiba dia teriak, Kak, kucingnya masih kelihatan transparan!",
+   "expr": "shocked",
+   "sfx": [
+    {
+     "atWord": "teriak",
+     "sound": "ding"
+    }
+   ]
+  },
+  {
+   "text": "Anak gang naruh kacamata itu di kepala kucing, pas banget.",
+   "expr": "confused",
+   "sfx": []
+  },
+  {
+   "text": "Kucing oranye meong sekali, gayanya kayak detektif gang baru.",
+   "expr": "happy",
+   "sfx": [
+    {
+     "atWord": "meong",
+     "sound": "cat_meow"
+    }
+   ]
+  },
+  {
+   "text": "Warga antre lagi, sekarang mintanya ke kucing, bukan gue.",
+   "expr": "confused",
+   "sfx": []
+  },
+  {
+   "text": "Gue pulang santai, kota normal, detektifnya sekarang berkaki empat.",
+   "expr": "happy",
+   "sfx": []
+  }
+ ]
+}
