@@ -45,6 +45,6 @@ cerita kota mamad, animasi lucu, cerita lucu indonesia, motor mogok, kendaraan m
 | kring | kring | 60.269 |
 
 ## File hasil render
-- Master: `out/master.mp4` — 1080×1920 (render GitHub Actions upgrade-render, internal 720×1280 upscale lanczos).
-- Lite: `out/lite.mp4` — 360×640 (≤3 MB).
-- Contact sheet: `out/contact-sheet.jpg`; QC: `out/qc-report.json` (headPenetrations 0, cameraClips 0 wajib).
+- Master: `out/master.mp4` — 1080×1920, 64,800 dtk, 95 MB. Render GitHub Actions upgrade-render run #2 (53277181937) sukses, wall Actions ±10m28d (09:16:02–09:26:30 UTC, termasuk antri runner arc paralel), internal 720×1280 upscale lanczos.
+- Lite: `out/lite.mp4` — 360×640, 2,32 MB (≤3 MB).
+- Contact sheet: `out/contact-sheet.jpg` (sudah dicek visual); QC: `out/qc-report.json` — headPenetrations **0**, cameraClips **0**, framing 0,407–0,440, crowdMoved 13, minHeadClearance 0,737, issueCount 0.
