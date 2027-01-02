@@ -1,0 +1,968 @@
+{
+ "title": "Semua Benda Melayang Setinggi Lutut! 😱🩴 (Bagian 1)",
+ "gapSeconds": 0.12,
+ "voiceDuration": 61.951,
+ "totalDuration": 63.991,
+ "wordCount": 159,
+ "wpmVoiceOnly": 154.0,
+ "wpmWithGaps": 149.1,
+ "beats": [
+  {
+   "index": 1,
+   "text": "Pagi ini sandal gue melayang sendiri setinggi lutut gue.",
+   "start": 0.0,
+   "end": 3.182,
+   "duration": 3.182,
+   "words": [
+    {
+     "word": "Pagi",
+     "start": 0.0,
+     "end": 0.335
+    },
+    {
+     "word": "ini",
+     "start": 0.335,
+     "end": 0.67
+    },
+    {
+     "word": "sandal",
+     "start": 0.67,
+     "end": 1.005
+    },
+    {
+     "word": "gue",
+     "start": 1.005,
+     "end": 1.172
+    },
+    {
+     "word": "melayang",
+     "start": 1.172,
+     "end": 1.675
+    },
+    {
+     "word": "sendiri",
+     "start": 1.675,
+     "end": 2.177
+    },
+    {
+     "word": "setinggi",
+     "start": 2.177,
+     "end": 2.68
+    },
+    {
+     "word": "lutut",
+     "start": 2.68,
+     "end": 3.014
+    },
+    {
+     "word": "gue.",
+     "start": 3.014,
+     "end": 3.182
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Gue kira ngantuk, ternyata ember juga ikut melayang pelan.",
+   "start": 3.302,
+   "end": 6.771,
+   "duration": 3.469,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 3.302,
+     "end": 3.484
+    },
+    {
+     "word": "kira",
+     "start": 3.484,
+     "end": 3.85
+    },
+    {
+     "word": "ngantuk,",
+     "start": 3.85,
+     "end": 4.215
+    },
+    {
+     "word": "ternyata",
+     "start": 4.215,
+     "end": 4.763
+    },
+    {
+     "word": "ember",
+     "start": 4.763,
+     "end": 5.128
+    },
+    {
+     "word": "juga",
+     "start": 5.128,
+     "end": 5.493
+    },
+    {
+     "word": "ikut",
+     "start": 5.493,
+     "end": 5.858
+    },
+    {
+     "word": "melayang",
+     "start": 5.858,
+     "end": 6.406
+    },
+    {
+     "word": "pelan.",
+     "start": 6.406,
+     "end": 6.771
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Gerobak bakso melayang pelan di atas paving gang kami.",
+   "start": 6.891,
+   "end": 10.36,
+   "duration": 3.469,
+   "words": [
+    {
+     "word": "Gerobak",
+     "start": 6.891,
+     "end": 7.469
+    },
+    {
+     "word": "bakso",
+     "start": 7.469,
+     "end": 7.855
+    },
+    {
+     "word": "melayang",
+     "start": 7.855,
+     "end": 8.433
+    },
+    {
+     "word": "pelan",
+     "start": 8.433,
+     "end": 8.818
+    },
+    {
+     "word": "di",
+     "start": 8.818,
+     "end": 9.011
+    },
+    {
+     "word": "atas",
+     "start": 9.011,
+     "end": 9.397
+    },
+    {
+     "word": "paving",
+     "start": 9.397,
+     "end": 9.782
+    },
+    {
+     "word": "gang",
+     "start": 9.782,
+     "end": 9.975
+    },
+    {
+     "word": "kami.",
+     "start": 9.975,
+     "end": 10.36
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Penjualnya tetap mendorong gerobak, seperti tidak ada yang aneh.",
+   "start": 10.48,
+   "end": 13.842,
+   "duration": 3.362,
+   "words": [
+    {
+     "word": "Penjualnya",
+     "start": 10.48,
+     "end": 10.96
+    },
+    {
+     "word": "tetap",
+     "start": 10.96,
+     "end": 11.281
+    },
+    {
+     "word": "mendorong",
+     "start": 11.281,
+     "end": 11.761
+    },
+    {
+     "word": "gerobak,",
+     "start": 11.761,
+     "end": 12.241
+    },
+    {
+     "word": "seperti",
+     "start": 12.241,
+     "end": 12.721
+    },
+    {
+     "word": "tidak",
+     "start": 12.721,
+     "end": 13.042
+    },
+    {
+     "word": "ada",
+     "start": 13.042,
+     "end": 13.362
+    },
+    {
+     "word": "yang",
+     "start": 13.362,
+     "end": 13.522
+    },
+    {
+     "word": "aneh.",
+     "start": 13.522,
+     "end": 13.842
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Motor Bang Ojek melayang, bannya berputar bunyi nging pelan.",
+   "start": 13.962,
+   "end": 17.604,
+   "duration": 3.642,
+   "words": [
+    {
+     "word": "Motor",
+     "start": 13.962,
+     "end": 14.367
+    },
+    {
+     "word": "Bang",
+     "start": 14.367,
+     "end": 14.569
+    },
+    {
+     "word": "Ojek",
+     "start": 14.569,
+     "end": 14.974
+    },
+    {
+     "word": "melayang,",
+     "start": 14.974,
+     "end": 15.581
+    },
+    {
+     "word": "bannya",
+     "start": 15.581,
+     "end": 15.985
+    },
+    {
+     "word": "berputar",
+     "start": 15.985,
+     "end": 16.592
+    },
+    {
+     "word": "bunyi",
+     "start": 16.592,
+     "end": 16.997
+    },
+    {
+     "word": "nging",
+     "start": 16.997,
+     "end": 17.199
+    },
+    {
+     "word": "pelan.",
+     "start": 17.199,
+     "end": 17.604
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Bang Ojek tetap duduk santai seperti naik motor biasa.",
+   "start": 17.724,
+   "end": 20.661,
+   "duration": 2.937,
+   "words": [
+    {
+     "word": "Bang",
+     "start": 17.724,
+     "end": 17.896
+    },
+    {
+     "word": "Ojek",
+     "start": 17.896,
+     "end": 18.242
+    },
+    {
+     "word": "tetap",
+     "start": 18.242,
+     "end": 18.587
+    },
+    {
+     "word": "duduk",
+     "start": 18.587,
+     "end": 18.933
+    },
+    {
+     "word": "santai",
+     "start": 18.933,
+     "end": 19.279
+    },
+    {
+     "word": "seperti",
+     "start": 19.279,
+     "end": 19.797
+    },
+    {
+     "word": "naik",
+     "start": 19.797,
+     "end": 19.97
+    },
+    {
+     "word": "motor",
+     "start": 19.97,
+     "end": 20.315
+    },
+    {
+     "word": "biasa.",
+     "start": 20.315,
+     "end": 20.661
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Meja warung Bu Lastri melayang, gorengannya tidak tumpah.",
+   "start": 20.781,
+   "end": 24.289,
+   "duration": 3.509,
+   "words": [
+    {
+     "word": "Meja",
+     "start": 20.781,
+     "end": 21.17
+    },
+    {
+     "word": "warung",
+     "start": 21.17,
+     "end": 21.56
+    },
+    {
+     "word": "Bu",
+     "start": 21.56,
+     "end": 21.755
+    },
+    {
+     "word": "Lastri",
+     "start": 21.755,
+     "end": 22.145
+    },
+    {
+     "word": "melayang,",
+     "start": 22.145,
+     "end": 22.73
+    },
+    {
+     "word": "gorengannya",
+     "start": 22.73,
+     "end": 23.51
+    },
+    {
+     "word": "tidak",
+     "start": 23.51,
+     "end": 23.9
+    },
+    {
+     "word": "tumpah.",
+     "start": 23.9,
+     "end": 24.289
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Bu Lastri melambai, katanya meja itu memang langganan melayang.",
+   "start": 24.409,
+   "end": 28.378,
+   "duration": 3.968,
+   "words": [
+    {
+     "word": "Bu",
+     "start": 24.409,
+     "end": 24.598
+    },
+    {
+     "word": "Lastri",
+     "start": 24.598,
+     "end": 24.976
+    },
+    {
+     "word": "melambai,",
+     "start": 24.976,
+     "end": 25.543
+    },
+    {
+     "word": "katanya",
+     "start": 25.543,
+     "end": 26.11
+    },
+    {
+     "word": "meja",
+     "start": 26.11,
+     "end": 26.488
+    },
+    {
+     "word": "itu",
+     "start": 26.488,
+     "end": 26.866
+    },
+    {
+     "word": "memang",
+     "start": 26.866,
+     "end": 27.244
+    },
+    {
+     "word": "langganan",
+     "start": 27.244,
+     "end": 27.811
+    },
+    {
+     "word": "melayang.",
+     "start": 27.811,
+     "end": 28.378
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Kucing oranye tidur melayang di warung, kakinya menggantung santai.",
+   "start": 28.498,
+   "end": 32.471,
+   "duration": 3.973,
+   "words": [
+    {
+     "word": "Kucing",
+     "start": 28.498,
+     "end": 28.876
+    },
+    {
+     "word": "oranye",
+     "start": 28.876,
+     "end": 29.443
+    },
+    {
+     "word": "tidur",
+     "start": 29.443,
+     "end": 29.822
+    },
+    {
+     "word": "melayang",
+     "start": 29.822,
+     "end": 30.389
+    },
+    {
+     "word": "di",
+     "start": 30.389,
+     "end": 30.579
+    },
+    {
+     "word": "warung,",
+     "start": 30.579,
+     "end": 30.957
+    },
+    {
+     "word": "kakinya",
+     "start": 30.957,
+     "end": 31.525
+    },
+    {
+     "word": "menggantung",
+     "start": 31.525,
+     "end": 32.092
+    },
+    {
+     "word": "santai.",
+     "start": 32.092,
+     "end": 32.471
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Gue sentuh sandal itu, bunyinya pop lalu naik lagi.",
+   "start": 32.591,
+   "end": 35.539,
+   "duration": 2.948,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 32.591,
+     "end": 32.775
+    },
+    {
+     "word": "sentuh",
+     "start": 32.775,
+     "end": 33.143
+    },
+    {
+     "word": "sandal",
+     "start": 33.143,
+     "end": 33.512
+    },
+    {
+     "word": "itu,",
+     "start": 33.512,
+     "end": 33.88
+    },
+    {
+     "word": "bunyinya",
+     "start": 33.88,
+     "end": 34.433
+    },
+    {
+     "word": "pop",
+     "start": 34.433,
+     "end": 34.617
+    },
+    {
+     "word": "lalu",
+     "start": 34.617,
+     "end": 34.986
+    },
+    {
+     "word": "naik",
+     "start": 34.986,
+     "end": 35.17
+    },
+    {
+     "word": "lagi.",
+     "start": 35.17,
+     "end": 35.539
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Warga mengikat kursi dan jemuran mereka ke pagar rumah.",
+   "start": 35.659,
+   "end": 38.884,
+   "duration": 3.225,
+   "words": [
+    {
+     "word": "Warga",
+     "start": 35.659,
+     "end": 35.998
+    },
+    {
+     "word": "mengikat",
+     "start": 35.998,
+     "end": 36.507
+    },
+    {
+     "word": "kursi",
+     "start": 36.507,
+     "end": 36.847
+    },
+    {
+     "word": "dan",
+     "start": 36.847,
+     "end": 37.017
+    },
+    {
+     "word": "jemuran",
+     "start": 37.017,
+     "end": 37.526
+    },
+    {
+     "word": "mereka",
+     "start": 37.526,
+     "end": 38.035
+    },
+    {
+     "word": "ke",
+     "start": 38.035,
+     "end": 38.205
+    },
+    {
+     "word": "pagar",
+     "start": 38.205,
+     "end": 38.544
+    },
+    {
+     "word": "rumah.",
+     "start": 38.544,
+     "end": 38.884
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Ibu-ibu mengikat panci, bapak-bapak mengikat sepeda anaknya pakai tambang.",
+   "start": 39.004,
+   "end": 42.935,
+   "duration": 3.931,
+   "words": [
+    {
+     "word": "Ibu-ibu",
+     "start": 39.004,
+     "end": 39.476
+    },
+    {
+     "word": "mengikat",
+     "start": 39.476,
+     "end": 39.947
+    },
+    {
+     "word": "panci,",
+     "start": 39.947,
+     "end": 40.262
+    },
+    {
+     "word": "bapak-bapak",
+     "start": 40.262,
+     "end": 40.891
+    },
+    {
+     "word": "mengikat",
+     "start": 40.891,
+     "end": 41.363
+    },
+    {
+     "word": "sepeda",
+     "start": 41.363,
+     "end": 41.834
+    },
+    {
+     "word": "anaknya",
+     "start": 41.834,
+     "end": 42.306
+    },
+    {
+     "word": "pakai",
+     "start": 42.306,
+     "end": 42.621
+    },
+    {
+     "word": "tambang.",
+     "start": 42.621,
+     "end": 42.935
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Gue ikat sandal gue pakai tali rafia biru.",
+   "start": 43.055,
+   "end": 45.808,
+   "duration": 2.753,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 43.055,
+     "end": 43.252
+    },
+    {
+     "word": "ikat",
+     "start": 43.252,
+     "end": 43.645
+    },
+    {
+     "word": "sandal",
+     "start": 43.645,
+     "end": 44.038
+    },
+    {
+     "word": "gue",
+     "start": 44.038,
+     "end": 44.235
+    },
+    {
+     "word": "pakai",
+     "start": 44.235,
+     "end": 44.628
+    },
+    {
+     "word": "tali",
+     "start": 44.628,
+     "end": 45.022
+    },
+    {
+     "word": "rafia",
+     "start": 45.022,
+     "end": 45.415
+    },
+    {
+     "word": "biru.",
+     "start": 45.415,
+     "end": 45.808
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Baru selesai diikat, talinya ikut melayang seperti ular santai.",
+   "start": 45.928,
+   "end": 49.821,
+   "duration": 3.892,
+   "words": [
+    {
+     "word": "Baru",
+     "start": 45.928,
+     "end": 46.282
+    },
+    {
+     "word": "selesai",
+     "start": 46.282,
+     "end": 46.813
+    },
+    {
+     "word": "diikat,",
+     "start": 46.813,
+     "end": 47.167
+    },
+    {
+     "word": "talinya",
+     "start": 47.167,
+     "end": 47.698
+    },
+    {
+     "word": "ikut",
+     "start": 47.698,
+     "end": 48.051
+    },
+    {
+     "word": "melayang",
+     "start": 48.051,
+     "end": 48.582
+    },
+    {
+     "word": "seperti",
+     "start": 48.582,
+     "end": 49.113
+    },
+    {
+     "word": "ular",
+     "start": 49.113,
+     "end": 49.467
+    },
+    {
+     "word": "santai.",
+     "start": 49.467,
+     "end": 49.821
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Satpam lewat meniup prit, semua benda seperti menoleh bersamaan.",
+   "start": 49.941,
+   "end": 53.821,
+   "duration": 3.881,
+   "words": [
+    {
+     "word": "Satpam",
+     "start": 49.941,
+     "end": 50.329
+    },
+    {
+     "word": "lewat",
+     "start": 50.329,
+     "end": 50.717
+    },
+    {
+     "word": "meniup",
+     "start": 50.717,
+     "end": 51.105
+    },
+    {
+     "word": "prit,",
+     "start": 51.105,
+     "end": 51.299
+    },
+    {
+     "word": "semua",
+     "start": 51.299,
+     "end": 51.687
+    },
+    {
+     "word": "benda",
+     "start": 51.687,
+     "end": 52.075
+    },
+    {
+     "word": "seperti",
+     "start": 52.075,
+     "end": 52.657
+    },
+    {
+     "word": "menoleh",
+     "start": 52.657,
+     "end": 53.239
+    },
+    {
+     "word": "bersamaan.",
+     "start": 53.239,
+     "end": 53.821
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Ternyata bukan cuma gang gue, satu kota melayang.",
+   "start": 53.941,
+   "end": 56.815,
+   "duration": 2.873,
+   "words": [
+    {
+     "word": "Ternyata",
+     "start": 53.941,
+     "end": 54.48
+    },
+    {
+     "word": "bukan",
+     "start": 54.48,
+     "end": 54.839
+    },
+    {
+     "word": "cuma",
+     "start": 54.839,
+     "end": 55.198
+    },
+    {
+     "word": "gang",
+     "start": 55.198,
+     "end": 55.378
+    },
+    {
+     "word": "gue,",
+     "start": 55.378,
+     "end": 55.558
+    },
+    {
+     "word": "satu",
+     "start": 55.558,
+     "end": 55.917
+    },
+    {
+     "word": "kota",
+     "start": 55.917,
+     "end": 56.276
+    },
+    {
+     "word": "melayang.",
+     "start": 56.276,
+     "end": 56.815
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Tutup gorong-gorong di ujung gang bergetar bunyi klang keras.",
+   "start": 56.935,
+   "end": 60.414,
+   "duration": 3.479,
+   "words": [
+    {
+     "word": "Tutup",
+     "start": 56.935,
+     "end": 57.321
+    },
+    {
+     "word": "gorong-gorong",
+     "start": 57.321,
+     "end": 58.095
+    },
+    {
+     "word": "di",
+     "start": 58.095,
+     "end": 58.288
+    },
+    {
+     "word": "ujung",
+     "start": 58.288,
+     "end": 58.674
+    },
+    {
+     "word": "gang",
+     "start": 58.674,
+     "end": 58.868
+    },
+    {
+     "word": "bergetar",
+     "start": 58.868,
+     "end": 59.448
+    },
+    {
+     "word": "bunyi",
+     "start": 59.448,
+     "end": 59.834
+    },
+    {
+     "word": "klang",
+     "start": 59.834,
+     "end": 60.027
+    },
+    {
+     "word": "keras.",
+     "start": 60.027,
+     "end": 60.414
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "text": "Gue dekati tutup itu, dari bawah terdengar whoosh kencang.",
+   "start": 60.534,
+   "end": 63.991,
+   "duration": 3.456,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 60.534,
+     "end": 60.726
+    },
+    {
+     "word": "dekati",
+     "start": 60.726,
+     "end": 61.302
+    },
+    {
+     "word": "tutup",
+     "start": 61.302,
+     "end": 61.686
+    },
+    {
+     "word": "itu,",
+     "start": 61.686,
+     "end": 62.07
+    },
+    {
+     "word": "dari",
+     "start": 62.07,
+     "end": 62.454
+    },
+    {
+     "word": "bawah",
+     "start": 62.454,
+     "end": 62.838
+    },
+    {
+     "word": "terdengar",
+     "start": 62.838,
+     "end": 63.414
+    },
+    {
+     "word": "whoosh",
+     "start": 63.414,
+     "end": 63.606
+    },
+    {
+     "word": "kencang.",
+     "start": 63.606,
+     "end": 63.991
+    }
+   ]
+  }
+ ]
+}
