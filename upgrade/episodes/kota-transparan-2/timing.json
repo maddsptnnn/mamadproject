@@ -1,0 +1,1036 @@
+{
+ "title": "Gue Jadi Detektif Tembus Pandang! 😱🔍 (Bagian 2)",
+ "gapSeconds": 0.12,
+ "voiceDuration": 62.366,
+ "totalDuration": 65.187,
+ "wordCount": 168,
+ "wpmVoiceOnly": 161.6,
+ "wpmWithGaps": 156.8,
+ "sfx": [
+  {
+   "sound": "pop",
+   "atWord": "buka",
+   "beat": 1,
+   "time": 1.409
+  },
+  {
+   "sound": "cat_meow",
+   "atWord": "meong",
+   "beat": 2,
+   "time": 4.465
+  },
+  {
+   "sound": "cough",
+   "atWord": "batuk-batuk",
+   "beat": 8,
+   "time": 26.895
+  },
+  {
+   "sound": "laugh_small",
+   "atWord": "haha",
+   "beat": 9,
+   "time": 31.363
+  },
+  {
+   "sound": "whistle",
+   "atWord": "prit",
+   "beat": 11,
+   "time": 40.478
+  }
+ ],
+ "beats": [
+  {
+   "index": 1,
+   "text": "Kardus tersegel itu gue buka, kucing oranye tidur di dalamnya.",
+   "start": 0.0,
+   "end": 3.693,
+   "duration": 3.693,
+   "words": [
+    {
+     "word": "Kardus",
+     "start": 0.0,
+     "end": 0.356
+    },
+    {
+     "word": "tersegel",
+     "start": 0.356,
+     "end": 0.887
+    },
+    {
+     "word": "itu",
+     "start": 0.887,
+     "end": 1.231
+    },
+    {
+     "word": "gue",
+     "start": 1.231,
+     "end": 1.409
+    },
+    {
+     "word": "buka,",
+     "start": 1.409,
+     "end": 1.758
+    },
+    {
+     "word": "kucing",
+     "start": 1.758,
+     "end": 2.114
+    },
+    {
+     "word": "oranye",
+     "start": 2.114,
+     "end": 2.636
+    },
+    {
+     "word": "tidur",
+     "start": 2.636,
+     "end": 2.989
+    },
+    {
+     "word": "di",
+     "start": 2.989,
+     "end": 3.163
+    },
+    {
+     "word": "dalamnya.",
+     "start": 3.163,
+     "end": 3.693
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Kucing itu meong sekali, terus tidur lagi kayak tidak salah.",
+   "start": 3.813,
+   "end": 7.087,
+   "duration": 3.274,
+   "words": [
+    {
+     "word": "Kucing",
+     "start": 3.813,
+     "end": 4.145
+    },
+    {
+     "word": "itu",
+     "start": 4.145,
+     "end": 4.465
+    },
+    {
+     "word": "meong",
+     "start": 4.465,
+     "end": 4.639
+    },
+    {
+     "word": "sekali,",
+     "start": 4.639,
+     "end": 5.124
+    },
+    {
+     "word": "terus",
+     "start": 5.124,
+     "end": 5.452
+    },
+    {
+     "word": "tidur",
+     "start": 5.452,
+     "end": 5.78
+    },
+    {
+     "word": "lagi",
+     "start": 5.78,
+     "end": 6.104
+    },
+    {
+     "word": "kayak",
+     "start": 6.104,
+     "end": 6.432
+    },
+    {
+     "word": "tidak",
+     "start": 6.432,
+     "end": 6.76
+    },
+    {
+     "word": "salah.",
+     "start": 6.76,
+     "end": 7.087
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Warga makin percaya, antrean barang hilang sampai ujung gang.",
+   "start": 7.207,
+   "end": 10.384,
+   "duration": 3.177,
+   "words": [
+    {
+     "word": "Warga",
+     "start": 7.207,
+     "end": 7.558
+    },
+    {
+     "word": "makin",
+     "start": 7.558,
+     "end": 7.908
+    },
+    {
+     "word": "percaya,",
+     "start": 7.908,
+     "end": 8.431
+    },
+    {
+     "word": "antrean",
+     "start": 8.431,
+     "end": 8.79
+    },
+    {
+     "word": "barang",
+     "start": 8.79,
+     "end": 9.144
+    },
+    {
+     "word": "hilang",
+     "start": 9.144,
+     "end": 9.499
+    },
+    {
+     "word": "sampai",
+     "start": 9.499,
+     "end": 9.853
+    },
+    {
+     "word": "ujung",
+     "start": 9.853,
+     "end": 10.203
+    },
+    {
+     "word": "gang.",
+     "start": 10.203,
+     "end": 10.384
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Ibu warung minta dicarikan gula, ternyata di lemari dapurnya sendiri.",
+   "start": 10.504,
+   "end": 14.391,
+   "duration": 3.887,
+   "words": [
+    {
+     "word": "Ibu",
+     "start": 10.504,
+     "end": 10.809
+    },
+    {
+     "word": "warung",
+     "start": 10.809,
+     "end": 11.125
+    },
+    {
+     "word": "minta",
+     "start": 11.125,
+     "end": 11.438
+    },
+    {
+     "word": "dicarikan",
+     "start": 11.438,
+     "end": 12.059
+    },
+    {
+     "word": "gula,",
+     "start": 12.059,
+     "end": 12.367
+    },
+    {
+     "word": "ternyata",
+     "start": 12.367,
+     "end": 12.837
+    },
+    {
+     "word": "di",
+     "start": 12.837,
+     "end": 12.992
+    },
+    {
+     "word": "lemari",
+     "start": 12.992,
+     "end": 13.455
+    },
+    {
+     "word": "dapurnya",
+     "start": 13.455,
+     "end": 13.925
+    },
+    {
+     "word": "sendiri.",
+     "start": 13.925,
+     "end": 14.391
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Gue lihat lemari dapurnya, gulanya ngumpet di belakang toples sambal.",
+   "start": 14.511,
+   "end": 18.398,
+   "duration": 3.887,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 14.511,
+     "end": 14.69
+    },
+    {
+     "word": "lihat",
+     "start": 14.69,
+     "end": 15.042
+    },
+    {
+     "word": "lemari",
+     "start": 15.042,
+     "end": 15.564
+    },
+    {
+     "word": "dapurnya,",
+     "start": 15.564,
+     "end": 16.094
+    },
+    {
+     "word": "gulanya",
+     "start": 16.094,
+     "end": 16.621
+    },
+    {
+     "word": "ngumpet",
+     "start": 16.621,
+     "end": 16.981
+    },
+    {
+     "word": "di",
+     "start": 16.981,
+     "end": 17.155
+    },
+    {
+     "word": "belakang",
+     "start": 17.155,
+     "end": 17.686
+    },
+    {
+     "word": "toples",
+     "start": 17.686,
+     "end": 18.042
+    },
+    {
+     "word": "sambal.",
+     "start": 18.042,
+     "end": 18.398
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Pak RT pura-pura santai, padahal gorengan cadangannya kelihatan semua.",
+   "start": 18.518,
+   "end": 22.341,
+   "duration": 3.822,
+   "words": [
+    {
+     "word": "Pak",
+     "start": 18.518,
+     "end": 18.68
+    },
+    {
+     "word": "RT",
+     "start": 18.68,
+     "end": 18.837
+    },
+    {
+     "word": "pura-pura",
+     "start": 18.837,
+     "end": 19.467
+    },
+    {
+     "word": "santai,",
+     "start": 19.467,
+     "end": 19.79
+    },
+    {
+     "word": "padahal",
+     "start": 19.79,
+     "end": 20.266
+    },
+    {
+     "word": "gorengan",
+     "start": 20.266,
+     "end": 20.746
+    },
+    {
+     "word": "cadangannya",
+     "start": 20.746,
+     "end": 21.388
+    },
+    {
+     "word": "kelihatan",
+     "start": 21.388,
+     "end": 22.022
+    },
+    {
+     "word": "semua.",
+     "start": 22.022,
+     "end": 22.341
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Tumpukan gorengan di lemari Pak RT tingginya hampir setengah meter.",
+   "start": 22.461,
+   "end": 26.38,
+   "duration": 3.919,
+   "words": [
+    {
+     "word": "Tumpukan",
+     "start": 22.461,
+     "end": 22.996
+    },
+    {
+     "word": "gorengan",
+     "start": 22.996,
+     "end": 23.531
+    },
+    {
+     "word": "di",
+     "start": 23.531,
+     "end": 23.707
+    },
+    {
+     "word": "lemari",
+     "start": 23.707,
+     "end": 24.234
+    },
+    {
+     "word": "Pak",
+     "start": 24.234,
+     "end": 24.414
+    },
+    {
+     "word": "RT",
+     "start": 24.414,
+     "end": 24.59
+    },
+    {
+     "word": "tingginya",
+     "start": 24.59,
+     "end": 25.129
+    },
+    {
+     "word": "hampir",
+     "start": 25.129,
+     "end": 25.489
+    },
+    {
+     "word": "setengah",
+     "start": 25.489,
+     "end": 26.024
+    },
+    {
+     "word": "meter.",
+     "start": 26.024,
+     "end": 26.38
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Pak RT batuk-batuk, bilang itu stok darurat buat ronda malam.",
+   "start": 26.5,
+   "end": 30.258,
+   "duration": 3.758,
+   "words": [
+    {
+     "word": "Pak",
+     "start": 26.5,
+     "end": 26.699
+    },
+    {
+     "word": "RT",
+     "start": 26.699,
+     "end": 26.895
+    },
+    {
+     "word": "batuk-batuk,",
+     "start": 26.895,
+     "end": 27.684
+    },
+    {
+     "word": "bilang",
+     "start": 27.684,
+     "end": 28.084
+    },
+    {
+     "word": "itu",
+     "start": 28.084,
+     "end": 28.469
+    },
+    {
+     "word": "stok",
+     "start": 28.469,
+     "end": 28.674
+    },
+    {
+     "word": "darurat",
+     "start": 28.674,
+     "end": 29.264
+    },
+    {
+     "word": "buat",
+     "start": 29.264,
+     "end": 29.468
+    },
+    {
+     "word": "ronda",
+     "start": 29.468,
+     "end": 29.863
+    },
+    {
+     "word": "malam.",
+     "start": 29.863,
+     "end": 30.258
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Anak gang ketawa haha, stok daruratnya habis dimakan sendiri kemarin.",
+   "start": 30.378,
+   "end": 34.329,
+   "duration": 3.951,
+   "words": [
+    {
+     "word": "Anak",
+     "start": 30.378,
+     "end": 30.704
+    },
+    {
+     "word": "gang",
+     "start": 30.704,
+     "end": 30.874
+    },
+    {
+     "word": "ketawa",
+     "start": 30.874,
+     "end": 31.363
+    },
+    {
+     "word": "haha,",
+     "start": 31.363,
+     "end": 31.69
+    },
+    {
+     "word": "stok",
+     "start": 31.69,
+     "end": 31.86
+    },
+    {
+     "word": "daruratnya",
+     "start": 31.86,
+     "end": 32.52
+    },
+    {
+     "word": "habis",
+     "start": 32.52,
+     "end": 32.85
+    },
+    {
+     "word": "dimakan",
+     "start": 32.85,
+     "end": 33.343
+    },
+    {
+     "word": "sendiri",
+     "start": 33.343,
+     "end": 33.836
+    },
+    {
+     "word": "kemarin.",
+     "start": 33.836,
+     "end": 34.329
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Satpam minta dicarikan peluit cadangan, ternyata di laci pos ronda.",
+   "start": 34.449,
+   "end": 38.271,
+   "duration": 3.822,
+   "words": [
+    {
+     "word": "Satpam",
+     "start": 34.449,
+     "end": 34.8
+    },
+    {
+     "word": "minta",
+     "start": 34.8,
+     "end": 35.147
+    },
+    {
+     "word": "dicarikan",
+     "start": 35.147,
+     "end": 35.837
+    },
+    {
+     "word": "peluit",
+     "start": 35.837,
+     "end": 36.189
+    },
+    {
+     "word": "cadangan,",
+     "start": 36.189,
+     "end": 36.711
+    },
+    {
+     "word": "ternyata",
+     "start": 36.711,
+     "end": 37.234
+    },
+    {
+     "word": "di",
+     "start": 37.234,
+     "end": 37.406
+    },
+    {
+     "word": "laci",
+     "start": 37.406,
+     "end": 37.749
+    },
+    {
+     "word": "pos",
+     "start": 37.749,
+     "end": 37.924
+    },
+    {
+     "word": "ronda.",
+     "start": 37.924,
+     "end": 38.271
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Gue tunjuk lacinya, peluitnya bunyi prit pas diambil satpam.",
+   "start": 38.391,
+   "end": 41.633,
+   "duration": 3.242,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 38.391,
+     "end": 38.582
+    },
+    {
+     "word": "tunjuk",
+     "start": 38.582,
+     "end": 38.964
+    },
+    {
+     "word": "lacinya,",
+     "start": 38.964,
+     "end": 39.528
+    },
+    {
+     "word": "peluitnya",
+     "start": 39.528,
+     "end": 40.101
+    },
+    {
+     "word": "bunyi",
+     "start": 40.101,
+     "end": 40.478
+    },
+    {
+     "word": "prit",
+     "start": 40.478,
+     "end": 40.674
+    },
+    {
+     "word": "pas",
+     "start": 40.674,
+     "end": 40.865
+    },
+    {
+     "word": "diambil",
+     "start": 40.865,
+     "end": 41.251
+    },
+    {
+     "word": "satpam.",
+     "start": 41.251,
+     "end": 41.633
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Warga mulai curiga, katanya gue punya kekuatan super beneran.",
+   "start": 41.753,
+   "end": 45.511,
+   "duration": 3.758,
+   "words": [
+    {
+     "word": "Warga",
+     "start": 41.753,
+     "end": 42.112
+    },
+    {
+     "word": "mulai",
+     "start": 42.112,
+     "end": 42.47
+    },
+    {
+     "word": "curiga,",
+     "start": 42.47,
+     "end": 43.001
+    },
+    {
+     "word": "katanya",
+     "start": 43.001,
+     "end": 43.537
+    },
+    {
+     "word": "gue",
+     "start": 43.537,
+     "end": 43.718
+    },
+    {
+     "word": "punya",
+     "start": 43.718,
+     "end": 44.077
+    },
+    {
+     "word": "kekuatan",
+     "start": 44.077,
+     "end": 44.617
+    },
+    {
+     "word": "super",
+     "start": 44.617,
+     "end": 44.975
+    },
+    {
+     "word": "beneran.",
+     "start": 44.975,
+     "end": 45.511
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Ada yang minta gue lihat isi dompetnya, gue langsung menolak.",
+   "start": 45.631,
+   "end": 49.034,
+   "duration": 3.403,
+   "words": [
+    {
+     "word": "Ada",
+     "start": 45.631,
+     "end": 45.98
+    },
+    {
+     "word": "yang",
+     "start": 45.98,
+     "end": 46.164
+    },
+    {
+     "word": "minta",
+     "start": 46.164,
+     "end": 46.522
+    },
+    {
+     "word": "gue",
+     "start": 46.522,
+     "end": 46.702
+    },
+    {
+     "word": "lihat",
+     "start": 46.702,
+     "end": 47.059
+    },
+    {
+     "word": "isi",
+     "start": 47.059,
+     "end": 47.408
+    },
+    {
+     "word": "dompetnya,",
+     "start": 47.408,
+     "end": 47.95
+    },
+    {
+     "word": "gue",
+     "start": 47.95,
+     "end": 48.131
+    },
+    {
+     "word": "langsung",
+     "start": 48.131,
+     "end": 48.5
+    },
+    {
+     "word": "menolak.",
+     "start": 48.5,
+     "end": 49.034
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Gue bilang detektif gang cuma cari barang hilang, bukan rahasia.",
+   "start": 49.154,
+   "end": 52.492,
+   "duration": 3.338,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 49.154,
+     "end": 49.322
+    },
+    {
+     "word": "bilang",
+     "start": 49.322,
+     "end": 49.659
+    },
+    {
+     "word": "detektif",
+     "start": 49.659,
+     "end": 50.16
+    },
+    {
+     "word": "gang",
+     "start": 50.16,
+     "end": 50.332
+    },
+    {
+     "word": "cuma",
+     "start": 50.332,
+     "end": 50.661
+    },
+    {
+     "word": "cari",
+     "start": 50.661,
+     "end": 50.989
+    },
+    {
+     "word": "barang",
+     "start": 50.989,
+     "end": 51.326
+    },
+    {
+     "word": "hilang,",
+     "start": 51.326,
+     "end": 51.663
+    },
+    {
+     "word": "bukan",
+     "start": 51.663,
+     "end": 51.995
+    },
+    {
+     "word": "rahasia.",
+     "start": 51.995,
+     "end": 52.492
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Tiba-tiba anak gang lari, dia kehilangan kacamata mainan kesayangannya.",
+   "start": 52.612,
+   "end": 56.499,
+   "duration": 3.887,
+   "words": [
+    {
+     "word": "Tiba-tiba",
+     "start": 52.612,
+     "end": 53.228
+    },
+    {
+     "word": "anak",
+     "start": 53.228,
+     "end": 53.536
+    },
+    {
+     "word": "gang",
+     "start": 53.536,
+     "end": 53.698
+    },
+    {
+     "word": "lari,",
+     "start": 53.698,
+     "end": 54.006
+    },
+    {
+     "word": "dia",
+     "start": 54.006,
+     "end": 54.163
+    },
+    {
+     "word": "kehilangan",
+     "start": 54.163,
+     "end": 54.787
+    },
+    {
+     "word": "kacamata",
+     "start": 54.787,
+     "end": 55.403
+    },
+    {
+     "word": "mainan",
+     "start": 55.403,
+     "end": 55.718
+    },
+    {
+     "word": "kesayangannya.",
+     "start": 55.718,
+     "end": 56.499
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Gue cari ke semua kardus, lemari, sofa, kacamata itu tidak ada.",
+   "start": 56.619,
+   "end": 60.377,
+   "duration": 3.758,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 56.619,
+     "end": 56.786
+    },
+    {
+     "word": "cari",
+     "start": 56.786,
+     "end": 57.112
+    },
+    {
+     "word": "ke",
+     "start": 57.112,
+     "end": 57.275
+    },
+    {
+     "word": "semua",
+     "start": 57.275,
+     "end": 57.604
+    },
+    {
+     "word": "kardus,",
+     "start": 57.604,
+     "end": 57.938
+    },
+    {
+     "word": "lemari,",
+     "start": 57.938,
+     "end": 58.426
+    },
+    {
+     "word": "sofa,",
+     "start": 58.426,
+     "end": 58.752
+    },
+    {
+     "word": "kacamata",
+     "start": 58.752,
+     "end": 59.404
+    },
+    {
+     "word": "itu",
+     "start": 59.404,
+     "end": 59.726
+    },
+    {
+     "word": "tidak",
+     "start": 59.726,
+     "end": 60.055
+    },
+    {
+     "word": "ada.",
+     "start": 60.055,
+     "end": 60.377
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Anak itu menatap wajah gue, terus bilang, Kak, itu di muka Kakak.",
+   "start": 60.497,
+   "end": 64.287,
+   "duration": 3.79,
+   "words": [
+    {
+     "word": "Anak",
+     "start": 60.497,
+     "end": 60.839
+    },
+    {
+     "word": "itu",
+     "start": 60.839,
+     "end": 61.178
+    },
+    {
+     "word": "menatap",
+     "start": 61.178,
+     "end": 61.695
+    },
+    {
+     "word": "wajah",
+     "start": 61.695,
+     "end": 62.042
+    },
+    {
+     "word": "gue,",
+     "start": 62.042,
+     "end": 62.217
+    },
+    {
+     "word": "terus",
+     "start": 62.217,
+     "end": 62.563
+    },
+    {
+     "word": "bilang,",
+     "start": 62.563,
+     "end": 62.914
+    },
+    {
+     "word": "Kak,",
+     "start": 62.914,
+     "end": 63.089
+    },
+    {
+     "word": "itu",
+     "start": 63.089,
+     "end": 63.427
+    },
+    {
+     "word": "di",
+     "start": 63.427,
+     "end": 63.598
+    },
+    {
+     "word": "muka",
+     "start": 63.598,
+     "end": 63.941
+    },
+    {
+     "word": "Kakak.",
+     "start": 63.941,
+     "end": 64.287
+    }
+   ]
+  }
+ ]
+}
