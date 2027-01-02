@@ -1,0 +1,1022 @@
+{
+ "title": "Semua Dinding Kota Jadi Transparan! 😱👀 (Bagian 1)",
+ "gapSeconds": 0.12,
+ "voiceDuration": 60.691,
+ "totalDuration": 63.51,
+ "wordCount": 164,
+ "wpmVoiceOnly": 162.1,
+ "wpmWithGaps": 157.2,
+ "sfx": [
+  {
+   "sound": "coin",
+   "atWord": "koin",
+   "beat": 2,
+   "time": 6.095
+  },
+  {
+   "sound": "ding",
+   "atWord": "teriak",
+   "beat": 9,
+   "time": 29.957
+  },
+  {
+   "sound": "jingle",
+   "atWord": "kuncinya",
+   "beat": 11,
+   "time": 38.14
+  },
+  {
+   "sound": "laugh_small",
+   "atWord": "haha",
+   "beat": 15,
+   "time": 51.868
+  },
+  {
+   "sound": "rustle",
+   "atWord": "bergerak",
+   "beat": 16,
+   "time": 57.532
+  },
+  {
+   "sound": "cat_meow",
+   "atWord": "meong",
+   "beat": 17,
+   "time": 60.241
+  }
+ ],
+ "beats": [
+  {
+   "index": 1,
+   "text": "Pagi ini semua dinding kota tiba-tiba jadi transparan, termasuk warung.",
+   "start": 0.0,
+   "end": 3.661,
+   "duration": 3.661,
+   "words": [
+    {
+     "word": "Pagi",
+     "start": 0.0,
+     "end": 0.302
+    },
+    {
+     "word": "ini",
+     "start": 0.302,
+     "end": 0.6
+    },
+    {
+     "word": "semua",
+     "start": 0.6,
+     "end": 0.905
+    },
+    {
+     "word": "dinding",
+     "start": 0.905,
+     "end": 1.218
+    },
+    {
+     "word": "kota",
+     "start": 1.218,
+     "end": 1.52
+    },
+    {
+     "word": "tiba-tiba",
+     "start": 1.52,
+     "end": 2.123
+    },
+    {
+     "word": "jadi",
+     "start": 2.123,
+     "end": 2.425
+    },
+    {
+     "word": "transparan,",
+     "start": 2.425,
+     "end": 2.892
+    },
+    {
+     "word": "termasuk",
+     "start": 2.892,
+     "end": 3.352
+    },
+    {
+     "word": "warung.",
+     "start": 3.352,
+     "end": 3.661
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Gue lihat celengan ayam Ibu Sari, isinya koin semua kelihatan.",
+   "start": 3.781,
+   "end": 7.184,
+   "duration": 3.403,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 3.781,
+     "end": 3.938
+    },
+    {
+     "word": "lihat",
+     "start": 3.938,
+     "end": 4.249
+    },
+    {
+     "word": "celengan",
+     "start": 4.249,
+     "end": 4.717
+    },
+    {
+     "word": "ayam",
+     "start": 4.717,
+     "end": 5.024
+    },
+    {
+     "word": "Ibu",
+     "start": 5.024,
+     "end": 5.327
+    },
+    {
+     "word": "Sari,",
+     "start": 5.327,
+     "end": 5.634
+    },
+    {
+     "word": "isinya",
+     "start": 5.634,
+     "end": 6.095
+    },
+    {
+     "word": "koin",
+     "start": 6.095,
+     "end": 6.256
+    },
+    {
+     "word": "semua",
+     "start": 6.256,
+     "end": 6.566
+    },
+    {
+     "word": "kelihatan.",
+     "start": 6.566,
+     "end": 7.184
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Di lemari warung, kue yang disembunyikan Ibu kelihatan jelas banget.",
+   "start": 7.304,
+   "end": 11.288,
+   "duration": 3.984,
+   "words": [
+    {
+     "word": "Di",
+     "start": 7.304,
+     "end": 7.475
+    },
+    {
+     "word": "lemari",
+     "start": 7.475,
+     "end": 7.989
+    },
+    {
+     "word": "warung,",
+     "start": 7.989,
+     "end": 8.34
+    },
+    {
+     "word": "kue",
+     "start": 8.34,
+     "end": 8.515
+    },
+    {
+     "word": "yang",
+     "start": 8.515,
+     "end": 8.694
+    },
+    {
+     "word": "disembunyikan",
+     "start": 8.694,
+     "end": 9.563
+    },
+    {
+     "word": "Ibu",
+     "start": 9.563,
+     "end": 9.901
+    },
+    {
+     "word": "kelihatan",
+     "start": 9.901,
+     "end": 10.591
+    },
+    {
+     "word": "jelas",
+     "start": 10.591,
+     "end": 10.937
+    },
+    {
+     "word": "banget.",
+     "start": 10.937,
+     "end": 11.288
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Ibu warung melongo, dia kira gue ngintip dari celah pintu.",
+   "start": 11.408,
+   "end": 14.649,
+   "duration": 3.242,
+   "words": [
+    {
+     "word": "Ibu",
+     "start": 11.408,
+     "end": 11.741
+    },
+    {
+     "word": "warung",
+     "start": 11.741,
+     "end": 12.087
+    },
+    {
+     "word": "melongo,",
+     "start": 12.087,
+     "end": 12.597
+    },
+    {
+     "word": "dia",
+     "start": 12.597,
+     "end": 12.77
+    },
+    {
+     "word": "kira",
+     "start": 12.77,
+     "end": 13.107
+    },
+    {
+     "word": "gue",
+     "start": 13.107,
+     "end": 13.28
+    },
+    {
+     "word": "ngintip",
+     "start": 13.28,
+     "end": 13.629
+    },
+    {
+     "word": "dari",
+     "start": 13.629,
+     "end": 13.967
+    },
+    {
+     "word": "celah",
+     "start": 13.967,
+     "end": 14.308
+    },
+    {
+     "word": "pintu.",
+     "start": 14.308,
+     "end": 14.649
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Padahal pintunya ketutup rapat, dindingnya saja yang tembus pandang.",
+   "start": 14.769,
+   "end": 18.237,
+   "duration": 3.468,
+   "words": [
+    {
+     "word": "Padahal",
+     "start": 14.769,
+     "end": 15.26
+    },
+    {
+     "word": "pintunya",
+     "start": 15.26,
+     "end": 15.754
+    },
+    {
+     "word": "ketutup",
+     "start": 15.754,
+     "end": 16.245
+    },
+    {
+     "word": "rapat,",
+     "start": 16.245,
+     "end": 16.573
+    },
+    {
+     "word": "dindingnya",
+     "start": 16.573,
+     "end": 17.075
+    },
+    {
+     "word": "saja",
+     "start": 17.075,
+     "end": 17.399
+    },
+    {
+     "word": "yang",
+     "start": 17.399,
+     "end": 17.569
+    },
+    {
+     "word": "tembus",
+     "start": 17.569,
+     "end": 17.901
+    },
+    {
+     "word": "pandang.",
+     "start": 17.901,
+     "end": 18.237
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Warga panik, semua buru-buru menutup celengan pakai kain sarung.",
+   "start": 18.357,
+   "end": 21.76,
+   "duration": 3.403,
+   "words": [
+    {
+     "word": "Warga",
+     "start": 18.357,
+     "end": 18.681
+    },
+    {
+     "word": "panik,",
+     "start": 18.681,
+     "end": 19.005
+    },
+    {
+     "word": "semua",
+     "start": 19.005,
+     "end": 19.329
+    },
+    {
+     "word": "buru-buru",
+     "start": 19.329,
+     "end": 19.969
+    },
+    {
+     "word": "menutup",
+     "start": 19.969,
+     "end": 20.453
+    },
+    {
+     "word": "celengan",
+     "start": 20.453,
+     "end": 20.941
+    },
+    {
+     "word": "pakai",
+     "start": 20.941,
+     "end": 21.265
+    },
+    {
+     "word": "kain",
+     "start": 21.265,
+     "end": 21.432
+    },
+    {
+     "word": "sarung.",
+     "start": 21.432,
+     "end": 21.76
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Pak RT datang, dia tanya kenapa gue bisa lihat isi rumah.",
+   "start": 21.88,
+   "end": 25.218,
+   "duration": 3.338,
+   "words": [
+    {
+     "word": "Pak",
+     "start": 21.88,
+     "end": 22.058
+    },
+    {
+     "word": "RT",
+     "start": 22.058,
+     "end": 22.233
+    },
+    {
+     "word": "datang,",
+     "start": 22.233,
+     "end": 22.589
+    },
+    {
+     "word": "dia",
+     "start": 22.589,
+     "end": 22.768
+    },
+    {
+     "word": "tanya",
+     "start": 22.768,
+     "end": 23.12
+    },
+    {
+     "word": "kenapa",
+     "start": 23.12,
+     "end": 23.643
+    },
+    {
+     "word": "gue",
+     "start": 23.643,
+     "end": 23.821
+    },
+    {
+     "word": "bisa",
+     "start": 23.821,
+     "end": 24.169
+    },
+    {
+     "word": "lihat",
+     "start": 24.169,
+     "end": 24.522
+    },
+    {
+     "word": "isi",
+     "start": 24.522,
+     "end": 24.866
+    },
+    {
+     "word": "rumah.",
+     "start": 24.866,
+     "end": 25.219
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Gue jawab jujur, semua benda kelihatan kayak kaca bening.",
+   "start": 25.338,
+   "end": 28.645,
+   "duration": 3.306,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 25.338,
+     "end": 25.515
+    },
+    {
+     "word": "jawab",
+     "start": 25.515,
+     "end": 25.863
+    },
+    {
+     "word": "jujur,",
+     "start": 25.863,
+     "end": 26.211
+    },
+    {
+     "word": "semua",
+     "start": 26.211,
+     "end": 26.559
+    },
+    {
+     "word": "benda",
+     "start": 26.559,
+     "end": 26.908
+    },
+    {
+     "word": "kelihatan",
+     "start": 26.908,
+     "end": 27.6
+    },
+    {
+     "word": "kayak",
+     "start": 27.6,
+     "end": 27.948
+    },
+    {
+     "word": "kaca",
+     "start": 27.948,
+     "end": 28.292
+    },
+    {
+     "word": "bening.",
+     "start": 28.292,
+     "end": 28.645
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Tiba-tiba Ibu Sari teriak, kunci rumahnya hilang sejak subuh tadi.",
+   "start": 28.765,
+   "end": 32.232,
+   "duration": 3.468,
+   "words": [
+    {
+     "word": "Tiba-tiba",
+     "start": 28.765,
+     "end": 29.363
+    },
+    {
+     "word": "Ibu",
+     "start": 29.363,
+     "end": 29.658
+    },
+    {
+     "word": "Sari",
+     "start": 29.658,
+     "end": 29.957
+    },
+    {
+     "word": "teriak,",
+     "start": 29.957,
+     "end": 30.264
+    },
+    {
+     "word": "kunci",
+     "start": 30.264,
+     "end": 30.566
+    },
+    {
+     "word": "rumahnya",
+     "start": 30.566,
+     "end": 31.022
+    },
+    {
+     "word": "hilang",
+     "start": 31.022,
+     "end": 31.328
+    },
+    {
+     "word": "sejak",
+     "start": 31.328,
+     "end": 31.631
+    },
+    {
+     "word": "subuh",
+     "start": 31.631,
+     "end": 31.933
+    },
+    {
+     "word": "tadi.",
+     "start": 31.933,
+     "end": 32.232
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Gue lihat sofa rumahnya, kuncinya nyangkut di dalam bantalan.",
+   "start": 32.352,
+   "end": 35.788,
+   "duration": 3.435,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 32.352,
+     "end": 32.534
+    },
+    {
+     "word": "lihat",
+     "start": 32.534,
+     "end": 32.894
+    },
+    {
+     "word": "sofa",
+     "start": 32.894,
+     "end": 33.25
+    },
+    {
+     "word": "rumahnya,",
+     "start": 33.25,
+     "end": 33.792
+    },
+    {
+     "word": "kuncinya",
+     "start": 33.792,
+     "end": 34.335
+    },
+    {
+     "word": "nyangkut",
+     "start": 34.335,
+     "end": 34.707
+    },
+    {
+     "word": "di",
+     "start": 34.707,
+     "end": 34.885
+    },
+    {
+     "word": "dalam",
+     "start": 34.885,
+     "end": 35.245
+    },
+    {
+     "word": "bantalan.",
+     "start": 35.245,
+     "end": 35.788
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Gue tunjuk sofanya, Ibu angkat bantalan, kuncinya beneran ada.",
+   "start": 35.908,
+   "end": 39.504,
+   "duration": 3.597,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 35.908,
+     "end": 36.081
+    },
+    {
+     "word": "tunjuk",
+     "start": 36.081,
+     "end": 36.428
+    },
+    {
+     "word": "sofanya,",
+     "start": 36.428,
+     "end": 36.941
+    },
+    {
+     "word": "Ibu",
+     "start": 36.941,
+     "end": 37.276
+    },
+    {
+     "word": "angkat",
+     "start": 37.276,
+     "end": 37.623
+    },
+    {
+     "word": "bantalan,",
+     "start": 37.623,
+     "end": 38.14
+    },
+    {
+     "word": "kuncinya",
+     "start": 38.14,
+     "end": 38.656
+    },
+    {
+     "word": "beneran",
+     "start": 38.656,
+     "end": 39.169
+    },
+    {
+     "word": "ada.",
+     "start": 39.169,
+     "end": 39.504
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Warga langsung heboh, antre minta gue cari barang hilang mereka.",
+   "start": 39.624,
+   "end": 42.93,
+   "duration": 3.306,
+   "words": [
+    {
+     "word": "Warga",
+     "start": 39.624,
+     "end": 39.954
+    },
+    {
+     "word": "langsung",
+     "start": 39.954,
+     "end": 40.295
+    },
+    {
+     "word": "heboh,",
+     "start": 40.295,
+     "end": 40.624
+    },
+    {
+     "word": "antre",
+     "start": 40.624,
+     "end": 40.954
+    },
+    {
+     "word": "minta",
+     "start": 40.954,
+     "end": 41.283
+    },
+    {
+     "word": "gue",
+     "start": 41.283,
+     "end": 41.45
+    },
+    {
+     "word": "cari",
+     "start": 41.45,
+     "end": 41.775
+    },
+    {
+     "word": "barang",
+     "start": 41.775,
+     "end": 42.109
+    },
+    {
+     "word": "hilang",
+     "start": 42.109,
+     "end": 42.442
+    },
+    {
+     "word": "mereka.",
+     "start": 42.442,
+     "end": 42.93
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Satpam minta dicarikan senter, ternyata di dalam tasnya sendiri.",
+   "start": 43.05,
+   "end": 46.647,
+   "duration": 3.597,
+   "words": [
+    {
+     "word": "Satpam",
+     "start": 43.05,
+     "end": 43.396
+    },
+    {
+     "word": "minta",
+     "start": 43.396,
+     "end": 43.738
+    },
+    {
+     "word": "dicarikan",
+     "start": 43.738,
+     "end": 44.418
+    },
+    {
+     "word": "senter,",
+     "start": 44.418,
+     "end": 44.764
+    },
+    {
+     "word": "ternyata",
+     "start": 44.764,
+     "end": 45.279
+    },
+    {
+     "word": "di",
+     "start": 45.279,
+     "end": 45.448
+    },
+    {
+     "word": "dalam",
+     "start": 45.448,
+     "end": 45.79
+    },
+    {
+     "word": "tasnya",
+     "start": 45.79,
+     "end": 46.136
+    },
+    {
+     "word": "sendiri.",
+     "start": 46.136,
+     "end": 46.647
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Tas satpam kelihatan transparan, senternya tidur di sebelah bekal.",
+   "start": 46.767,
+   "end": 50.686,
+   "duration": 3.919,
+   "words": [
+    {
+     "word": "Tas",
+     "start": 46.767,
+     "end": 46.955
+    },
+    {
+     "word": "satpam",
+     "start": 46.955,
+     "end": 47.331
+    },
+    {
+     "word": "kelihatan",
+     "start": 47.331,
+     "end": 48.07
+    },
+    {
+     "word": "transparan,",
+     "start": 48.07,
+     "end": 48.639
+    },
+    {
+     "word": "senternya",
+     "start": 48.639,
+     "end": 49.203
+    },
+    {
+     "word": "tidur",
+     "start": 49.203,
+     "end": 49.575
+    },
+    {
+     "word": "di",
+     "start": 49.575,
+     "end": 49.759
+    },
+    {
+     "word": "sebelah",
+     "start": 49.759,
+     "end": 50.314
+    },
+    {
+     "word": "bekal.",
+     "start": 50.314,
+     "end": 50.686
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Anak gang ketawa haha, katanya gue detektif tembus pandang sekarang.",
+   "start": 50.806,
+   "end": 54.725,
+   "duration": 3.919,
+   "words": [
+    {
+     "word": "Anak",
+     "start": 50.806,
+     "end": 51.157
+    },
+    {
+     "word": "gang",
+     "start": 51.157,
+     "end": 51.341
+    },
+    {
+     "word": "ketawa",
+     "start": 51.341,
+     "end": 51.868
+    },
+    {
+     "word": "haha,",
+     "start": 51.868,
+     "end": 52.22
+    },
+    {
+     "word": "katanya",
+     "start": 52.22,
+     "end": 52.751
+    },
+    {
+     "word": "gue",
+     "start": 52.751,
+     "end": 52.931
+    },
+    {
+     "word": "detektif",
+     "start": 52.931,
+     "end": 53.466
+    },
+    {
+     "word": "tembus",
+     "start": 53.466,
+     "end": 53.826
+    },
+    {
+     "word": "pandang",
+     "start": 53.826,
+     "end": 54.19
+    },
+    {
+     "word": "sekarang.",
+     "start": 54.19,
+     "end": 54.725
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Gue mau pulang, tiba-tiba kardus tertutup di gang bergerak sendiri.",
+   "start": 54.845,
+   "end": 58.603,
+   "duration": 3.758,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 54.845,
+     "end": 55.026
+    },
+    {
+     "word": "mau",
+     "start": 55.026,
+     "end": 55.206
+    },
+    {
+     "word": "pulang,",
+     "start": 55.206,
+     "end": 55.567
+    },
+    {
+     "word": "tiba-tiba",
+     "start": 55.567,
+     "end": 56.273
+    },
+    {
+     "word": "kardus",
+     "start": 56.273,
+     "end": 56.634
+    },
+    {
+     "word": "tertutup",
+     "start": 56.634,
+     "end": 57.171
+    },
+    {
+     "word": "di",
+     "start": 57.171,
+     "end": 57.348
+    },
+    {
+     "word": "gang",
+     "start": 57.348,
+     "end": 57.532
+    },
+    {
+     "word": "bergerak",
+     "start": 57.532,
+     "end": 58.07
+    },
+    {
+     "word": "sendiri.",
+     "start": 58.07,
+     "end": 58.603
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Dari dalam kardus terdengar meong pelan, padahal kardusnya masih tersegel.",
+   "start": 58.723,
+   "end": 62.61,
+   "duration": 3.887,
+   "words": [
+    {
+     "word": "Dari",
+     "start": 58.723,
+     "end": 59.055
+    },
+    {
+     "word": "dalam",
+     "start": 59.055,
+     "end": 59.391
+    },
+    {
+     "word": "kardus",
+     "start": 59.391,
+     "end": 59.731
+    },
+    {
+     "word": "terdengar",
+     "start": 59.731,
+     "end": 60.241
+    },
+    {
+     "word": "meong",
+     "start": 60.241,
+     "end": 60.419
+    },
+    {
+     "word": "pelan,",
+     "start": 60.419,
+     "end": 60.755
+    },
+    {
+     "word": "padahal",
+     "start": 60.755,
+     "end": 61.258
+    },
+    {
+     "word": "kardusnya",
+     "start": 61.258,
+     "end": 61.768
+    },
+    {
+     "word": "masih",
+     "start": 61.768,
+     "end": 62.104
+    },
+    {
+     "word": "tersegel.",
+     "start": 62.104,
+     "end": 62.61
+    }
+   ]
+  }
+ ]
+}
