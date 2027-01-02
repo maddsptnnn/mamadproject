@@ -1,0 +1,967 @@
+{
+ "title": "Ternyata Pakan Burung Beo! 😱🦜 (Bagian 3)",
+ "gapSeconds": 0.12,
+ "voiceDuration": 58.782,
+ "totalDuration": 60.702,
+ "wordCount": 153,
+ "wpmVoiceOnly": 156.2,
+ "wpmWithGaps": 151.2,
+ "sfx": [
+  {
+   "sound": "bite_crunch",
+   "atWord": "nyam",
+   "beat": 11,
+   "time": 38.388
+  },
+  {
+   "sound": "rooster_crow",
+   "atWord": "kokoknya",
+   "beat": 12,
+   "time": 40.927
+  },
+  {
+   "sound": "dog_bark",
+   "atWord": "gonggongnya",
+   "beat": 13,
+   "time": 44.865
+  },
+  {
+   "sound": "cat_meow",
+   "atWord": "meong",
+   "beat": 15,
+   "time": 50.79
+  },
+  {
+   "sound": "bird_chirp",
+   "atWord": "bicara",
+   "beat": 16,
+   "time": 54.871
+  },
+  {
+   "sound": "laugh_small",
+   "atWord": "haha",
+   "beat": 17,
+   "time": 59.293
+  }
+ ],
+ "beats": [
+  {
+   "index": 1,
+   "text": "Pagi ketiga, gue baca bungkus pakan itu pelan-pelan lagi.",
+   "start": 0,
+   "end": 3.286,
+   "duration": 3.286,
+   "words": [
+    {
+     "word": "Pagi",
+     "start": 0,
+     "end": 0.334
+    },
+    {
+     "word": "ketiga,",
+     "start": 0.334,
+     "end": 0.809
+    },
+    {
+     "word": "gue",
+     "start": 0.809,
+     "end": 1.001
+    },
+    {
+     "word": "baca",
+     "start": 1.001,
+     "end": 1.334
+    },
+    {
+     "word": "bungkus",
+     "start": 1.334,
+     "end": 1.668
+    },
+    {
+     "word": "pakan",
+     "start": 1.668,
+     "end": 2.001
+    },
+    {
+     "word": "itu",
+     "start": 2.001,
+     "end": 2.335
+    },
+    {
+     "word": "pelan-pelan",
+     "start": 2.335,
+     "end": 2.952
+    },
+    {
+     "word": "lagi.",
+     "start": 2.952,
+     "end": 3.286
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Tulisannya jelas, pakan beo, bikin burung rajin meniru suara.",
+   "start": 3.406,
+   "end": 6.882,
+   "duration": 3.476,
+   "words": [
+    {
+     "word": "Tulisannya",
+     "start": 3.406,
+     "end": 4.059
+    },
+    {
+     "word": "jelas,",
+     "start": 4.059,
+     "end": 4.412
+    },
+    {
+     "word": "pakan",
+     "start": 4.412,
+     "end": 4.765
+    },
+    {
+     "word": "beo,",
+     "start": 4.765,
+     "end": 4.968
+    },
+    {
+     "word": "bikin",
+     "start": 4.968,
+     "end": 5.321
+    },
+    {
+     "word": "burung",
+     "start": 5.321,
+     "end": 5.674
+    },
+    {
+     "word": "rajin",
+     "start": 5.674,
+     "end": 6.026
+    },
+    {
+     "word": "meniru",
+     "start": 6.026,
+     "end": 6.53
+    },
+    {
+     "word": "suara.",
+     "start": 6.53,
+     "end": 6.882
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Petshop gang salah kirim, semua hewan dikasih pakan beo.",
+   "start": 7.002,
+   "end": 10.066,
+   "duration": 3.064,
+   "words": [
+    {
+     "word": "Petshop",
+     "start": 7.002,
+     "end": 7.36
+    },
+    {
+     "word": "gang",
+     "start": 7.36,
+     "end": 7.565
+    },
+    {
+     "word": "salah",
+     "start": 7.565,
+     "end": 7.922
+    },
+    {
+     "word": "kirim,",
+     "start": 7.922,
+     "end": 8.28
+    },
+    {
+     "word": "semua",
+     "start": 8.28,
+     "end": 8.637
+    },
+    {
+     "word": "hewan",
+     "start": 8.637,
+     "end": 8.994
+    },
+    {
+     "word": "dikasih",
+     "start": 8.994,
+     "end": 9.504
+    },
+    {
+     "word": "pakan",
+     "start": 9.504,
+     "end": 9.861
+    },
+    {
+     "word": "beo.",
+     "start": 9.861,
+     "end": 10.066
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Pantas kucingnya nagih ikan kayak pelanggan tetap warung sebelah.",
+   "start": 10.186,
+   "end": 13.409,
+   "duration": 3.222,
+   "words": [
+    {
+     "word": "Pantas",
+     "start": 10.186,
+     "end": 10.5
+    },
+    {
+     "word": "kucingnya",
+     "start": 10.5,
+     "end": 10.947
+    },
+    {
+     "word": "nagih",
+     "start": 10.947,
+     "end": 11.26
+    },
+    {
+     "word": "ikan",
+     "start": 11.26,
+     "end": 11.574
+    },
+    {
+     "word": "kayak",
+     "start": 11.574,
+     "end": 11.887
+    },
+    {
+     "word": "pelanggan",
+     "start": 11.887,
+     "end": 12.334
+    },
+    {
+     "word": "tetap",
+     "start": 12.334,
+     "end": 12.648
+    },
+    {
+     "word": "warung",
+     "start": 12.648,
+     "end": 12.962
+    },
+    {
+     "word": "sebelah.",
+     "start": 12.962,
+     "end": 13.409
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Ayamnya protes terus, meniru suara ibu-ibu di pasar pagi.",
+   "start": 13.529,
+   "end": 16.973,
+   "duration": 3.445,
+   "words": [
+    {
+     "word": "Ayamnya",
+     "start": 13.529,
+     "end": 14.027
+    },
+    {
+     "word": "protes",
+     "start": 14.027,
+     "end": 14.377
+    },
+    {
+     "word": "terus,",
+     "start": 14.377,
+     "end": 14.726
+    },
+    {
+     "word": "meniru",
+     "start": 14.726,
+     "end": 15.225
+    },
+    {
+     "word": "suara",
+     "start": 15.225,
+     "end": 15.575
+    },
+    {
+     "word": "ibu-ibu",
+     "start": 15.575,
+     "end": 16.073
+    },
+    {
+     "word": "di",
+     "start": 16.073,
+     "end": 16.274
+    },
+    {
+     "word": "pasar",
+     "start": 16.274,
+     "end": 16.624
+    },
+    {
+     "word": "pagi.",
+     "start": 16.624,
+     "end": 16.973
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Anjingnya menagih tulang, meniru satpam nagih iuran ronda malam.",
+   "start": 17.093,
+   "end": 20.919,
+   "duration": 3.826,
+   "words": [
+    {
+     "word": "Anjingnya",
+     "start": 17.093,
+     "end": 17.624
+    },
+    {
+     "word": "menagih",
+     "start": 17.624,
+     "end": 18.155
+    },
+    {
+     "word": "tulang,",
+     "start": 18.155,
+     "end": 18.527
+    },
+    {
+     "word": "meniru",
+     "start": 18.527,
+     "end": 19.058
+    },
+    {
+     "word": "satpam",
+     "start": 19.058,
+     "end": 19.43
+    },
+    {
+     "word": "nagih",
+     "start": 19.43,
+     "end": 19.802
+    },
+    {
+     "word": "iuran",
+     "start": 19.802,
+     "end": 20.174
+    },
+    {
+     "word": "ronda",
+     "start": 20.174,
+     "end": 20.547
+    },
+    {
+     "word": "malam.",
+     "start": 20.547,
+     "end": 20.919
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Burungnya mengeluh jemuran, meniru pengumuman toa gang kemarin sore.",
+   "start": 21.039,
+   "end": 24.738,
+   "duration": 3.699,
+   "words": [
+    {
+     "word": "Burungnya",
+     "start": 21.039,
+     "end": 21.513
+    },
+    {
+     "word": "mengeluh",
+     "start": 21.513,
+     "end": 21.987
+    },
+    {
+     "word": "jemuran,",
+     "start": 21.987,
+     "end": 22.46
+    },
+    {
+     "word": "meniru",
+     "start": 22.46,
+     "end": 22.934
+    },
+    {
+     "word": "pengumuman",
+     "start": 22.934,
+     "end": 23.55
+    },
+    {
+     "word": "toa",
+     "start": 23.55,
+     "end": 23.741
+    },
+    {
+     "word": "gang",
+     "start": 23.741,
+     "end": 23.931
+    },
+    {
+     "word": "kemarin",
+     "start": 23.931,
+     "end": 24.405
+    },
+    {
+     "word": "sore.",
+     "start": 24.405,
+     "end": 24.738
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Jadi hewan-hewan itu meniru semua suara yang didengar bertahun-tahun.",
+   "start": 24.858,
+   "end": 28.81,
+   "duration": 3.953,
+   "words": [
+    {
+     "word": "Jadi",
+     "start": 24.858,
+     "end": 25.2
+    },
+    {
+     "word": "hewan-hewan",
+     "start": 25.2,
+     "end": 25.833
+    },
+    {
+     "word": "itu",
+     "start": 25.833,
+     "end": 26.175
+    },
+    {
+     "word": "meniru",
+     "start": 26.175,
+     "end": 26.663
+    },
+    {
+     "word": "semua",
+     "start": 26.663,
+     "end": 27.005
+    },
+    {
+     "word": "suara",
+     "start": 27.005,
+     "end": 27.347
+    },
+    {
+     "word": "yang",
+     "start": 27.347,
+     "end": 27.544
+    },
+    {
+     "word": "didengar",
+     "start": 27.544,
+     "end": 28.031
+    },
+    {
+     "word": "bertahun-tahun.",
+     "start": 28.031,
+     "end": 28.81
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Pak RT minta maaf, tuntutan hewan tetap dicatat rapi.",
+   "start": 28.93,
+   "end": 32.058,
+   "duration": 3.127,
+   "words": [
+    {
+     "word": "Pak",
+     "start": 28.93,
+     "end": 29.14
+    },
+    {
+     "word": "RT",
+     "start": 29.14,
+     "end": 29.349
+    },
+    {
+     "word": "minta",
+     "start": 29.349,
+     "end": 29.714
+    },
+    {
+     "word": "maaf,",
+     "start": 29.714,
+     "end": 29.924
+    },
+    {
+     "word": "tuntutan",
+     "start": 29.924,
+     "end": 30.443
+    },
+    {
+     "word": "hewan",
+     "start": 30.443,
+     "end": 30.808
+    },
+    {
+     "word": "tetap",
+     "start": 30.808,
+     "end": 31.173
+    },
+    {
+     "word": "dicatat",
+     "start": 31.173,
+     "end": 31.693
+    },
+    {
+     "word": "rapi.",
+     "start": 31.693,
+     "end": 32.058
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Warga kasih makan beneran, ikan, jagung, tulang, semua lengkap.",
+   "start": 32.178,
+   "end": 35.908,
+   "duration": 3.73,
+   "words": [
+    {
+     "word": "Warga",
+     "start": 32.178,
+     "end": 32.573
+    },
+    {
+     "word": "kasih",
+     "start": 32.573,
+     "end": 32.969
+    },
+    {
+     "word": "makan",
+     "start": 32.969,
+     "end": 33.365
+    },
+    {
+     "word": "beneran,",
+     "start": 33.365,
+     "end": 33.929
+    },
+    {
+     "word": "ikan,",
+     "start": 33.929,
+     "end": 34.325
+    },
+    {
+     "word": "jagung,",
+     "start": 34.325,
+     "end": 34.721
+    },
+    {
+     "word": "tulang,",
+     "start": 34.721,
+     "end": 35.116
+    },
+    {
+     "word": "semua",
+     "start": 35.116,
+     "end": 35.512
+    },
+    {
+     "word": "lengkap.",
+     "start": 35.512,
+     "end": 35.908
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Kucing makan ikan segar, bunyinya nyam nyam, wajahnya puas.",
+   "start": 36.028,
+   "end": 39.758,
+   "duration": 3.73,
+   "words": [
+    {
+     "word": "Kucing",
+     "start": 36.028,
+     "end": 36.463
+    },
+    {
+     "word": "makan",
+     "start": 36.463,
+     "end": 36.898
+    },
+    {
+     "word": "ikan",
+     "start": 36.898,
+     "end": 37.333
+    },
+    {
+     "word": "segar,",
+     "start": 37.333,
+     "end": 37.768
+    },
+    {
+     "word": "bunyinya",
+     "start": 37.768,
+     "end": 38.388
+    },
+    {
+     "word": "nyam",
+     "start": 38.388,
+     "end": 38.638
+    },
+    {
+     "word": "nyam,",
+     "start": 38.638,
+     "end": 38.888
+    },
+    {
+     "word": "wajahnya",
+     "start": 38.888,
+     "end": 39.508
+    },
+    {
+     "word": "puas.",
+     "start": 39.508,
+     "end": 39.758
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Ayam makan jagung, kokoknya pelan, tidak protes lagi sekarang.",
+   "start": 39.878,
+   "end": 43.323,
+   "duration": 3.445,
+   "words": [
+    {
+     "word": "Ayam",
+     "start": 39.878,
+     "end": 40.228
+    },
+    {
+     "word": "makan",
+     "start": 40.228,
+     "end": 40.578
+    },
+    {
+     "word": "jagung,",
+     "start": 40.578,
+     "end": 40.927
+    },
+    {
+     "word": "kokoknya",
+     "start": 40.927,
+     "end": 41.426
+    },
+    {
+     "word": "pelan,",
+     "start": 41.426,
+     "end": 41.776
+    },
+    {
+     "word": "tidak",
+     "start": 41.776,
+     "end": 42.125
+    },
+    {
+     "word": "protes",
+     "start": 42.125,
+     "end": 42.475
+    },
+    {
+     "word": "lagi",
+     "start": 42.475,
+     "end": 42.825
+    },
+    {
+     "word": "sekarang.",
+     "start": 42.825,
+     "end": 43.323
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Anjing dapat tulang besar, gonggongnya sekali, lalu diam senang.",
+   "start": 43.443,
+   "end": 46.793,
+   "duration": 3.349,
+   "words": [
+    {
+     "word": "Anjing",
+     "start": 43.443,
+     "end": 43.798
+    },
+    {
+     "word": "dapat",
+     "start": 43.798,
+     "end": 44.154
+    },
+    {
+     "word": "tulang",
+     "start": 44.154,
+     "end": 44.509
+    },
+    {
+     "word": "besar,",
+     "start": 44.509,
+     "end": 44.865
+    },
+    {
+     "word": "gonggongnya",
+     "start": 44.865,
+     "end": 45.371
+    },
+    {
+     "word": "sekali,",
+     "start": 45.371,
+     "end": 45.878
+    },
+    {
+     "word": "lalu",
+     "start": 45.878,
+     "end": 46.233
+    },
+    {
+     "word": "diam",
+     "start": 46.233,
+     "end": 46.437
+    },
+    {
+     "word": "senang.",
+     "start": 46.437,
+     "end": 46.793
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Sore harinya pakan beo habis, gang kembali bunyi biasa.",
+   "start": 46.913,
+   "end": 49.786,
+   "duration": 2.873,
+   "words": [
+    {
+     "word": "Sore",
+     "start": 46.913,
+     "end": 47.232
+    },
+    {
+     "word": "harinya",
+     "start": 47.232,
+     "end": 47.687
+    },
+    {
+     "word": "pakan",
+     "start": 47.687,
+     "end": 48.006
+    },
+    {
+     "word": "beo",
+     "start": 48.006,
+     "end": 48.19
+    },
+    {
+     "word": "habis,",
+     "start": 48.19,
+     "end": 48.509
+    },
+    {
+     "word": "gang",
+     "start": 48.509,
+     "end": 48.692
+    },
+    {
+     "word": "kembali",
+     "start": 48.692,
+     "end": 49.147
+    },
+    {
+     "word": "bunyi",
+     "start": 49.147,
+     "end": 49.467
+    },
+    {
+     "word": "biasa.",
+     "start": 49.467,
+     "end": 49.786
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Kucing cuma meong lagi, gue jawab, iya, ikan besok.",
+   "start": 49.906,
+   "end": 53.509,
+   "duration": 3.603,
+   "words": [
+    {
+     "word": "Kucing",
+     "start": 49.906,
+     "end": 50.348
+    },
+    {
+     "word": "cuma",
+     "start": 50.348,
+     "end": 50.79
+    },
+    {
+     "word": "meong",
+     "start": 50.79,
+     "end": 51.044
+    },
+    {
+     "word": "lagi,",
+     "start": 51.044,
+     "end": 51.486
+    },
+    {
+     "word": "gue",
+     "start": 51.486,
+     "end": 51.74
+    },
+    {
+     "word": "jawab,",
+     "start": 51.74,
+     "end": 52.183
+    },
+    {
+     "word": "iya,",
+     "start": 52.183,
+     "end": 52.625
+    },
+    {
+     "word": "ikan",
+     "start": 52.625,
+     "end": 53.067
+    },
+    {
+     "word": "besok.",
+     "start": 53.067,
+     "end": 53.509
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Tiba-tiba beo warung bicara, gue dari kemarin ngomong terus.",
+   "start": 53.629,
+   "end": 57.201,
+   "duration": 3.572,
+   "words": [
+    {
+     "word": "Tiba-tiba",
+     "start": 53.629,
+     "end": 54.3
+    },
+    {
+     "word": "beo",
+     "start": 54.3,
+     "end": 54.509
+    },
+    {
+     "word": "warung",
+     "start": 54.509,
+     "end": 54.871
+    },
+    {
+     "word": "bicara,",
+     "start": 54.871,
+     "end": 55.388
+    },
+    {
+     "word": "gue",
+     "start": 55.388,
+     "end": 55.596
+    },
+    {
+     "word": "dari",
+     "start": 55.596,
+     "end": 55.959
+    },
+    {
+     "word": "kemarin",
+     "start": 55.959,
+     "end": 56.476
+    },
+    {
+     "word": "ngomong",
+     "start": 56.476,
+     "end": 56.838
+    },
+    {
+     "word": "terus.",
+     "start": 56.838,
+     "end": 57.201
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Semua kaget, beo itu ketawa haha, memang dia bisa.",
+   "start": 57.321,
+   "end": 60.702,
+   "duration": 3.381,
+   "words": [
+    {
+     "word": "Semua",
+     "start": 57.321,
+     "end": 57.715
+    },
+    {
+     "word": "kaget,",
+     "start": 57.715,
+     "end": 58.11
+    },
+    {
+     "word": "beo",
+     "start": 58.11,
+     "end": 58.336
+    },
+    {
+     "word": "itu",
+     "start": 58.336,
+     "end": 58.73
+    },
+    {
+     "word": "ketawa",
+     "start": 58.73,
+     "end": 59.293
+    },
+    {
+     "word": "haha,",
+     "start": 59.293,
+     "end": 59.687
+    },
+    {
+     "word": "memang",
+     "start": 59.687,
+     "end": 60.081
+    },
+    {
+     "word": "dia",
+     "start": 60.081,
+     "end": 60.308
+    },
+    {
+     "word": "bisa.",
+     "start": 60.308,
+     "end": 60.702
+    }
+   ]
+  }
+ ]
+}
