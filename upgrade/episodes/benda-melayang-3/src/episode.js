@@ -8,7 +8,7 @@ import {CameraDirector,runQC} from '../../../lib/director.js';
 import {mat,texMat,TEX,box,cyl,sph,clamp,lerp,smooth,stats as matStats} from '../../../lib/materials.js';
 import {mergeStatic} from '../../../lib/merge.js';
 
-const CFG={"light": "pagi", "stage": 3, "motorBeat": null, "meowBeat": null, "beats": [{"expr": "shocked", "pose": "point", "from": [0.8, -12.5], "to": [0.8, -12.5], "yaw": 2.9, "cam": [-3.1, -6], "crowd": "loop", "ojek": "caught", "seller": "idle", "chalk": 0, "sign": 0, "float": 3.0, "grate": 2, "remote": 0}, {"expr": "thinking", "pose": "idle", "from": [0.8, -12.5], "to": [0.8, -12.5], "yaw": 2.7, "cam": [3.1, -6], "crowd": "loop", "ojek": "rotate", "seller": "idle", "chalk": 0, "sign": 0, "float": 3.0, "grate": 2, "remote": 0}, {"expr": "normal", "pose": "walk", "from": [0.8, -12.5], "to": [0.2, -7.0], "yaw": null, "cam": [-3.1, -9], "crowd": "loop", "ojek": "rotate", "seller": "idle", "chalk": 0, "sign": 0, "float": 2.95, "grate": 2, "remote": 0}, {"expr": "confused", "pose": "walk", "from": [0.2, -7.0], "to": [-0.2, -2.0], "yaw": null, "cam": [3.1, -9], "crowd": "loop", "ojek": "peek", "seller": "idle", "chalk": 0, "sign": 0, "float": 2.9, "grate": 2, "remote": 1}, {"expr": "suspicious", "pose": "walk", "from": [-0.2, -2.0], "to": [-0.4, 3.0], "yaw": null, "cam": [-3.1, -9], "crowd": "loop", "ojek": "peek", "seller": "idle", "chalk": 0, "sign": 0, "float": 2.85, "grate": 2, "remote": 1}, {"expr": "normal", "pose": "walk", "from": [-0.4, 3.0], "to": [0.0, 7.0], "yaw": null, "cam": [3.1, -9], "crowd": "loop", "ojek": "parked", "seller": "wave", "chalk": 0, "sign": 0, "float": 2.8, "grate": 2, "remote": 1}, {"expr": "panic", "pose": "idle", "from": [0.2, 7.2], "to": [0.2, 7.2], "yaw": 2.5, "cam": [-3.1, -6], "crowd": "loop", "ojek": "parked", "seller": "happy", "chalk": 0, "sign": 0, "float": 2.75, "grate": 2, "remote": 1}, {"expr": "panic", "pose": "jump", "from": [0.2, 7.2], "to": [0.2, 7.2], "yaw": 2.4, "cam": [3.1, -7], "crowd": "loop", "ojek": "parked", "seller": "idle", "chalk": 0, "sign": 0, "float": 2.6, "grate": 2, "remote": 2}, {"expr": "thinking", "pose": "point", "from": [0.2, 7.2], "to": [0.2, 7.2], "yaw": 2.4, "cam": [-3.1, -6], "crowd": "loop", "ojek": "parked", "seller": "idle", "chalk": 0, "sign": 0, "float": 1.8, "grate": 2, "remote": 2}, {"expr": "normal", "pose": "walk", "from": [0.2, 7.0], "to": [0.0, 2.0], "yaw": null, "cam": [3.1, -9], "crowd": "normal", "ojek": "parked", "seller": "wave", "chalk": 0, "sign": 0, "float": 0.7, "grate": 1, "remote": 2}, {"expr": "confused", "pose": "walk", "from": [0.0, 2.0], "to": [-0.4, -3.0], "yaw": null, "cam": [-3.1, -9], "crowd": "normal", "ojek": "parked", "seller": "idle", "chalk": 0, "sign": 0, "float": 0.15, "grate": 0, "remote": 2}, {"expr": "normal", "pose": "idle", "from": [-0.4, -3.0], "to": [-0.4, -3.0], "yaw": 2.6, "cam": [3.1, -6], "crowd": "normal", "ojek": "parked", "seller": "idle", "chalk": 0, "sign": 0, "float": 0.0, "grate": 0, "remote": 2}, {"expr": "happy", "pose": "walk", "from": [-0.4, -3.0], "to": [-0.2, 2.0], "yaw": null, "cam": [-3.1, -9], "crowd": "normal", "ojek": "parked", "seller": "laugh", "chalk": 0, "sign": 0, "float": 0.0, "grate": 0, "remote": 2}, {"expr": "happy", "pose": "walk", "from": [-0.2, 2.0], "to": [0.0, 6.0], "yaw": null, "cam": [3.1, -9], "crowd": "normal", "ojek": "parked", "seller": "happy", "chalk": 0, "sign": 0, "float": 0.0, "grate": 0, "remote": 3}, {"expr": "confused", "pose": "idle", "from": [0.2, 6.5], "to": [0.2, 6.5], "yaw": 2.5, "cam": [-3.1, -6], "crowd": "normal", "ojek": "parked", "seller": "idle", "chalk": 0, "sign": 0, "float": 0.0, "grate": 0, "remote": 3}, {"expr": "shocked", "pose": "surprise", "from": [0.2, 6.5], "to": [0.2, 6.5], "yaw": 2.5, "cam": [3.1, -6], "crowd": "normal", "ojek": "parked", "seller": "idle", "chalk": 0, "sign": 0, "float": 0.2, "grate": 1, "remote": 3}, {"expr": "panic", "pose": "surprise", "from": [0.2, 6.5], "to": [0.2, 6.5], "yaw": 2.9, "cam": [-3.1, -7], "crowd": "loop", "ojek": "parked", "seller": "wave", "chalk": 0, "sign": 0, "float": 1.2, "grate": 2, "remote": 3}, {"expr": "happy", "pose": "laugh", "from": [0.2, 6.5], "to": [0.2, 6.5], "yaw": 2.9, "cam": [2.8, -5], "crowd": "loop", "ojek": "parked", "seller": "laugh", "chalk": 0, "sign": 0, "float": 1.3, "grate": 2, "remote": 3}]};
+const CFG={"light": "pagi", "stage": 3, "motorBeat": null, "meowBeat": null, "beats": [{"expr": "shocked", "pose": "point", "from": [0.8, -12.5], "to": [0.8, -12.5], "yaw": 2.9, "cam": [-3.1, -6], "crowd": "loop", "ojek": "caught", "seller": "idle", "chalk": 0, "sign": 0, "float": 3.0, "grate": 2, "remote": 0}, {"expr": "thinking", "pose": "idle", "from": [0.8, -12.5], "to": [0.8, -12.5], "yaw": 2.7, "cam": [3.1, -6], "crowd": "loop", "ojek": "rotate", "seller": "idle", "chalk": 0, "sign": 0, "float": 3.0, "grate": 2, "remote": 0}, {"expr": "normal", "pose": "walk", "from": [0.8, -12.5], "to": [0.2, -7.0], "yaw": null, "cam": [-3.1, -9], "crowd": "loop", "ojek": "rotate", "seller": "idle", "chalk": 0, "sign": 0, "float": 2.95, "grate": 2, "remote": 0}, {"expr": "confused", "pose": "walk", "from": [0.2, -7.0], "to": [-0.2, -2.0], "yaw": null, "cam": [3.1, -9], "crowd": "loop", "ojek": "peek", "seller": "idle", "chalk": 0, "sign": 0, "float": 2.9, "grate": 2, "remote": 1}, {"expr": "suspicious", "pose": "walk", "from": [-0.2, -2.0], "to": [-0.4, 3.0], "yaw": null, "cam": [-3.1, -9], "crowd": "loop", "ojek": "peek", "seller": "idle", "chalk": 0, "sign": 0, "float": 2.85, "grate": 2, "remote": 1}, {"expr": "normal", "pose": "walk", "from": [-0.4, 3.0], "to": [0.0, 7.0], "yaw": null, "cam": [3.1, -9], "crowd": "loop", "ojek": "parked", "seller": "wave", "chalk": 0, "sign": 0, "float": 2.8, "grate": 2, "remote": 1}, {"expr": "panic", "pose": "idle", "from": [0.2, 7.2], "to": [0.2, 7.2], "yaw": 2.5, "cam": [-3.1, -6], "crowd": "loop", "ojek": "parked", "seller": "happy", "chalk": 0, "sign": 0, "float": 2.75, "grate": 2, "remote": 1}, {"expr": "panic", "pose": "jump", "from": [0.2, 7.2], "to": [0.2, 7.2], "yaw": 2.4, "cam": [3.1, -7.8], "crowd": "loop", "ojek": "parked", "seller": "idle", "chalk": 0, "sign": 0, "float": 2.6, "grate": 2, "remote": 2}, {"expr": "thinking", "pose": "point", "from": [0.2, 7.2], "to": [0.2, 7.2], "yaw": 2.4, "cam": [-3.1, -6], "crowd": "loop", "ojek": "parked", "seller": "idle", "chalk": 0, "sign": 0, "float": 1.8, "grate": 2, "remote": 2}, {"expr": "normal", "pose": "walk", "from": [0.2, 7.0], "to": [0.0, 2.0], "yaw": null, "cam": [3.1, -9], "crowd": "normal", "ojek": "parked", "seller": "wave", "chalk": 0, "sign": 0, "float": 0.7, "grate": 1, "remote": 2}, {"expr": "confused", "pose": "walk", "from": [0.0, 2.0], "to": [-0.4, -3.0], "yaw": null, "cam": [-3.1, -9], "crowd": "normal", "ojek": "parked", "seller": "idle", "chalk": 0, "sign": 0, "float": 0.15, "grate": 0, "remote": 2}, {"expr": "normal", "pose": "idle", "from": [-0.4, -3.0], "to": [-0.4, -3.0], "yaw": 2.6, "cam": [3.1, -6], "crowd": "normal", "ojek": "parked", "seller": "idle", "chalk": 0, "sign": 0, "float": 0.0, "grate": 0, "remote": 2}, {"expr": "happy", "pose": "walk", "from": [-0.4, -3.0], "to": [-0.2, 2.0], "yaw": null, "cam": [-3.1, -9], "crowd": "normal", "ojek": "parked", "seller": "laugh", "chalk": 0, "sign": 0, "float": 0.0, "grate": 0, "remote": 2}, {"expr": "happy", "pose": "walk", "from": [-0.2, 2.0], "to": [0.0, 6.0], "yaw": null, "cam": [3.1, -9], "crowd": "normal", "ojek": "parked", "seller": "happy", "chalk": 0, "sign": 0, "float": 0.0, "grate": 0, "remote": 3}, {"expr": "confused", "pose": "idle", "from": [0.2, 6.5], "to": [0.2, 6.5], "yaw": 2.5, "cam": [-3.1, -6], "crowd": "normal", "ojek": "parked", "seller": "idle", "chalk": 0, "sign": 0, "float": 0.0, "grate": 0, "remote": 3}, {"expr": "shocked", "pose": "surprise", "from": [0.2, 6.5], "to": [0.2, 6.5], "yaw": 2.5, "cam": [3.1, -6], "crowd": "normal", "ojek": "parked", "seller": "idle", "chalk": 0, "sign": 0, "float": 0.2, "grate": 1, "remote": 3}, {"expr": "panic", "pose": "surprise", "from": [0.2, 6.5], "to": [0.2, 6.5], "yaw": 2.9, "cam": [-3.1, -7], "crowd": "loop", "ojek": "parked", "seller": "wave", "chalk": 0, "sign": 0, "float": 1.2, "grate": 2, "remote": 3}, {"expr": "happy", "pose": "laugh", "from": [0.2, 6.5], "to": [0.2, 6.5], "yaw": 2.9, "cam": [2.8, -5.8], "crowd": "loop", "ojek": "parked", "seller": "laugh", "chalk": 0, "sign": 0, "float": 1.3, "grate": 2, "remote": 3}]};
 const timing=await (await fetch('./timing.json')).json();
 const DURATION=timing.totalDuration;
 const params=new URLSearchParams(location.search);
@@ -213,7 +213,7 @@ if(CFG.stage>=2){ // kandang ayam + ayam tenang
 }
 const cartShadow=contactShadow(1.25),catShadow=contactShadow(.8),motorShadow=contactShadow(1.15);
 // gorong-gorong + kipas raksasa (blower Pak RT)
-const grate=new THREE.Group();grate.position.set(1.9,0,-10.6);scene.add(grate);
+const grate=new THREE.Group();grate.position.set(-1.8,0,-11.2);scene.add(grate);
 box(grate,2.5,.22,2.5,mat('#5c6066'),0,.11,0,{cast:true});
 box(grate,2.1,.1,2.1,mat('#14161c'),0,.2,0);
 const fan=new THREE.Group();fan.position.y=.3;grate.add(fan);
@@ -228,7 +228,7 @@ const fan=new THREE.Group();fan.position.y=.3;grate.add(fan);
 const grateLid=new THREE.Group();grateLid.position.set(0,.24,-1.15);grate.add(grateLid);
 for(let i=0;i<6;i++)box(grateLid,2.2,.09,.22,mat('#3c4148'),0,0,.22+i*.38,{cast:true});
 box(grateLid,.24,.12,2.3,mat('#3c4148'),-1.0,0,1.15);box(grateLid,.24,.12,2.3,mat('#3c4148'),1.0,0,1.15);
-const grateShadow=contactShadow(1.5);setShadow(grateShadow,1.9,-10.6,0,1.5);
+const grateShadow=contactShadow(1.5);setShadow(grateShadow,-1.8,-11.2,0,1.5);
 // remote Pak RT
 const remote=new THREE.Group();scene.add(remote);
 box(remote,.36,.13,.62,mat('#22242c'),0,0,0,{cast:true});
@@ -327,7 +327,7 @@ function crowdPose(member,t,mode,beatU){
 }
 function ojekPose(t,mode,mamadPos){
   let pos,yaw=Math.PI,expr='normal',p;
-  const motorAt=(x,z,ry)=>{ojekMotor.position.set(x,FLOAT*.92,z);ojekMotor.rotation.y=ry;
+  const motorAt=(x,z,ry)=>{ojekMotor.position.set(x,FLOAT*.8,z);ojekMotor.rotation.y=ry;
     for(const w of ojekMotor.userData.wheels)w.rotation.x=(z+20)/.4};
   if(mode==='ride'){
     motorAt(mamadPos.x,mamadPos.z,Math.PI);
@@ -338,13 +338,13 @@ function ojekPose(t,mode,mamadPos){
     return p;
   }
   if(mode==='sit'){
-    motorAt(2.9,11.8,Math.PI);
+    motorAt(2.35,10.6,Math.PI);
     p=sitPose(new THREE.Vector3(3.55,0,4.4),-Math.PI/2,t,{expr:'laughing',seatH:.87});
     p.handR=[-.5,2.5+Math.max(0,Math.sin(t*3))*.6,.7];p.headPitch=.15;
     return p;
   }
   if(mode==='peek'||mode==='rotate'||mode==='caught'){
-    motorAt(2.9,-13.8,Math.PI);
+    motorAt(2.35,-13.8,Math.PI);
     pos=new THREE.Vector3(2.6,0,-11.35);yaw=-2.2;
     if(mode==='peek'){p=pickUpPose(pos,yaw,t,{expr:'suspicious',k:.55,target:[.7,.8,.8]});
       p.headYaw=.7+Math.sin(t*1.4)*.25}
@@ -355,9 +355,9 @@ function ojekPose(t,mode,mamadPos){
   }
   // parked / sad: di motor dekat warung, atau dekat papan bila Mamad jauh
   const nearSign=mamadPos.z<-4&&mode==='sad';
-  const mx=2.9,mz=nearSign?-13.8:11.8;
+  const mx=2.35,mz=nearSign?-13.8:10.6;
   motorAt(mx,mz,Math.PI);
-  pos=new THREE.Vector3(mx,FLOAT*.92,mz);
+  pos=new THREE.Vector3(mx,FLOAT*.8,mz);
   p=sitPose(pos.clone().add(new THREE.Vector3(0,.62,-.25)),Math.PI,t,
     {expr:mode==='sad'?'sad':'normal',seatH:1.15});
   p.footL=[.62,.42,.55];p.footR=[-.62,.42,.55];
@@ -452,13 +452,13 @@ export function updateSceneAtTime(t){
     const u=ap.dot(ab)/ab.lengthSq();
     if(u<.12||u>.88)return Math.hypot(pos.x-a.x,pos.z-a.z)<5.5;
     const closest=a.clone().add(ab.multiplyScalar(u));
-    return pos.clone().add(new THREE.Vector3(0,2.9,0)).distanceTo(closest)<1.9;
+    return pos.clone().add(new THREE.Vector3(0,2.9,0)).distanceTo(closest)<2.6;
   };
-  for(const m of crowd)m.c.root.visible=!occludes(m.c.root.position);
-  cart.visible=cart.visible&&!occludes(cart.position);
+  for(const m of crowd){const cp=m.c.root.position;m.c.root.visible=!occludes(cp)&&Math.hypot(cp.x-camera.position.x,cp.z-camera.position.z)>4.4&&Math.hypot(cp.x-mp.pos.x,cp.z-mp.pos.z)>2.35}
+  cart.visible=cart.visible&&!occludes(cart.position)&&Math.hypot(cart.position.x-camera.position.x,cart.position.z-camera.position.z)>4.4&&Math.hypot(cart.position.x-mp.pos.x,cart.position.z-mp.pos.z)>2.7;
   cat.visible=!occludes(cat.position);
   if(b.ojek!=='ride'&&b.ojek!=='caught'&&b.ojek!=='rotate')ojek.root.visible=!occludes(ojek.root.position);else ojek.root.visible=true;
-  rider.root.visible=!(CFG.motorBeat!=null&&i===CFG.motorBeat)||!occludes(rider.root.position);
+  ojekMotor.visible=b.ojek==='ride'||!occludes(ojekMotor.position);if(!ojekMotor.visible&&(b.ojek==='peek'||b.ojek==='parked'))ojek.root.visible=false;rider.root.visible=!(CFG.motorBeat!=null&&i===CFG.motorBeat)||!occludes(rider.root.position);
 
   // props melayang + contact shadow + tali ikatan
   for(const p of floatProps){
@@ -479,7 +479,7 @@ export function updateSceneAtTime(t){
   // gorong-gorong: bergetar lalu terbuka, kipas berputar
   const rattle=GRATE>0.2&&GRATE<1.6?Math.sin(t*26)*.05:0;
   grateLid.rotation.x=-smooth(clamp(GRATE-1,0,1))*1.85+rattle;
-  fan.visible=GRATE>.35;
+  fan.visible=GRATE>1.35;
   fan.rotation.y=t*(2+FLOAT*7);
   // remote: melayang / di tangan Mamad / di paving (lalu ikut naik lagi)
   if(REMOTE<.5){remote.visible=false;remoteShadow.visible=false}
