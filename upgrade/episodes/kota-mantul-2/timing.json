@@ -1,0 +1,1005 @@
+{
+ "title": "Pantulan Makin Tinggi, Warga Lomba Lompat! 😱🏠 (Bagian 2)",
+ "gapSeconds": 0.12,
+ "voiceDuration": 59.625,
+ "totalDuration": 62.445,
+ "wordCount": 157,
+ "wpmVoiceOnly": 158.0,
+ "wpmWithGaps": 153.1,
+ "sfx": [
+  {
+   "sound": "boing",
+   "atWord": "Pantulan",
+   "beat": 1,
+   "time": 0.0
+  },
+  {
+   "sound": "boing",
+   "atWord": "mantul",
+   "beat": 2,
+   "time": 4.113
+  },
+  {
+   "sound": "laugh_small",
+   "atWord": "haha",
+   "beat": 5,
+   "time": 17.395
+  },
+  {
+   "sound": "splash",
+   "atWord": "koclak",
+   "beat": 8,
+   "time": 28.756
+  },
+  {
+   "sound": "boing",
+   "atWord": "mantul",
+   "beat": 9,
+   "time": 31.289
+  },
+  {
+   "sound": "whistle",
+   "atWord": "priit",
+   "beat": 11,
+   "time": 37.664
+  },
+  {
+   "sound": "boing",
+   "atWord": "boing",
+   "beat": 12,
+   "time": 43.424
+  },
+  {
+   "sound": "clap",
+   "atWord": "plok",
+   "beat": 14,
+   "time": 49.931
+  },
+  {
+   "sound": "hiss",
+   "atWord": "desis",
+   "beat": 16,
+   "time": 55.221
+  }
+ ],
+ "beats": [
+  {
+   "index": 1,
+   "text": "Pantulan tanah gang hari ini makin tinggi dari kemarin.",
+   "start": 0.0,
+   "end": 2.758,
+   "duration": 2.758,
+   "words": [
+    {
+     "word": "Pantulan",
+     "start": 0.0,
+     "end": 0.469
+    },
+    {
+     "word": "tanah",
+     "start": 0.469,
+     "end": 0.749
+    },
+    {
+     "word": "gang",
+     "start": 0.749,
+     "end": 0.889
+    },
+    {
+     "word": "hari",
+     "start": 0.889,
+     "end": 1.169
+    },
+    {
+     "word": "ini",
+     "start": 1.169,
+     "end": 1.449
+    },
+    {
+     "word": "makin",
+     "start": 1.449,
+     "end": 1.729
+    },
+    {
+     "word": "tinggi",
+     "start": 1.729,
+     "end": 2.009
+    },
+    {
+     "word": "dari",
+     "start": 2.009,
+     "end": 2.289
+    },
+    {
+     "word": "kemarin.",
+     "start": 2.289,
+     "end": 2.758
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Gue buka pintu, langsung mantul sampai sejajar jemuran tetangga.",
+   "start": 2.878,
+   "end": 6.474,
+   "duration": 3.597,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 2.878,
+     "end": 3.046
+    },
+    {
+     "word": "buka",
+     "start": 3.046,
+     "end": 3.382
+    },
+    {
+     "word": "pintu,",
+     "start": 3.382,
+     "end": 3.718
+    },
+    {
+     "word": "langsung",
+     "start": 3.718,
+     "end": 4.113
+    },
+    {
+     "word": "mantul",
+     "start": 4.113,
+     "end": 4.449
+    },
+    {
+     "word": "sampai",
+     "start": 4.449,
+     "end": 4.785
+    },
+    {
+     "word": "sejajar",
+     "start": 4.785,
+     "end": 5.348
+    },
+    {
+     "word": "jemuran",
+     "start": 5.348,
+     "end": 5.911
+    },
+    {
+     "word": "tetangga.",
+     "start": 5.911,
+     "end": 6.474
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Warga bukannya takut, mereka malah bikin lomba lompat antar atap rendah.",
+   "start": 6.594,
+   "end": 10.352,
+   "duration": 3.758,
+   "words": [
+    {
+     "word": "Warga",
+     "start": 6.594,
+     "end": 6.903
+    },
+    {
+     "word": "bukannya",
+     "start": 6.903,
+     "end": 7.42
+    },
+    {
+     "word": "takut,",
+     "start": 7.42,
+     "end": 7.729
+    },
+    {
+     "word": "mereka",
+     "start": 7.729,
+     "end": 8.192
+    },
+    {
+     "word": "malah",
+     "start": 8.192,
+     "end": 8.5
+    },
+    {
+     "word": "bikin",
+     "start": 8.5,
+     "end": 8.809
+    },
+    {
+     "word": "lomba",
+     "start": 8.809,
+     "end": 9.118
+    },
+    {
+     "word": "lompat",
+     "start": 9.118,
+     "end": 9.426
+    },
+    {
+     "word": "antar",
+     "start": 9.426,
+     "end": 9.735
+    },
+    {
+     "word": "atap",
+     "start": 9.735,
+     "end": 10.044
+    },
+    {
+     "word": "rendah.",
+     "start": 10.044,
+     "end": 10.352
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Pos ronda dijadikan pos istirahat, satpam jadi jurinya sekalian.",
+   "start": 10.472,
+   "end": 14.262,
+   "duration": 3.79,
+   "words": [
+    {
+     "word": "Pos",
+     "start": 10.472,
+     "end": 10.634
+    },
+    {
+     "word": "ronda",
+     "start": 10.634,
+     "end": 10.958
+    },
+    {
+     "word": "dijadikan",
+     "start": 10.958,
+     "end": 11.663
+    },
+    {
+     "word": "pos",
+     "start": 11.663,
+     "end": 11.825
+    },
+    {
+     "word": "istirahat,",
+     "start": 11.825,
+     "end": 12.529
+    },
+    {
+     "word": "satpam",
+     "start": 12.529,
+     "end": 12.853
+    },
+    {
+     "word": "jadi",
+     "start": 12.853,
+     "end": 13.177
+    },
+    {
+     "word": "jurinya",
+     "start": 13.177,
+     "end": 13.72
+    },
+    {
+     "word": "sekalian.",
+     "start": 13.72,
+     "end": 14.262
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Anak-anak lompat dari teras ke teras, ketawanya haha terus.",
+   "start": 14.382,
+   "end": 18.076,
+   "duration": 3.693,
+   "words": [
+    {
+     "word": "Anak-anak",
+     "start": 14.382,
+     "end": 15.123
+    },
+    {
+     "word": "lompat",
+     "start": 15.123,
+     "end": 15.463
+    },
+    {
+     "word": "dari",
+     "start": 15.463,
+     "end": 15.803
+    },
+    {
+     "word": "teras",
+     "start": 15.803,
+     "end": 16.144
+    },
+    {
+     "word": "ke",
+     "start": 16.144,
+     "end": 16.314
+    },
+    {
+     "word": "teras,",
+     "start": 16.314,
+     "end": 16.654
+    },
+    {
+     "word": "ketawanya",
+     "start": 16.654,
+     "end": 17.395
+    },
+    {
+     "word": "haha",
+     "start": 17.395,
+     "end": 17.735
+    },
+    {
+     "word": "terus.",
+     "start": 17.735,
+     "end": 18.076
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Ibu-ibu bawa belanjaan sambil memantul, sayurnya tidak tumpah sedikitpun.",
+   "start": 18.196,
+   "end": 22.405,
+   "duration": 4.209,
+   "words": [
+    {
+     "word": "Ibu-ibu",
+     "start": 18.196,
+     "end": 18.693
+    },
+    {
+     "word": "bawa",
+     "start": 18.693,
+     "end": 19.024
+    },
+    {
+     "word": "belanjaan",
+     "start": 19.024,
+     "end": 19.579
+    },
+    {
+     "word": "sambil",
+     "start": 19.579,
+     "end": 19.911
+    },
+    {
+     "word": "memantul,",
+     "start": 19.911,
+     "end": 20.466
+    },
+    {
+     "word": "sayurnya",
+     "start": 20.466,
+     "end": 21.021
+    },
+    {
+     "word": "tidak",
+     "start": 21.021,
+     "end": 21.353
+    },
+    {
+     "word": "tumpah",
+     "start": 21.353,
+     "end": 21.684
+    },
+    {
+     "word": "sedikitpun.",
+     "start": 21.684,
+     "end": 22.405
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Gue disuruh antar pesanan nasi ke rumah ujung gang.",
+   "start": 22.525,
+   "end": 25.702,
+   "duration": 3.177,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 22.525,
+     "end": 22.705
+    },
+    {
+     "word": "disuruh",
+     "start": 22.705,
+     "end": 23.306
+    },
+    {
+     "word": "antar",
+     "start": 23.306,
+     "end": 23.665
+    },
+    {
+     "word": "pesanan",
+     "start": 23.665,
+     "end": 24.266
+    },
+    {
+     "word": "nasi",
+     "start": 24.266,
+     "end": 24.625
+    },
+    {
+     "word": "ke",
+     "start": 24.625,
+     "end": 24.805
+    },
+    {
+     "word": "rumah",
+     "start": 24.805,
+     "end": 25.164
+    },
+    {
+     "word": "ujung",
+     "start": 25.164,
+     "end": 25.523
+    },
+    {
+     "word": "gang.",
+     "start": 25.523,
+     "end": 25.702
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Setiap langkah gue mantul, kuah di bungkus bunyi koclak koclak.",
+   "start": 25.822,
+   "end": 29.612,
+   "duration": 3.79,
+   "words": [
+    {
+     "word": "Setiap",
+     "start": 25.822,
+     "end": 26.251
+    },
+    {
+     "word": "langkah",
+     "start": 26.251,
+     "end": 26.754
+    },
+    {
+     "word": "gue",
+     "start": 26.754,
+     "end": 26.968
+    },
+    {
+     "word": "mantul,",
+     "start": 26.968,
+     "end": 27.396
+    },
+    {
+     "word": "kuah",
+     "start": 27.396,
+     "end": 27.61
+    },
+    {
+     "word": "di",
+     "start": 27.61,
+     "end": 27.824
+    },
+    {
+     "word": "bungkus",
+     "start": 27.824,
+     "end": 28.328
+    },
+    {
+     "word": "bunyi",
+     "start": 28.328,
+     "end": 28.756
+    },
+    {
+     "word": "koclak",
+     "start": 28.756,
+     "end": 29.184
+    },
+    {
+     "word": "koclak.",
+     "start": 29.184,
+     "end": 29.612
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Di tengah jalan, gerobak sayur mantul melewati kepala gue.",
+   "start": 29.732,
+   "end": 32.845,
+   "duration": 3.113,
+   "words": [
+    {
+     "word": "Di",
+     "start": 29.732,
+     "end": 29.883
+    },
+    {
+     "word": "tengah",
+     "start": 29.883,
+     "end": 30.183
+    },
+    {
+     "word": "jalan,",
+     "start": 30.183,
+     "end": 30.484
+    },
+    {
+     "word": "gerobak",
+     "start": 30.484,
+     "end": 30.988
+    },
+    {
+     "word": "sayur",
+     "start": 30.988,
+     "end": 31.289
+    },
+    {
+     "word": "mantul",
+     "start": 31.289,
+     "end": 31.589
+    },
+    {
+     "word": "melewati",
+     "start": 31.589,
+     "end": 32.244
+    },
+    {
+     "word": "kepala",
+     "start": 32.244,
+     "end": 32.695
+    },
+    {
+     "word": "gue.",
+     "start": 32.695,
+     "end": 32.845
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Penjualnya santai saja, dia melambai dari atas gerobak.",
+   "start": 32.965,
+   "end": 36.368,
+   "duration": 3.403,
+   "words": [
+    {
+     "word": "Penjualnya",
+     "start": 32.965,
+     "end": 33.563
+    },
+    {
+     "word": "santai",
+     "start": 33.563,
+     "end": 33.921
+    },
+    {
+     "word": "saja,",
+     "start": 33.921,
+     "end": 34.278
+    },
+    {
+     "word": "dia",
+     "start": 34.278,
+     "end": 34.457
+    },
+    {
+     "word": "melambai",
+     "start": 34.457,
+     "end": 35.055
+    },
+    {
+     "word": "dari",
+     "start": 35.055,
+     "end": 35.412
+    },
+    {
+     "word": "atas",
+     "start": 35.412,
+     "end": 35.77
+    },
+    {
+     "word": "gerobak.",
+     "start": 35.77,
+     "end": 36.368
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Satpam meniup peluit priit, lomba lompat resmi dimulai lagi.",
+   "start": 36.488,
+   "end": 40.085,
+   "duration": 3.597,
+   "words": [
+    {
+     "word": "Satpam",
+     "start": 36.488,
+     "end": 36.88
+    },
+    {
+     "word": "meniup",
+     "start": 36.88,
+     "end": 37.272
+    },
+    {
+     "word": "peluit",
+     "start": 37.272,
+     "end": 37.664
+    },
+    {
+     "word": "priit,",
+     "start": 37.664,
+     "end": 37.86
+    },
+    {
+     "word": "lomba",
+     "start": 37.86,
+     "end": 38.252
+    },
+    {
+     "word": "lompat",
+     "start": 38.252,
+     "end": 38.644
+    },
+    {
+     "word": "resmi",
+     "start": 38.644,
+     "end": 39.036
+    },
+    {
+     "word": "dimulai",
+     "start": 39.036,
+     "end": 39.693
+    },
+    {
+     "word": "lagi.",
+     "start": 39.693,
+     "end": 40.085
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Bapak-bapak lompat antar atap rendah, mendaratnya bunyi boing boing.",
+   "start": 40.205,
+   "end": 43.769,
+   "duration": 3.564,
+   "words": [
+    {
+     "word": "Bapak-bapak",
+     "start": 40.205,
+     "end": 40.954
+    },
+    {
+     "word": "lompat",
+     "start": 40.954,
+     "end": 41.298
+    },
+    {
+     "word": "antar",
+     "start": 41.298,
+     "end": 41.642
+    },
+    {
+     "word": "atap",
+     "start": 41.642,
+     "end": 41.987
+    },
+    {
+     "word": "rendah,",
+     "start": 41.987,
+     "end": 42.331
+    },
+    {
+     "word": "mendaratnya",
+     "start": 42.331,
+     "end": 43.08
+    },
+    {
+     "word": "bunyi",
+     "start": 43.08,
+     "end": 43.424
+    },
+    {
+     "word": "boing",
+     "start": 43.424,
+     "end": 43.597
+    },
+    {
+     "word": "boing.",
+     "start": 43.597,
+     "end": 43.769
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Gue antar pesanan sambil memantul, untung nasinya tidak tumpah.",
+   "start": 43.889,
+   "end": 47.421,
+   "duration": 3.532,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 43.889,
+     "end": 44.057
+    },
+    {
+     "word": "antar",
+     "start": 44.057,
+     "end": 44.392
+    },
+    {
+     "word": "pesanan",
+     "start": 44.392,
+     "end": 44.954
+    },
+    {
+     "word": "sambil",
+     "start": 44.954,
+     "end": 45.29
+    },
+    {
+     "word": "memantul,",
+     "start": 45.29,
+     "end": 45.852
+    },
+    {
+     "word": "untung",
+     "start": 45.852,
+     "end": 46.188
+    },
+    {
+     "word": "nasinya",
+     "start": 46.188,
+     "end": 46.75
+    },
+    {
+     "word": "tidak",
+     "start": 46.75,
+     "end": 47.085
+    },
+    {
+     "word": "tumpah.",
+     "start": 47.085,
+     "end": 47.421
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Sampai tujuan, yang pesan malah tepuk tangan plok plok.",
+   "start": 47.541,
+   "end": 50.299,
+   "duration": 2.758,
+   "words": [
+    {
+     "word": "Sampai",
+     "start": 47.541,
+     "end": 47.909
+    },
+    {
+     "word": "tujuan,",
+     "start": 47.909,
+     "end": 48.276
+    },
+    {
+     "word": "yang",
+     "start": 48.276,
+     "end": 48.46
+    },
+    {
+     "word": "pesan",
+     "start": 48.46,
+     "end": 48.828
+    },
+    {
+     "word": "malah",
+     "start": 48.828,
+     "end": 49.196
+    },
+    {
+     "word": "tepuk",
+     "start": 49.196,
+     "end": 49.563
+    },
+    {
+     "word": "tangan",
+     "start": 49.563,
+     "end": 49.931
+    },
+    {
+     "word": "plok",
+     "start": 49.931,
+     "end": 50.115
+    },
+    {
+     "word": "plok.",
+     "start": 50.115,
+     "end": 50.299
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Tiba-tiba satu paving terangkat, di bawahnya kelihatan kain biru besar.",
+   "start": 50.419,
+   "end": 54.177,
+   "duration": 3.758,
+   "words": [
+    {
+     "word": "Tiba-tiba",
+     "start": 50.419,
+     "end": 51.062
+    },
+    {
+     "word": "satu",
+     "start": 51.062,
+     "end": 51.358
+    },
+    {
+     "word": "paving",
+     "start": 51.358,
+     "end": 51.654
+    },
+    {
+     "word": "terangkat,",
+     "start": 51.654,
+     "end": 52.15
+    },
+    {
+     "word": "di",
+     "start": 52.15,
+     "end": 52.298
+    },
+    {
+     "word": "bawahnya",
+     "start": 52.298,
+     "end": 52.793
+    },
+    {
+     "word": "kelihatan",
+     "start": 52.793,
+     "end": 53.437
+    },
+    {
+     "word": "kain",
+     "start": 53.437,
+     "end": 53.585
+    },
+    {
+     "word": "biru",
+     "start": 53.585,
+     "end": 53.881
+    },
+    {
+     "word": "besar.",
+     "start": 53.881,
+     "end": 54.177
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Tanahnya bunyi desis lagi, psssh, lebih keras dari kemarin.",
+   "start": 54.297,
+   "end": 57.7,
+   "duration": 3.403,
+   "words": [
+    {
+     "word": "Tanahnya",
+     "start": 54.297,
+     "end": 54.875
+    },
+    {
+     "word": "bunyi",
+     "start": 54.875,
+     "end": 55.221
+    },
+    {
+     "word": "desis",
+     "start": 55.221,
+     "end": 55.566
+    },
+    {
+     "word": "lagi,",
+     "start": 55.566,
+     "end": 55.912
+    },
+    {
+     "word": "psssh,",
+     "start": 55.912,
+     "end": 56.084
+    },
+    {
+     "word": "lebih",
+     "start": 56.084,
+     "end": 56.43
+    },
+    {
+     "word": "keras",
+     "start": 56.43,
+     "end": 56.775
+    },
+    {
+     "word": "dari",
+     "start": 56.775,
+     "end": 57.121
+    },
+    {
+     "word": "kemarin.",
+     "start": 57.121,
+     "end": 57.7
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Gue pegang kain itu, kok rasanya kayak matras angin raksasa?",
+   "start": 57.82,
+   "end": 61.545,
+   "duration": 3.726,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 57.82,
+     "end": 58.009
+    },
+    {
+     "word": "pegang",
+     "start": 58.009,
+     "end": 58.387
+    },
+    {
+     "word": "kain",
+     "start": 58.387,
+     "end": 58.576
+    },
+    {
+     "word": "itu,",
+     "start": 58.576,
+     "end": 58.954
+    },
+    {
+     "word": "kok",
+     "start": 58.954,
+     "end": 59.143
+    },
+    {
+     "word": "rasanya",
+     "start": 59.143,
+     "end": 59.777
+    },
+    {
+     "word": "kayak",
+     "start": 59.777,
+     "end": 60.155
+    },
+    {
+     "word": "matras",
+     "start": 60.155,
+     "end": 60.533
+    },
+    {
+     "word": "angin",
+     "start": 60.533,
+     "end": 60.912
+    },
+    {
+     "word": "raksasa?",
+     "start": 60.912,
+     "end": 61.545
+    }
+   ]
+  }
+ ]
+}
