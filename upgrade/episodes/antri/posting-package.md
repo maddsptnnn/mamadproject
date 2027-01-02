@@ -1,6 +1,6 @@
 # Posting Package — Satu Kota Antri di Belakang Gue! 😱🧍
 
-Status: **BELUM dijadwalkan / BELUM diupload** — menunggu penilaian Achmad. YouTube saja (@CeritaKotaMamad), bukan Instagram.
+Status: **DISETUJUI Achmad 2 Jan 2027 — siap dijadwalkan** slot kosong pertama Selasa 5 Jan 2027 06.30 WIB. YouTube saja (@CeritaKotaMamad), bukan Instagram. Verifikasi Scheduled Studio live sebelum upload, satu salinan.
 
 ## Judul
 Satu Kota Antri di Belakang Gue! 😱🧍
@@ -21,7 +21,7 @@ cerita kota mamad, animasi lucu, cerita lucu indonesia, antri, antrian panjang, 
 - Bahasa: Indonesian
 - Kategori: Entertainment
 - Komentar: On
-- Jadwal: **BELUM dijadwalkan** — menunggu penilaian Achmad
+- Jadwal target: **Selasa 5 Jan 2027 06.30 WIB** (slot kosong pertama setelah Ep55-57; verifikasi Scheduled live, jangan geser stok)
 
 ## Ringkasan naskah / QC
 - Format: narasi orang pertama "gue", deadpan, standalone tuntas (bukan Bagian 1).
@@ -51,10 +51,10 @@ cerita kota mamad, animasi lucu, cerita lucu indonesia, antri, antrian panjang, 
 | bite_crunch | kriuk | 56,065 |
 | group_laugh | hahaha | 62,616 |
 
-## File hasil render (fase 2, belum diupload)
-- Master: `out/episode-antri-master.mp4` — 1080×1920, 64,73 dtk, 82 MB. **Upscale lanczos dari render internal 540×960** (aa=0, shadow 1024) demi render lokal selesai; rute produksi yang disarankan GitHub Actions shard di 720×1280.
+## File hasil render (master produksi 720-internal, disetujui)
+- Master: `out/episode-antri-master.mp4` — 1080×1920, 64,73 dtk, 95 MB. Render GitHub Actions upgrade-render.yml run #1 sukses 5m43d, 10 shard, internal 720×1280 upscale lanczos, QC headPenetrations 0/cameraClips 0 (`out/qc-report-720.json`, contact sheet `out/contact-sheet-720.jpg`).
 - Lite: `out/episode-antri-lite.mp4` — 360×640, 64,73 dtk, 2,7 MB (≤3 MB).
 - Contact sheet: `out/contact-sheet.jpg`; motion strip jalan: `out/motion-strip-jalan.jpg`.
 - QC: `out/qc-report.json` — 972 sampel, headPenetrations **0**, minHeadClearance 0,736 unit, heroHeadTopMax 5,555, elemen di atas kepala terendah 6,27, cameraClips 0, crowdMoved 9, shadowContactMax 0, maxStanceFootSpeed 1,326 u/s (tanpa issue foot-sliding), framing 0,242–0,968 (40 issue framing = cutaway antrian saat Mamad di luar frame, disengaja), stickerHandDist 0,30, eatHandHeadDist 0,266.
 - Render: 1.942 frame 540×960, wall total ±33,4 menit lokal satu proses (terputus restart runtime di frame 526, dilanjutkan resume skip-existing), ±1,03 dtk/frame. Benchmark `out/benchmark.json`.
-- Status jadwal: **siap dijadwalkan bila Achmad menyetujui**; belum diupload/dijadwalkan, stok Ep49–54 tidak diganggu.
+- Status jadwal: **disetujui Achmad, target Selasa 5 Jan 2027 06.30 WIB**; catat link setelah Scheduled terverifikasi satu salinan.
