@@ -1,0 +1,993 @@
+{
+ "title": "Satu Kota Jadi Mungil! 😱 (Bagian 1)",
+ "gapSeconds": 0.12,
+ "voiceDuration": 58.625,
+ "totalDuration": 61.445,
+ "wordCount": 157,
+ "wpmVoiceOnly": 160.7,
+ "wpmWithGaps": 155.6,
+ "sfx": [
+  {
+   "sound": "whistle_tiny",
+   "atWord": "ciit",
+   "beat": 3,
+   "time": 10.041
+  },
+  {
+   "sound": "horn_tiny",
+   "atWord": "tin",
+   "beat": 4,
+   "time": 12.839
+  },
+  {
+   "sound": "lift_pop",
+   "atWord": "angkat",
+   "beat": 6,
+   "time": 17.669
+  },
+  {
+   "sound": "crowd_cheer",
+   "atWord": "sorak-sorai",
+   "beat": 7,
+   "time": 21.771
+  },
+  {
+   "sound": "splash_small",
+   "atWord": "airnya",
+   "beat": 10,
+   "time": 33.658
+  },
+  {
+   "sound": "bite_crunch",
+   "atWord": "kerupuk",
+   "beat": 11,
+   "time": 36.731
+  },
+  {
+   "sound": "cheer_small",
+   "atWord": "teriak",
+   "beat": 13,
+   "time": 43.243
+  }
+ ],
+ "beats": [
+  {
+   "index": 1,
+   "text": "Pagi ini semua warga kota tiba-tiba mungil, setinggi lutut gue.",
+   "start": 0.0,
+   "end": 3.693,
+   "duration": 3.693,
+   "words": [
+    {
+     "word": "Pagi",
+     "start": 0.0,
+     "end": 0.336
+    },
+    {
+     "word": "ini",
+     "start": 0.336,
+     "end": 0.672
+    },
+    {
+     "word": "semua",
+     "start": 0.672,
+     "end": 1.007
+    },
+    {
+     "word": "warga",
+     "start": 1.007,
+     "end": 1.343
+    },
+    {
+     "word": "kota",
+     "start": 1.343,
+     "end": 1.679
+    },
+    {
+     "word": "tiba-tiba",
+     "start": 1.679,
+     "end": 2.35
+    },
+    {
+     "word": "mungil,",
+     "start": 2.35,
+     "end": 2.686
+    },
+    {
+     "word": "setinggi",
+     "start": 2.686,
+     "end": 3.19
+    },
+    {
+     "word": "lutut",
+     "start": 3.19,
+     "end": 3.525
+    },
+    {
+     "word": "gue.",
+     "start": 3.525,
+     "end": 3.693
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Gue keluar gang, ibu warung melambai dari bawah, kecil banget.",
+   "start": 3.813,
+   "end": 7.313,
+   "duration": 3.5,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 3.813,
+     "end": 3.998
+    },
+    {
+     "word": "keluar",
+     "start": 3.998,
+     "end": 4.366
+    },
+    {
+     "word": "gang,",
+     "start": 4.366,
+     "end": 4.55
+    },
+    {
+     "word": "ibu",
+     "start": 4.55,
+     "end": 4.919
+    },
+    {
+     "word": "warung",
+     "start": 4.919,
+     "end": 5.287
+    },
+    {
+     "word": "melambai",
+     "start": 5.287,
+     "end": 5.84
+    },
+    {
+     "word": "dari",
+     "start": 5.84,
+     "end": 6.208
+    },
+    {
+     "word": "bawah,",
+     "start": 6.208,
+     "end": 6.576
+    },
+    {
+     "word": "kecil",
+     "start": 6.576,
+     "end": 6.945
+    },
+    {
+     "word": "banget.",
+     "start": 6.945,
+     "end": 7.313
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Bapak satpam meniup peluit, bunyinya cuma ciit pelan.",
+   "start": 7.433,
+   "end": 10.643,
+   "duration": 3.209,
+   "words": [
+    {
+     "word": "Bapak",
+     "start": 7.433,
+     "end": 7.834
+    },
+    {
+     "word": "satpam",
+     "start": 7.834,
+     "end": 8.235
+    },
+    {
+     "word": "meniup",
+     "start": 8.235,
+     "end": 8.637
+    },
+    {
+     "word": "peluit,",
+     "start": 8.637,
+     "end": 9.038
+    },
+    {
+     "word": "bunyinya",
+     "start": 9.038,
+     "end": 9.64
+    },
+    {
+     "word": "cuma",
+     "start": 9.64,
+     "end": 10.041
+    },
+    {
+     "word": "ciit",
+     "start": 10.041,
+     "end": 10.241
+    },
+    {
+     "word": "pelan.",
+     "start": 10.241,
+     "end": 10.643
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Motor mungil lewat, klaksonnya bunyi tin tin kayak mainan.",
+   "start": 10.763,
+   "end": 13.972,
+   "duration": 3.209,
+   "words": [
+    {
+     "word": "Motor",
+     "start": 10.763,
+     "end": 11.14
+    },
+    {
+     "word": "mungil",
+     "start": 11.14,
+     "end": 11.518
+    },
+    {
+     "word": "lewat,",
+     "start": 11.518,
+     "end": 11.895
+    },
+    {
+     "word": "klaksonnya",
+     "start": 11.895,
+     "end": 12.462
+    },
+    {
+     "word": "bunyi",
+     "start": 12.462,
+     "end": 12.839
+    },
+    {
+     "word": "tin",
+     "start": 12.839,
+     "end": 13.028
+    },
+    {
+     "word": "tin",
+     "start": 13.028,
+     "end": 13.217
+    },
+    {
+     "word": "kayak",
+     "start": 13.217,
+     "end": 13.595
+    },
+    {
+     "word": "mainan.",
+     "start": 13.595,
+     "end": 13.972
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Pengendaranya minta tolong, motornya nyangkut di retakan jalan.",
+   "start": 14.092,
+   "end": 17.366,
+   "duration": 3.274,
+   "words": [
+    {
+     "word": "Pengendaranya",
+     "start": 14.092,
+     "end": 14.911
+    },
+    {
+     "word": "minta",
+     "start": 14.911,
+     "end": 15.238
+    },
+    {
+     "word": "tolong,",
+     "start": 15.238,
+     "end": 15.565
+    },
+    {
+     "word": "motornya",
+     "start": 15.565,
+     "end": 16.056
+    },
+    {
+     "word": "nyangkut",
+     "start": 16.056,
+     "end": 16.384
+    },
+    {
+     "word": "di",
+     "start": 16.384,
+     "end": 16.548
+    },
+    {
+     "word": "retakan",
+     "start": 16.548,
+     "end": 17.039
+    },
+    {
+     "word": "jalan.",
+     "start": 17.039,
+     "end": 17.366
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Gue angkat motor itu pakai dua jari, gampang banget ternyata.",
+   "start": 17.486,
+   "end": 20.954,
+   "duration": 3.468,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 17.486,
+     "end": 17.669
+    },
+    {
+     "word": "angkat",
+     "start": 17.669,
+     "end": 18.034
+    },
+    {
+     "word": "motor",
+     "start": 18.034,
+     "end": 18.399
+    },
+    {
+     "word": "itu",
+     "start": 18.399,
+     "end": 18.764
+    },
+    {
+     "word": "pakai",
+     "start": 18.764,
+     "end": 19.129
+    },
+    {
+     "word": "dua",
+     "start": 19.129,
+     "end": 19.311
+    },
+    {
+     "word": "jari,",
+     "start": 19.311,
+     "end": 19.676
+    },
+    {
+     "word": "gampang",
+     "start": 19.676,
+     "end": 20.041
+    },
+    {
+     "word": "banget",
+     "start": 20.041,
+     "end": 20.406
+    },
+    {
+     "word": "ternyata.",
+     "start": 20.406,
+     "end": 20.954
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Warga langsung sorak-sorai, gue resmi jadi raksasa penolong kota.",
+   "start": 21.074,
+   "end": 24.735,
+   "duration": 3.661,
+   "words": [
+    {
+     "word": "Warga",
+     "start": 21.074,
+     "end": 21.422
+    },
+    {
+     "word": "langsung",
+     "start": 21.422,
+     "end": 21.771
+    },
+    {
+     "word": "sorak-sorai,",
+     "start": 21.771,
+     "end": 22.468
+    },
+    {
+     "word": "gue",
+     "start": 22.468,
+     "end": 22.643
+    },
+    {
+     "word": "resmi",
+     "start": 22.643,
+     "end": 22.991
+    },
+    {
+     "word": "jadi",
+     "start": 22.991,
+     "end": 23.34
+    },
+    {
+     "word": "raksasa",
+     "start": 23.34,
+     "end": 23.863
+    },
+    {
+     "word": "penolong",
+     "start": 23.863,
+     "end": 24.386
+    },
+    {
+     "word": "kota.",
+     "start": 24.386,
+     "end": 24.735
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Ibu warung mau menyeberang genangan, kayak danau buat dia.",
+   "start": 24.855,
+   "end": 28.419,
+   "duration": 3.564,
+   "words": [
+    {
+     "word": "Ibu",
+     "start": 24.855,
+     "end": 25.251
+    },
+    {
+     "word": "warung",
+     "start": 25.251,
+     "end": 25.647
+    },
+    {
+     "word": "mau",
+     "start": 25.647,
+     "end": 25.845
+    },
+    {
+     "word": "menyeberang",
+     "start": 25.845,
+     "end": 26.637
+    },
+    {
+     "word": "genangan,",
+     "start": 26.637,
+     "end": 27.231
+    },
+    {
+     "word": "kayak",
+     "start": 27.231,
+     "end": 27.627
+    },
+    {
+     "word": "danau",
+     "start": 27.627,
+     "end": 28.023
+    },
+    {
+     "word": "buat",
+     "start": 28.023,
+     "end": 28.221
+    },
+    {
+     "word": "dia.",
+     "start": 28.221,
+     "end": 28.419
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Gue turunkan telapak tangan, dia naik sambil bawa keranjang sayur.",
+   "start": 28.539,
+   "end": 32.2,
+   "duration": 3.661,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 28.539,
+     "end": 28.722
+    },
+    {
+     "word": "turunkan",
+     "start": 28.722,
+     "end": 29.271
+    },
+    {
+     "word": "telapak",
+     "start": 29.271,
+     "end": 29.82
+    },
+    {
+     "word": "tangan,",
+     "start": 29.82,
+     "end": 30.186
+    },
+    {
+     "word": "dia",
+     "start": 30.186,
+     "end": 30.37
+    },
+    {
+     "word": "naik",
+     "start": 30.37,
+     "end": 30.553
+    },
+    {
+     "word": "sambil",
+     "start": 30.553,
+     "end": 30.919
+    },
+    {
+     "word": "bawa",
+     "start": 30.919,
+     "end": 31.285
+    },
+    {
+     "word": "keranjang",
+     "start": 31.285,
+     "end": 31.834
+    },
+    {
+     "word": "sayur.",
+     "start": 31.834,
+     "end": 32.2
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Gue antar dia menyeberang, airnya cuma sampai mata kaki gue.",
+   "start": 32.32,
+   "end": 35.497,
+   "duration": 3.177,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 32.32,
+     "end": 32.487
+    },
+    {
+     "word": "antar",
+     "start": 32.487,
+     "end": 32.822
+    },
+    {
+     "word": "dia",
+     "start": 32.822,
+     "end": 32.989
+    },
+    {
+     "word": "menyeberang,",
+     "start": 32.989,
+     "end": 33.658
+    },
+    {
+     "word": "airnya",
+     "start": 33.658,
+     "end": 33.992
+    },
+    {
+     "word": "cuma",
+     "start": 33.992,
+     "end": 34.327
+    },
+    {
+     "word": "sampai",
+     "start": 34.327,
+     "end": 34.661
+    },
+    {
+     "word": "mata",
+     "start": 34.661,
+     "end": 34.996
+    },
+    {
+     "word": "kaki",
+     "start": 34.996,
+     "end": 35.33
+    },
+    {
+     "word": "gue.",
+     "start": 35.33,
+     "end": 35.497
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Di seberang dia kasih kerupuk mungil, ukurannya sebesar kuku gue.",
+   "start": 35.617,
+   "end": 39.117,
+   "duration": 3.5,
+   "words": [
+    {
+     "word": "Di",
+     "start": 35.617,
+     "end": 35.776
+    },
+    {
+     "word": "seberang",
+     "start": 35.776,
+     "end": 36.254
+    },
+    {
+     "word": "dia",
+     "start": 36.254,
+     "end": 36.413
+    },
+    {
+     "word": "kasih",
+     "start": 36.413,
+     "end": 36.731
+    },
+    {
+     "word": "kerupuk",
+     "start": 36.731,
+     "end": 37.208
+    },
+    {
+     "word": "mungil,",
+     "start": 37.208,
+     "end": 37.526
+    },
+    {
+     "word": "ukurannya",
+     "start": 37.526,
+     "end": 38.163
+    },
+    {
+     "word": "sebesar",
+     "start": 38.163,
+     "end": 38.64
+    },
+    {
+     "word": "kuku",
+     "start": 38.64,
+     "end": 38.958
+    },
+    {
+     "word": "gue.",
+     "start": 38.958,
+     "end": 39.117
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Anak-anak minta digendong, gue angkat satu-satu pelan-pelan.",
+   "start": 39.237,
+   "end": 42.672,
+   "duration": 3.435,
+   "words": [
+    {
+     "word": "Anak-anak",
+     "start": 39.237,
+     "end": 39.924
+    },
+    {
+     "word": "minta",
+     "start": 39.924,
+     "end": 40.268
+    },
+    {
+     "word": "digendong,",
+     "start": 40.268,
+     "end": 40.783
+    },
+    {
+     "word": "gue",
+     "start": 40.783,
+     "end": 40.955
+    },
+    {
+     "word": "angkat",
+     "start": 40.955,
+     "end": 41.298
+    },
+    {
+     "word": "satu-satu",
+     "start": 41.298,
+     "end": 41.985
+    },
+    {
+     "word": "pelan-pelan.",
+     "start": 41.985,
+     "end": 42.672
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Mereka teriak kegirangan dari bahu gue, kayak naik gunung.",
+   "start": 42.792,
+   "end": 45.647,
+   "duration": 2.855,
+   "words": [
+    {
+     "word": "Mereka",
+     "start": 42.792,
+     "end": 43.243
+    },
+    {
+     "word": "teriak",
+     "start": 43.243,
+     "end": 43.544
+    },
+    {
+     "word": "kegirangan",
+     "start": 43.544,
+     "end": 44.145
+    },
+    {
+     "word": "dari",
+     "start": 44.145,
+     "end": 44.445
+    },
+    {
+     "word": "bahu",
+     "start": 44.445,
+     "end": 44.746
+    },
+    {
+     "word": "gue,",
+     "start": 44.746,
+     "end": 44.896
+    },
+    {
+     "word": "kayak",
+     "start": 44.896,
+     "end": 45.196
+    },
+    {
+     "word": "naik",
+     "start": 45.196,
+     "end": 45.346
+    },
+    {
+     "word": "gunung.",
+     "start": 45.346,
+     "end": 45.647
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Terus semua warga datang bawa tangga, tali, sama daftar permintaan.",
+   "start": 45.767,
+   "end": 49.622,
+   "duration": 3.855,
+   "words": [
+    {
+     "word": "Terus",
+     "start": 45.767,
+     "end": 46.134
+    },
+    {
+     "word": "semua",
+     "start": 46.134,
+     "end": 46.501
+    },
+    {
+     "word": "warga",
+     "start": 46.501,
+     "end": 46.868
+    },
+    {
+     "word": "datang",
+     "start": 46.868,
+     "end": 47.235
+    },
+    {
+     "word": "bawa",
+     "start": 47.235,
+     "end": 47.603
+    },
+    {
+     "word": "tangga,",
+     "start": 47.603,
+     "end": 47.97
+    },
+    {
+     "word": "tali,",
+     "start": 47.97,
+     "end": 48.337
+    },
+    {
+     "word": "sama",
+     "start": 48.337,
+     "end": 48.704
+    },
+    {
+     "word": "daftar",
+     "start": 48.704,
+     "end": 49.071
+    },
+    {
+     "word": "permintaan.",
+     "start": 49.071,
+     "end": 49.622
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Ada yang minta dibetulkan genteng, ada yang minta diambilkan layangan.",
+   "start": 49.742,
+   "end": 53.822,
+   "duration": 4.08,
+   "words": [
+    {
+     "word": "Ada",
+     "start": 49.742,
+     "end": 50.113
+    },
+    {
+     "word": "yang",
+     "start": 50.113,
+     "end": 50.298
+    },
+    {
+     "word": "minta",
+     "start": 50.298,
+     "end": 50.669
+    },
+    {
+     "word": "dibetulkan",
+     "start": 50.669,
+     "end": 51.411
+    },
+    {
+     "word": "genteng,",
+     "start": 51.411,
+     "end": 51.782
+    },
+    {
+     "word": "ada",
+     "start": 51.782,
+     "end": 52.153
+    },
+    {
+     "word": "yang",
+     "start": 52.153,
+     "end": 52.338
+    },
+    {
+     "word": "minta",
+     "start": 52.338,
+     "end": 52.709
+    },
+    {
+     "word": "diambilkan",
+     "start": 52.709,
+     "end": 53.266
+    },
+    {
+     "word": "layangan.",
+     "start": 53.266,
+     "end": 53.822
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Gue baru mau duduk, terdengar teriakan minta tolong.",
+   "start": 53.942,
+   "end": 56.861,
+   "duration": 2.919,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 53.942,
+     "end": 54.124
+    },
+    {
+     "word": "baru",
+     "start": 54.124,
+     "end": 54.489
+    },
+    {
+     "word": "mau",
+     "start": 54.489,
+     "end": 54.672
+    },
+    {
+     "word": "duduk,",
+     "start": 54.672,
+     "end": 55.037
+    },
+    {
+     "word": "terdengar",
+     "start": 55.037,
+     "end": 55.584
+    },
+    {
+     "word": "teriakan",
+     "start": 55.584,
+     "end": 56.131
+    },
+    {
+     "word": "minta",
+     "start": 56.131,
+     "end": 56.496
+    },
+    {
+     "word": "tolong.",
+     "start": 56.496,
+     "end": 56.861
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Gue menoleh pelan, ternyata satu RT antre di belakang gue.",
+   "start": 56.981,
+   "end": 60.545,
+   "duration": 3.564,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 56.981,
+     "end": 57.169
+    },
+    {
+     "word": "menoleh",
+     "start": 57.169,
+     "end": 57.732
+    },
+    {
+     "word": "pelan,",
+     "start": 57.732,
+     "end": 58.107
+    },
+    {
+     "word": "ternyata",
+     "start": 58.107,
+     "end": 58.67
+    },
+    {
+     "word": "satu",
+     "start": 58.67,
+     "end": 59.045
+    },
+    {
+     "word": "RT",
+     "start": 59.045,
+     "end": 59.232
+    },
+    {
+     "word": "antre",
+     "start": 59.232,
+     "end": 59.608
+    },
+    {
+     "word": "di",
+     "start": 59.608,
+     "end": 59.795
+    },
+    {
+     "word": "belakang",
+     "start": 59.795,
+     "end": 60.358
+    },
+    {
+     "word": "gue.",
+     "start": 60.358,
+     "end": 60.545
+    }
+   ]
+  }
+ ]
+}
