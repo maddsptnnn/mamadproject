@@ -1,0 +1,999 @@
+{
+ "title": "Ternyata Pak RT Tidur di Depan Mikrofon! 😱🎤 (Bagian 3)",
+ "gapSeconds": 0.12,
+ "voiceDuration": 60.625,
+ "totalDuration": 63.445,
+ "wordCount": 157,
+ "wpmVoiceOnly": 155.4,
+ "wpmWithGaps": 150.6,
+ "sfx": [
+  {
+   "sound": "door_creak",
+   "atWord": "kriit",
+   "beat": 1,
+   "time": 3.438
+  },
+  {
+   "sound": "snore_big",
+   "atWord": "dengkuran",
+   "beat": 2,
+   "time": 4.693
+  },
+  {
+   "sound": "snore_big",
+   "atWord": "mendengkur",
+   "beat": 6,
+   "time": 19.36
+  },
+  {
+   "sound": "flicker_buzz",
+   "atWord": "berkedip",
+   "beat": 7,
+   "time": 25.392
+  },
+  {
+   "sound": "click",
+   "atWord": "klik",
+   "beat": 12,
+   "time": 44.648
+  },
+  {
+   "sound": "car_horn",
+   "atWord": "klakson",
+   "beat": 13,
+   "time": 46.397
+  },
+  {
+   "sound": "crowd_cheer",
+   "atWord": "hore",
+   "beat": 14,
+   "time": 48.627
+  },
+  {
+   "sound": "sneeze_big",
+   "atWord": "Hatsyi",
+   "beat": 16,
+   "time": 55.2
+  }
+ ],
+ "beats": [
+  {
+   "index": 1,
+   "text": "Gue buka pintu balai warga pelan-pelan, engselnya bunyi kriit.",
+   "start": 0.0,
+   "end": 3.629,
+   "duration": 3.629,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 0.0,
+     "end": 0.191
+    },
+    {
+     "word": "buka",
+     "start": 0.191,
+     "end": 0.573
+    },
+    {
+     "word": "pintu",
+     "start": 0.573,
+     "end": 0.955
+    },
+    {
+     "word": "balai",
+     "start": 0.955,
+     "end": 1.337
+    },
+    {
+     "word": "warga",
+     "start": 1.337,
+     "end": 1.719
+    },
+    {
+     "word": "pelan-pelan,",
+     "start": 1.719,
+     "end": 2.483
+    },
+    {
+     "word": "engselnya",
+     "start": 2.483,
+     "end": 3.056
+    },
+    {
+     "word": "bunyi",
+     "start": 3.056,
+     "end": 3.438
+    },
+    {
+     "word": "kriit.",
+     "start": 3.438,
+     "end": 3.629
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Di dalam gelap, dengkuran raksasa bunyi grook grook lagi.",
+   "start": 3.749,
+   "end": 6.958,
+   "duration": 3.209,
+   "words": [
+    {
+     "word": "Di",
+     "start": 3.749,
+     "end": 3.938
+    },
+    {
+     "word": "dalam",
+     "start": 3.938,
+     "end": 4.315
+    },
+    {
+     "word": "gelap,",
+     "start": 4.315,
+     "end": 4.693
+    },
+    {
+     "word": "dengkuran",
+     "start": 4.693,
+     "end": 5.259
+    },
+    {
+     "word": "raksasa",
+     "start": 5.259,
+     "end": 5.826
+    },
+    {
+     "word": "bunyi",
+     "start": 5.826,
+     "end": 6.203
+    },
+    {
+     "word": "grook",
+     "start": 6.203,
+     "end": 6.392
+    },
+    {
+     "word": "grook",
+     "start": 6.392,
+     "end": 6.581
+    },
+    {
+     "word": "lagi.",
+     "start": 6.581,
+     "end": 6.958
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Warga masuk jinjit bareng, senter hape menyala satu-satu pelan.",
+   "start": 7.078,
+   "end": 10.933,
+   "duration": 3.855,
+   "words": [
+    {
+     "word": "Warga",
+     "start": 7.078,
+     "end": 7.445
+    },
+    {
+     "word": "masuk",
+     "start": 7.445,
+     "end": 7.812
+    },
+    {
+     "word": "jinjit",
+     "start": 7.812,
+     "end": 8.18
+    },
+    {
+     "word": "bareng,",
+     "start": 8.18,
+     "end": 8.547
+    },
+    {
+     "word": "senter",
+     "start": 8.547,
+     "end": 8.914
+    },
+    {
+     "word": "hape",
+     "start": 8.914,
+     "end": 9.281
+    },
+    {
+     "word": "menyala",
+     "start": 9.281,
+     "end": 9.832
+    },
+    {
+     "word": "satu-satu",
+     "start": 9.832,
+     "end": 10.566
+    },
+    {
+     "word": "pelan.",
+     "start": 10.566,
+     "end": 10.933
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Di panggung ada kursi, meja juri, dan mikrofon karaoke menyala.",
+   "start": 11.053,
+   "end": 14.778,
+   "duration": 3.726,
+   "words": [
+    {
+     "word": "Di",
+     "start": 11.053,
+     "end": 11.23
+    },
+    {
+     "word": "panggung",
+     "start": 11.23,
+     "end": 11.585
+    },
+    {
+     "word": "ada",
+     "start": 11.585,
+     "end": 11.94
+    },
+    {
+     "word": "kursi,",
+     "start": 11.94,
+     "end": 12.295
+    },
+    {
+     "word": "meja",
+     "start": 12.295,
+     "end": 12.65
+    },
+    {
+     "word": "juri,",
+     "start": 12.65,
+     "end": 13.004
+    },
+    {
+     "word": "dan",
+     "start": 13.004,
+     "end": 13.182
+    },
+    {
+     "word": "mikrofon",
+     "start": 13.182,
+     "end": 13.714
+    },
+    {
+     "word": "karaoke",
+     "start": 13.714,
+     "end": 14.246
+    },
+    {
+     "word": "menyala.",
+     "start": 14.246,
+     "end": 14.778
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Pak RT ketiduran di kursi, mulutnya dekat banget sama mikrofon.",
+   "start": 14.898,
+   "end": 18.592,
+   "duration": 3.693,
+   "words": [
+    {
+     "word": "Pak",
+     "start": 14.898,
+     "end": 15.074
+    },
+    {
+     "word": "RT",
+     "start": 15.074,
+     "end": 15.25
+    },
+    {
+     "word": "ketiduran",
+     "start": 15.25,
+     "end": 15.954
+    },
+    {
+     "word": "di",
+     "start": 15.954,
+     "end": 16.13
+    },
+    {
+     "word": "kursi,",
+     "start": 16.13,
+     "end": 16.481
+    },
+    {
+     "word": "mulutnya",
+     "start": 16.481,
+     "end": 17.009
+    },
+    {
+     "word": "dekat",
+     "start": 17.009,
+     "end": 17.361
+    },
+    {
+     "word": "banget",
+     "start": 17.361,
+     "end": 17.712
+    },
+    {
+     "word": "sama",
+     "start": 17.712,
+     "end": 18.064
+    },
+    {
+     "word": "mikrofon.",
+     "start": 18.064,
+     "end": 18.592
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Setiap dia mendengkur, toa gang menyiarkannya ke seluruh kota.",
+   "start": 18.712,
+   "end": 22.599,
+   "duration": 3.887,
+   "words": [
+    {
+     "word": "Setiap",
+     "start": 18.712,
+     "end": 19.144
+    },
+    {
+     "word": "dia",
+     "start": 19.144,
+     "end": 19.36
+    },
+    {
+     "word": "mendengkur,",
+     "start": 19.36,
+     "end": 20.007
+    },
+    {
+     "word": "toa",
+     "start": 20.007,
+     "end": 20.223
+    },
+    {
+     "word": "gang",
+     "start": 20.223,
+     "end": 20.439
+    },
+    {
+     "word": "menyiarkannya",
+     "start": 20.439,
+     "end": 21.303
+    },
+    {
+     "word": "ke",
+     "start": 21.303,
+     "end": 21.519
+    },
+    {
+     "word": "seluruh",
+     "start": 21.519,
+     "end": 22.167
+    },
+    {
+     "word": "kota.",
+     "start": 22.167,
+     "end": 22.599
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Kabel mikrofon tersambung ke toa, lampunya masih berkedip merah.",
+   "start": 22.719,
+   "end": 26.283,
+   "duration": 3.564,
+   "words": [
+    {
+     "word": "Kabel",
+     "start": 22.719,
+     "end": 23.075
+    },
+    {
+     "word": "mikrofon",
+     "start": 23.075,
+     "end": 23.61
+    },
+    {
+     "word": "tersambung",
+     "start": 23.61,
+     "end": 24.144
+    },
+    {
+     "word": "ke",
+     "start": 24.144,
+     "end": 24.323
+    },
+    {
+     "word": "toa,",
+     "start": 24.323,
+     "end": 24.501
+    },
+    {
+     "word": "lampunya",
+     "start": 24.501,
+     "end": 25.035
+    },
+    {
+     "word": "masih",
+     "start": 25.035,
+     "end": 25.392
+    },
+    {
+     "word": "berkedip",
+     "start": 25.392,
+     "end": 25.927
+    },
+    {
+     "word": "merah.",
+     "start": 25.927,
+     "end": 26.283
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Ternyata semalam ada lomba karaoke, Pak RT jadi jurinya.",
+   "start": 26.403,
+   "end": 29.935,
+   "duration": 3.532,
+   "words": [
+    {
+     "word": "Ternyata",
+     "start": 26.403,
+     "end": 26.933
+    },
+    {
+     "word": "semalam",
+     "start": 26.933,
+     "end": 27.463
+    },
+    {
+     "word": "ada",
+     "start": 27.463,
+     "end": 27.816
+    },
+    {
+     "word": "lomba",
+     "start": 27.816,
+     "end": 28.169
+    },
+    {
+     "word": "karaoke,",
+     "start": 28.169,
+     "end": 28.699
+    },
+    {
+     "word": "Pak",
+     "start": 28.699,
+     "end": 28.875
+    },
+    {
+     "word": "RT",
+     "start": 28.875,
+     "end": 29.052
+    },
+    {
+     "word": "jadi",
+     "start": 29.052,
+     "end": 29.405
+    },
+    {
+     "word": "jurinya.",
+     "start": 29.405,
+     "end": 29.935
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Dia ketiduran sebelum lomba selesai, mikrofonnya lupa dimatikan semalaman.",
+   "start": 30.055,
+   "end": 34.103,
+   "duration": 4.048,
+   "words": [
+    {
+     "word": "Dia",
+     "start": 30.055,
+     "end": 30.205
+    },
+    {
+     "word": "ketiduran",
+     "start": 30.205,
+     "end": 30.805
+    },
+    {
+     "word": "sebelum",
+     "start": 30.805,
+     "end": 31.254
+    },
+    {
+     "word": "lomba",
+     "start": 31.254,
+     "end": 31.554
+    },
+    {
+     "word": "selesai,",
+     "start": 31.554,
+     "end": 32.004
+    },
+    {
+     "word": "mikrofonnya",
+     "start": 32.004,
+     "end": 32.604
+    },
+    {
+     "word": "lupa",
+     "start": 32.604,
+     "end": 32.904
+    },
+    {
+     "word": "dimatikan",
+     "start": 32.904,
+     "end": 33.503
+    },
+    {
+     "word": "semalaman.",
+     "start": 33.503,
+     "end": 34.103
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Ibu warung bisik, pantesan kota kita ikut mendengkur semalaman.",
+   "start": 34.223,
+   "end": 37.723,
+   "duration": 3.5,
+   "words": [
+    {
+     "word": "Ibu",
+     "start": 34.223,
+     "end": 34.541
+    },
+    {
+     "word": "warung",
+     "start": 34.541,
+     "end": 34.859
+    },
+    {
+     "word": "bisik,",
+     "start": 34.859,
+     "end": 35.178
+    },
+    {
+     "word": "pantesan",
+     "start": 35.178,
+     "end": 35.655
+    },
+    {
+     "word": "kota",
+     "start": 35.655,
+     "end": 35.973
+    },
+    {
+     "word": "kita",
+     "start": 35.973,
+     "end": 36.291
+    },
+    {
+     "word": "ikut",
+     "start": 36.291,
+     "end": 36.609
+    },
+    {
+     "word": "mendengkur",
+     "start": 36.609,
+     "end": 37.087
+    },
+    {
+     "word": "semalaman.",
+     "start": 37.087,
+     "end": 37.723
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Gue jalan jinjit ke panggung, takut banget membangunkan Pak RT.",
+   "start": 37.843,
+   "end": 41.181,
+   "duration": 3.338,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 37.843,
+     "end": 38.028
+    },
+    {
+     "word": "jalan",
+     "start": 38.028,
+     "end": 38.399
+    },
+    {
+     "word": "jinjit",
+     "start": 38.399,
+     "end": 38.77
+    },
+    {
+     "word": "ke",
+     "start": 38.77,
+     "end": 38.956
+    },
+    {
+     "word": "panggung,",
+     "start": 38.956,
+     "end": 39.327
+    },
+    {
+     "word": "takut",
+     "start": 39.327,
+     "end": 39.698
+    },
+    {
+     "word": "banget",
+     "start": 39.698,
+     "end": 40.069
+    },
+    {
+     "word": "membangunkan",
+     "start": 40.069,
+     "end": 40.811
+    },
+    {
+     "word": "Pak",
+     "start": 40.811,
+     "end": 40.996
+    },
+    {
+     "word": "RT.",
+     "start": 40.996,
+     "end": 41.181
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Tangan gue gemetar, tombol mikrofon akhirnya gue matikan, klik.",
+   "start": 41.301,
+   "end": 44.834,
+   "duration": 3.532,
+   "words": [
+    {
+     "word": "Tangan",
+     "start": 41.301,
+     "end": 41.673
+    },
+    {
+     "word": "gue",
+     "start": 41.673,
+     "end": 41.859
+    },
+    {
+     "word": "gemetar,",
+     "start": 41.859,
+     "end": 42.417
+    },
+    {
+     "word": "tombol",
+     "start": 42.417,
+     "end": 42.789
+    },
+    {
+     "word": "mikrofon",
+     "start": 42.789,
+     "end": 43.346
+    },
+    {
+     "word": "akhirnya",
+     "start": 43.346,
+     "end": 43.904
+    },
+    {
+     "word": "gue",
+     "start": 43.904,
+     "end": 44.09
+    },
+    {
+     "word": "matikan,",
+     "start": 44.09,
+     "end": 44.648
+    },
+    {
+     "word": "klik.",
+     "start": 44.648,
+     "end": 44.834
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Kota langsung normal, motor klakson keras lagi, tin tin.",
+   "start": 44.954,
+   "end": 47.84,
+   "duration": 2.887,
+   "words": [
+    {
+     "word": "Kota",
+     "start": 44.954,
+     "end": 45.314
+    },
+    {
+     "word": "langsung",
+     "start": 45.314,
+     "end": 45.675
+    },
+    {
+     "word": "normal,",
+     "start": 45.675,
+     "end": 46.036
+    },
+    {
+     "word": "motor",
+     "start": 46.036,
+     "end": 46.397
+    },
+    {
+     "word": "klakson",
+     "start": 46.397,
+     "end": 46.758
+    },
+    {
+     "word": "keras",
+     "start": 46.758,
+     "end": 47.119
+    },
+    {
+     "word": "lagi,",
+     "start": 47.119,
+     "end": 47.48
+    },
+    {
+     "word": "tin",
+     "start": 47.48,
+     "end": 47.66
+    },
+    {
+     "word": "tin.",
+     "start": 47.66,
+     "end": 47.84
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Warga teriak hore bareng, lampu gang berhenti berkedip selamanya.",
+   "start": 47.96,
+   "end": 51.46,
+   "duration": 3.5,
+   "words": [
+    {
+     "word": "Warga",
+     "start": 47.96,
+     "end": 48.294
+    },
+    {
+     "word": "teriak",
+     "start": 48.294,
+     "end": 48.627
+    },
+    {
+     "word": "hore",
+     "start": 48.627,
+     "end": 48.96
+    },
+    {
+     "word": "bareng,",
+     "start": 48.96,
+     "end": 49.294
+    },
+    {
+     "word": "lampu",
+     "start": 49.294,
+     "end": 49.627
+    },
+    {
+     "word": "gang",
+     "start": 49.627,
+     "end": 49.794
+    },
+    {
+     "word": "berhenti",
+     "start": 49.794,
+     "end": 50.294
+    },
+    {
+     "word": "berkedip",
+     "start": 50.294,
+     "end": 50.794
+    },
+    {
+     "word": "selamanya.",
+     "start": 50.794,
+     "end": 51.46
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Hidung gue gatal lagi, kali ini bersinnya beneran mau keluar.",
+   "start": 51.58,
+   "end": 55.08,
+   "duration": 3.5,
+   "words": [
+    {
+     "word": "Hidung",
+     "start": 51.58,
+     "end": 51.93
+    },
+    {
+     "word": "gue",
+     "start": 51.93,
+     "end": 52.105
+    },
+    {
+     "word": "gatal",
+     "start": 52.105,
+     "end": 52.455
+    },
+    {
+     "word": "lagi,",
+     "start": 52.455,
+     "end": 52.805
+    },
+    {
+     "word": "kali",
+     "start": 52.805,
+     "end": 53.155
+    },
+    {
+     "word": "ini",
+     "start": 53.155,
+     "end": 53.505
+    },
+    {
+     "word": "bersinnya",
+     "start": 53.505,
+     "end": 54.03
+    },
+    {
+     "word": "beneran",
+     "start": 54.03,
+     "end": 54.555
+    },
+    {
+     "word": "mau",
+     "start": 54.555,
+     "end": 54.73
+    },
+    {
+     "word": "keluar.",
+     "start": 54.73,
+     "end": 55.08
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Hatsyi! Gue bersin keras banget, semua lampu padam sedetik.",
+   "start": 55.2,
+   "end": 58.99,
+   "duration": 3.79,
+   "words": [
+    {
+     "word": "Hatsyi!",
+     "start": 55.2,
+     "end": 55.621
+    },
+    {
+     "word": "Gue",
+     "start": 55.621,
+     "end": 55.832
+    },
+    {
+     "word": "bersin",
+     "start": 55.832,
+     "end": 56.253
+    },
+    {
+     "word": "keras",
+     "start": 56.253,
+     "end": 56.674
+    },
+    {
+     "word": "banget,",
+     "start": 56.674,
+     "end": 57.095
+    },
+    {
+     "word": "semua",
+     "start": 57.095,
+     "end": 57.516
+    },
+    {
+     "word": "lampu",
+     "start": 57.516,
+     "end": 57.937
+    },
+    {
+     "word": "padam",
+     "start": 57.937,
+     "end": 58.358
+    },
+    {
+     "word": "sedetik.",
+     "start": 58.358,
+     "end": 58.99
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Pak RT bangun kaget, nanya, udah mulai lombanya belum?",
+   "start": 59.11,
+   "end": 62.545,
+   "duration": 3.435,
+   "words": [
+    {
+     "word": "Pak",
+     "start": 59.11,
+     "end": 59.312
+    },
+    {
+     "word": "RT",
+     "start": 59.312,
+     "end": 59.514
+    },
+    {
+     "word": "bangun",
+     "start": 59.514,
+     "end": 59.918
+    },
+    {
+     "word": "kaget,",
+     "start": 59.918,
+     "end": 60.322
+    },
+    {
+     "word": "nanya,",
+     "start": 60.322,
+     "end": 60.727
+    },
+    {
+     "word": "udah",
+     "start": 60.727,
+     "end": 61.131
+    },
+    {
+     "word": "mulai",
+     "start": 61.131,
+     "end": 61.535
+    },
+    {
+     "word": "lombanya",
+     "start": 61.535,
+     "end": 62.141
+    },
+    {
+     "word": "belum?",
+     "start": 62.141,
+     "end": 62.545
+    }
+   ]
+  }
+ ]
+}
