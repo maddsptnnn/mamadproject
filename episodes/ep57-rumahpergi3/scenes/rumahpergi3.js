@@ -365,8 +365,8 @@ export default {
     const walkLegs=(h,ph=0,amp=0.55)=>{h.userData.legs.forEach((leg,i)=>{leg.rotation.x=Math.sin(t*7+ph+(i%2?Math.PI:0)+(i>1?0.5:0))*amp})}
     const stillLegs=(h)=>{h.userData.legs.forEach(leg=>{leg.rotation.x=0})}
     S.houses.forEach((h,i)=>{stillLegs(h); h.userData.smoke.position.y=12.6+Math.sin(t*1.8+i*2)*0.35; h.userData.smoke.scale.setScalar(1+Math.sin(t*2.2+i)*0.25)
-      h.userData.wins.forEach(win=>win.material.color.set('#ffe9a8'))})
-    const blinkWins=(h,ph=0)=>{h.userData.wins.forEach((win,i)=>{win.material.color.set(Math.sin(t*6+ph+i*2.4)>0?'#fff3cf':'#bfe0f4')})}
+      h.userData.wins.forEach(win=>{win.scale.set(1,1,1)})})
+    const blinkWins=(h,ph=0)=>{h.userData.wins.forEach((win,i)=>{const on=Math.sin(t*6+ph+i*2.4)>0; win.scale.set(on?1.25:0.55,on?1.25:0.55,1)})}
     const wide=(side=1)=>cam([side*1.1-bp*0.4*side,7.4-bp*0.4,24.5-bp*1.2],[-0.4,6.4,-1.5],62)
     const inCam=(side=1)=>cam([side*0.7-bp*0.4*side-0.4,7.0-bp*0.3,20.5-bp*1.0],[-0.5,6.4,-2],62)
     const lap=(sg)=>{put(S.lapangan,0,0,0); if(sg)put(sg,-0.8,15.4,-4.5,0,0.95)}
