@@ -84,7 +84,7 @@ jobs:
             -crf 19 -preset medium -c:a aac -b:a 160k -shortest out/video.mp4
           ffmpeg -y -framerate 30 -i frames/f%04d.jpg -i /tmp/soundtrack.mp3 \
             -vf "scale=360:640:flags=lanczos" -c:v libx264 -pix_fmt yuv420p \
-            -crf 24 -preset medium -c:a aac -b:a 96k -shortest out/video-lite.mp4
+            -crf 35 -preset medium -c:a aac -b:a 64k -shortest out/video-lite.mp4
           ffmpeg -y -i out/video.mp4 -vf "fps=1/7,scale=270:480,tile=5x2" -frames:v 1 out/contact-sheet.jpg
           ffprobe -v error -show_entries stream=width,height,codec_name -show_entries format=duration,size -of default=noprint_wrappers=1 out/video.mp4
           ffprobe -v error -show_entries stream=width,height,codec_name -show_entries format=duration,size -of default=noprint_wrappers=1 out/video-lite.mp4
