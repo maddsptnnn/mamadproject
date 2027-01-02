@@ -17,12 +17,12 @@ function angkot(){
 }
 // Rumah berkaki kayu: badan, atap, pintu berengsel, jendela berkedip, 4 kaki melangkah, dek atap.
 function rumah(wall,roofCol,opts={}){
-  const g=new T.Group(); const W=opts.w||7.2, H=5.6, legH=3.4
+  const g=new T.Group(); const W=opts.w||7.8, H=6.4, legH=3.4
   const legs=[]
   for(const dx of[-W/2+0.9,W/2-0.9])for(const dz of[-2.1,2.1]){
     const hip=new T.Group(); hip.position.set(dx,legH,dz); g.add(hip)
-    box(hip,0.85,legH,0.85,'#8a5f33',0,-legH/2,0)
-    box(hip,1.5,0.55,1.7,'#6d4525',0,-legH+0.28,0.25)
+    box(hip,1.15,legH,1.15,'#8a5f33',0,-legH/2,0)
+    box(hip,1.8,0.55,2.0,'#6d4525',0,-legH+0.28,0.25)
     box(hip,0.95,0.5,0.95,'#a8763e',0,-0.7,0)
     legs.push(hip)}
   box(g,W+0.5,0.6,6.4,'#7a5230',0,legH+0.3,0) // lantai kayu
@@ -33,14 +33,17 @@ function rumah(wall,roofCol,opts={}){
   const r1=box(g,W+1.6,0.45,4.6,roofCol,0,legH+0.6+H+1.15,1.55); r1.rotation.x=0.62
   const r2=box(g,W+1.6,0.45,4.6,roofCol,0,legH+0.6+H+1.15,-1.55); r2.rotation.x=-0.62
   box(g,W+1.7,0.55,0.8,'#5a3a22',0,legH+0.6+H+2.35,0)
-  for(let i=0;i<6;i++){const t=box(g,0.5,0.5,4.7,'#ffffff',-W/2+0.6+i*(W-1.2)/5,legH+0.6+H+1.2,1.55); t.rotation.x=0.62}
+  for(let i=0;i<6;i++){const t=box(g,0.55,0.52,4.7,'#5a3a22',-W/2+0.6+i*(W-1.2)/5,legH+0.6+H+1.2,1.55); t.rotation.x=0.62}
+  box(g,W-0.8,0.45,1.9,'#a8763e',0,legH+0.6+H+0.15,3.55) // dek atap depan
+  for(let i=0;i<7;i++) box(g,0.28,1.15,0.28,'#7a5230',-W/2+1.1+i*(W-2.2)/6,legH+0.6+H+0.85,4.35)
+  box(g,W-1.4,0.3,0.3,'#7a5230',0,legH+0.6+H+1.42,4.35)
   box(g,1.1,2.6,1.1,'#c96a5a',W/2-1.5,legH+0.6+H+2.2,-1.2) // cerobong
   const smoke=new T.Mesh(new T.SphereGeometry(0.7,12,10),new T.MeshBasicMaterial({color:'#ffffff',transparent:true,opacity:0.75}))
   smoke.position.set(W/2-1.5,legH+0.6+H+3.9,-1.2); g.add(smoke)
   // pintu berengsel + cahaya dalam
-  const glow=box(g,2.0,3.6,0.2,'#ffe9a8',0,legH+2.4,2.95); glow.material=new T.MeshBasicMaterial({color:'#ffe9a8'})
-  const doorPivot=new T.Group(); doorPivot.position.set(-1.05,legH+0.6,3.05); g.add(doorPivot)
-  box(doorPivot,2.1,3.7,0.28,'#7a4a26',1.05,1.85,0)
+  const glow=box(g,2.5,4.3,0.2,'#ffe9a8',0,legH+2.75,2.95); glow.material=new T.MeshBasicMaterial({color:'#ffe9a8'})
+  const doorPivot=new T.Group(); doorPivot.position.set(-1.25,legH+0.6,3.05); g.add(doorPivot)
+  box(doorPivot,2.5,4.4,0.3,'#7a4a26',1.25,2.2,0)
   box(doorPivot,1.7,0.4,0.34,'#5a3a22',1.05,3.1,0); box(doorPivot,1.7,0.4,0.34,'#5a3a22',1.05,0.7,0)
   const knob=new T.Mesh(new T.SphereGeometry(0.3,12,10),mat('#c9a24a',0.35)); knob.position.set(1.75,1.85,0.35); doorPivot.add(knob)
   box(g,3.0,0.4,1.2,'#a8763e',0,legH+0.35,3.5) // teras kecil
@@ -121,7 +124,7 @@ function gangSet(){
     for(let r=0;r<6;r++)for(let c=0;c<4;c++)
       box(g,0.25,1.8,1.6,(r+c)%3?'#bfe0f4':'#ffe9a8',side*7.9,4+r*3.8,-12+c*6.5)
     for(let r=0;r<10;r++) box(g,0.2,0.18,30,side<0?'#c97a5a':'#6a9ac9',side*7.92,2+r*2.5,-2)}
-  const gs=sign('GANG SEMPIT',9,1.9,'#b03a2e','#ffe9a8',150); gs.position.set(0,17.5,-6); g.add(gs)
+  const gs=sign('GANG SEMPIT',9,1.9,'#b03a2e','#ffe9a8',150); gs.position.set(0,19.8,-6); g.add(gs)
   const lamps=[]
   for(let i=0;i<4;i++){box(g,15.6,0.22,0.22,'#3c4656',0,15.5-i*0.4,-8+i*5.5)
     const lamp=new T.Mesh(new T.SphereGeometry(0.65,14,10),new T.MeshBasicMaterial({color:'#ffe9a8'})); lamp.position.set(i%2?2.5:-2.5,14.4-i*0.4,-8+i*5.5); g.add(lamp); lamps.push(lamp)}
@@ -203,7 +206,7 @@ function pohonRaksasa(){
     fr.position.set(Math.cos(a)*rr,22.5+((i*53)%60)/10,Math.sin(a)*rr*0.7+1); g.add(fr)}
   // rongga pintu di batang + cahaya dalam
   box(g,3.4,5.6,0.6,'#3a2614',0,3.4,3.55)
-  const inner=box(g,2.6,4.8,0.65,'#ffd98a',0,3.2,3.6); inner.material=new T.MeshBasicMaterial({color:'#ffd98a'})
+  const inner=box(g,3.1,5.2,0.65,'#ffd98a',0,3.4,3.6); inner.material=new T.MeshBasicMaterial({color:'#ffd98a'})
   const arch=new T.Mesh(new T.TorusGeometry(1.9,0.42,10,24),mat('#8a5f33')); arch.position.set(0,5.9,3.7); g.add(arch)
   const flies=[]
   for(let i=0;i<14;i++){const f=new T.Mesh(new T.SphereGeometry(0.3,10,8),new T.MeshBasicMaterial({color:'#fff3a8'}))
@@ -354,9 +357,9 @@ export default {
       b.rotation.set(t*2.2+u.rot,t*1.7+u.rot,u.rot)})
     S.knock.userData.rings.forEach(r=>{const u=(t*0.55+r.userData.ph)%1
       r.scale.setScalar(0.7+u*2.6); r.material.opacity=0.95*(1-u)})
-    const wide=(side=1)=>cam([side*1.1-bp*0.4*side,7.4-bp*0.4,24.5-bp*1.2],[-0.4,6.2,-1.5],62)
+    const wide=(side=1)=>cam([side*1.1-bp*0.4*side,7.4-bp*0.4,23.2-bp*1.2],[-0.4,6.2,-1.5],62)
     const kota=(sg)=>{put(S.kota,0,0,0); if(sg)put(sg,0,16.4,-4)}
-    const lap=(sg)=>{put(S.lapangan,0,0,0); if(sg)put(sg,0,17.2,-5)}
+    const lap=(sg)=>{put(S.lapangan,0,0,0); if(sg)put(sg,0,18.6,1.5)}
     if(k===0){kota(S.s0)
       put(S.hMamad,4.6+bp*2.2,0,0.5,-8,0.92); put(S.hA,-9.5,0,-3.5,6,0.8); put(S.hB,13.5,0,-4.5,-6,0.75)
       show(S.mamad,-3.6,0,7.6,16,F(n,['oh','shock','scared'])); point(S.mamad,24)
@@ -408,10 +411,10 @@ export default {
       show(S.mamad,-4.4,0,8.2,18,F(n,['oh','shock','smile'])); point(S.mamad,24)
       show(S.tini,4.6,0,8.4,-18,F(n,['oh','happy','laugh'])); wave(S.tini,-16)
       wide(1)
-    }else if(k===10){put(S.jembatan,0,0,0); put(S.s10,0,17.4,-5)
-      put(S.hBesar,-2+bp*4.5,4.6,1.8,-4,0.92); S.hBesar.rotation.z=0.17*Math.sin(bp*Math.PI)
+    }else if(k===10){put(S.jembatan,0,0,0); put(S.s10,0,16.0,1.5)
+      put(S.hBesar,-1+bp*4,4.3,1.8,-4,0.8); S.hBesar.rotation.z=0.17*Math.sin(bp*Math.PI)
       put(S.hKecil,-13.5,3.4,2,6,0.8)
-      show(S.mamad,-4.6,0,9.8,16,F(n,['oh','shock','scared'])); up(S.mamad,14)
+      show(S.mamad,-3.8,0,9.8,16,F(n,['oh','shock','scared'])); up(S.mamad,14)
       show(S.satpam,4.8,0,10.0,-16,F(n,['determined','oh','determined'])); point(S.satpam,-22)
       wide(-1)
     }else if(k===11){kota(S.s11)
@@ -427,20 +430,20 @@ export default {
       wide(-1)
     }else if(k===13){kota(S.s13)
       put(S.hTini,-8.8,0,-1,8,0.92); put(S.hGuru,0.4,0,-2.5,0,0.92); put(S.hMamad,9.4,0,-1,-8,0.92)
-      show(S.tini,-8.8,11.6,0.8,10,F(n,['happy','laugh','happy'])); carry(S.tini,8); S.tini.airborne=true; S.tini.touching=true
-      show(S.sinta,0.4,11.6,-0.7,0,F(n,['smile','happy','smile'])); gest(S.sinta,0); S.sinta.airborne=true; S.sinta.touching=true
-      show(S.budi,9.4,11.6,0.8,-10,F(n,['happy','smile','happy'])); wave(S.budi,-8); S.budi.airborne=true; S.budi.touching=true
+      show(S.tini,-8.8,9.3,2.4,10,F(n,['happy','laugh','happy'])); carry(S.tini,8); S.tini.airborne=true; S.tini.touching=true
+      show(S.sinta,0.4,9.3,1.6,0,F(n,['smile','happy','smile'])); gest(S.sinta,0); S.sinta.airborne=true; S.sinta.touching=true
+      show(S.budi,9.4,9.3,2.4,-10,F(n,['happy','smile','happy'])); wave(S.budi,-8); S.budi.airborne=true; S.budi.touching=true
       show(S.mamad,-2.6,0,9.4,14,F(n,['oh','smile','happy'])); lookUp(S.mamad,12)
       wide(1)
     }else if(k===14){kota(S.s14)
       put(S.hTini,1.8,0,-0.5,-6,1.02); put(S.hA,-11,0,-3.5,8,0.78)
-      show(S.tini,1.8,12.9,1.6,-8,F(n,['happy','laugh','happy'])); carry(S.tini,-6); S.tini.airborne=true; S.tini.touching=true
-      put(S.bakso,1.8,11.2,3.4,0,0.85); S.bakso.userData.steam.position.y=2.6+Math.sin(t*3)*0.25
+      show(S.tini,1.8,10.4,2.9,-8,F(n,['happy','laugh','happy'])); carry(S.tini,-6); S.tini.airborne=true; S.tini.touching=true
+      put(S.bakso,1.8,9.0,4.6,0,0.85); S.bakso.userData.steam.position.y=2.6+Math.sin(t*3)*0.25
       show(S.mamad,-4.6,0,8.8,16,F(n,['oh','happy','laugh'])); lookUp(S.mamad,14)
       wide(-1)
     }else if(k===15){kota(S.s15)
       put(S.hGuru,2.6,0,-0.5,-6,1.0); put(S.hMamad,-9.5,0,-3,8,0.8)
-      show(S.sinta,2.6,12.6,1.4,-8,F(n,['smile','determined','smile'])); point(S.sinta,-16); S.sinta.airborne=true; S.sinta.touching=true
+      show(S.sinta,2.6,10.2,2.9,-8,F(n,['smile','determined','smile'])); point(S.sinta,-16); S.sinta.airborne=true; S.sinta.touching=true
       show(S.mamad,-4.2,0,8.8,16,F(n,['oh','smile','happy'])); lookUp(S.mamad,14)
       show(S.budi,7.8,0,8.6,-16,F(n,['smile','happy','smile'])); clap(S.budi,-14)
       wide(1)
