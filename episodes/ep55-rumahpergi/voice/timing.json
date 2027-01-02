@@ -1,0 +1,1014 @@
+{
+ "provider": "imported-lines",
+ "voice": "23 per-line files",
+ "duration": 65.345,
+ "lines": [
+  {
+   "index": 0,
+   "text": "Pagi ini gue bangun di kasur di tengah jalan.",
+   "start": 0,
+   "speechStart": 0.05,
+   "end": 2.561,
+   "words": [
+    {
+     "word": "Pagi",
+     "start": 0.05,
+     "end": 0.346
+    },
+    {
+     "word": "ini",
+     "start": 0.346,
+     "end": 0.63
+    },
+    {
+     "word": "gue",
+     "start": 0.63,
+     "end": 0.803
+    },
+    {
+     "word": "bangun",
+     "start": 0.803,
+     "end": 1.124
+    },
+    {
+     "word": "di",
+     "start": 1.124,
+     "end": 1.285
+    },
+    {
+     "word": "kasur",
+     "start": 1.285,
+     "end": 1.594
+    },
+    {
+     "word": "di",
+     "start": 1.594,
+     "end": 1.754
+    },
+    {
+     "word": "tengah",
+     "start": 1.754,
+     "end": 2.075
+    },
+    {
+     "word": "jalan.",
+     "start": 2.075,
+     "end": 2.511
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "text": "Motor dan angkot lewat di luar jendela.",
+   "start": 2.711,
+   "speechStart": 2.761,
+   "end": 5.073,
+   "words": [
+    {
+     "word": "Motor",
+     "start": 2.761,
+     "end": 3.105
+    },
+    {
+     "word": "dan",
+     "start": 3.105,
+     "end": 3.298
+    },
+    {
+     "word": "angkot",
+     "start": 3.298,
+     "end": 3.656
+    },
+    {
+     "word": "lewat",
+     "start": 3.656,
+     "end": 4.001
+    },
+    {
+     "word": "di",
+     "start": 4.001,
+     "end": 4.179
+    },
+    {
+     "word": "luar",
+     "start": 4.179,
+     "end": 4.386
+    },
+    {
+     "word": "jendela.",
+     "start": 4.386,
+     "end": 5.023
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Rumah gue jalan sendiri semalam tanpa pamit.",
+   "start": 5.223,
+   "speechStart": 5.273,
+   "end": 7.701,
+   "words": [
+    {
+     "word": "Rumah",
+     "start": 5.273,
+     "end": 5.576
+    },
+    {
+     "word": "gue",
+     "start": 5.576,
+     "end": 5.746
+    },
+    {
+     "word": "jalan",
+     "start": 5.746,
+     "end": 6.048
+    },
+    {
+     "word": "sendiri",
+     "start": 6.048,
+     "end": 6.485
+    },
+    {
+     "word": "semalam",
+     "start": 6.485,
+     "end": 6.921
+    },
+    {
+     "word": "tanpa",
+     "start": 6.921,
+     "end": 7.224
+    },
+    {
+     "word": "pamit.",
+     "start": 7.224,
+     "end": 7.651
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Kaki-kaki kayu tumbuh di bawah fondasinya.",
+   "start": 7.851,
+   "speechStart": 7.901,
+   "end": 10.144,
+   "words": [
+    {
+     "word": "Kaki-kaki",
+     "start": 7.901,
+     "end": 8.437
+    },
+    {
+     "word": "kayu",
+     "start": 8.437,
+     "end": 8.711
+    },
+    {
+     "word": "tumbuh",
+     "start": 8.711,
+     "end": 9.007
+    },
+    {
+     "word": "di",
+     "start": 9.007,
+     "end": 9.155
+    },
+    {
+     "word": "bawah",
+     "start": 9.155,
+     "end": 9.44
+    },
+    {
+     "word": "fondasinya.",
+     "start": 9.44,
+     "end": 10.094
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Halamannya kosong, cuma keset yang tertinggal.",
+   "start": 10.294,
+   "speechStart": 10.344,
+   "end": 12.892,
+   "words": [
+    {
+     "word": "Halamannya",
+     "start": 10.344,
+     "end": 10.968
+    },
+    {
+     "word": "kosong,",
+     "start": 10.968,
+     "end": 11.382
+    },
+    {
+     "word": "cuma",
+     "start": 11.382,
+     "end": 11.693
+    },
+    {
+     "word": "keset",
+     "start": 11.693,
+     "end": 12.019
+    },
+    {
+     "word": "yang",
+     "start": 12.019,
+     "end": 12.214
+    },
+    {
+     "word": "tertinggal.",
+     "start": 12.214,
+     "end": 12.842
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Di keset tertulis: pergi dulu, ya.",
+   "start": 13.042,
+   "speechStart": 13.092,
+   "end": 15.437,
+   "words": [
+    {
+     "word": "Di",
+     "start": 13.092,
+     "end": 13.279
+    },
+    {
+     "word": "keset",
+     "start": 13.279,
+     "end": 13.64
+    },
+    {
+     "word": "tertulis:",
+     "start": 13.64,
+     "end": 14.259
+    },
+    {
+     "word": "pergi",
+     "start": 14.259,
+     "end": 14.62
+    },
+    {
+     "word": "dulu,",
+     "start": 14.62,
+     "end": 15.051
+    },
+    {
+     "word": "ya.",
+     "start": 15.051,
+     "end": 15.387
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Gue lompat keluar pakai piyama dan sandal.",
+   "start": 15.587,
+   "speechStart": 15.637,
+   "end": 18.277,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 15.637,
+     "end": 15.842
+    },
+    {
+     "word": "lompat",
+     "start": 15.842,
+     "end": 16.224
+    },
+    {
+     "word": "keluar",
+     "start": 16.224,
+     "end": 16.607
+    },
+    {
+     "word": "pakai",
+     "start": 16.607,
+     "end": 16.974
+    },
+    {
+     "word": "piyama",
+     "start": 16.974,
+     "end": 17.488
+    },
+    {
+     "word": "dan",
+     "start": 17.488,
+     "end": 17.694
+    },
+    {
+     "word": "sandal.",
+     "start": 17.694,
+     "end": 18.227
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Rumah gue melangkah pelan ke ujung gang.",
+   "start": 18.427,
+   "speechStart": 18.477,
+   "end": 20.504,
+   "words": [
+    {
+     "word": "Rumah",
+     "start": 18.477,
+     "end": 18.776
+    },
+    {
+     "word": "gue",
+     "start": 18.776,
+     "end": 18.943
+    },
+    {
+     "word": "melangkah",
+     "start": 18.943,
+     "end": 19.398
+    },
+    {
+     "word": "pelan",
+     "start": 19.398,
+     "end": 19.697
+    },
+    {
+     "word": "ke",
+     "start": 19.697,
+     "end": 19.852
+    },
+    {
+     "word": "ujung",
+     "start": 19.852,
+     "end": 20.151
+    },
+    {
+     "word": "gang.",
+     "start": 20.151,
+     "end": 20.454
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Gue kejar pakai sepeda, teriak: tunggu, rumah!",
+   "start": 20.654,
+   "speechStart": 20.704,
+   "end": 23.306,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 20.704,
+     "end": 20.879
+    },
+    {
+     "word": "kejar",
+     "start": 20.879,
+     "end": 21.192
+    },
+    {
+     "word": "pakai",
+     "start": 21.192,
+     "end": 21.506
+    },
+    {
+     "word": "sepeda,",
+     "start": 21.506,
+     "end": 22.017
+    },
+    {
+     "word": "teriak:",
+     "start": 22.017,
+     "end": 22.416
+    },
+    {
+     "word": "tunggu,",
+     "start": 22.416,
+     "end": 22.814
+    },
+    {
+     "word": "rumah!",
+     "start": 22.814,
+     "end": 23.256
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Warga melambai santai, seolah ini biasa saja.",
+   "start": 23.456,
+   "speechStart": 23.506,
+   "end": 26.05,
+   "words": [
+    {
+     "word": "Warga",
+     "start": 23.506,
+     "end": 23.815
+    },
+    {
+     "word": "melambai",
+     "start": 23.815,
+     "end": 24.272
+    },
+    {
+     "word": "santai,",
+     "start": 24.272,
+     "end": 24.664
+    },
+    {
+     "word": "seolah",
+     "start": 24.664,
+     "end": 24.985
+    },
+    {
+     "word": "ini",
+     "start": 24.985,
+     "end": 25.269
+    },
+    {
+     "word": "biasa",
+     "start": 25.269,
+     "end": 25.577
+    },
+    {
+     "word": "saja.",
+     "start": 25.577,
+     "end": 26
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Rumah gue berhenti di warung Bu Tini.",
+   "start": 26.2,
+   "speechStart": 26.25,
+   "end": 28.425,
+   "words": [
+    {
+     "word": "Rumah",
+     "start": 26.25,
+     "end": 26.577
+    },
+    {
+     "word": "gue",
+     "start": 26.577,
+     "end": 26.761
+    },
+    {
+     "word": "berhenti",
+     "start": 26.761,
+     "end": 27.246
+    },
+    {
+     "word": "di",
+     "start": 27.246,
+     "end": 27.416
+    },
+    {
+     "word": "warung",
+     "start": 27.416,
+     "end": 27.756
+    },
+    {
+     "word": "Bu",
+     "start": 27.756,
+     "end": 27.926
+    },
+    {
+     "word": "Tini.",
+     "start": 27.926,
+     "end": 28.375
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Dia mampir cuma buat sarapan bakso raksasa.",
+   "start": 28.575,
+   "speechStart": 28.625,
+   "end": 31.424,
+   "words": [
+    {
+     "word": "Dia",
+     "start": 28.625,
+     "end": 28.831
+    },
+    {
+     "word": "mampir",
+     "start": 28.831,
+     "end": 29.215
+    },
+    {
+     "word": "cuma",
+     "start": 29.215,
+     "end": 29.569
+    },
+    {
+     "word": "buat",
+     "start": 29.569,
+     "end": 29.79
+    },
+    {
+     "word": "sarapan",
+     "start": 29.79,
+     "end": 30.322
+    },
+    {
+     "word": "bakso",
+     "start": 30.322,
+     "end": 30.691
+    },
+    {
+     "word": "raksasa.",
+     "start": 30.691,
+     "end": 31.374
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Atapnya menunduk, jendelanya mengunyah bakso pelan-pelan.",
+   "start": 31.574,
+   "speechStart": 31.624,
+   "end": 35.169,
+   "words": [
+    {
+     "word": "Atapnya",
+     "start": 31.624,
+     "end": 32.133
+    },
+    {
+     "word": "menunduk,",
+     "start": 32.133,
+     "end": 32.738
+    },
+    {
+     "word": "jendelanya",
+     "start": 32.738,
+     "end": 33.418
+    },
+    {
+     "word": "mengunyah",
+     "start": 33.418,
+     "end": 33.955
+    },
+    {
+     "word": "bakso",
+     "start": 33.955,
+     "end": 34.309
+    },
+    {
+     "word": "pelan-pelan.",
+     "start": 34.309,
+     "end": 35.119
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Bu Tini bilang: rumahmu lapar, Mad.",
+   "start": 35.319,
+   "speechStart": 35.369,
+   "end": 37.571,
+   "words": [
+    {
+     "word": "Bu",
+     "start": 35.369,
+     "end": 35.544
+    },
+    {
+     "word": "Tini",
+     "start": 35.544,
+     "end": 35.867
+    },
+    {
+     "word": "bilang:",
+     "start": 35.867,
+     "end": 36.295
+    },
+    {
+     "word": "rumahmu",
+     "start": 36.295,
+     "end": 36.78
+    },
+    {
+     "word": "lapar,",
+     "start": 36.78,
+     "end": 37.194
+    },
+    {
+     "word": "Mad.",
+     "start": 37.194,
+     "end": 37.521
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Habis sarapan, dia jalan lagi ke pasar.",
+   "start": 37.721,
+   "speechStart": 37.771,
+   "end": 40.115,
+   "words": [
+    {
+     "word": "Habis",
+     "start": 37.771,
+     "end": 38.093
+    },
+    {
+     "word": "sarapan,",
+     "start": 38.093,
+     "end": 38.632
+    },
+    {
+     "word": "dia",
+     "start": 38.632,
+     "end": 38.812
+    },
+    {
+     "word": "jalan",
+     "start": 38.812,
+     "end": 39.134
+    },
+    {
+     "word": "lagi",
+     "start": 39.134,
+     "end": 39.443
+    },
+    {
+     "word": "ke",
+     "start": 39.443,
+     "end": 39.61
+    },
+    {
+     "word": "pasar.",
+     "start": 39.61,
+     "end": 40.065
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Di pasar, dia mengantre di tukang kunci.",
+   "start": 40.265,
+   "speechStart": 40.315,
+   "end": 42.743,
+   "words": [
+    {
+     "word": "Di",
+     "start": 40.315,
+     "end": 40.496
+    },
+    {
+     "word": "pasar,",
+     "start": 40.496,
+     "end": 40.927
+    },
+    {
+     "word": "dia",
+     "start": 40.927,
+     "end": 41.123
+    },
+    {
+     "word": "mengantre",
+     "start": 41.123,
+     "end": 41.655
+    },
+    {
+     "word": "di",
+     "start": 41.655,
+     "end": 41.836
+    },
+    {
+     "word": "tukang",
+     "start": 41.836,
+     "end": 42.2
+    },
+    {
+     "word": "kunci.",
+     "start": 42.2,
+     "end": 42.693
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Tukang kunci mengukur pintunya, mengangguk serius.",
+   "start": 42.893,
+   "speechStart": 42.943,
+   "end": 45.494,
+   "words": [
+    {
+     "word": "Tukang",
+     "start": 42.943,
+     "end": 43.259
+    },
+    {
+     "word": "kunci",
+     "start": 43.259,
+     "end": 43.562
+    },
+    {
+     "word": "mengukur",
+     "start": 43.562,
+     "end": 44.011
+    },
+    {
+     "word": "pintunya,",
+     "start": 44.011,
+     "end": 44.531
+    },
+    {
+     "word": "mengangguk",
+     "start": 44.531,
+     "end": 45.004
+    },
+    {
+     "word": "serius.",
+     "start": 45.004,
+     "end": 45.444
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Tiba-tiba jendelanya berkedip ke arah gue.",
+   "start": 45.644,
+   "speechStart": 45.694,
+   "end": 48.083,
+   "words": [
+    {
+     "word": "Tiba-tiba",
+     "start": 45.694,
+     "end": 46.263
+    },
+    {
+     "word": "jendelanya",
+     "start": 46.263,
+     "end": 46.844
+    },
+    {
+     "word": "berkedip",
+     "start": 46.844,
+     "end": 47.292
+    },
+    {
+     "word": "ke",
+     "start": 47.292,
+     "end": 47.449
+    },
+    {
+     "word": "arah",
+     "start": 47.449,
+     "end": 47.739
+    },
+    {
+     "word": "gue.",
+     "start": 47.739,
+     "end": 48.033
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "text": "Gue berhenti mengayuh, napas tinggal setengah.",
+   "start": 48.233,
+   "speechStart": 48.283,
+   "end": 50.734,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 48.283,
+     "end": 48.457
+    },
+    {
+     "word": "berhenti",
+     "start": 48.457,
+     "end": 48.917
+    },
+    {
+     "word": "mengayuh,",
+     "start": 48.917,
+     "end": 49.449
+    },
+    {
+     "word": "napas",
+     "start": 49.449,
+     "end": 49.76
+    },
+    {
+     "word": "tinggal",
+     "start": 49.76,
+     "end": 50.096
+    },
+    {
+     "word": "setengah.",
+     "start": 50.096,
+     "end": 50.684
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "text": "Dia berhenti di gerbang kota besar.",
+   "start": 50.884,
+   "speechStart": 50.934,
+   "end": 53.171,
+   "words": [
+    {
+     "word": "Dia",
+     "start": 50.934,
+     "end": 51.138
+    },
+    {
+     "word": "berhenti",
+     "start": 51.138,
+     "end": 51.676
+    },
+    {
+     "word": "di",
+     "start": 51.676,
+     "end": 51.865
+    },
+    {
+     "word": "gerbang",
+     "start": 51.865,
+     "end": 52.258
+    },
+    {
+     "word": "kota",
+     "start": 52.258,
+     "end": 52.608
+    },
+    {
+     "word": "besar.",
+     "start": 52.608,
+     "end": 53.121
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "text": "Pintunya terbuka sendiri, dalamnya gelap sunyi.",
+   "start": 53.321,
+   "speechStart": 53.371,
+   "end": 56.046,
+   "words": [
+    {
+     "word": "Pintunya",
+     "start": 53.371,
+     "end": 53.829
+    },
+    {
+     "word": "terbuka",
+     "start": 53.829,
+     "end": 54.275
+    },
+    {
+     "word": "sendiri,",
+     "start": 54.275,
+     "end": 54.792
+    },
+    {
+     "word": "dalamnya",
+     "start": 54.792,
+     "end": 55.25
+    },
+    {
+     "word": "gelap",
+     "start": 55.25,
+     "end": 55.56
+    },
+    {
+     "word": "sunyi.",
+     "start": 55.56,
+     "end": 55.996
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "text": "Peta kota menyala, semua rumah ditandai, talangnya menunjuk titik jauh.",
+   "start": 56.196,
+   "speechStart": 56.246,
+   "end": 60.736,
+   "words": [
+    {
+     "word": "Peta",
+     "start": 56.246,
+     "end": 56.592
+    },
+    {
+     "word": "kota",
+     "start": 56.592,
+     "end": 56.938
+    },
+    {
+     "word": "menyala,",
+     "start": 56.938,
+     "end": 57.541
+    },
+    {
+     "word": "semua",
+     "start": 57.541,
+     "end": 57.901
+    },
+    {
+     "word": "rumah",
+     "start": 57.901,
+     "end": 58.262
+    },
+    {
+     "word": "ditandai,",
+     "start": 58.262,
+     "end": 58.879
+    },
+    {
+     "word": "talangnya",
+     "start": 58.879,
+     "end": 59.427
+    },
+    {
+     "word": "menunjuk",
+     "start": 59.427,
+     "end": 59.961
+    },
+    {
+     "word": "titik",
+     "start": 59.961,
+     "end": 60.322
+    },
+    {
+     "word": "jauh.",
+     "start": 60.322,
+     "end": 60.686
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "text": "Ternyata rumah gue nggak kabur, dia ngajak gue ke suatu tempat.",
+   "start": 60.886,
+   "speechStart": 60.936,
+   "end": 64.745,
+   "words": [
+    {
+     "word": "Ternyata",
+     "start": 60.936,
+     "end": 61.49
+    },
+    {
+     "word": "rumah",
+     "start": 61.49,
+     "end": 61.865
+    },
+    {
+     "word": "gue",
+     "start": 61.865,
+     "end": 62.074
+    },
+    {
+     "word": "nggak",
+     "start": 62.074,
+     "end": 62.314
+    },
+    {
+     "word": "kabur,",
+     "start": 62.314,
+     "end": 62.775
+    },
+    {
+     "word": "dia",
+     "start": 62.775,
+     "end": 62.984
+    },
+    {
+     "word": "ngajak",
+     "start": 62.984,
+     "end": 63.374
+    },
+    {
+     "word": "gue",
+     "start": 63.374,
+     "end": 63.583
+    },
+    {
+     "word": "ke",
+     "start": 63.583,
+     "end": 63.778
+    },
+    {
+     "word": "suatu",
+     "start": 63.778,
+     "end": 64.152
+    },
+    {
+     "word": "tempat.",
+     "start": 64.152,
+     "end": 64.695
+    }
+   ]
+  }
+ ]
+}
