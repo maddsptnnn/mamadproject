@@ -1,0 +1,993 @@
+{
+ "title": "Ternyata Truk Sirup yang Bocor! 😱🍯 (Bagian 3)",
+ "gapSeconds": 0.08,
+ "voiceDuration": 64.545,
+ "totalDuration": 65.905,
+ "wordCount": 164,
+ "wpmVoiceOnly": 152.5,
+ "wpmWithGaps": 149.3,
+ "beats": [
+  {
+   "index": 1,
+   "text": "Sopir truk bangun kaget, dia tidur di kursi depan semalaman.",
+   "start": 0,
+   "end": 3.667,
+   "duration": 3.667,
+   "words": [
+    {
+     "word": "Sopir",
+     "start": 0,
+     "end": 0.386
+    },
+    {
+     "word": "truk",
+     "start": 0.386,
+     "end": 0.579
+    },
+    {
+     "word": "bangun",
+     "start": 0.579,
+     "end": 0.965
+    },
+    {
+     "word": "kaget,",
+     "start": 0.965,
+     "end": 1.351
+    },
+    {
+     "word": "dia",
+     "start": 1.351,
+     "end": 1.544
+    },
+    {
+     "word": "tidur",
+     "start": 1.544,
+     "end": 1.93
+    },
+    {
+     "word": "di",
+     "start": 1.93,
+     "end": 2.123
+    },
+    {
+     "word": "kursi",
+     "start": 2.123,
+     "end": 2.509
+    },
+    {
+     "word": "depan",
+     "start": 2.509,
+     "end": 2.895
+    },
+    {
+     "word": "semalaman.",
+     "start": 2.895,
+     "end": 3.667
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Katanya truk ini bawa sirup gula merah buat pabrik permen.",
+   "start": 3.747,
+   "end": 7.344,
+   "duration": 3.597,
+   "words": [
+    {
+     "word": "Katanya",
+     "start": 3.747,
+     "end": 4.315
+    },
+    {
+     "word": "truk",
+     "start": 4.315,
+     "end": 4.504
+    },
+    {
+     "word": "ini",
+     "start": 4.504,
+     "end": 4.883
+    },
+    {
+     "word": "bawa",
+     "start": 4.883,
+     "end": 5.262
+    },
+    {
+     "word": "sirup",
+     "start": 5.262,
+     "end": 5.64
+    },
+    {
+     "word": "gula",
+     "start": 5.64,
+     "end": 6.019
+    },
+    {
+     "word": "merah",
+     "start": 6.019,
+     "end": 6.398
+    },
+    {
+     "word": "buat",
+     "start": 6.398,
+     "end": 6.587
+    },
+    {
+     "word": "pabrik",
+     "start": 6.587,
+     "end": 6.966
+    },
+    {
+     "word": "permen.",
+     "start": 6.966,
+     "end": 7.344
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Katupnya bocor dari semalam, sirupnya mengalir ke seluruh gang.",
+   "start": 7.424,
+   "end": 11.404,
+   "duration": 3.98,
+   "words": [
+    {
+     "word": "Katupnya",
+     "start": 7.424,
+     "end": 7.993
+    },
+    {
+     "word": "bocor",
+     "start": 7.993,
+     "end": 8.372
+    },
+    {
+     "word": "dari",
+     "start": 8.372,
+     "end": 8.751
+    },
+    {
+     "word": "semalam,",
+     "start": 8.751,
+     "end": 9.32
+    },
+    {
+     "word": "sirupnya",
+     "start": 9.32,
+     "end": 9.888
+    },
+    {
+     "word": "mengalir",
+     "start": 9.888,
+     "end": 10.457
+    },
+    {
+     "word": "ke",
+     "start": 10.457,
+     "end": 10.646
+    },
+    {
+     "word": "seluruh",
+     "start": 10.646,
+     "end": 11.215
+    },
+    {
+     "word": "gang.",
+     "start": 11.215,
+     "end": 11.404
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Kena matahari pagi, sirupnya mengering dan jadi lengket begini.",
+   "start": 11.485,
+   "end": 15.186,
+   "duration": 3.702,
+   "words": [
+    {
+     "word": "Kena",
+     "start": 11.485,
+     "end": 11.821
+    },
+    {
+     "word": "matahari",
+     "start": 11.821,
+     "end": 12.494
+    },
+    {
+     "word": "pagi,",
+     "start": 12.494,
+     "end": 12.831
+    },
+    {
+     "word": "sirupnya",
+     "start": 12.831,
+     "end": 13.335
+    },
+    {
+     "word": "mengering",
+     "start": 13.335,
+     "end": 13.84
+    },
+    {
+     "word": "dan",
+     "start": 13.84,
+     "end": 14.008
+    },
+    {
+     "word": "jadi",
+     "start": 14.008,
+     "end": 14.345
+    },
+    {
+     "word": "lengket",
+     "start": 14.345,
+     "end": 14.682
+    },
+    {
+     "word": "begini.",
+     "start": 14.682,
+     "end": 15.186
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Jadi kota ini bukan kena kutukan, cuma kena sirup bocor.",
+   "start": 15.266,
+   "end": 19.107,
+   "duration": 3.841,
+   "words": [
+    {
+     "word": "Jadi",
+     "start": 15.266,
+     "end": 15.632
+    },
+    {
+     "word": "kota",
+     "start": 15.632,
+     "end": 15.998
+    },
+    {
+     "word": "ini",
+     "start": 15.998,
+     "end": 16.364
+    },
+    {
+     "word": "bukan",
+     "start": 16.364,
+     "end": 16.729
+    },
+    {
+     "word": "kena",
+     "start": 16.729,
+     "end": 17.095
+    },
+    {
+     "word": "kutukan,",
+     "start": 17.095,
+     "end": 17.644
+    },
+    {
+     "word": "cuma",
+     "start": 17.644,
+     "end": 18.01
+    },
+    {
+     "word": "kena",
+     "start": 18.01,
+     "end": 18.376
+    },
+    {
+     "word": "sirup",
+     "start": 18.376,
+     "end": 18.741
+    },
+    {
+     "word": "bocor.",
+     "start": 18.741,
+     "end": 19.107
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Sopirnya minta maaf, dia langsung menutup katupnya.",
+   "start": 19.187,
+   "end": 22.263,
+   "duration": 3.076,
+   "words": [
+    {
+     "word": "Sopirnya",
+     "start": 19.187,
+     "end": 19.802
+    },
+    {
+     "word": "minta",
+     "start": 19.802,
+     "end": 20.212
+    },
+    {
+     "word": "maaf,",
+     "start": 20.212,
+     "end": 20.417
+    },
+    {
+     "word": "dia",
+     "start": 20.417,
+     "end": 20.623
+    },
+    {
+     "word": "langsung",
+     "start": 20.623,
+     "end": 21.033
+    },
+    {
+     "word": "menutup",
+     "start": 21.033,
+     "end": 21.648
+    },
+    {
+     "word": "katupnya.",
+     "start": 21.648,
+     "end": 22.263
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Terus warga bikin rantai ember, air disiram bunyi byur bergantian.",
+   "start": 22.343,
+   "end": 26.636,
+   "duration": 4.293,
+   "words": [
+    {
+     "word": "Terus",
+     "start": 22.343,
+     "end": 22.772
+    },
+    {
+     "word": "warga",
+     "start": 22.772,
+     "end": 23.202
+    },
+    {
+     "word": "bikin",
+     "start": 23.202,
+     "end": 23.631
+    },
+    {
+     "word": "rantai",
+     "start": 23.631,
+     "end": 24.06
+    },
+    {
+     "word": "ember,",
+     "start": 24.06,
+     "end": 24.489
+    },
+    {
+     "word": "air",
+     "start": 24.489,
+     "end": 24.704
+    },
+    {
+     "word": "disiram",
+     "start": 24.704,
+     "end": 25.348
+    },
+    {
+     "word": "bunyi",
+     "start": 25.348,
+     "end": 25.777
+    },
+    {
+     "word": "byur",
+     "start": 25.777,
+     "end": 25.992
+    },
+    {
+     "word": "bergantian.",
+     "start": 25.992,
+     "end": 26.636
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Sirupnya larut kena air, jalanan mulai bersih.",
+   "start": 26.716,
+   "end": 29.757,
+   "duration": 3.041,
+   "words": [
+    {
+     "word": "Sirupnya",
+     "start": 26.716,
+     "end": 27.324
+    },
+    {
+     "word": "larut",
+     "start": 27.324,
+     "end": 27.73
+    },
+    {
+     "word": "kena",
+     "start": 27.73,
+     "end": 28.135
+    },
+    {
+     "word": "air,",
+     "start": 28.135,
+     "end": 28.338
+    },
+    {
+     "word": "jalanan",
+     "start": 28.338,
+     "end": 28.946
+    },
+    {
+     "word": "mulai",
+     "start": 28.946,
+     "end": 29.351
+    },
+    {
+     "word": "bersih.",
+     "start": 29.351,
+     "end": 29.757
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Tangan warga lepas satu-satu, bunyinya plok plok di mana-mana.",
+   "start": 29.837,
+   "end": 33.504,
+   "duration": 3.667,
+   "words": [
+    {
+     "word": "Tangan",
+     "start": 29.837,
+     "end": 30.204
+    },
+    {
+     "word": "warga",
+     "start": 30.204,
+     "end": 30.57
+    },
+    {
+     "word": "lepas",
+     "start": 30.57,
+     "end": 30.937
+    },
+    {
+     "word": "satu-satu,",
+     "start": 30.937,
+     "end": 31.67
+    },
+    {
+     "word": "bunyinya",
+     "start": 31.67,
+     "end": 32.22
+    },
+    {
+     "word": "plok",
+     "start": 32.22,
+     "end": 32.404
+    },
+    {
+     "word": "plok",
+     "start": 32.404,
+     "end": 32.587
+    },
+    {
+     "word": "di",
+     "start": 32.587,
+     "end": 32.771
+    },
+    {
+     "word": "mana-mana.",
+     "start": 32.771,
+     "end": 33.504
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Ibu warung lepas dari toples, kerupuknya bunyi krek senang.",
+   "start": 33.584,
+   "end": 37.355,
+   "duration": 3.771,
+   "words": [
+    {
+     "word": "Ibu",
+     "start": 33.584,
+     "end": 33.981
+    },
+    {
+     "word": "warung",
+     "start": 33.981,
+     "end": 34.378
+    },
+    {
+     "word": "lepas",
+     "start": 34.378,
+     "end": 34.775
+    },
+    {
+     "word": "dari",
+     "start": 34.775,
+     "end": 35.172
+    },
+    {
+     "word": "toples,",
+     "start": 35.172,
+     "end": 35.569
+    },
+    {
+     "word": "kerupuknya",
+     "start": 35.569,
+     "end": 36.363
+    },
+    {
+     "word": "bunyi",
+     "start": 36.363,
+     "end": 36.76
+    },
+    {
+     "word": "krek",
+     "start": 36.76,
+     "end": 36.958
+    },
+    {
+     "word": "senang.",
+     "start": 36.958,
+     "end": 37.355
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Abang ojek bisa jalan, dia bunyikan klakson tin.",
+   "start": 37.435,
+   "end": 40.372,
+   "duration": 2.937,
+   "words": [
+    {
+     "word": "Abang",
+     "start": 37.435,
+     "end": 37.827
+    },
+    {
+     "word": "ojek",
+     "start": 37.827,
+     "end": 38.218
+    },
+    {
+     "word": "bisa",
+     "start": 38.218,
+     "end": 38.61
+    },
+    {
+     "word": "jalan,",
+     "start": 38.61,
+     "end": 39.001
+    },
+    {
+     "word": "dia",
+     "start": 39.001,
+     "end": 39.197
+    },
+    {
+     "word": "bunyikan",
+     "start": 39.197,
+     "end": 39.785
+    },
+    {
+     "word": "klakson",
+     "start": 39.785,
+     "end": 40.176
+    },
+    {
+     "word": "tin.",
+     "start": 40.176,
+     "end": 40.372
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Kucing oranye lepas, dia meong, terus lari ke gerobak bakso. ke gerobak bakso.",
+   "start": 40.452,
+   "end": 45.684,
+   "duration": 5.232,
+   "words": [
+    {
+     "word": "Kucing",
+     "start": 40.452,
+     "end": 40.87
+    },
+    {
+     "word": "oranye",
+     "start": 40.87,
+     "end": 41.498
+    },
+    {
+     "word": "lepas,",
+     "start": 41.498,
+     "end": 41.917
+    },
+    {
+     "word": "dia",
+     "start": 41.917,
+     "end": 42.126
+    },
+    {
+     "word": "meong,",
+     "start": 42.126,
+     "end": 42.335
+    },
+    {
+     "word": "terus",
+     "start": 42.335,
+     "end": 42.754
+    },
+    {
+     "word": "lari",
+     "start": 42.754,
+     "end": 43.173
+    },
+    {
+     "word": "ke",
+     "start": 43.173,
+     "end": 43.382
+    },
+    {
+     "word": "gerobak",
+     "start": 43.382,
+     "end": 44.01
+    },
+    {
+     "word": "bakso.",
+     "start": 44.01,
+     "end": 44.428
+    },
+    {
+     "word": "ke",
+     "start": 44.428,
+     "end": 44.638
+    },
+    {
+     "word": "gerobak",
+     "start": 44.638,
+     "end": 45.266
+    },
+    {
+     "word": "bakso.",
+     "start": 45.266,
+     "end": 45.684
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Semua warga bebas, gang ini bersih kayak semula.",
+   "start": 45.764,
+   "end": 48.666,
+   "duration": 2.902,
+   "words": [
+    {
+     "word": "Semua",
+     "start": 45.764,
+     "end": 46.127
+    },
+    {
+     "word": "warga",
+     "start": 46.127,
+     "end": 46.49
+    },
+    {
+     "word": "bebas,",
+     "start": 46.49,
+     "end": 46.852
+    },
+    {
+     "word": "gang",
+     "start": 46.852,
+     "end": 47.034
+    },
+    {
+     "word": "ini",
+     "start": 47.034,
+     "end": 47.396
+    },
+    {
+     "word": "bersih",
+     "start": 47.396,
+     "end": 47.759
+    },
+    {
+     "word": "kayak",
+     "start": 47.759,
+     "end": 48.122
+    },
+    {
+     "word": "semula.",
+     "start": 48.122,
+     "end": 48.666
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Gue duduk di kursi warung, napas gue lega.",
+   "start": 48.746,
+   "end": 51.404,
+   "duration": 2.658,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 48.746,
+     "end": 48.95
+    },
+    {
+     "word": "duduk",
+     "start": 48.95,
+     "end": 49.359
+    },
+    {
+     "word": "di",
+     "start": 49.359,
+     "end": 49.564
+    },
+    {
+     "word": "kursi",
+     "start": 49.564,
+     "end": 49.973
+    },
+    {
+     "word": "warung,",
+     "start": 49.973,
+     "end": 50.382
+    },
+    {
+     "word": "napas",
+     "start": 50.382,
+     "end": 50.791
+    },
+    {
+     "word": "gue",
+     "start": 50.791,
+     "end": 50.995
+    },
+    {
+     "word": "lega.",
+     "start": 50.995,
+     "end": 51.404
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Ibu warung kasih gorengan, gue makan bunyi krek.",
+   "start": 51.484,
+   "end": 54.56,
+   "duration": 3.076,
+   "words": [
+    {
+     "word": "Ibu",
+     "start": 51.484,
+     "end": 51.894
+    },
+    {
+     "word": "warung",
+     "start": 51.894,
+     "end": 52.304
+    },
+    {
+     "word": "kasih",
+     "start": 52.304,
+     "end": 52.715
+    },
+    {
+     "word": "gorengan,",
+     "start": 52.715,
+     "end": 53.33
+    },
+    {
+     "word": "gue",
+     "start": 53.33,
+     "end": 53.535
+    },
+    {
+     "word": "makan",
+     "start": 53.535,
+     "end": 53.945
+    },
+    {
+     "word": "bunyi",
+     "start": 53.945,
+     "end": 54.355
+    },
+    {
+     "word": "krek.",
+     "start": 54.355,
+     "end": 54.56
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Terus gue mau berdiri pulang, kursi warungnya ikut terangkat nempel.",
+   "start": 54.64,
+   "end": 58.655,
+   "duration": 4.015,
+   "words": [
+    {
+     "word": "Terus",
+     "start": 54.64,
+     "end": 55.022
+    },
+    {
+     "word": "gue",
+     "start": 55.022,
+     "end": 55.214
+    },
+    {
+     "word": "mau",
+     "start": 55.214,
+     "end": 55.405
+    },
+    {
+     "word": "berdiri",
+     "start": 55.405,
+     "end": 55.978
+    },
+    {
+     "word": "pulang,",
+     "start": 55.978,
+     "end": 56.361
+    },
+    {
+     "word": "kursi",
+     "start": 56.361,
+     "end": 56.743
+    },
+    {
+     "word": "warungnya",
+     "start": 56.743,
+     "end": 57.317
+    },
+    {
+     "word": "ikut",
+     "start": 57.317,
+     "end": 57.699
+    },
+    {
+     "word": "terangkat",
+     "start": 57.699,
+     "end": 58.272
+    },
+    {
+     "word": "nempel.",
+     "start": 58.272,
+     "end": 58.655
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Ibu warung ketawa haha, katanya gue langganan tetap sini.",
+   "start": 58.735,
+   "end": 62.437,
+   "duration": 3.702,
+   "words": [
+    {
+     "word": "Ibu",
+     "start": 58.735,
+     "end": 59.105
+    },
+    {
+     "word": "warung",
+     "start": 59.105,
+     "end": 59.475
+    },
+    {
+     "word": "ketawa",
+     "start": 59.475,
+     "end": 60.03
+    },
+    {
+     "word": "haha,",
+     "start": 60.03,
+     "end": 60.401
+    },
+    {
+     "word": "katanya",
+     "start": 60.401,
+     "end": 60.956
+    },
+    {
+     "word": "gue",
+     "start": 60.956,
+     "end": 61.141
+    },
+    {
+     "word": "langganan",
+     "start": 61.141,
+     "end": 61.696
+    },
+    {
+     "word": "tetap",
+     "start": 61.696,
+     "end": 62.066
+    },
+    {
+     "word": "sini.",
+     "start": 62.066,
+     "end": 62.437
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "text": "Kota ini sudah bebas lengket, kecuali gue di kursi ini.",
+   "start": 62.517,
+   "end": 65.905,
+   "duration": 3.389,
+   "words": [
+    {
+     "word": "Kota",
+     "start": 62.517,
+     "end": 62.873
+    },
+    {
+     "word": "ini",
+     "start": 62.873,
+     "end": 63.23
+    },
+    {
+     "word": "sudah",
+     "start": 63.23,
+     "end": 63.587
+    },
+    {
+     "word": "bebas",
+     "start": 63.587,
+     "end": 63.943
+    },
+    {
+     "word": "lengket,",
+     "start": 63.943,
+     "end": 64.3
+    },
+    {
+     "word": "kecuali",
+     "start": 64.3,
+     "end": 64.835
+    },
+    {
+     "word": "gue",
+     "start": 64.835,
+     "end": 65.014
+    },
+    {
+     "word": "di",
+     "start": 65.014,
+     "end": 65.192
+    },
+    {
+     "word": "kursi",
+     "start": 65.192,
+     "end": 65.549
+    },
+    {
+     "word": "ini.",
+     "start": 65.549,
+     "end": 65.905
+    }
+   ]
+  }
+ ]
+}
