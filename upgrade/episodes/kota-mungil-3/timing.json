@@ -1,0 +1,993 @@
+{
+ "title": "Ternyata Gue yang Membesar! 😱 (Bagian 3)",
+ "gapSeconds": 0.12,
+ "voiceDuration": 57.98,
+ "totalDuration": 60.8,
+ "wordCount": 157,
+ "wpmVoiceOnly": 162.5,
+ "wpmWithGaps": 157.3,
+ "sfx": [
+  {
+   "sound": "laugh_small",
+   "atWord": "ketawa",
+   "beat": 2,
+   "time": 3.567
+  },
+  {
+   "sound": "sting",
+   "atWord": "ingat",
+   "beat": 7,
+   "time": 21.385
+  },
+  {
+   "sound": "gulp",
+   "atWord": "minum",
+   "beat": 10,
+   "time": 31.978
+  },
+  {
+   "sound": "shrink",
+   "atWord": "menyusut",
+   "beat": 11,
+   "time": 36.92
+  },
+  {
+   "sound": "crowd_cheer",
+   "atWord": "sorak-sorai",
+   "beat": 12,
+   "time": 39.384
+  },
+  {
+   "sound": "cat_meow",
+   "atWord": "kucing",
+   "beat": 16,
+   "time": 53.974
+  },
+  {
+   "sound": "sting",
+   "atWord": "tolong",
+   "beat": 17,
+   "time": 57.804
+  }
+ ],
+ "beats": [
+  {
+   "index": 1,
+   "text": "Bu Lastri bilang warga tidak menyusut, gue yang membesar.",
+   "start": 0.0,
+   "end": 3.274,
+   "duration": 3.274,
+   "words": [
+    {
+     "word": "Bu",
+     "start": 0.0,
+     "end": 0.193
+    },
+    {
+     "word": "Lastri",
+     "start": 0.193,
+     "end": 0.578
+    },
+    {
+     "word": "bilang",
+     "start": 0.578,
+     "end": 0.963
+    },
+    {
+     "word": "warga",
+     "start": 0.963,
+     "end": 1.348
+    },
+    {
+     "word": "tidak",
+     "start": 1.348,
+     "end": 1.733
+    },
+    {
+     "word": "menyusut,",
+     "start": 1.733,
+     "end": 2.311
+    },
+    {
+     "word": "gue",
+     "start": 2.311,
+     "end": 2.504
+    },
+    {
+     "word": "yang",
+     "start": 2.504,
+     "end": 2.696
+    },
+    {
+     "word": "membesar.",
+     "start": 2.696,
+     "end": 3.274
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Gue ketawa saja, masa iya, kemarin gue masih ukuran normal.",
+   "start": 3.394,
+   "end": 7.023,
+   "duration": 3.629,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 3.394,
+     "end": 3.567
+    },
+    {
+     "word": "ketawa",
+     "start": 3.567,
+     "end": 4.085
+    },
+    {
+     "word": "saja,",
+     "start": 4.085,
+     "end": 4.431
+    },
+    {
+     "word": "masa",
+     "start": 4.431,
+     "end": 4.776
+    },
+    {
+     "word": "iya,",
+     "start": 4.776,
+     "end": 5.122
+    },
+    {
+     "word": "kemarin",
+     "start": 5.122,
+     "end": 5.64
+    },
+    {
+     "word": "gue",
+     "start": 5.64,
+     "end": 5.813
+    },
+    {
+     "word": "masih",
+     "start": 5.813,
+     "end": 6.159
+    },
+    {
+     "word": "ukuran",
+     "start": 6.159,
+     "end": 6.677
+    },
+    {
+     "word": "normal.",
+     "start": 6.677,
+     "end": 7.023
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Dia menyuruh gue berdiri di depan pintu warungnya.",
+   "start": 7.143,
+   "end": 9.772,
+   "duration": 2.629,
+   "words": [
+    {
+     "word": "Dia",
+     "start": 7.143,
+     "end": 7.307
+    },
+    {
+     "word": "menyuruh",
+     "start": 7.307,
+     "end": 7.8
+    },
+    {
+     "word": "gue",
+     "start": 7.8,
+     "end": 7.964
+    },
+    {
+     "word": "berdiri",
+     "start": 7.964,
+     "end": 8.457
+    },
+    {
+     "word": "di",
+     "start": 8.457,
+     "end": 8.621
+    },
+    {
+     "word": "depan",
+     "start": 8.621,
+     "end": 8.95
+    },
+    {
+     "word": "pintu",
+     "start": 8.95,
+     "end": 9.279
+    },
+    {
+     "word": "warungnya.",
+     "start": 9.279,
+     "end": 9.772
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Pintu warung yang biasanya tinggi, sekarang setinggi dada gue.",
+   "start": 9.892,
+   "end": 13.391,
+   "duration": 3.5,
+   "words": [
+    {
+     "word": "Pintu",
+     "start": 9.892,
+     "end": 10.26
+    },
+    {
+     "word": "warung",
+     "start": 10.26,
+     "end": 10.628
+    },
+    {
+     "word": "yang",
+     "start": 10.628,
+     "end": 10.813
+    },
+    {
+     "word": "biasanya",
+     "start": 10.813,
+     "end": 11.365
+    },
+    {
+     "word": "tinggi,",
+     "start": 11.365,
+     "end": 11.734
+    },
+    {
+     "word": "sekarang",
+     "start": 11.734,
+     "end": 12.286
+    },
+    {
+     "word": "setinggi",
+     "start": 12.286,
+     "end": 12.839
+    },
+    {
+     "word": "dada",
+     "start": 12.839,
+     "end": 13.207
+    },
+    {
+     "word": "gue.",
+     "start": 13.207,
+     "end": 13.391
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Header warung juga rendah, gue harus menunduk biar tidak kepentok.",
+   "start": 13.511,
+   "end": 17.043,
+   "duration": 3.532,
+   "words": [
+    {
+     "word": "Header",
+     "start": 13.511,
+     "end": 13.865
+    },
+    {
+     "word": "warung",
+     "start": 13.865,
+     "end": 14.218
+    },
+    {
+     "word": "juga",
+     "start": 14.218,
+     "end": 14.571
+    },
+    {
+     "word": "rendah,",
+     "start": 14.571,
+     "end": 14.924
+    },
+    {
+     "word": "gue",
+     "start": 14.924,
+     "end": 15.101
+    },
+    {
+     "word": "harus",
+     "start": 15.101,
+     "end": 15.454
+    },
+    {
+     "word": "menunduk",
+     "start": 15.454,
+     "end": 15.984
+    },
+    {
+     "word": "biar",
+     "start": 15.984,
+     "end": 16.16
+    },
+    {
+     "word": "tidak",
+     "start": 16.16,
+     "end": 16.514
+    },
+    {
+     "word": "kepentok.",
+     "start": 16.514,
+     "end": 17.043
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Hoodie oranye gue ketat banget, lengannya jadi kayak lengan pendek.",
+   "start": 17.163,
+   "end": 20.728,
+   "duration": 3.564,
+   "words": [
+    {
+     "word": "Hoodie",
+     "start": 17.163,
+     "end": 17.503
+    },
+    {
+     "word": "oranye",
+     "start": 17.503,
+     "end": 18.012
+    },
+    {
+     "word": "gue",
+     "start": 18.012,
+     "end": 18.182
+    },
+    {
+     "word": "ketat",
+     "start": 18.182,
+     "end": 18.521
+    },
+    {
+     "word": "banget,",
+     "start": 18.521,
+     "end": 18.861
+    },
+    {
+     "word": "lengannya",
+     "start": 18.861,
+     "end": 19.37
+    },
+    {
+     "word": "jadi",
+     "start": 19.37,
+     "end": 19.709
+    },
+    {
+     "word": "kayak",
+     "start": 19.709,
+     "end": 20.049
+    },
+    {
+     "word": "lengan",
+     "start": 20.049,
+     "end": 20.388
+    },
+    {
+     "word": "pendek.",
+     "start": 20.388,
+     "end": 20.728
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Baru gue ingat, semalam gue minum jamu peninggi badan Bu Lastri.",
+   "start": 20.848,
+   "end": 24.606,
+   "duration": 3.758,
+   "words": [
+    {
+     "word": "Baru",
+     "start": 20.848,
+     "end": 21.206
+    },
+    {
+     "word": "gue",
+     "start": 21.206,
+     "end": 21.385
+    },
+    {
+     "word": "ingat,",
+     "start": 21.385,
+     "end": 21.742
+    },
+    {
+     "word": "semalam",
+     "start": 21.742,
+     "end": 22.279
+    },
+    {
+     "word": "gue",
+     "start": 22.279,
+     "end": 22.458
+    },
+    {
+     "word": "minum",
+     "start": 22.458,
+     "end": 22.816
+    },
+    {
+     "word": "jamu",
+     "start": 22.816,
+     "end": 23.174
+    },
+    {
+     "word": "peninggi",
+     "start": 23.174,
+     "end": 23.711
+    },
+    {
+     "word": "badan",
+     "start": 23.711,
+     "end": 24.069
+    },
+    {
+     "word": "Bu",
+     "start": 24.069,
+     "end": 24.248
+    },
+    {
+     "word": "Lastri.",
+     "start": 24.248,
+     "end": 24.606
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Katanya biar cepat tinggi, ternyata efeknya kebablasan segini.",
+   "start": 24.726,
+   "end": 28.225,
+   "duration": 3.5,
+   "words": [
+    {
+     "word": "Katanya",
+     "start": 24.726,
+     "end": 25.226
+    },
+    {
+     "word": "biar",
+     "start": 25.226,
+     "end": 25.392
+    },
+    {
+     "word": "cepat",
+     "start": 25.392,
+     "end": 25.726
+    },
+    {
+     "word": "tinggi,",
+     "start": 25.726,
+     "end": 26.059
+    },
+    {
+     "word": "ternyata",
+     "start": 26.059,
+     "end": 26.559
+    },
+    {
+     "word": "efeknya",
+     "start": 26.559,
+     "end": 27.059
+    },
+    {
+     "word": "kebablasan",
+     "start": 27.059,
+     "end": 27.725
+    },
+    {
+     "word": "segini.",
+     "start": 27.725,
+     "end": 28.225
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Warga dari awal memang normal, gue saja yang jadi raksasa.",
+   "start": 28.345,
+   "end": 31.684,
+   "duration": 3.339,
+   "words": [
+    {
+     "word": "Warga",
+     "start": 28.345,
+     "end": 28.697
+    },
+    {
+     "word": "dari",
+     "start": 28.697,
+     "end": 29.048
+    },
+    {
+     "word": "awal",
+     "start": 29.048,
+     "end": 29.4
+    },
+    {
+     "word": "memang",
+     "start": 29.4,
+     "end": 29.751
+    },
+    {
+     "word": "normal,",
+     "start": 29.751,
+     "end": 30.102
+    },
+    {
+     "word": "gue",
+     "start": 30.102,
+     "end": 30.278
+    },
+    {
+     "word": "saja",
+     "start": 30.278,
+     "end": 30.63
+    },
+    {
+     "word": "yang",
+     "start": 30.63,
+     "end": 30.805
+    },
+    {
+     "word": "jadi",
+     "start": 30.805,
+     "end": 31.157
+    },
+    {
+     "word": "raksasa.",
+     "start": 31.157,
+     "end": 31.684
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Gue minum jamu penawarnya, rasanya pahit banget, langsung meringis.",
+   "start": 31.804,
+   "end": 35.465,
+   "duration": 3.661,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 31.804,
+     "end": 31.978
+    },
+    {
+     "word": "minum",
+     "start": 31.978,
+     "end": 32.327
+    },
+    {
+     "word": "jamu",
+     "start": 32.327,
+     "end": 32.676
+    },
+    {
+     "word": "penawarnya,",
+     "start": 32.676,
+     "end": 33.373
+    },
+    {
+     "word": "rasanya",
+     "start": 33.373,
+     "end": 33.896
+    },
+    {
+     "word": "pahit",
+     "start": 33.896,
+     "end": 34.245
+    },
+    {
+     "word": "banget,",
+     "start": 34.245,
+     "end": 34.593
+    },
+    {
+     "word": "langsung",
+     "start": 34.593,
+     "end": 34.942
+    },
+    {
+     "word": "meringis.",
+     "start": 34.942,
+     "end": 35.465
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Badan gue bergetar, lalu menyusut sampai ukuran normal lagi.",
+   "start": 35.585,
+   "end": 38.923,
+   "duration": 3.339,
+   "words": [
+    {
+     "word": "Badan",
+     "start": 35.585,
+     "end": 35.919
+    },
+    {
+     "word": "gue",
+     "start": 35.919,
+     "end": 36.086
+    },
+    {
+     "word": "bergetar,",
+     "start": 36.086,
+     "end": 36.587
+    },
+    {
+     "word": "lalu",
+     "start": 36.587,
+     "end": 36.92
+    },
+    {
+     "word": "menyusut",
+     "start": 36.92,
+     "end": 37.421
+    },
+    {
+     "word": "sampai",
+     "start": 37.421,
+     "end": 37.755
+    },
+    {
+     "word": "ukuran",
+     "start": 37.755,
+     "end": 38.256
+    },
+    {
+     "word": "normal",
+     "start": 38.256,
+     "end": 38.59
+    },
+    {
+     "word": "lagi.",
+     "start": 38.59,
+     "end": 38.923
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Warga sorak-sorai, kota mini di meja dibongkar bareng-bareng.",
+   "start": 39.043,
+   "end": 42.446,
+   "duration": 3.403,
+   "words": [
+    {
+     "word": "Warga",
+     "start": 39.043,
+     "end": 39.384
+    },
+    {
+     "word": "sorak-sorai,",
+     "start": 39.384,
+     "end": 40.064
+    },
+    {
+     "word": "kota",
+     "start": 40.064,
+     "end": 40.405
+    },
+    {
+     "word": "mini",
+     "start": 40.405,
+     "end": 40.745
+    },
+    {
+     "word": "di",
+     "start": 40.745,
+     "end": 40.915
+    },
+    {
+     "word": "meja",
+     "start": 40.915,
+     "end": 41.255
+    },
+    {
+     "word": "dibongkar",
+     "start": 41.255,
+     "end": 41.766
+    },
+    {
+     "word": "bareng-bareng.",
+     "start": 41.766,
+     "end": 42.446
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Gue duduk di warung, pesan nasi ayam porsi normal akhirnya.",
+   "start": 42.566,
+   "end": 45.905,
+   "duration": 3.339,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 42.566,
+     "end": 42.742
+    },
+    {
+     "word": "duduk",
+     "start": 42.742,
+     "end": 43.094
+    },
+    {
+     "word": "di",
+     "start": 43.094,
+     "end": 43.269
+    },
+    {
+     "word": "warung,",
+     "start": 43.269,
+     "end": 43.621
+    },
+    {
+     "word": "pesan",
+     "start": 43.621,
+     "end": 43.972
+    },
+    {
+     "word": "nasi",
+     "start": 43.972,
+     "end": 44.324
+    },
+    {
+     "word": "ayam",
+     "start": 44.324,
+     "end": 44.675
+    },
+    {
+     "word": "porsi",
+     "start": 44.675,
+     "end": 45.026
+    },
+    {
+     "word": "normal",
+     "start": 45.026,
+     "end": 45.378
+    },
+    {
+     "word": "akhirnya.",
+     "start": 45.378,
+     "end": 45.905
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Ibu warung bilang, besok-besok baca label jamu dulu ya, Mad.",
+   "start": 46.025,
+   "end": 49.46,
+   "duration": 3.435,
+   "words": [
+    {
+     "word": "Ibu",
+     "start": 46.025,
+     "end": 46.369
+    },
+    {
+     "word": "warung",
+     "start": 46.369,
+     "end": 46.712
+    },
+    {
+     "word": "bilang,",
+     "start": 46.712,
+     "end": 47.056
+    },
+    {
+     "word": "besok-besok",
+     "start": 47.056,
+     "end": 47.743
+    },
+    {
+     "word": "baca",
+     "start": 47.743,
+     "end": 48.086
+    },
+    {
+     "word": "label",
+     "start": 48.086,
+     "end": 48.43
+    },
+    {
+     "word": "jamu",
+     "start": 48.43,
+     "end": 48.773
+    },
+    {
+     "word": "dulu",
+     "start": 48.773,
+     "end": 49.117
+    },
+    {
+     "word": "ya,",
+     "start": 49.117,
+     "end": 49.288
+    },
+    {
+     "word": "Mad.",
+     "start": 49.288,
+     "end": 49.46
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Gue mengangguk-angguk, kapok jadi raksasa, capeknya bukan main.",
+   "start": 49.58,
+   "end": 53.145,
+   "duration": 3.564,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 49.58,
+     "end": 49.768
+    },
+    {
+     "word": "mengangguk-angguk,",
+     "start": 49.768,
+     "end": 50.706
+    },
+    {
+     "word": "kapok",
+     "start": 50.706,
+     "end": 51.081
+    },
+    {
+     "word": "jadi",
+     "start": 51.081,
+     "end": 51.456
+    },
+    {
+     "word": "raksasa,",
+     "start": 51.456,
+     "end": 52.019
+    },
+    {
+     "word": "capeknya",
+     "start": 52.019,
+     "end": 52.582
+    },
+    {
+     "word": "bukan",
+     "start": 52.582,
+     "end": 52.957
+    },
+    {
+     "word": "main.",
+     "start": 52.957,
+     "end": 53.145
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Tiba-tiba kucing gang lewat, terasa raksasa di mata gue.",
+   "start": 53.265,
+   "end": 56.635,
+   "duration": 3.371,
+   "words": [
+    {
+     "word": "Tiba-tiba",
+     "start": 53.265,
+     "end": 53.974
+    },
+    {
+     "word": "kucing",
+     "start": 53.974,
+     "end": 54.329
+    },
+    {
+     "word": "gang",
+     "start": 54.329,
+     "end": 54.506
+    },
+    {
+     "word": "lewat,",
+     "start": 54.506,
+     "end": 54.861
+    },
+    {
+     "word": "terasa",
+     "start": 54.861,
+     "end": 55.393
+    },
+    {
+     "word": "raksasa",
+     "start": 55.393,
+     "end": 55.926
+    },
+    {
+     "word": "di",
+     "start": 55.926,
+     "end": 56.103
+    },
+    {
+     "word": "mata",
+     "start": 56.103,
+     "end": 56.458
+    },
+    {
+     "word": "gue.",
+     "start": 56.458,
+     "end": 56.635
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Gue langsung naik kursi, tolong, kucingnya jangan mendekat dulu!",
+   "start": 56.755,
+   "end": 59.9,
+   "duration": 3.145,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 56.755,
+     "end": 56.93
+    },
+    {
+     "word": "langsung",
+     "start": 56.93,
+     "end": 57.279
+    },
+    {
+     "word": "naik",
+     "start": 57.279,
+     "end": 57.454
+    },
+    {
+     "word": "kursi,",
+     "start": 57.454,
+     "end": 57.804
+    },
+    {
+     "word": "tolong,",
+     "start": 57.804,
+     "end": 58.153
+    },
+    {
+     "word": "kucingnya",
+     "start": 58.153,
+     "end": 58.677
+    },
+    {
+     "word": "jangan",
+     "start": 58.677,
+     "end": 59.027
+    },
+    {
+     "word": "mendekat",
+     "start": 59.027,
+     "end": 59.551
+    },
+    {
+     "word": "dulu!",
+     "start": 59.551,
+     "end": 59.9
+    }
+   ]
+  }
+ ]
+}
