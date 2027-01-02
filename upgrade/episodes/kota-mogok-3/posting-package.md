@@ -45,6 +45,6 @@ cerita kota mamad, animasi lucu, cerita lucu indonesia, bensin sirup, spbu, moto
 | klang | klang | 56.375 |
 
 ## File hasil render
-- Master: `out/master.mp4` — 1080×1920 (render GitHub Actions upgrade-render, internal 720×1280 upscale lanczos).
-- Lite: `out/lite.mp4` — 360×640 (≤3 MB).
-- Contact sheet: `out/contact-sheet.jpg`; QC: `out/qc-report.json` (headPenetrations 0, cameraClips 0 wajib).
+- Master: `out/master.mp4` — 1080×1920, 62,567 dtk, ±94 MB. Render GitHub Actions upgrade-render run #11 (53278882879) sukses, wall ±6m08d (render ulang setelah drum sirup digeser ke sisi kiri frame agar terbaca; run pertama #4 juga sukses), internal 720×1280 upscale lanczos.
+- Lite: `out/lite.mp4` — 360×640, ±2,3 MB (≤3 MB).
+- Contact sheet: `out/contact-sheet.jpg` (sudah dicek visual); QC: `out/qc-report.json` — headPenetrations **0**, cameraClips **0**, framing 0,387–0,440, crowdMoved 14, minHeadClearance 0,737, issueCount 0.
