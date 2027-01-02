@@ -1,0 +1,533 @@
+{
+ "title": "Semua Rumah Kotaku Ikut Jalan! (Bagian 2)",
+ "format": "vertical",
+ "fps": 30,
+ "captions": false,
+ "mode": "narrator",
+ "render": {
+  "preset": "cpu-vivid"
+ },
+ "voice": {
+  "provider": "import",
+  "language": "id-ID",
+  "align": "none",
+  "paceWpm": [
+   150,
+   165
+  ]
+ },
+ "music": "audio/lofi-beat-loop.mp3",
+ "musicVolume": 0.11,
+ "sound": {
+  "bed": "city",
+  "music": -15
+ },
+ "keys": [
+  "rumah",
+  "mudik",
+  "macet",
+  "atap",
+  "pohon",
+  "ketukan"
+ ],
+ "caption": {
+  "words": 1,
+  "y": 0.7
+ },
+ "places": [
+  {
+   "name": "kota padat pagi-siang, jalan macet rumah berkaki, gang, jembatan, lapangan pohon tua raksasa",
+   "lines": [
+    "1-23"
+   ],
+   "build": "hand",
+   "models": [],
+   "why": "rombangan rumah jalan, Visual QC dan referensi zaylento"
+  }
+ ],
+ "beats": [
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Ternyata"
+    },
+    {
+     "label": "a2",
+     "word": "jalan"
+    }
+   ],
+   "line": "Ternyata bukan cuma rumah gue yang jalan.",
+   "scene": "rumahpergi2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "jalan"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Pagi"
+    },
+    {
+     "label": "a2",
+     "word": "bersamaan"
+    }
+   ],
+   "line": "Pagi itu semua rumah kota bangun bersamaan.",
+   "scene": "rumahpergi2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "bersamaan"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "beriringan"
+    },
+    {
+     "label": "a2",
+     "word": "mudik"
+    }
+   ],
+   "line": "Mereka jalan beriringan persis rombongan mudik besar.",
+   "scene": "rumahpergi2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "beriringan"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Tini"
+    },
+    {
+     "label": "a2",
+     "word": "warungnya"
+    }
+   ],
+   "line": "Rumah Bu Tini membawa warungnya sekalian ikut.",
+   "scene": "rumahpergi2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "warungnya"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "guru"
+    },
+    {
+     "label": "a2",
+     "word": "papan"
+    }
+   ],
+   "line": "Rumah guru mengantre rapi membawa papan tulis.",
+   "scene": "rumahpergi2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "click",
+     "at": "papan"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "satpam"
+    },
+    {
+     "label": "a2",
+     "word": "belakang"
+    }
+   ],
+   "line": "Rumah satpam paling belakang menjaga rombongan kami.",
+   "scene": "rumahpergi2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "police_whistle",
+     "at": "satpam"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "macet"
+    },
+    {
+     "label": "a2",
+     "word": "rumah"
+    }
+   ],
+   "line": "Jalanan macet total, isinya rumah semua sekarang.",
+   "scene": "rumahpergi2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "car_horn",
+     "at": "macet"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Angkot"
+    },
+    {
+     "label": "a2",
+     "word": "ngobrol"
+    }
+   ],
+   "line": "Angkot terjebak di antara dua rumah ngobrol.",
+   "scene": "rumahpergi2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "brake_squeal",
+     "at": "terjebak"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "berkedip"
+    },
+    {
+     "label": "a2",
+     "word": "klakson"
+    }
+   ],
+   "line": "Jendela mereka berkedip, sopirnya cuma bisa klakson.",
+   "scene": "rumahpergi2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "car_horn",
+     "at": "klakson"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "kecil"
+    },
+    {
+     "label": "a2",
+     "word": "gang"
+    }
+   ],
+   "line": "Rumah kecil nyalip santai lewat gang sempit.",
+   "scene": "rumahpergi2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "nyalip"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "miring"
+    },
+    {
+     "label": "a2",
+     "word": "jembatan"
+    }
+   ],
+   "line": "Rumah besar miring waktu melewati jembatan kota.",
+   "scene": "rumahpergi2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "jembatan"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menghitung"
+    },
+    {
+     "label": "a2",
+     "word": "seratus"
+    }
+   ],
+   "line": "Gue menghitung, seratus rumah sudah lewat barusan.",
+   "scene": "rumahpergi2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "click",
+     "at": "seratus"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "Seribu"
+    },
+    {
+     "label": "a2",
+     "word": "langkah"
+    }
+   ],
+   "line": "Seribu langkah kayu bunyinya menggema sepanjang jalan.",
+   "scene": "rumahpergi2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "langkah"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "sarapan"
+    },
+    {
+     "label": "a2",
+     "word": "atap"
+    }
+   ],
+   "line": "Warga akhirnya sarapan di atap rumah masing-masing.",
+   "scene": "rumahpergi2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "sarapan"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "jualan"
+    },
+    {
+     "label": "a2",
+     "word": "bakso"
+    }
+   ],
+   "line": "Bu Tini jualan bakso dari atapnya.",
+   "scene": "rumahpergi2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "pop",
+     "at": "bakso"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "mengajar"
+    },
+    {
+     "label": "a2",
+     "word": "genteng"
+    }
+   ],
+   "line": "Guru tetap mengajar dari genteng rumah sebelah.",
+   "scene": "rumahpergi2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "click",
+     "at": "mengajar"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "peluit"
+    },
+    {
+     "label": "a2",
+     "word": "nyalip"
+    }
+   ],
+   "line": "Satpam meniup peluit tiap rumah mau nyalip.",
+   "scene": "rumahpergi2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "police_whistle",
+     "at": "peluit"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "berhenti"
+    },
+    {
+     "label": "a2",
+     "word": "lapangan"
+    }
+   ],
+   "line": "Rombongan berhenti di lapangan luas luar kota.",
+   "scene": "rumahpergi2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "brake_squeal",
+     "at": "berhenti"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "lingkaran"
+    },
+    {
+     "label": "a2",
+     "word": "pohon"
+    }
+   ],
+   "line": "Semua rumah membentuk lingkaran mengelilingi satu pohon.",
+   "scene": "rumahpergi2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "pohon"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "raksasa"
+    },
+    {
+     "label": "a2",
+     "word": "lihat"
+    }
+   ],
+   "line": "Pohon tua raksasa itu belum pernah gue lihat.",
+   "scene": "rumahpergi2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "whoosh",
+     "at": "raksasa"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "pintu"
+    },
+    {
+     "label": "a2",
+     "word": "terbuka"
+    }
+   ],
+   "line": "Tiba-tiba semua pintu rumah terbuka bersamaan pelan.",
+   "scene": "rumahpergi2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "click",
+     "at": "terbuka"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "menghadap"
+    },
+    {
+     "label": "a2",
+     "word": "menunggu"
+    }
+   ],
+   "line": "Pintunya menghadap pohon, seperti menunggu sesuatu keluar.",
+   "scene": "rumahpergi2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "sparkle_pop",
+     "at": "menunggu"
+    }
+   ]
+  },
+  {
+   "actions": [
+    {
+     "label": "a1",
+     "word": "dalam"
+    },
+    {
+     "label": "a2",
+     "word": "ketukan"
+    }
+   ],
+   "line": "Lalu dari dalam pohon terdengar ketukan... pelan.",
+   "scene": "rumahpergi2",
+   "style": "town",
+   "sfx": [
+    {
+     "sound": "thud_big",
+     "at": "ketukan"
+    }
+   ]
+  }
+ ]
+}
