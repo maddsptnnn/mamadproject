@@ -1,0 +1,138 @@
+{
+ "title": "Semua Benda Melayang Setinggi Lutut! 😱🩴 (Bagian 1)",
+ "beats": [
+  {
+   "text": "Pagi ini sandal gue melayang sendiri setinggi lutut gue.",
+   "expr": "shocked",
+   "sfx": [],
+   "action": "surprise dari (0.2, 13) ke (0.2, 13), crowd=normal, ojek=parked, seller=wave, float=1.1, grate=0, remote=0"
+  },
+  {
+   "text": "Gue kira ngantuk, ternyata ember juga ikut melayang pelan.",
+   "expr": "confused",
+   "sfx": [],
+   "action": "idle dari (0.0, 10.5) ke (0.0, 10.5), crowd=normal, ojek=parked, seller=wave, float=1.1, grate=0, remote=0"
+  },
+  {
+   "text": "Gerobak bakso melayang pelan di atas paving gang kami.",
+   "expr": "confused",
+   "sfx": [],
+   "action": "walk dari (0.0, 8.5) ke (-0.4, 3.0), crowd=normal, ojek=parked, seller=idle, float=1.15, grate=0, remote=0"
+  },
+  {
+   "text": "Penjualnya tetap mendorong gerobak, seperti tidak ada yang aneh.",
+   "expr": "normal",
+   "sfx": [],
+   "action": "walk dari (-0.4, 3.0) ke (-0.6, -2.0), crowd=normal, ojek=parked, seller=wave, float=1.15, grate=0, remote=0"
+  },
+  {
+   "text": "Motor Bang Ojek melayang, bannya berputar bunyi nging pelan.",
+   "expr": "confused",
+   "sfx": [
+    {
+     "atWord": "nging",
+     "sound": "engine_whine"
+    }
+   ],
+   "action": "idle dari (-0.6, -2.0) ke (-0.6, -2.0), crowd=normal, ojek=parked, seller=idle, float=1.2, grate=0, remote=0"
+  },
+  {
+   "text": "Bang Ojek tetap duduk santai seperti naik motor biasa.",
+   "expr": "normal",
+   "sfx": [],
+   "action": "idle dari (-0.6, -2.0) ke (-0.6, -2.0), crowd=normal, ojek=parked, seller=idle, float=1.2, grate=0, remote=0"
+  },
+  {
+   "text": "Meja warung Bu Lastri melayang, gorengannya tidak tumpah.",
+   "expr": "shocked",
+   "sfx": [],
+   "action": "walk dari (-0.4, 1.0) ke (-0.2, 6.0), crowd=normal, ojek=parked, seller=wave, float=1.2, grate=0, remote=0"
+  },
+  {
+   "text": "Bu Lastri melambai, katanya meja itu memang langganan melayang.",
+   "expr": "confused",
+   "sfx": [],
+   "action": "idle dari (0.2, 7.2) ke (0.2, 7.2), crowd=normal, ojek=parked, seller=happy, float=1.2, grate=0, remote=0"
+  },
+  {
+   "text": "Kucing oranye tidur melayang di warung, kakinya menggantung santai.",
+   "expr": "normal",
+   "sfx": [],
+   "action": "walk dari (0.2, 7.0) ke (0.0, 2.0), crowd=normal, ojek=parked, seller=idle, float=1.25, grate=0, remote=0"
+  },
+  {
+   "text": "Gue sentuh sandal itu, bunyinya pop lalu naik lagi.",
+   "expr": "thinking",
+   "sfx": [
+    {
+     "atWord": "pop",
+     "sound": "pop"
+    }
+   ],
+   "action": "crouch dari (0.0, 2.0) ke (0.0, 2.0), crowd=normal, ojek=parked, seller=idle, float=1.3, grate=0, remote=0"
+  },
+  {
+   "text": "Warga mengikat kursi dan jemuran mereka ke pagar rumah.",
+   "expr": "suspicious",
+   "sfx": [],
+   "action": "walk dari (0.0, 2.0) ke (-0.4, -4.0), crowd=loop, ojek=parked, seller=idle, float=1.3, grate=0, remote=0"
+  },
+  {
+   "text": "Ibu-ibu mengikat panci, bapak-bapak mengikat sepeda anaknya pakai tambang.",
+   "expr": "normal",
+   "sfx": [],
+   "action": "walk dari (-0.4, -4.0) ke (-0.6, -9.0), crowd=loop, ojek=peek, seller=idle, float=1.35, grate=0, remote=0"
+  },
+  {
+   "text": "Gue ikat sandal gue pakai tali rafia biru.",
+   "expr": "thinking",
+   "sfx": [],
+   "action": "crouch dari (-0.6, -9.0) ke (-0.6, -9.0), crowd=loop, ojek=peek, seller=idle, float=1.35, grate=0, remote=0"
+  },
+  {
+   "text": "Baru selesai diikat, talinya ikut melayang seperti ular santai.",
+   "expr": "confused",
+   "sfx": [],
+   "action": "point dari (-0.6, -9.0) ke (-0.6, -9.0), crowd=loop, ojek=peek, seller=idle, float=1.4, grate=0, remote=0"
+  },
+  {
+   "text": "Satpam lewat meniup prit, semua benda seperti menoleh bersamaan.",
+   "expr": "shocked",
+   "sfx": [
+    {
+     "atWord": "prit",
+     "sound": "police_whistle"
+    }
+   ],
+   "action": "idle dari (0.4, -6.0) ke (0.4, -6.0), crowd=loop, ojek=peek, seller=idle, float=1.45, grate=0, remote=0"
+  },
+  {
+   "text": "Ternyata bukan cuma gang gue, satu kota melayang.",
+   "expr": "panic",
+   "sfx": [],
+   "action": "run dari (0.4, -6.0) ke (0.2, -12.0), crowd=loop, ojek=peek, seller=idle, float=1.5, grate=1, remote=0"
+  },
+  {
+   "text": "Tutup gorong-gorong di ujung gang bergetar bunyi klang keras.",
+   "expr": "suspicious",
+   "sfx": [
+    {
+     "atWord": "klang",
+     "sound": "clang"
+    }
+   ],
+   "action": "idle dari (0.8, -12.5) ke (0.8, -12.5), crowd=loop, ojek=peek, seller=idle, float=1.55, grate=1, remote=0"
+  },
+  {
+   "text": "Gue dekati tutup itu, dari bawah terdengar whoosh kencang.",
+   "expr": "panic",
+   "sfx": [
+    {
+     "atWord": "whoosh",
+     "sound": "whoosh"
+    }
+   ],
+   "action": "surprise dari (0.8, -12.5) ke (0.8, -12.5), crowd=loop, ojek=peek, seller=idle, float=1.6, grate=1, remote=0"
+  }
+ ]
+}
