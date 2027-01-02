@@ -341,9 +341,9 @@ export default {
     d.actionAt(acts[k][0],'a1x',()=>{}); d.actionAt(acts[k][1],'a2x',()=>{})
     const K=S.kota.userData
     K.clouds.forEach((cl,i)=>{cl.position.x=-23+i*9.2+Math.sin(t*0.25+i*1.7)*1.3})
-    K.tLights.red.material.color.set(k===6||k===7?'#ff5544':'#e8392c')
+    if(K.tLights.red.material&&K.tLights.red.material.color)K.tLights.red.material.color.set(k===6||k===7?'#ff5544':'#e8392c')
     S.lapangan.userData.clouds.forEach((cl,i)=>{cl.position.x=-24+i*12+Math.sin(t*0.22+i*1.9)*1.4})
-    S.pohon.userData.canopy.forEach((c,i)=>{c.rotation.z=Math.sin(t*0.8+i*1.3)*0.02;c.position.y+=Math.sin(t*1.1+i)*0.004})
+    S.pohon.userData.canopy.forEach((c,i)=>{c.rotation.z=Math.sin(t*0.8+i*1.3)*0.02;c.scale.y=0.78+Math.sin(t*1.1+i)*0.02})
     S.pohon.userData.flies.forEach(f=>{const u=f.userData
       f.position.set(Math.cos(t*0.7+u.ph)*u.r,u.h+Math.sin(t*2.2+u.ph)*0.6,Math.sin(t*0.7+u.ph)*u.r*0.55+2)})
     S.spark.userData.parts.forEach(s=>{const u=s.userData,rr=u.r*(0.82+0.18*Math.sin(t*3.4+u.ph))
@@ -498,10 +498,10 @@ export default {
       if(walking){h.position.y+=Math.abs(Math.sin(t*5.2+ph))*0.16; h.rotation.z+=Math.sin(t*5.2+ph)*0.018}
       u.windows.forEach((win,i)=>{
         const on=blinkBeat?(Math.sin(t*7+ph+i*2.1)>0):(Math.sin(t*1.6+ph+i)>-0.4)
-        win.material.color.set(on?'#ffe9a8':'#7fb8d8')})
+        if(win.material&&win.material.color)win.material.color.set(on?'#ffe9a8':'#7fb8d8'); win.scale.setScalar(on?1.12:0.88)})
       const doorOpen=k>=20?Math.min(1,bp*1.6+(k-20)*0.4):0
       u.doorPivot.rotation.y=-doorOpen*1.9
-      u.smoke.position.y+=Math.sin(t*2.4+ph)*0.006
+      u.smoke.position.x=Math.sin(t*2.4+ph)*0.25
       u.smoke.scale.setScalar(1+Math.sin(t*3+ph)*0.18)
     }
     if(S.angkot.visible)S.angkot.userData.wheels.forEach(w=>{w.rotation.z=Math.sin(t*9)*0.12})
