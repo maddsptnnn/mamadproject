@@ -1,0 +1,132 @@
+{
+ "title": "Tangga Gang Naik Jadi 200 Anak Tangga! 😱🪜 (Bagian 2)",
+ "beats": [
+  {
+   "text": "Kemarin lima puluh, pagi ini tangga gang jadi dua ratus.",
+   "expr": "shocked",
+   "pose": "surprise",
+   "sfx": []
+  },
+  {
+   "text": "Kabut tipis nutupin ujung tangga, warungnya hilang dari pandangan.",
+   "expr": "confused",
+   "pose": "point",
+   "sfx": []
+  },
+  {
+   "text": "Warga langsung bikin ojek tangga, tarifnya per lima puluh anak.",
+   "expr": "confused",
+   "pose": "idle",
+   "sfx": []
+  },
+  {
+   "text": "Tukang ojeknya gendong penumpang, naiknya santai kayak jalan datar.",
+   "expr": "shocked",
+   "pose": "point",
+   "sfx": []
+  },
+  {
+   "text": "Gue menolak, gengsi gue lebih tinggi dari tangganya sendiri.",
+   "expr": "thinking",
+   "pose": "idle",
+   "sfx": []
+  },
+  {
+   "text": "Bu Lastri buka cabang tengah tangga, jualan es teh dingin.",
+   "expr": "happy",
+   "pose": "climb",
+   "sfx": []
+  },
+  {
+   "text": "Antreannya panjang, semua pendaki berhenti buat beli gorengan hangat.",
+   "expr": "normal",
+   "pose": "idle",
+   "sfx": []
+  },
+  {
+   "text": "Satpam pemandu bunyiin peluit prit, rombongan disuruh jalan lagi.",
+   "expr": "confused",
+   "pose": "climb",
+   "sfx": [
+    {
+     "atWord": "prit",
+     "sound": "whistle"
+    }
+   ]
+  },
+  {
+   "text": "Gue bawa bendera kecil, katanya biar kayak pendaki beneran.",
+   "expr": "happy",
+   "pose": "flag",
+   "sfx": []
+  },
+  {
+   "text": "Di tangga seratus, ada papan, pos dua, jangan menyerah.",
+   "expr": "confused",
+   "pose": "climb",
+   "sfx": []
+  },
+  {
+   "text": "Ibu-ibu bagi bekal, gue dapat telur rebus satu.",
+   "expr": "happy",
+   "pose": "idle",
+   "sfx": []
+  },
+  {
+   "text": "Gue naik sambil ngos-ngosan, bendera gue lemas kena kabut.",
+   "expr": "panic",
+   "pose": "flagclimb",
+   "sfx": [
+    {
+     "atWord": "ngos-ngosan",
+     "sound": "panting"
+    }
+   ]
+  },
+  {
+   "text": "Anak kecil kemarin nyalip lagi, sekarang bawa rombongan teman.",
+   "expr": "shocked",
+   "pose": "flagclimb",
+   "sfx": []
+  },
+  {
+   "text": "Dari atas terdengar bunyi engkol, kreek kreek, pelan banget.",
+   "expr": "panic",
+   "pose": "idle",
+   "sfx": [
+    {
+     "atWord": "engkol",
+     "sound": "winch"
+    }
+   ]
+  },
+  {
+   "text": "Semua berhenti, tangganya goyang dikit kayak ditarik sesuatu.",
+   "expr": "panic",
+   "pose": "rail",
+   "sfx": [
+    {
+     "atWord": "goyang",
+     "sound": "creak"
+    }
+   ]
+  },
+  {
+   "text": "Gue pegang pegangan erat, bendera gue hampir terbang kabur.",
+   "expr": "panic",
+   "pose": "rail",
+   "sfx": []
+  },
+  {
+   "text": "Bunyi engkolnya makin dekat, tapi kabut nutupin siapa pelakunya.",
+   "expr": "shocked",
+   "pose": "point",
+   "sfx": [
+    {
+     "atWord": "engkolnya",
+     "sound": "winch"
+    }
+   ]
+  }
+ ]
+}
