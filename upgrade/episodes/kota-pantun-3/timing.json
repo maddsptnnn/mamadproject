@@ -1,0 +1,980 @@
+{
+ "title": "Sumber Pantunnya Ketemu! (Bagian 3) 😱📢",
+ "gapSeconds": 0.12,
+ "voiceDuration": 62.65,
+ "totalDuration": 64.572,
+ "wordCount": 158,
+ "wpmVoiceOnly": 151.3,
+ "wpmWithGaps": 146.8,
+ "beats": [
+  {
+   "index": 1,
+   "text": "Pagi ini gue datangi sumber toa sebelum semua warga bangun tidur.",
+   "start": 0.0,
+   "end": 3.841,
+   "duration": 3.841,
+   "words": [
+    {
+     "word": "Pagi",
+     "start": 0.0,
+     "end": 0.349
+    },
+    {
+     "word": "ini",
+     "start": 0.349,
+     "end": 0.698
+    },
+    {
+     "word": "gue",
+     "start": 0.698,
+     "end": 0.902
+    },
+    {
+     "word": "datangi",
+     "start": 0.902,
+     "end": 1.397
+    },
+    {
+     "word": "sumber",
+     "start": 1.397,
+     "end": 1.746
+    },
+    {
+     "word": "toa",
+     "start": 1.746,
+     "end": 1.95
+    },
+    {
+     "word": "sebelum",
+     "start": 1.95,
+     "end": 2.444
+    },
+    {
+     "word": "semua",
+     "start": 2.444,
+     "end": 2.793
+    },
+    {
+     "word": "warga",
+     "start": 2.793,
+     "end": 3.143
+    },
+    {
+     "word": "bangun",
+     "start": 3.143,
+     "end": 3.492
+    },
+    {
+     "word": "tidur.",
+     "start": 3.492,
+     "end": 3.841
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Suaranya dari balai warga, pintunya kebuka bunyi klik pelan.",
+   "start": 3.961,
+   "end": 7.628,
+   "duration": 3.667,
+   "words": [
+    {
+     "word": "Suaranya",
+     "start": 3.961,
+     "end": 4.489
+    },
+    {
+     "word": "dari",
+     "start": 4.489,
+     "end": 4.862
+    },
+    {
+     "word": "balai",
+     "start": 4.862,
+     "end": 5.235
+    },
+    {
+     "word": "warga,",
+     "start": 5.235,
+     "end": 5.608
+    },
+    {
+     "word": "pintunya",
+     "start": 5.608,
+     "end": 6.136
+    },
+    {
+     "word": "kebuka",
+     "start": 6.136,
+     "end": 6.665
+    },
+    {
+     "word": "bunyi",
+     "start": 6.665,
+     "end": 7.037
+    },
+    {
+     "word": "klik",
+     "start": 7.037,
+     "end": 7.255
+    },
+    {
+     "word": "pelan.",
+     "start": 7.255,
+     "end": 7.628
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Di dalam, Pak RT tidur, mic lomba nempel di pipinya.",
+   "start": 7.748,
+   "end": 11.519,
+   "duration": 3.771,
+   "words": [
+    {
+     "word": "Di",
+     "start": 7.748,
+     "end": 8.012
+    },
+    {
+     "word": "dalam,",
+     "start": 8.012,
+     "end": 8.464
+    },
+    {
+     "word": "Pak",
+     "start": 8.464,
+     "end": 8.728
+    },
+    {
+     "word": "RT",
+     "start": 8.728,
+     "end": 8.992
+    },
+    {
+     "word": "tidur,",
+     "start": 8.992,
+     "end": 9.445
+    },
+    {
+     "word": "mic",
+     "start": 9.445,
+     "end": 9.709
+    },
+    {
+     "word": "lomba",
+     "start": 9.709,
+     "end": 10.162
+    },
+    {
+     "word": "nempel",
+     "start": 10.162,
+     "end": 10.614
+    },
+    {
+     "word": "di",
+     "start": 10.614,
+     "end": 10.878
+    },
+    {
+     "word": "pipinya.",
+     "start": 10.878,
+     "end": 11.519
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Ternyata semalam Pak RT latihan lomba pantun kelurahan sendirian.",
+   "start": 11.639,
+   "end": 15.55,
+   "duration": 3.91,
+   "words": [
+    {
+     "word": "Ternyata",
+     "start": 11.639,
+     "end": 12.159
+    },
+    {
+     "word": "semalam",
+     "start": 12.159,
+     "end": 12.678
+    },
+    {
+     "word": "Pak",
+     "start": 12.678,
+     "end": 12.892
+    },
+    {
+     "word": "RT",
+     "start": 12.892,
+     "end": 13.106
+    },
+    {
+     "word": "latihan",
+     "start": 13.106,
+     "end": 13.625
+    },
+    {
+     "word": "lomba",
+     "start": 13.625,
+     "end": 13.992
+    },
+    {
+     "word": "pantun",
+     "start": 13.992,
+     "end": 14.358
+    },
+    {
+     "word": "kelurahan",
+     "start": 14.358,
+     "end": 15.03
+    },
+    {
+     "word": "sendirian.",
+     "start": 15.03,
+     "end": 15.55
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Mic-nya nyangkut ke toa, latihannya disiarkan satu kota.",
+   "start": 15.67,
+   "end": 19.58,
+   "duration": 3.91,
+   "words": [
+    {
+     "word": "Mic-nya",
+     "start": 15.67,
+     "end": 16.134
+    },
+    {
+     "word": "nyangkut",
+     "start": 16.134,
+     "end": 16.599
+    },
+    {
+     "word": "ke",
+     "start": 16.599,
+     "end": 16.87
+    },
+    {
+     "word": "toa,",
+     "start": 16.87,
+     "end": 17.141
+    },
+    {
+     "word": "latihannya",
+     "start": 17.141,
+     "end": 17.993
+    },
+    {
+     "word": "disiarkan",
+     "start": 17.993,
+     "end": 18.651
+    },
+    {
+     "word": "satu",
+     "start": 18.651,
+     "end": 19.116
+    },
+    {
+     "word": "kota.",
+     "start": 19.116,
+     "end": 19.58
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Rekamannya muter terus, warga kebangun sudah kebawa berima.",
+   "start": 19.7,
+   "end": 23.263,
+   "duration": 3.563,
+   "words": [
+    {
+     "word": "Rekamannya",
+     "start": 19.7,
+     "end": 20.348
+    },
+    {
+     "word": "muter",
+     "start": 20.348,
+     "end": 20.701
+    },
+    {
+     "word": "terus,",
+     "start": 20.701,
+     "end": 21.055
+    },
+    {
+     "word": "warga",
+     "start": 21.055,
+     "end": 21.408
+    },
+    {
+     "word": "kebangun",
+     "start": 21.408,
+     "end": 21.909
+    },
+    {
+     "word": "sudah",
+     "start": 21.909,
+     "end": 22.262
+    },
+    {
+     "word": "kebawa",
+     "start": 22.262,
+     "end": 22.762
+    },
+    {
+     "word": "berima.",
+     "start": 22.762,
+     "end": 23.263
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Gue cabut kabelnya bunyi pop, toa langsung diam total.",
+   "start": 23.383,
+   "end": 26.876,
+   "duration": 3.493,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 23.383,
+     "end": 23.646
+    },
+    {
+     "word": "cabut",
+     "start": 23.646,
+     "end": 24.097
+    },
+    {
+     "word": "kabelnya",
+     "start": 24.097,
+     "end": 24.735
+    },
+    {
+     "word": "bunyi",
+     "start": 24.735,
+     "end": 25.186
+    },
+    {
+     "word": "pop,",
+     "start": 25.186,
+     "end": 25.449
+    },
+    {
+     "word": "toa",
+     "start": 25.449,
+     "end": 25.712
+    },
+    {
+     "word": "langsung",
+     "start": 25.712,
+     "end": 26.162
+    },
+    {
+     "word": "diam",
+     "start": 26.162,
+     "end": 26.425
+    },
+    {
+     "word": "total.",
+     "start": 26.425,
+     "end": 26.876
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Pak RT bangun ngomong normal, lalu malu ketawa haha.",
+   "start": 26.996,
+   "end": 30.454,
+   "duration": 3.458,
+   "words": [
+    {
+     "word": "Pak",
+     "start": 26.996,
+     "end": 27.231
+    },
+    {
+     "word": "RT",
+     "start": 27.231,
+     "end": 27.466
+    },
+    {
+     "word": "bangun",
+     "start": 27.466,
+     "end": 27.869
+    },
+    {
+     "word": "ngomong",
+     "start": 27.869,
+     "end": 28.272
+    },
+    {
+     "word": "normal,",
+     "start": 28.272,
+     "end": 28.675
+    },
+    {
+     "word": "lalu",
+     "start": 28.675,
+     "end": 29.078
+    },
+    {
+     "word": "malu",
+     "start": 29.078,
+     "end": 29.481
+    },
+    {
+     "word": "ketawa",
+     "start": 29.481,
+     "end": 30.051
+    },
+    {
+     "word": "haha.",
+     "start": 30.051,
+     "end": 30.454
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Di luar, warga satu-satu mulai ngomong biasa lagi.",
+   "start": 30.574,
+   "end": 33.754,
+   "duration": 3.18,
+   "words": [
+    {
+     "word": "Di",
+     "start": 30.574,
+     "end": 30.806
+    },
+    {
+     "word": "luar,",
+     "start": 30.806,
+     "end": 31.038
+    },
+    {
+     "word": "warga",
+     "start": 31.038,
+     "end": 31.436
+    },
+    {
+     "word": "satu-satu",
+     "start": 31.436,
+     "end": 32.164
+    },
+    {
+     "word": "mulai",
+     "start": 32.164,
+     "end": 32.562
+    },
+    {
+     "word": "ngomong",
+     "start": 32.562,
+     "end": 32.959
+    },
+    {
+     "word": "biasa",
+     "start": 32.959,
+     "end": 33.357
+    },
+    {
+     "word": "lagi.",
+     "start": 33.357,
+     "end": 33.754
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Ibu warung nawarin nasi ayam beneran, tanpa rima sama sekali.",
+   "start": 33.874,
+   "end": 37.994,
+   "duration": 4.119,
+   "words": [
+    {
+     "word": "Ibu",
+     "start": 33.874,
+     "end": 34.241
+    },
+    {
+     "word": "warung",
+     "start": 34.241,
+     "end": 34.607
+    },
+    {
+     "word": "nawarin",
+     "start": 34.607,
+     "end": 35.125
+    },
+    {
+     "word": "nasi",
+     "start": 35.125,
+     "end": 35.492
+    },
+    {
+     "word": "ayam",
+     "start": 35.492,
+     "end": 35.858
+    },
+    {
+     "word": "beneran,",
+     "start": 35.858,
+     "end": 36.376
+    },
+    {
+     "word": "tanpa",
+     "start": 36.376,
+     "end": 36.743
+    },
+    {
+     "word": "rima",
+     "start": 36.743,
+     "end": 37.109
+    },
+    {
+     "word": "sama",
+     "start": 37.109,
+     "end": 37.475
+    },
+    {
+     "word": "sekali.",
+     "start": 37.475,
+     "end": 37.994
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Gue makan lahap bunyi kriuk, sarapan terenak minggu ini.",
+   "start": 38.114,
+   "end": 41.815,
+   "duration": 3.702,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 38.114,
+     "end": 38.354
+    },
+    {
+     "word": "makan",
+     "start": 38.354,
+     "end": 38.765
+    },
+    {
+     "word": "lahap",
+     "start": 38.765,
+     "end": 39.176
+    },
+    {
+     "word": "bunyi",
+     "start": 39.176,
+     "end": 39.587
+    },
+    {
+     "word": "kriuk,",
+     "start": 39.587,
+     "end": 39.827
+    },
+    {
+     "word": "sarapan",
+     "start": 39.827,
+     "end": 40.41
+    },
+    {
+     "word": "terenak",
+     "start": 40.41,
+     "end": 40.993
+    },
+    {
+     "word": "minggu",
+     "start": 40.993,
+     "end": 41.404
+    },
+    {
+     "word": "ini.",
+     "start": 41.404,
+     "end": 41.815
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Tapi warga nagih janji traktir dan masak se-RT kemarin.",
+   "start": 41.935,
+   "end": 45.463,
+   "duration": 3.528,
+   "words": [
+    {
+     "word": "Tapi",
+     "start": 41.935,
+     "end": 42.346
+    },
+    {
+     "word": "warga",
+     "start": 42.346,
+     "end": 42.757
+    },
+    {
+     "word": "nagih",
+     "start": 42.757,
+     "end": 43.168
+    },
+    {
+     "word": "janji",
+     "start": 43.168,
+     "end": 43.579
+    },
+    {
+     "word": "traktir",
+     "start": 43.579,
+     "end": 43.99
+    },
+    {
+     "word": "dan",
+     "start": 43.99,
+     "end": 44.23
+    },
+    {
+     "word": "masak",
+     "start": 44.23,
+     "end": 44.641
+    },
+    {
+     "word": "se-RT",
+     "start": 44.641,
+     "end": 44.881
+    },
+    {
+     "word": "kemarin.",
+     "start": 44.881,
+     "end": 45.463
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Pak RT bilang janji pantun tetap janji, warga angguk semua.",
+   "start": 45.583,
+   "end": 49.355,
+   "duration": 3.771,
+   "words": [
+    {
+     "word": "Pak",
+     "start": 45.583,
+     "end": 45.823
+    },
+    {
+     "word": "RT",
+     "start": 45.823,
+     "end": 46.063
+    },
+    {
+     "word": "bilang",
+     "start": 46.063,
+     "end": 46.475
+    },
+    {
+     "word": "janji",
+     "start": 46.475,
+     "end": 46.886
+    },
+    {
+     "word": "pantun",
+     "start": 46.886,
+     "end": 47.298
+    },
+    {
+     "word": "tetap",
+     "start": 47.298,
+     "end": 47.709
+    },
+    {
+     "word": "janji,",
+     "start": 47.709,
+     "end": 48.12
+    },
+    {
+     "word": "warga",
+     "start": 48.12,
+     "end": 48.532
+    },
+    {
+     "word": "angguk",
+     "start": 48.532,
+     "end": 48.943
+    },
+    {
+     "word": "semua.",
+     "start": 48.943,
+     "end": 49.355
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Akhirnya gue masak nasi goreng raksasa dibantu warga satu gang penuh.",
+   "start": 49.475,
+   "end": 53.42,
+   "duration": 3.945,
+   "words": [
+    {
+     "word": "Akhirnya",
+     "start": 49.475,
+     "end": 49.964
+    },
+    {
+     "word": "gue",
+     "start": 49.964,
+     "end": 50.166
+    },
+    {
+     "word": "masak",
+     "start": 50.166,
+     "end": 50.511
+    },
+    {
+     "word": "nasi",
+     "start": 50.511,
+     "end": 50.857
+    },
+    {
+     "word": "goreng",
+     "start": 50.857,
+     "end": 51.203
+    },
+    {
+     "word": "raksasa",
+     "start": 51.203,
+     "end": 51.692
+    },
+    {
+     "word": "dibantu",
+     "start": 51.692,
+     "end": 52.182
+    },
+    {
+     "word": "warga",
+     "start": 52.182,
+     "end": 52.527
+    },
+    {
+     "word": "satu",
+     "start": 52.527,
+     "end": 52.873
+    },
+    {
+     "word": "gang",
+     "start": 52.873,
+     "end": 53.074
+    },
+    {
+     "word": "penuh.",
+     "start": 53.074,
+     "end": 53.42
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Warga makan bareng, satpam niup peluit prit tanda mulai.",
+   "start": 53.54,
+   "end": 57.033,
+   "duration": 3.493,
+   "words": [
+    {
+     "word": "Warga",
+     "start": 53.54,
+     "end": 53.968
+    },
+    {
+     "word": "makan",
+     "start": 53.968,
+     "end": 54.395
+    },
+    {
+     "word": "bareng,",
+     "start": 54.395,
+     "end": 54.823
+    },
+    {
+     "word": "satpam",
+     "start": 54.823,
+     "end": 55.251
+    },
+    {
+     "word": "niup",
+     "start": 55.251,
+     "end": 55.5
+    },
+    {
+     "word": "peluit",
+     "start": 55.5,
+     "end": 55.928
+    },
+    {
+     "word": "prit",
+     "start": 55.928,
+     "end": 56.178
+    },
+    {
+     "word": "tanda",
+     "start": 56.178,
+     "end": 56.605
+    },
+    {
+     "word": "mulai.",
+     "start": 56.605,
+     "end": 57.033
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Gue kira semua normal, sampai kucing oranye meong berima.",
+   "start": 57.153,
+   "end": 60.785,
+   "duration": 3.632,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 57.153,
+     "end": 57.388
+    },
+    {
+     "word": "kira",
+     "start": 57.388,
+     "end": 57.792
+    },
+    {
+     "word": "semua",
+     "start": 57.792,
+     "end": 58.196
+    },
+    {
+     "word": "normal,",
+     "start": 58.196,
+     "end": 58.599
+    },
+    {
+     "word": "sampai",
+     "start": 58.599,
+     "end": 59.003
+    },
+    {
+     "word": "kucing",
+     "start": 59.003,
+     "end": 59.406
+    },
+    {
+     "word": "oranye",
+     "start": 59.406,
+     "end": 59.978
+    },
+    {
+     "word": "meong",
+     "start": 59.978,
+     "end": 60.214
+    },
+    {
+     "word": "berima.",
+     "start": 60.214,
+     "end": 60.785
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Jalan-jalan ke kota Blitar, jangan tagih gue lagi ya, bubar.",
+   "start": 60.905,
+   "end": 64.572,
+   "duration": 3.667,
+   "words": [
+    {
+     "word": "Jalan-jalan",
+     "start": 60.905,
+     "end": 61.607
+    },
+    {
+     "word": "ke",
+     "start": 61.607,
+     "end": 61.83
+    },
+    {
+     "word": "kota",
+     "start": 61.83,
+     "end": 62.213
+    },
+    {
+     "word": "Blitar,",
+     "start": 62.213,
+     "end": 62.595
+    },
+    {
+     "word": "jangan",
+     "start": 62.595,
+     "end": 62.978
+    },
+    {
+     "word": "tagih",
+     "start": 62.978,
+     "end": 63.361
+    },
+    {
+     "word": "gue",
+     "start": 63.361,
+     "end": 63.584
+    },
+    {
+     "word": "lagi",
+     "start": 63.584,
+     "end": 63.966
+    },
+    {
+     "word": "ya,",
+     "start": 63.966,
+     "end": 64.19
+    },
+    {
+     "word": "bubar.",
+     "start": 64.19,
+     "end": 64.572
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "sound": "click",
+   "at": 7.037
+  },
+  {
+   "sound": "pop",
+   "at": 25.186
+  },
+  {
+   "sound": "laugh_small",
+   "at": 30.051
+  },
+  {
+   "sound": "bite_crunch",
+   "at": 39.587
+  },
+  {
+   "sound": "police_whistle",
+   "at": 55.928
+  },
+  {
+   "sound": "cat_meow",
+   "at": 59.978
+  }
+ ]
+}
