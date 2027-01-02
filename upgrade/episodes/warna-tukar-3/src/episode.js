@@ -426,19 +426,19 @@ const SKINSET=new Set(SKINS.map(s=>new THREE.Color(s).getHexString()));
 const swapMats=[];const seenMat=new Set();
 function hueShift(col,deg){const hsl={};col.getHSL(hsl);
   if(hsl.s<0.12)return new THREE.Color('#ff9fd0').lerp(col,.35);
-  return new THREE.Color().setHSL((hsl.h+deg/360)%1,Math.min(1,hsl.s*1.25+.08),hsl.l)}
-const TINTS=['#ffc2e0','#b8f0ff','#d6c2ff','#fff0b0','#b8ffd0','#ffd2b0'];
-function registerSwap(root,exclude){
+  return new THREE.Color().setHSL((hsl.h+deg/360)%1,Math.min(1,hsl.s*1.1+.03),hsl.l)}
+const TINTS=['#ff7fc0','#5ab8ff','#a87fe8','#ffcf3a','#4fe08a','#ff8a4a'];
+function registerSwap(root,exclude,skipMap){
   root.traverse(o=>{if(!o.isMesh||!o.material||!o.material.color)return;
     if(exclude&&exclude.has(o))return;
-    const m=o.material;if(seenMat.has(m.uuid))return;
+    const m=o.material;if(seenMat.has(m.uuid))return;if(skipMap&&m.map)return;
     const hex=m.color.getHexString();
     if(SKINSET.has(hex)||hex==='1d1a1c'||hex==='16161c'||hex==='22242c')return;
     seenMat.add(m.uuid);
     let swapped;
     if(m.map){ // bertekstur: tint pastel; aspal (plane besar) ungu kuat
       const gp=o.geometry&&o.geometry.parameters;
-      if(gp&&gp.width>=20)swapped=new THREE.Color('#9a6fe0');
+      if(gp&&gp.width>=20)swapped=new THREE.Color('#7a4fe0');
       else{let h=0;for(const ch of m.uuid)h=(h*31+ch.charCodeAt(0))>>>0;
         swapped=new THREE.Color(TINTS[h%TINTS.length])}
     }else swapped=hueShift(m.color,105);
@@ -448,7 +448,7 @@ function registerSwap(root,exclude){
   });
 }
 registerSwap(env.group,null);
-for(const mm of crowd)registerSwap(mm.c.root,null);
+for(const mm of crowd)registerSwap(mm.c.root,null,true);
 for(const g of[esteh,nasipink,traffic,tower,balloons,stage])registerSwap(g,null);
 // kucing: material oranye diklon, ungu sesuai beat
 const catMats=[];
