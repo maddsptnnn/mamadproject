@@ -1,0 +1,971 @@
+{
+ "title": "Janji Pantun Gue Ditagih! (Bagian 2) 😱🧾",
+ "gapSeconds": 0.12,
+ "voiceDuration": 61.018,
+ "totalDuration": 62.938,
+ "wordCount": 157,
+ "wpmVoiceOnly": 154.4,
+ "wpmWithGaps": 149.7,
+ "beats": [
+  {
+   "index": 1,
+   "text": "Pengumuman toa itu manggil gue ke balai warga sekarang.",
+   "start": 0.0,
+   "end": 3.006,
+   "duration": 3.006,
+   "words": [
+    {
+     "word": "Pengumuman",
+     "start": 0.0,
+     "end": 0.612
+    },
+    {
+     "word": "toa",
+     "start": 0.612,
+     "end": 0.807
+    },
+    {
+     "word": "itu",
+     "start": 0.807,
+     "end": 1.141
+    },
+    {
+     "word": "manggil",
+     "start": 1.141,
+     "end": 1.475
+    },
+    {
+     "word": "gue",
+     "start": 1.475,
+     "end": 1.67
+    },
+    {
+     "word": "ke",
+     "start": 1.67,
+     "end": 1.865
+    },
+    {
+     "word": "balai",
+     "start": 1.865,
+     "end": 2.199
+    },
+    {
+     "word": "warga",
+     "start": 2.199,
+     "end": 2.533
+    },
+    {
+     "word": "sekarang.",
+     "start": 2.533,
+     "end": 3.006
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Gue jalan, antrian warga ngikutin sambil balas pantun bergantian.",
+   "start": 3.126,
+   "end": 7.071,
+   "duration": 3.945,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 3.126,
+     "end": 3.371
+    },
+    {
+     "word": "jalan,",
+     "start": 3.371,
+     "end": 3.79
+    },
+    {
+     "word": "antrian",
+     "start": 3.79,
+     "end": 4.209
+    },
+    {
+     "word": "warga",
+     "start": 4.209,
+     "end": 4.627
+    },
+    {
+     "word": "ngikutin",
+     "start": 4.627,
+     "end": 5.221
+    },
+    {
+     "word": "sambil",
+     "start": 5.221,
+     "end": 5.64
+    },
+    {
+     "word": "balas",
+     "start": 5.64,
+     "end": 6.059
+    },
+    {
+     "word": "pantun",
+     "start": 6.059,
+     "end": 6.478
+    },
+    {
+     "word": "bergantian.",
+     "start": 6.478,
+     "end": 7.071
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Satpam niup peluit prit, lalu ngatur lalu lintas pakai pantun.",
+   "start": 7.191,
+   "end": 11.172,
+   "duration": 3.98,
+   "words": [
+    {
+     "word": "Satpam",
+     "start": 7.191,
+     "end": 7.626
+    },
+    {
+     "word": "niup",
+     "start": 7.626,
+     "end": 7.879
+    },
+    {
+     "word": "peluit",
+     "start": 7.879,
+     "end": 8.313
+    },
+    {
+     "word": "prit,",
+     "start": 8.313,
+     "end": 8.566
+    },
+    {
+     "word": "lalu",
+     "start": 8.566,
+     "end": 9.001
+    },
+    {
+     "word": "ngatur",
+     "start": 9.001,
+     "end": 9.435
+    },
+    {
+     "word": "lalu",
+     "start": 9.435,
+     "end": 9.869
+    },
+    {
+     "word": "lintas",
+     "start": 9.869,
+     "end": 10.303
+    },
+    {
+     "word": "pakai",
+     "start": 10.303,
+     "end": 10.737
+    },
+    {
+     "word": "pantun.",
+     "start": 10.737,
+     "end": 11.172
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Motor berhenti mendadak, klaksonnya bunyi tin, pengendaranya ikut berima.",
+   "start": 11.292,
+   "end": 15.654,
+   "duration": 4.363,
+   "words": [
+    {
+     "word": "Motor",
+     "start": 11.292,
+     "end": 11.671
+    },
+    {
+     "word": "berhenti",
+     "start": 11.671,
+     "end": 12.208
+    },
+    {
+     "word": "mendadak,",
+     "start": 12.208,
+     "end": 12.746
+    },
+    {
+     "word": "klaksonnya",
+     "start": 12.746,
+     "end": 13.283
+    },
+    {
+     "word": "bunyi",
+     "start": 13.283,
+     "end": 13.663
+    },
+    {
+     "word": "tin,",
+     "start": 13.663,
+     "end": 13.884
+    },
+    {
+     "word": "pengendaranya",
+     "start": 13.884,
+     "end": 14.737
+    },
+    {
+     "word": "ikut",
+     "start": 14.737,
+     "end": 15.117
+    },
+    {
+     "word": "berima.",
+     "start": 15.117,
+     "end": 15.654
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Di balai, Pak RT nunggu gue depan papan pengumuman besar.",
+   "start": 15.774,
+   "end": 19.406,
+   "duration": 3.632,
+   "words": [
+    {
+     "word": "Di",
+     "start": 15.774,
+     "end": 16.005
+    },
+    {
+     "word": "balai,",
+     "start": 16.005,
+     "end": 16.402
+    },
+    {
+     "word": "Pak",
+     "start": 16.402,
+     "end": 16.633
+    },
+    {
+     "word": "RT",
+     "start": 16.633,
+     "end": 16.864
+    },
+    {
+     "word": "nunggu",
+     "start": 16.864,
+     "end": 17.26
+    },
+    {
+     "word": "gue",
+     "start": 17.26,
+     "end": 17.491
+    },
+    {
+     "word": "depan",
+     "start": 17.491,
+     "end": 17.887
+    },
+    {
+     "word": "papan",
+     "start": 17.887,
+     "end": 18.284
+    },
+    {
+     "word": "pengumuman",
+     "start": 18.284,
+     "end": 19.01
+    },
+    {
+     "word": "besar.",
+     "start": 19.01,
+     "end": 19.406
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Pak RT bilang kota butuh satu orang nutup pantun terakhir.",
+   "start": 19.526,
+   "end": 23.228,
+   "duration": 3.702,
+   "words": [
+    {
+     "word": "Pak",
+     "start": 19.526,
+     "end": 19.752
+    },
+    {
+     "word": "RT",
+     "start": 19.752,
+     "end": 19.977
+    },
+    {
+     "word": "bilang",
+     "start": 19.977,
+     "end": 20.363
+    },
+    {
+     "word": "kota",
+     "start": 20.363,
+     "end": 20.75
+    },
+    {
+     "word": "butuh",
+     "start": 20.75,
+     "end": 21.136
+    },
+    {
+     "word": "satu",
+     "start": 21.136,
+     "end": 21.522
+    },
+    {
+     "word": "orang",
+     "start": 21.522,
+     "end": 21.908
+    },
+    {
+     "word": "nutup",
+     "start": 21.908,
+     "end": 22.295
+    },
+    {
+     "word": "pantun",
+     "start": 22.295,
+     "end": 22.681
+    },
+    {
+     "word": "terakhir.",
+     "start": 22.681,
+     "end": 23.228
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Gue kepleset berima, siap Pak, gue yang traktir semua.",
+   "start": 23.348,
+   "end": 26.737,
+   "duration": 3.389,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 23.348,
+     "end": 23.603
+    },
+    {
+     "word": "kepleset",
+     "start": 23.603,
+     "end": 24.223
+    },
+    {
+     "word": "berima,",
+     "start": 24.223,
+     "end": 24.842
+    },
+    {
+     "word": "siap",
+     "start": 24.842,
+     "end": 25.097
+    },
+    {
+     "word": "Pak,",
+     "start": 25.097,
+     "end": 25.352
+    },
+    {
+     "word": "gue",
+     "start": 25.352,
+     "end": 25.607
+    },
+    {
+     "word": "yang",
+     "start": 25.607,
+     "end": 25.862
+    },
+    {
+     "word": "traktir",
+     "start": 25.862,
+     "end": 26.3
+    },
+    {
+     "word": "semua.",
+     "start": 26.3,
+     "end": 26.737
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Warga langsung sorak hahaha, gue baru sadar itu janji.",
+   "start": 26.857,
+   "end": 30.42,
+   "duration": 3.563,
+   "words": [
+    {
+     "word": "Warga",
+     "start": 26.857,
+     "end": 27.253
+    },
+    {
+     "word": "langsung",
+     "start": 27.253,
+     "end": 27.649
+    },
+    {
+     "word": "sorak",
+     "start": 27.649,
+     "end": 28.045
+    },
+    {
+     "word": "hahaha,",
+     "start": 28.045,
+     "end": 28.605
+    },
+    {
+     "word": "gue",
+     "start": 28.605,
+     "end": 28.836
+    },
+    {
+     "word": "baru",
+     "start": 28.836,
+     "end": 29.232
+    },
+    {
+     "word": "sadar",
+     "start": 29.232,
+     "end": 29.628
+    },
+    {
+     "word": "itu",
+     "start": 29.628,
+     "end": 30.024
+    },
+    {
+     "word": "janji.",
+     "start": 30.024,
+     "end": 30.42
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Ibu warung datang bawa catatan utang sarapan satu kota.",
+   "start": 30.54,
+   "end": 34.068,
+   "duration": 3.528,
+   "words": [
+    {
+     "word": "Ibu",
+     "start": 30.54,
+     "end": 30.898
+    },
+    {
+     "word": "warung",
+     "start": 30.898,
+     "end": 31.257
+    },
+    {
+     "word": "datang",
+     "start": 31.257,
+     "end": 31.616
+    },
+    {
+     "word": "bawa",
+     "start": 31.616,
+     "end": 31.975
+    },
+    {
+     "word": "catatan",
+     "start": 31.975,
+     "end": 32.483
+    },
+    {
+     "word": "utang",
+     "start": 32.483,
+     "end": 32.842
+    },
+    {
+     "word": "sarapan",
+     "start": 32.842,
+     "end": 33.35
+    },
+    {
+     "word": "satu",
+     "start": 33.35,
+     "end": 33.709
+    },
+    {
+     "word": "kota.",
+     "start": 33.709,
+     "end": 34.068
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Kucing oranye pun antri bawa mangkok kosong, meong sekali.",
+   "start": 34.188,
+   "end": 37.994,
+   "duration": 3.806,
+   "words": [
+    {
+     "word": "Kucing",
+     "start": 34.188,
+     "end": 34.61
+    },
+    {
+     "word": "oranye",
+     "start": 34.61,
+     "end": 35.21
+    },
+    {
+     "word": "pun",
+     "start": 35.21,
+     "end": 35.456
+    },
+    {
+     "word": "antri",
+     "start": 35.456,
+     "end": 35.879
+    },
+    {
+     "word": "bawa",
+     "start": 35.879,
+     "end": 36.302
+    },
+    {
+     "word": "mangkok",
+     "start": 36.302,
+     "end": 36.725
+    },
+    {
+     "word": "kosong,",
+     "start": 36.725,
+     "end": 37.148
+    },
+    {
+     "word": "meong",
+     "start": 37.148,
+     "end": 37.395
+    },
+    {
+     "word": "sekali.",
+     "start": 37.395,
+     "end": 37.994
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Gue kabur pelan, tapi tiap langkah gue dibalas pantun.",
+   "start": 38.114,
+   "end": 41.711,
+   "duration": 3.597,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 38.114,
+     "end": 38.371
+    },
+    {
+     "word": "kabur",
+     "start": 38.371,
+     "end": 38.811
+    },
+    {
+     "word": "pelan,",
+     "start": 38.811,
+     "end": 39.252
+    },
+    {
+     "word": "tapi",
+     "start": 39.252,
+     "end": 39.692
+    },
+    {
+     "word": "tiap",
+     "start": 39.692,
+     "end": 39.949
+    },
+    {
+     "word": "langkah",
+     "start": 39.949,
+     "end": 40.39
+    },
+    {
+     "word": "gue",
+     "start": 40.39,
+     "end": 40.647
+    },
+    {
+     "word": "dibalas",
+     "start": 40.647,
+     "end": 41.271
+    },
+    {
+     "word": "pantun.",
+     "start": 41.271,
+     "end": 41.711
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Satpam nutup gang pakai pita, katanya janji harus ditepati.",
+   "start": 41.831,
+   "end": 45.776,
+   "duration": 3.945,
+   "words": [
+    {
+     "word": "Satpam",
+     "start": 41.831,
+     "end": 42.232
+    },
+    {
+     "word": "nutup",
+     "start": 42.232,
+     "end": 42.634
+    },
+    {
+     "word": "gang",
+     "start": 42.634,
+     "end": 42.868
+    },
+    {
+     "word": "pakai",
+     "start": 42.868,
+     "end": 43.269
+    },
+    {
+     "word": "pita,",
+     "start": 43.269,
+     "end": 43.67
+    },
+    {
+     "word": "katanya",
+     "start": 43.67,
+     "end": 44.238
+    },
+    {
+     "word": "janji",
+     "start": 44.238,
+     "end": 44.64
+    },
+    {
+     "word": "harus",
+     "start": 44.64,
+     "end": 45.041
+    },
+    {
+     "word": "ditepati.",
+     "start": 45.041,
+     "end": 45.776
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Gue janji lagi tanpa sadar, besok gue masak se-RT.",
+   "start": 45.896,
+   "end": 49.111,
+   "duration": 3.215,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 45.896,
+     "end": 46.138
+    },
+    {
+     "word": "janji",
+     "start": 46.138,
+     "end": 46.553
+    },
+    {
+     "word": "lagi",
+     "start": 46.553,
+     "end": 46.968
+    },
+    {
+     "word": "tanpa",
+     "start": 46.968,
+     "end": 47.383
+    },
+    {
+     "word": "sadar,",
+     "start": 47.383,
+     "end": 47.798
+    },
+    {
+     "word": "besok",
+     "start": 47.798,
+     "end": 48.212
+    },
+    {
+     "word": "gue",
+     "start": 48.212,
+     "end": 48.454
+    },
+    {
+     "word": "masak",
+     "start": 48.454,
+     "end": 48.869
+    },
+    {
+     "word": "se-RT.",
+     "start": 48.869,
+     "end": 49.111
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Warga tepuk tangan, Pak RT nyatet janji gue di papan.",
+   "start": 49.231,
+   "end": 52.307,
+   "duration": 3.076,
+   "words": [
+    {
+     "word": "Warga",
+     "start": 49.231,
+     "end": 49.6
+    },
+    {
+     "word": "tepuk",
+     "start": 49.6,
+     "end": 49.969
+    },
+    {
+     "word": "tangan,",
+     "start": 49.969,
+     "end": 50.339
+    },
+    {
+     "word": "Pak",
+     "start": 50.339,
+     "end": 50.554
+    },
+    {
+     "word": "RT",
+     "start": 50.554,
+     "end": 50.769
+    },
+    {
+     "word": "nyatet",
+     "start": 50.769,
+     "end": 51.138
+    },
+    {
+     "word": "janji",
+     "start": 51.138,
+     "end": 51.507
+    },
+    {
+     "word": "gue",
+     "start": 51.507,
+     "end": 51.723
+    },
+    {
+     "word": "di",
+     "start": 51.723,
+     "end": 51.938
+    },
+    {
+     "word": "papan.",
+     "start": 51.938,
+     "end": 52.307
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Sekarang utang gue dua, traktir semua dan masak se-RT.",
+   "start": 52.427,
+   "end": 56.233,
+   "duration": 3.806,
+   "words": [
+    {
+     "word": "Sekarang",
+     "start": 52.427,
+     "end": 53.123
+    },
+    {
+     "word": "utang",
+     "start": 53.123,
+     "end": 53.614
+    },
+    {
+     "word": "gue",
+     "start": 53.614,
+     "end": 53.9
+    },
+    {
+     "word": "dua,",
+     "start": 53.9,
+     "end": 54.187
+    },
+    {
+     "word": "traktir",
+     "start": 54.187,
+     "end": 54.678
+    },
+    {
+     "word": "semua",
+     "start": 54.678,
+     "end": 55.169
+    },
+    {
+     "word": "dan",
+     "start": 55.169,
+     "end": 55.456
+    },
+    {
+     "word": "masak",
+     "start": 55.456,
+     "end": 55.947
+    },
+    {
+     "word": "se-RT.",
+     "start": 55.947,
+     "end": 56.233
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Malamnya toa bunyi lagi ting, pantunnya makin kencang sendiri.",
+   "start": 56.353,
+   "end": 59.916,
+   "duration": 3.563,
+   "words": [
+    {
+     "word": "Malamnya",
+     "start": 56.353,
+     "end": 56.889
+    },
+    {
+     "word": "toa",
+     "start": 56.889,
+     "end": 57.11
+    },
+    {
+     "word": "bunyi",
+     "start": 57.11,
+     "end": 57.488
+    },
+    {
+     "word": "lagi",
+     "start": 57.488,
+     "end": 57.866
+    },
+    {
+     "word": "ting,",
+     "start": 57.866,
+     "end": 58.087
+    },
+    {
+     "word": "pantunnya",
+     "start": 58.087,
+     "end": 58.623
+    },
+    {
+     "word": "makin",
+     "start": 58.623,
+     "end": 59.001
+    },
+    {
+     "word": "kencang",
+     "start": 59.001,
+     "end": 59.38
+    },
+    {
+     "word": "sendiri.",
+     "start": 59.38,
+     "end": 59.916
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Dan suara di toa itu mirip suara gue sendiri.",
+   "start": 60.036,
+   "end": 62.938,
+   "duration": 2.902,
+   "words": [
+    {
+     "word": "Dan",
+     "start": 60.036,
+     "end": 60.254
+    },
+    {
+     "word": "suara",
+     "start": 60.254,
+     "end": 60.629
+    },
+    {
+     "word": "di",
+     "start": 60.629,
+     "end": 60.847
+    },
+    {
+     "word": "toa",
+     "start": 60.847,
+     "end": 61.065
+    },
+    {
+     "word": "itu",
+     "start": 61.065,
+     "end": 61.44
+    },
+    {
+     "word": "mirip",
+     "start": 61.44,
+     "end": 61.814
+    },
+    {
+     "word": "suara",
+     "start": 61.814,
+     "end": 62.189
+    },
+    {
+     "word": "gue",
+     "start": 62.189,
+     "end": 62.407
+    },
+    {
+     "word": "sendiri.",
+     "start": 62.407,
+     "end": 62.938
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "sound": "police_whistle",
+   "at": 8.313
+  },
+  {
+   "sound": "car_horn",
+   "at": 13.663
+  },
+  {
+   "sound": "group_laugh",
+   "at": 28.045
+  },
+  {
+   "sound": "cat_meow",
+   "at": 37.148
+  },
+  {
+   "sound": "ting",
+   "at": 57.866
+  }
+ ]
+}
