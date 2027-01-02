@@ -1,0 +1,980 @@
+{
+ "title": "Ternyata Kacamata Ini Biangnya! 😱👓 (Bagian 3)",
+ "gapSeconds": 0.12,
+ "voiceDuration": 60.11,
+ "totalDuration": 62.929,
+ "wordCount": 158,
+ "wpmVoiceOnly": 157.7,
+ "wpmWithGaps": 152.8,
+ "sfx": [
+  {
+   "sound": "click",
+   "atWord": "klik",
+   "beat": 5,
+   "time": 16.402
+  },
+  {
+   "sound": "laugh_small",
+   "atWord": "haha",
+   "beat": 9,
+   "time": 30.799
+  },
+  {
+   "sound": "ding",
+   "atWord": "teriak",
+   "beat": 13,
+   "time": 44.868
+  },
+  {
+   "sound": "cat_meow",
+   "atWord": "meong",
+   "beat": 15,
+   "time": 52.065
+  }
+ ],
+ "beats": [
+  {
+   "index": 1,
+   "text": "Gue pegang wajah gue, beneran ada kacamata nempel sejak pagi.",
+   "start": 0.0,
+   "end": 3.597,
+   "duration": 3.597,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 0.0,
+     "end": 0.174
+    },
+    {
+     "word": "pegang",
+     "start": 0.174,
+     "end": 0.521
+    },
+    {
+     "word": "wajah",
+     "start": 0.521,
+     "end": 0.865
+    },
+    {
+     "word": "gue,",
+     "start": 0.865,
+     "end": 1.039
+    },
+    {
+     "word": "beneran",
+     "start": 1.039,
+     "end": 1.552
+    },
+    {
+     "word": "ada",
+     "start": 1.552,
+     "end": 1.887
+    },
+    {
+     "word": "kacamata",
+     "start": 1.887,
+     "end": 2.566
+    },
+    {
+     "word": "nempel",
+     "start": 2.566,
+     "end": 2.914
+    },
+    {
+     "word": "sejak",
+     "start": 2.914,
+     "end": 3.257
+    },
+    {
+     "word": "pagi.",
+     "start": 3.257,
+     "end": 3.597
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Gue kira itu kacamata hitam biasa, ternyata kacamata rontgen mainan.",
+   "start": 3.717,
+   "end": 7.571,
+   "duration": 3.855,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 3.717,
+     "end": 3.88
+    },
+    {
+     "word": "kira",
+     "start": 3.88,
+     "end": 4.198
+    },
+    {
+     "word": "itu",
+     "start": 4.198,
+     "end": 4.512
+    },
+    {
+     "word": "kacamata",
+     "start": 4.512,
+     "end": 5.149
+    },
+    {
+     "word": "hitam",
+     "start": 5.149,
+     "end": 5.471
+    },
+    {
+     "word": "biasa,",
+     "start": 5.471,
+     "end": 5.794
+    },
+    {
+     "word": "ternyata",
+     "start": 5.794,
+     "end": 6.279
+    },
+    {
+     "word": "kacamata",
+     "start": 6.279,
+     "end": 6.915
+    },
+    {
+     "word": "rontgen",
+     "start": 6.915,
+     "end": 7.245
+    },
+    {
+     "word": "mainan.",
+     "start": 7.245,
+     "end": 7.571
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Anak gang bilang mainan itu kemarin tertinggal di bangku warung.",
+   "start": 7.691,
+   "end": 11.126,
+   "duration": 3.435,
+   "words": [
+    {
+     "word": "Anak",
+     "start": 7.691,
+     "end": 8.029
+    },
+    {
+     "word": "gang",
+     "start": 8.029,
+     "end": 8.206
+    },
+    {
+     "word": "bilang",
+     "start": 8.206,
+     "end": 8.552
+    },
+    {
+     "word": "mainan",
+     "start": 8.552,
+     "end": 8.898
+    },
+    {
+     "word": "itu",
+     "start": 8.898,
+     "end": 9.232
+    },
+    {
+     "word": "kemarin",
+     "start": 9.232,
+     "end": 9.743
+    },
+    {
+     "word": "tertinggal",
+     "start": 9.743,
+     "end": 10.266
+    },
+    {
+     "word": "di",
+     "start": 10.266,
+     "end": 10.435
+    },
+    {
+     "word": "bangku",
+     "start": 10.435,
+     "end": 10.78
+    },
+    {
+     "word": "warung.",
+     "start": 10.78,
+     "end": 11.126
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Pagi tadi gue pakai asal saja, biar kelihatan keren dikit.",
+   "start": 11.246,
+   "end": 14.875,
+   "duration": 3.629,
+   "words": [
+    {
+     "word": "Pagi",
+     "start": 11.246,
+     "end": 11.606
+    },
+    {
+     "word": "tadi",
+     "start": 11.606,
+     "end": 11.966
+    },
+    {
+     "word": "gue",
+     "start": 11.966,
+     "end": 12.15
+    },
+    {
+     "word": "pakai",
+     "start": 12.15,
+     "end": 12.515
+    },
+    {
+     "word": "asal",
+     "start": 12.515,
+     "end": 12.874
+    },
+    {
+     "word": "saja,",
+     "start": 12.874,
+     "end": 13.234
+    },
+    {
+     "word": "biar",
+     "start": 13.234,
+     "end": 13.423
+    },
+    {
+     "word": "kelihatan",
+     "start": 13.423,
+     "end": 14.147
+    },
+    {
+     "word": "keren",
+     "start": 14.147,
+     "end": 14.511
+    },
+    {
+     "word": "dikit.",
+     "start": 14.511,
+     "end": 14.875
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Gue lepas kacamatanya klik, dinding kota langsung normal lagi.",
+   "start": 14.995,
+   "end": 18.366,
+   "duration": 3.371,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 14.995,
+     "end": 15.174
+    },
+    {
+     "word": "lepas",
+     "start": 15.174,
+     "end": 15.527
+    },
+    {
+     "word": "kacamatanya",
+     "start": 15.527,
+     "end": 16.402
+    },
+    {
+     "word": "klik,",
+     "start": 16.402,
+     "end": 16.585
+    },
+    {
+     "word": "dinding",
+     "start": 16.585,
+     "end": 16.946
+    },
+    {
+     "word": "kota",
+     "start": 16.946,
+     "end": 17.295
+    },
+    {
+     "word": "langsung",
+     "start": 17.295,
+     "end": 17.66
+    },
+    {
+     "word": "normal",
+     "start": 17.66,
+     "end": 18.017
+    },
+    {
+     "word": "lagi.",
+     "start": 18.017,
+     "end": 18.366
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Celengan Ibu Sari balik buram, koinnya tidak kelihatan lagi.",
+   "start": 18.486,
+   "end": 21.76,
+   "duration": 3.274,
+   "words": [
+    {
+     "word": "Celengan",
+     "start": 18.486,
+     "end": 18.957
+    },
+    {
+     "word": "Ibu",
+     "start": 18.957,
+     "end": 19.262
+    },
+    {
+     "word": "Sari",
+     "start": 19.262,
+     "end": 19.571
+    },
+    {
+     "word": "balik",
+     "start": 19.571,
+     "end": 19.884
+    },
+    {
+     "word": "buram,",
+     "start": 19.884,
+     "end": 20.197
+    },
+    {
+     "word": "koinnya",
+     "start": 20.197,
+     "end": 20.517
+    },
+    {
+     "word": "tidak",
+     "start": 20.517,
+     "end": 20.829
+    },
+    {
+     "word": "kelihatan",
+     "start": 20.829,
+     "end": 21.451
+    },
+    {
+     "word": "lagi.",
+     "start": 21.451,
+     "end": 21.76
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Lemari warung balik tertutup, kue rahasianya aman tersembunyi lagi.",
+   "start": 21.88,
+   "end": 25.799,
+   "duration": 3.919,
+   "words": [
+    {
+     "word": "Lemari",
+     "start": 21.88,
+     "end": 22.385
+    },
+    {
+     "word": "warung",
+     "start": 22.385,
+     "end": 22.73
+    },
+    {
+     "word": "balik",
+     "start": 22.73,
+     "end": 23.071
+    },
+    {
+     "word": "tertutup,",
+     "start": 23.071,
+     "end": 23.585
+    },
+    {
+     "word": "kue",
+     "start": 23.585,
+     "end": 23.757
+    },
+    {
+     "word": "rahasianya",
+     "start": 23.757,
+     "end": 24.439
+    },
+    {
+     "word": "aman",
+     "start": 24.439,
+     "end": 24.776
+    },
+    {
+     "word": "tersembunyi",
+     "start": 24.776,
+     "end": 25.462
+    },
+    {
+     "word": "lagi.",
+     "start": 25.462,
+     "end": 25.799
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Pak RT bernapas lega, gorengan cadangannya selamat dari mata gue.",
+   "start": 25.919,
+   "end": 29.838,
+   "duration": 3.919,
+   "words": [
+    {
+     "word": "Pak",
+     "start": 25.919,
+     "end": 26.099
+    },
+    {
+     "word": "RT",
+     "start": 26.099,
+     "end": 26.276
+    },
+    {
+     "word": "bernapas",
+     "start": 26.276,
+     "end": 26.813
+    },
+    {
+     "word": "lega,",
+     "start": 26.813,
+     "end": 27.165
+    },
+    {
+     "word": "gorengan",
+     "start": 27.165,
+     "end": 27.702
+    },
+    {
+     "word": "cadangannya",
+     "start": 27.702,
+     "end": 28.42
+    },
+    {
+     "word": "selamat",
+     "start": 28.42,
+     "end": 28.953
+    },
+    {
+     "word": "dari",
+     "start": 28.953,
+     "end": 29.305
+    },
+    {
+     "word": "mata",
+     "start": 29.305,
+     "end": 29.658
+    },
+    {
+     "word": "gue.",
+     "start": 29.658,
+     "end": 29.838
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Warga ketawa haha, detektif tembus pandang pensiun dalam sehari.",
+   "start": 29.958,
+   "end": 33.522,
+   "duration": 3.564,
+   "words": [
+    {
+     "word": "Warga",
+     "start": 29.958,
+     "end": 30.297
+    },
+    {
+     "word": "ketawa",
+     "start": 30.297,
+     "end": 30.799
+    },
+    {
+     "word": "haha,",
+     "start": 30.799,
+     "end": 31.134
+    },
+    {
+     "word": "detektif",
+     "start": 31.134,
+     "end": 31.645
+    },
+    {
+     "word": "tembus",
+     "start": 31.645,
+     "end": 31.988
+    },
+    {
+     "word": "pandang",
+     "start": 31.988,
+     "end": 32.334
+    },
+    {
+     "word": "pensiun",
+     "start": 32.334,
+     "end": 32.681
+    },
+    {
+     "word": "dalam",
+     "start": 32.681,
+     "end": 33.02
+    },
+    {
+     "word": "sehari.",
+     "start": 33.02,
+     "end": 33.522
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Satpam geleng-geleng, tasnya sekarang buram kayak tas biasa.",
+   "start": 33.642,
+   "end": 36.529,
+   "duration": 2.887,
+   "words": [
+    {
+     "word": "Satpam",
+     "start": 33.642,
+     "end": 33.965
+    },
+    {
+     "word": "geleng-geleng,",
+     "start": 33.965,
+     "end": 34.61
+    },
+    {
+     "word": "tasnya",
+     "start": 34.61,
+     "end": 34.932
+    },
+    {
+     "word": "sekarang",
+     "start": 34.932,
+     "end": 35.412
+    },
+    {
+     "word": "buram",
+     "start": 35.412,
+     "end": 35.731
+    },
+    {
+     "word": "kayak",
+     "start": 35.731,
+     "end": 36.049
+    },
+    {
+     "word": "tas",
+     "start": 36.049,
+     "end": 36.211
+    },
+    {
+     "word": "biasa.",
+     "start": 36.211,
+     "end": 36.529
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Gue balikin kacamata mainan itu, anak gang senyum lebar banget.",
+   "start": 36.649,
+   "end": 40.439,
+   "duration": 3.79,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 36.649,
+     "end": 36.832
+    },
+    {
+     "word": "balikin",
+     "start": 36.832,
+     "end": 37.372
+    },
+    {
+     "word": "kacamata",
+     "start": 37.372,
+     "end": 38.085
+    },
+    {
+     "word": "mainan",
+     "start": 38.085,
+     "end": 38.451
+    },
+    {
+     "word": "itu,",
+     "start": 38.451,
+     "end": 38.804
+    },
+    {
+     "word": "anak",
+     "start": 38.804,
+     "end": 39.16
+    },
+    {
+     "word": "gang",
+     "start": 39.16,
+     "end": 39.347
+    },
+    {
+     "word": "senyum",
+     "start": 39.347,
+     "end": 39.713
+    },
+    {
+     "word": "lebar",
+     "start": 39.713,
+     "end": 40.074
+    },
+    {
+     "word": "banget.",
+     "start": 40.074,
+     "end": 40.439
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Dia pakai kacamatanya, terus menatap kardus kucing di gang.",
+   "start": 40.559,
+   "end": 43.898,
+   "duration": 3.338,
+   "words": [
+    {
+     "word": "Dia",
+     "start": 40.559,
+     "end": 40.737
+    },
+    {
+     "word": "pakai",
+     "start": 40.737,
+     "end": 41.088
+    },
+    {
+     "word": "kacamatanya,",
+     "start": 41.088,
+     "end": 41.958
+    },
+    {
+     "word": "terus",
+     "start": 41.958,
+     "end": 42.309
+    },
+    {
+     "word": "menatap",
+     "start": 42.309,
+     "end": 42.833
+    },
+    {
+     "word": "kardus",
+     "start": 42.833,
+     "end": 43.188
+    },
+    {
+     "word": "kucing",
+     "start": 43.188,
+     "end": 43.543
+    },
+    {
+     "word": "di",
+     "start": 43.543,
+     "end": 43.716
+    },
+    {
+     "word": "gang.",
+     "start": 43.716,
+     "end": 43.898
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Tiba-tiba dia teriak, Kak, kucingnya masih kelihatan transparan!",
+   "start": 44.018,
+   "end": 47.453,
+   "duration": 3.435,
+   "words": [
+    {
+     "word": "Tiba-tiba",
+     "start": 44.018,
+     "end": 44.694
+    },
+    {
+     "word": "dia",
+     "start": 44.694,
+     "end": 44.868
+    },
+    {
+     "word": "teriak,",
+     "start": 44.868,
+     "end": 45.214
+    },
+    {
+     "word": "Kak,",
+     "start": 45.214,
+     "end": 45.387
+    },
+    {
+     "word": "kucingnya",
+     "start": 45.387,
+     "end": 45.907
+    },
+    {
+     "word": "masih",
+     "start": 45.907,
+     "end": 46.249
+    },
+    {
+     "word": "kelihatan",
+     "start": 46.249,
+     "end": 46.93
+    },
+    {
+     "word": "transparan!",
+     "start": 46.93,
+     "end": 47.453
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Anak gang naruh kacamata itu di kepala kucing, pas banget.",
+   "start": 47.573,
+   "end": 51.041,
+   "duration": 3.468,
+   "words": [
+    {
+     "word": "Anak",
+     "start": 47.573,
+     "end": 47.917
+    },
+    {
+     "word": "gang",
+     "start": 47.917,
+     "end": 48.097
+    },
+    {
+     "word": "naruh",
+     "start": 48.097,
+     "end": 48.445
+    },
+    {
+     "word": "kacamata",
+     "start": 48.445,
+     "end": 49.133
+    },
+    {
+     "word": "itu",
+     "start": 49.133,
+     "end": 49.473
+    },
+    {
+     "word": "di",
+     "start": 49.473,
+     "end": 49.645
+    },
+    {
+     "word": "kepala",
+     "start": 49.645,
+     "end": 50.161
+    },
+    {
+     "word": "kucing,",
+     "start": 50.161,
+     "end": 50.513
+    },
+    {
+     "word": "pas",
+     "start": 50.513,
+     "end": 50.689
+    },
+    {
+     "word": "banget.",
+     "start": 50.689,
+     "end": 51.041
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Kucing oranye meong sekali, gayanya kayak detektif gang baru.",
+   "start": 51.161,
+   "end": 54.79,
+   "duration": 3.629,
+   "words": [
+    {
+     "word": "Kucing",
+     "start": 51.161,
+     "end": 51.527
+    },
+    {
+     "word": "oranye",
+     "start": 51.527,
+     "end": 52.065
+    },
+    {
+     "word": "meong",
+     "start": 52.065,
+     "end": 52.257
+    },
+    {
+     "word": "sekali,",
+     "start": 52.257,
+     "end": 52.794
+    },
+    {
+     "word": "gayanya",
+     "start": 52.794,
+     "end": 53.335
+    },
+    {
+     "word": "kayak",
+     "start": 53.335,
+     "end": 53.698
+    },
+    {
+     "word": "detektif",
+     "start": 53.698,
+     "end": 54.244
+    },
+    {
+     "word": "gang",
+     "start": 54.244,
+     "end": 54.431
+    },
+    {
+     "word": "baru.",
+     "start": 54.431,
+     "end": 54.79
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Warga antre lagi, sekarang mintanya ke kucing, bukan gue.",
+   "start": 54.91,
+   "end": 58.054,
+   "duration": 3.145,
+   "words": [
+    {
+     "word": "Warga",
+     "start": 54.91,
+     "end": 55.258
+    },
+    {
+     "word": "antre",
+     "start": 55.258,
+     "end": 55.607
+    },
+    {
+     "word": "lagi,",
+     "start": 55.607,
+     "end": 55.952
+    },
+    {
+     "word": "sekarang",
+     "start": 55.952,
+     "end": 56.478
+    },
+    {
+     "word": "mintanya",
+     "start": 56.478,
+     "end": 57.003
+    },
+    {
+     "word": "ke",
+     "start": 57.003,
+     "end": 57.176
+    },
+    {
+     "word": "kucing,",
+     "start": 57.176,
+     "end": 57.529
+    },
+    {
+     "word": "bukan",
+     "start": 57.529,
+     "end": 57.878
+    },
+    {
+     "word": "gue.",
+     "start": 57.878,
+     "end": 58.054
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Gue pulang santai, kota normal, detektifnya sekarang berkaki empat.",
+   "start": 58.174,
+   "end": 62.029,
+   "duration": 3.855,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 58.174,
+     "end": 58.359
+    },
+    {
+     "word": "pulang",
+     "start": 58.359,
+     "end": 58.729
+    },
+    {
+     "word": "santai,",
+     "start": 58.729,
+     "end": 59.099
+    },
+    {
+     "word": "kota",
+     "start": 59.099,
+     "end": 59.461
+    },
+    {
+     "word": "normal,",
+     "start": 59.461,
+     "end": 59.831
+    },
+    {
+     "word": "detektifnya",
+     "start": 59.831,
+     "end": 60.566
+    },
+    {
+     "word": "sekarang",
+     "start": 60.566,
+     "end": 61.117
+    },
+    {
+     "word": "berkaki",
+     "start": 61.117,
+     "end": 61.663
+    },
+    {
+     "word": "empat.",
+     "start": 61.663,
+     "end": 62.029
+    }
+   ]
+  }
+ ]
+}
