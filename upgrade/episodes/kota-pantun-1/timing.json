@@ -1,0 +1,963 @@
+{
+ "title": "Semua Bicara Pantun! (Bagian 1) 😱🎤",
+ "gapSeconds": 0.12,
+ "voiceDuration": 60.045,
+ "totalDuration": 61.964,
+ "wordCount": 157,
+ "wpmVoiceOnly": 156.9,
+ "wpmWithGaps": 152.0,
+ "beats": [
+  {
+   "index": 1,
+   "text": "Pagi ini satu kota gue cuma bisa bicara pakai pantun.",
+   "start": 0.0,
+   "end": 3.563,
+   "duration": 3.563,
+   "words": [
+    {
+     "word": "Pagi",
+     "start": 0.0,
+     "end": 0.356
+    },
+    {
+     "word": "ini",
+     "start": 0.356,
+     "end": 0.713
+    },
+    {
+     "word": "satu",
+     "start": 0.713,
+     "end": 1.069
+    },
+    {
+     "word": "kota",
+     "start": 1.069,
+     "end": 1.425
+    },
+    {
+     "word": "gue",
+     "start": 1.425,
+     "end": 1.633
+    },
+    {
+     "word": "cuma",
+     "start": 1.633,
+     "end": 1.989
+    },
+    {
+     "word": "bisa",
+     "start": 1.989,
+     "end": 2.345
+    },
+    {
+     "word": "bicara",
+     "start": 2.345,
+     "end": 2.85
+    },
+    {
+     "word": "pakai",
+     "start": 2.85,
+     "end": 3.206
+    },
+    {
+     "word": "pantun.",
+     "start": 3.206,
+     "end": 3.563
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Gue bangun, sikat gigi, perut bunyi kriuk minta sarapan.",
+   "start": 3.683,
+   "end": 7.245,
+   "duration": 3.563,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 3.683,
+     "end": 3.925
+    },
+    {
+     "word": "bangun,",
+     "start": 3.925,
+     "end": 4.34
+    },
+    {
+     "word": "sikat",
+     "start": 4.34,
+     "end": 4.755
+    },
+    {
+     "word": "gigi,",
+     "start": 4.755,
+     "end": 5.17
+    },
+    {
+     "word": "perut",
+     "start": 5.17,
+     "end": 5.585
+    },
+    {
+     "word": "bunyi",
+     "start": 5.585,
+     "end": 6.0
+    },
+    {
+     "word": "kriuk",
+     "start": 6.0,
+     "end": 6.242
+    },
+    {
+     "word": "minta",
+     "start": 6.242,
+     "end": 6.657
+    },
+    {
+     "word": "sarapan.",
+     "start": 6.657,
+     "end": 7.245
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Di gang, ibu-ibu nyapa gue pakai pantun empat baris.",
+   "start": 7.365,
+   "end": 10.963,
+   "duration": 3.597,
+   "words": [
+    {
+     "word": "Di",
+     "start": 7.365,
+     "end": 7.622
+    },
+    {
+     "word": "gang,",
+     "start": 7.622,
+     "end": 7.879
+    },
+    {
+     "word": "ibu-ibu",
+     "start": 7.879,
+     "end": 8.503
+    },
+    {
+     "word": "nyapa",
+     "start": 8.503,
+     "end": 8.944
+    },
+    {
+     "word": "gue",
+     "start": 8.944,
+     "end": 9.201
+    },
+    {
+     "word": "pakai",
+     "start": 9.201,
+     "end": 9.641
+    },
+    {
+     "word": "pantun",
+     "start": 9.641,
+     "end": 10.082
+    },
+    {
+     "word": "empat",
+     "start": 10.082,
+     "end": 10.522
+    },
+    {
+     "word": "baris.",
+     "start": 10.522,
+     "end": 10.963
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Gue jawab normal, semua warga langsung menoleh kaget bareng.",
+   "start": 11.083,
+   "end": 14.541,
+   "duration": 3.458,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 11.083,
+     "end": 11.307
+    },
+    {
+     "word": "jawab",
+     "start": 11.307,
+     "end": 11.691
+    },
+    {
+     "word": "normal,",
+     "start": 11.691,
+     "end": 12.075
+    },
+    {
+     "word": "semua",
+     "start": 12.075,
+     "end": 12.46
+    },
+    {
+     "word": "warga",
+     "start": 12.46,
+     "end": 12.844
+    },
+    {
+     "word": "langsung",
+     "start": 12.844,
+     "end": 13.228
+    },
+    {
+     "word": "menoleh",
+     "start": 13.228,
+     "end": 13.773
+    },
+    {
+     "word": "kaget",
+     "start": 13.773,
+     "end": 14.157
+    },
+    {
+     "word": "bareng.",
+     "start": 14.157,
+     "end": 14.541
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Katanya yang nggak berima dianggap nggak sopan hari ini.",
+   "start": 14.661,
+   "end": 17.702,
+   "duration": 3.041,
+   "words": [
+    {
+     "word": "Katanya",
+     "start": 14.661,
+     "end": 15.163
+    },
+    {
+     "word": "yang",
+     "start": 15.163,
+     "end": 15.37
+    },
+    {
+     "word": "nggak",
+     "start": 15.37,
+     "end": 15.576
+    },
+    {
+     "word": "berima",
+     "start": 15.576,
+     "end": 16.078
+    },
+    {
+     "word": "dianggap",
+     "start": 16.078,
+     "end": 16.433
+    },
+    {
+     "word": "nggak",
+     "start": 16.433,
+     "end": 16.639
+    },
+    {
+     "word": "sopan",
+     "start": 16.639,
+     "end": 16.993
+    },
+    {
+     "word": "hari",
+     "start": 16.993,
+     "end": 17.348
+    },
+    {
+     "word": "ini.",
+     "start": 17.348,
+     "end": 17.702
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Gue lari ke warung Bu Lastri sebelum perut makin protes.",
+   "start": 17.822,
+   "end": 21.072,
+   "duration": 3.25,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 17.822,
+     "end": 18.029
+    },
+    {
+     "word": "lari",
+     "start": 18.029,
+     "end": 18.383
+    },
+    {
+     "word": "ke",
+     "start": 18.383,
+     "end": 18.59
+    },
+    {
+     "word": "warung",
+     "start": 18.59,
+     "end": 18.945
+    },
+    {
+     "word": "Bu",
+     "start": 18.945,
+     "end": 19.151
+    },
+    {
+     "word": "Lastri",
+     "start": 19.151,
+     "end": 19.506
+    },
+    {
+     "word": "sebelum",
+     "start": 19.506,
+     "end": 20.008
+    },
+    {
+     "word": "perut",
+     "start": 20.008,
+     "end": 20.363
+    },
+    {
+     "word": "makin",
+     "start": 20.363,
+     "end": 20.717
+    },
+    {
+     "word": "protes.",
+     "start": 20.717,
+     "end": 21.072
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Gue pesan nasi ayam, Bu Lastri jawabnya pantun juga.",
+   "start": 21.192,
+   "end": 24.72,
+   "duration": 3.528,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 21.192,
+     "end": 21.431
+    },
+    {
+     "word": "pesan",
+     "start": 21.431,
+     "end": 21.842
+    },
+    {
+     "word": "nasi",
+     "start": 21.842,
+     "end": 22.253
+    },
+    {
+     "word": "ayam,",
+     "start": 22.253,
+     "end": 22.664
+    },
+    {
+     "word": "Bu",
+     "start": 22.664,
+     "end": 22.904
+    },
+    {
+     "word": "Lastri",
+     "start": 22.904,
+     "end": 23.315
+    },
+    {
+     "word": "jawabnya",
+     "start": 23.315,
+     "end": 23.898
+    },
+    {
+     "word": "pantun",
+     "start": 23.898,
+     "end": 24.309
+    },
+    {
+     "word": "juga.",
+     "start": 24.309,
+     "end": 24.72
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Rimanya ayam ketemu bayam, piring gue isinya bayam.",
+   "start": 24.84,
+   "end": 28.298,
+   "duration": 3.458,
+   "words": [
+    {
+     "word": "Rimanya",
+     "start": 24.84,
+     "end": 25.394
+    },
+    {
+     "word": "ayam",
+     "start": 25.394,
+     "end": 25.786
+    },
+    {
+     "word": "ketemu",
+     "start": 25.786,
+     "end": 26.34
+    },
+    {
+     "word": "bayam,",
+     "start": 26.34,
+     "end": 26.732
+    },
+    {
+     "word": "piring",
+     "start": 26.732,
+     "end": 27.123
+    },
+    {
+     "word": "gue",
+     "start": 27.123,
+     "end": 27.352
+    },
+    {
+     "word": "isinya",
+     "start": 27.352,
+     "end": 27.906
+    },
+    {
+     "word": "bayam.",
+     "start": 27.906,
+     "end": 28.298
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Gue protes pelan, Bu Lastri malah nambah pantun baru.",
+   "start": 28.418,
+   "end": 31.841,
+   "duration": 3.424,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 28.418,
+     "end": 28.662
+    },
+    {
+     "word": "protes",
+     "start": 28.662,
+     "end": 29.082
+    },
+    {
+     "word": "pelan,",
+     "start": 29.082,
+     "end": 29.501
+    },
+    {
+     "word": "Bu",
+     "start": 29.501,
+     "end": 29.745
+    },
+    {
+     "word": "Lastri",
+     "start": 29.745,
+     "end": 30.165
+    },
+    {
+     "word": "malah",
+     "start": 30.165,
+     "end": 30.584
+    },
+    {
+     "word": "nambah",
+     "start": 30.584,
+     "end": 31.003
+    },
+    {
+     "word": "pantun",
+     "start": 31.003,
+     "end": 31.422
+    },
+    {
+     "word": "baru.",
+     "start": 31.422,
+     "end": 31.841
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Sekarang rimanya teh ketemu sate, gelas gue jadi sate.",
+   "start": 31.961,
+   "end": 35.628,
+   "duration": 3.667,
+   "words": [
+    {
+     "word": "Sekarang",
+     "start": 31.961,
+     "end": 32.513
+    },
+    {
+     "word": "rimanya",
+     "start": 32.513,
+     "end": 33.065
+    },
+    {
+     "word": "teh",
+     "start": 33.065,
+     "end": 33.292
+    },
+    {
+     "word": "ketemu",
+     "start": 33.292,
+     "end": 33.844
+    },
+    {
+     "word": "sate,",
+     "start": 33.844,
+     "end": 34.233
+    },
+    {
+     "word": "gelas",
+     "start": 34.233,
+     "end": 34.622
+    },
+    {
+     "word": "gue",
+     "start": 34.622,
+     "end": 34.85
+    },
+    {
+     "word": "jadi",
+     "start": 34.85,
+     "end": 35.239
+    },
+    {
+     "word": "sate.",
+     "start": 35.239,
+     "end": 35.628
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Gue coba ikut berima biar pesanan gue bener lagi.",
+   "start": 35.748,
+   "end": 38.859,
+   "duration": 3.111,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 35.748,
+     "end": 35.96
+    },
+    {
+     "word": "coba",
+     "start": 35.96,
+     "end": 36.322
+    },
+    {
+     "word": "ikut",
+     "start": 36.322,
+     "end": 36.685
+    },
+    {
+     "word": "berima",
+     "start": 36.685,
+     "end": 37.198
+    },
+    {
+     "word": "biar",
+     "start": 37.198,
+     "end": 37.409
+    },
+    {
+     "word": "pesanan",
+     "start": 37.409,
+     "end": 37.923
+    },
+    {
+     "word": "gue",
+     "start": 37.923,
+     "end": 38.134
+    },
+    {
+     "word": "bener",
+     "start": 38.134,
+     "end": 38.497
+    },
+    {
+     "word": "lagi.",
+     "start": 38.497,
+     "end": 38.859
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Pergi ke pasar membeli duku, gue berhenti, lupa lanjutannya.",
+   "start": 38.979,
+   "end": 42.82,
+   "duration": 3.841,
+   "words": [
+    {
+     "word": "Pergi",
+     "start": 38.979,
+     "end": 39.37
+    },
+    {
+     "word": "ke",
+     "start": 39.37,
+     "end": 39.597
+    },
+    {
+     "word": "pasar",
+     "start": 39.597,
+     "end": 39.988
+    },
+    {
+     "word": "membeli",
+     "start": 39.988,
+     "end": 40.541
+    },
+    {
+     "word": "duku,",
+     "start": 40.541,
+     "end": 40.932
+    },
+    {
+     "word": "gue",
+     "start": 40.932,
+     "end": 41.16
+    },
+    {
+     "word": "berhenti,",
+     "start": 41.16,
+     "end": 41.713
+    },
+    {
+     "word": "lupa",
+     "start": 41.713,
+     "end": 42.104
+    },
+    {
+     "word": "lanjutannya.",
+     "start": 42.104,
+     "end": 42.82
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Warga serentak nyambung pantun gue kayak paduan suara dadakan.",
+   "start": 42.94,
+   "end": 46.503,
+   "duration": 3.563,
+   "words": [
+    {
+     "word": "Warga",
+     "start": 42.94,
+     "end": 43.318
+    },
+    {
+     "word": "serentak",
+     "start": 43.318,
+     "end": 43.854
+    },
+    {
+     "word": "nyambung",
+     "start": 43.854,
+     "end": 44.232
+    },
+    {
+     "word": "pantun",
+     "start": 44.232,
+     "end": 44.611
+    },
+    {
+     "word": "gue",
+     "start": 44.611,
+     "end": 44.832
+    },
+    {
+     "word": "kayak",
+     "start": 44.832,
+     "end": 45.21
+    },
+    {
+     "word": "paduan",
+     "start": 45.21,
+     "end": 45.588
+    },
+    {
+     "word": "suara",
+     "start": 45.588,
+     "end": 45.967
+    },
+    {
+     "word": "dadakan.",
+     "start": 45.967,
+     "end": 46.503
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Hasilnya gue dapat duku, bukan nasi ayam yang gue mau.",
+   "start": 46.623,
+   "end": 50.046,
+   "duration": 3.424,
+   "words": [
+    {
+     "word": "Hasilnya",
+     "start": 46.623,
+     "end": 47.177
+    },
+    {
+     "word": "gue",
+     "start": 47.177,
+     "end": 47.405
+    },
+    {
+     "word": "dapat",
+     "start": 47.405,
+     "end": 47.796
+    },
+    {
+     "word": "duku,",
+     "start": 47.796,
+     "end": 48.188
+    },
+    {
+     "word": "bukan",
+     "start": 48.188,
+     "end": 48.579
+    },
+    {
+     "word": "nasi",
+     "start": 48.579,
+     "end": 48.97
+    },
+    {
+     "word": "ayam",
+     "start": 48.97,
+     "end": 49.361
+    },
+    {
+     "word": "yang",
+     "start": 49.361,
+     "end": 49.59
+    },
+    {
+     "word": "gue",
+     "start": 49.59,
+     "end": 49.818
+    },
+    {
+     "word": "mau.",
+     "start": 49.818,
+     "end": 50.046
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Gue makan duku di bangku warung, perut tetap bunyi kriuk.",
+   "start": 50.166,
+   "end": 53.764,
+   "duration": 3.597,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 50.166,
+     "end": 50.406
+    },
+    {
+     "word": "makan",
+     "start": 50.406,
+     "end": 50.817
+    },
+    {
+     "word": "duku",
+     "start": 50.817,
+     "end": 51.228
+    },
+    {
+     "word": "di",
+     "start": 51.228,
+     "end": 51.468
+    },
+    {
+     "word": "bangku",
+     "start": 51.468,
+     "end": 51.879
+    },
+    {
+     "word": "warung,",
+     "start": 51.879,
+     "end": 52.29
+    },
+    {
+     "word": "perut",
+     "start": 52.29,
+     "end": 52.701
+    },
+    {
+     "word": "tetap",
+     "start": 52.701,
+     "end": 53.113
+    },
+    {
+     "word": "bunyi",
+     "start": 53.113,
+     "end": 53.524
+    },
+    {
+     "word": "kriuk.",
+     "start": 53.524,
+     "end": 53.764
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Tiba-tiba toa gang bunyi ting, isinya pengumuman pantun juga.",
+   "start": 53.884,
+   "end": 57.69,
+   "duration": 3.806,
+   "words": [
+    {
+     "word": "Tiba-tiba",
+     "start": 53.884,
+     "end": 54.593
+    },
+    {
+     "word": "toa",
+     "start": 54.593,
+     "end": 54.819
+    },
+    {
+     "word": "gang",
+     "start": 54.819,
+     "end": 55.045
+    },
+    {
+     "word": "bunyi",
+     "start": 55.045,
+     "end": 55.432
+    },
+    {
+     "word": "ting,",
+     "start": 55.432,
+     "end": 55.658
+    },
+    {
+     "word": "isinya",
+     "start": 55.658,
+     "end": 56.206
+    },
+    {
+     "word": "pengumuman",
+     "start": 56.206,
+     "end": 56.916
+    },
+    {
+     "word": "pantun",
+     "start": 56.916,
+     "end": 57.303
+    },
+    {
+     "word": "juga.",
+     "start": 57.303,
+     "end": 57.69
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Pantun terakhirnya nyebut nama gue tiga kali berturut-turut tanpa berhenti.",
+   "start": 57.81,
+   "end": 61.964,
+   "duration": 4.154,
+   "words": [
+    {
+     "word": "Pantun",
+     "start": 57.81,
+     "end": 58.153
+    },
+    {
+     "word": "terakhirnya",
+     "start": 58.153,
+     "end": 58.784
+    },
+    {
+     "word": "nyebut",
+     "start": 58.784,
+     "end": 59.127
+    },
+    {
+     "word": "nama",
+     "start": 59.127,
+     "end": 59.471
+    },
+    {
+     "word": "gue",
+     "start": 59.471,
+     "end": 59.672
+    },
+    {
+     "word": "tiga",
+     "start": 59.672,
+     "end": 60.016
+    },
+    {
+     "word": "kali",
+     "start": 60.016,
+     "end": 60.359
+    },
+    {
+     "word": "berturut-turut",
+     "start": 60.359,
+     "end": 61.133
+    },
+    {
+     "word": "tanpa",
+     "start": 61.133,
+     "end": 61.477
+    },
+    {
+     "word": "berhenti.",
+     "start": 61.477,
+     "end": 61.964
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "sound": "bite_crunch",
+   "at": 6.0
+  },
+  {
+   "sound": "bite_crunch",
+   "at": 53.524
+  },
+  {
+   "sound": "ting",
+   "at": 55.432
+  }
+ ]
+}
