@@ -1,0 +1,142 @@
+{
+ "title": "Ternyata Papan Arahnya Diputar! 😱🪧 (Bagian 3)",
+ "beats": [
+  {
+   "text": "Pagi-pagi gue masih mengintai, papan arahnya bergerak pelan-pelan.",
+   "expr": "shocked",
+   "sfx": [],
+   "action": "crouch dari (-2.2, -8.2) ke (-2.2, -8.2), crowd=normal, ojek=rotate, seller=idle, kapur=5, papan=90deg"
+  },
+  {
+   "text": "Ternyata tangan dari balik tembok memutar papan diam-diam.",
+   "expr": "shocked",
+   "sfx": [],
+   "action": "point dari (-2.0, -8.0) ke (-2.0, -8.0), crowd=normal, ojek=rotate, seller=idle, kapur=5, papan=180deg"
+  },
+  {
+   "text": "Gue lompat keluar, bunyi whoosh, menangkap Bang Ojek pangkalan.",
+   "expr": "panic",
+   "sfx": [
+    {
+     "atWord": "whoosh",
+     "sound": "whoosh"
+    }
+   ],
+   "action": "jump dari (-1.2, -8.6) ke (0.6, -9.6), crowd=normal, ojek=caught, seller=idle, kapur=5, papan=180deg"
+  },
+  {
+   "text": "Bang Ojek senyum kaku, tangannya nempel di papan.",
+   "expr": "confused",
+   "sfx": [],
+   "action": "idle dari (0.6, -9.6) ke (0.6, -9.6), crowd=normal, ojek=caught, seller=idle, kapur=5, papan=180deg"
+  },
+  {
+   "text": "Katanya papan diputar biar warga capek, lalu naik ojeknya.",
+   "expr": "thinking",
+   "sfx": [],
+   "action": "point dari (0.8, -9.4) ke (0.8, -9.4), crowd=normal, ojek=sad, seller=idle, kapur=5, papan=180deg"
+  },
+  {
+   "text": "Tanda kapur di tembok juga dia, biar gangnya makin misterius.",
+   "expr": "suspicious",
+   "sfx": [],
+   "action": "chalk dari (-2.9, 0.5) ke (-2.9, 0.5), crowd=normal, ojek=sad, seller=idle, kapur=5, papan=180deg"
+  },
+  {
+   "text": "Masalahnya warga malah duduk di warung, tidak ada naik ojek.",
+   "expr": "normal",
+   "sfx": [],
+   "action": "walk dari (0.0, 5.0) ke (0.8, 7.5), crowd=sit, ojek=sad, seller=happy, kapur=5, papan=180deg"
+  },
+  {
+   "text": "Bang Ojek menunduk sedih, motornya bunyi tin pelan.",
+   "expr": "normal",
+   "sfx": [
+    {
+     "atWord": "tin",
+     "sound": "car_horn"
+    }
+   ],
+   "action": "idle dari (1.2, 7.0) ke (1.2, 7.0), crowd=sit, ojek=sad, seller=idle, kapur=5, papan=180deg"
+  },
+  {
+   "text": "Gue putar papan arahnya ke jalan keluar sebenarnya.",
+   "expr": "happy",
+   "sfx": [],
+   "action": "turnsign dari (1.6, -9.8) ke (1.6, -9.8), crowd=sit, ojek=sad, seller=idle, kapur=5, papan=0deg"
+  },
+  {
+   "text": "Warga langsung berdiri, jalan lurus, benar-benar keluar gang.",
+   "expr": "happy",
+   "sfx": [],
+   "action": "walk dari (0.4, -2.0) ke (0.2, -8.0), crowd=exit, ojek=sad, seller=wave, kapur=5, papan=0deg"
+  },
+  {
+   "text": "Ibu-ibu melambai, satpam niup peluit prit, sambil tersenyum.",
+   "expr": "happy",
+   "sfx": [
+    {
+     "atWord": "prit",
+     "sound": "police_whistle"
+    }
+   ],
+   "action": "idle dari (0.2, -8.0) ke (0.2, -8.0), crowd=exit, ojek=sad, seller=wave, kapur=5, papan=0deg"
+  },
+  {
+   "text": "Gangnya mendadak sepi, Bang Ojek belum dapat penumpang.",
+   "expr": "confused",
+   "sfx": [],
+   "action": "idle dari (0.6, -6.0) ke (0.6, -6.0), crowd=exit, ojek=sad, seller=idle, kapur=5, papan=0deg"
+  },
+  {
+   "text": "Gue naik ojeknya sebagai penumpang pertama, biar tidak sedih.",
+   "expr": "happy",
+   "sfx": [],
+   "action": "ride dari (2.55, -4.0) ke (2.55, -10.0), crowd=exit, ojek=ride, seller=wave, kapur=5, papan=0deg"
+  },
+  {
+   "text": "Motor jalan lurus mengikuti papan, gue pegangan erat di belakang.",
+   "expr": "panic",
+   "sfx": [],
+   "action": "ride dari (2.55, -10.0) ke (2.55, -16.0), crowd=exit, ojek=ride, seller=idle, kapur=5, papan=0deg"
+  },
+  {
+   "text": "Tiba-tiba bau gorengan datang lagi, warung muncul di depan kami.",
+   "expr": "shocked",
+   "sfx": [],
+   "action": "ride dari (2.55, 13.0) ke (2.55, 8.5), crowd=normal, ojek=ride, seller=happy, kapur=5, papan=0deg"
+  },
+  {
+   "text": "Ternyata Bang Ojek hafal jalan muter, tangannya belok otomatis.",
+   "expr": "confused",
+   "sfx": [],
+   "action": "idle dari (1.4, 7.6) ke (1.4, 7.6), crowd=normal, ojek=parked, seller=laugh, kapur=6, papan=0deg"
+  },
+  {
+   "text": "Ibu warung ketawa haha, gorengan bunyi kriuk bareng-bareng.",
+   "expr": "happy",
+   "sfx": [
+    {
+     "atWord": "haha",
+     "sound": "laugh_small"
+    },
+    {
+     "atWord": "kriuk",
+     "sound": "bite_crunch"
+    }
+   ],
+   "action": "eat dari (1.8, 6.2) ke (1.8, 6.2), crowd=sit, ojek=sit, seller=laugh, kapur=6, papan=0deg"
+  },
+  {
+   "text": "Gangnya sudah lurus, kami ketawa hahaha, yang muter cuma kami berdua.",
+   "expr": "laughing",
+   "sfx": [
+    {
+     "atWord": "hahaha",
+     "sound": "group_laugh"
+    }
+   ],
+   "action": "laugh dari (0.6, 8.6) ke (0.6, 8.6), crowd=sit, ojek=sit, seller=laugh, kapur=6, papan=0deg"
+  }
+ ]
+}
