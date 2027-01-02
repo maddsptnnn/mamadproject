@@ -1,0 +1,150 @@
+{
+ "title": "Tanah Kota Jadi Trampolin! 😱🦘 (Bagian 1)",
+ "beats": [
+  {
+   "text": "Pagi ini tanah gang gue berubah jadi trampolin raksasa.",
+   "expr": "shocked",
+   "sfx": [
+    {
+     "atWord": "trampolin",
+     "sound": "boing"
+    }
+   ]
+  },
+  {
+   "text": "Gue melangkah sekali, badan langsung mantul setinggi pagar.",
+   "expr": "shocked",
+   "sfx": [
+    {
+     "atWord": "mantul",
+     "sound": "boing"
+    }
+   ]
+  },
+  {
+   "text": "Ibu warung memantul sambil bawa nampan, gelasnya bunyi ting ting.",
+   "expr": "confused",
+   "sfx": [
+    {
+     "atWord": "ting",
+     "sound": "glass_ting"
+    }
+   ]
+  },
+  {
+   "text": "Warga keluar rumah, semua jalan sambil loncat-loncat tidak terkendali.",
+   "expr": "panic",
+   "sfx": []
+  },
+  {
+   "text": "Anak kecil ketawa haha, dia kira ini taman bermain gratis.",
+   "expr": "happy",
+   "sfx": [
+    {
+     "atWord": "haha",
+     "sound": "laugh_small"
+    }
+   ]
+  },
+  {
+   "text": "Satpam datang mau meniup peluit, badannya mantul masuk pos.",
+   "expr": "shocked",
+   "sfx": [
+    {
+     "atWord": "peluit",
+     "sound": "whistle"
+    }
+   ]
+  },
+  {
+   "text": "Dia keluar lagi pelan-pelan, eh mantul lagi ke dalam pos.",
+   "expr": "confused",
+   "sfx": [
+    {
+     "atWord": "mantul",
+     "sound": "boing"
+    }
+   ]
+  },
+  {
+   "text": "Motor lewat, rodanya mantul-mantul, klaksonnya bunyi tut tut sendiri.",
+   "expr": "confused",
+   "sfx": [
+    {
+     "atWord": "klaksonnya",
+     "sound": "horn_tut"
+    }
+   ]
+  },
+  {
+   "text": "Gerobak bakso ikut memantul, mangkok di dalamnya bunyi klotak klotak.",
+   "expr": "panic",
+   "sfx": [
+    {
+     "atWord": "klotak",
+     "sound": "clatter"
+    }
+   ]
+  },
+  {
+   "text": "Gue mau beli nasi, uang kembalian gue mantul hilang entah kemana.",
+   "expr": "panic",
+   "sfx": []
+  },
+  {
+   "text": "Ibu warung menangkap koin itu sambil memantul di udara.",
+   "expr": "thinking",
+   "sfx": [
+    {
+     "atWord": "koin",
+     "sound": "coin_ting"
+    }
+   ]
+  },
+  {
+   "text": "Kucing gang melompat sekali, meong kaget, mendarat di atas gerobak.",
+   "expr": "shocked",
+   "sfx": [
+    {
+     "atWord": "meong",
+     "sound": "cat_meow"
+    }
+   ]
+  },
+  {
+   "text": "Semua orang pegangan pagar, tapi pagarnya ikut bergetar boing.",
+   "expr": "panic",
+   "sfx": [
+    {
+     "atWord": "boing",
+     "sound": "boing"
+    }
+   ]
+  },
+  {
+   "text": "Gue coba jalan jinjit, tetap saja mantul makin tinggi.",
+   "expr": "thinking",
+   "sfx": []
+  },
+  {
+   "text": "Tiba-tiba tanah di tengah gang bunyi desis panjang, psssh.",
+   "expr": "shocked",
+   "sfx": [
+    {
+     "atWord": "desis",
+     "sound": "hiss"
+    }
+   ]
+  },
+  {
+   "text": "Pavingnya naik turun sendiri, kayak ada yang napas di bawahnya.",
+   "expr": "confused",
+   "sfx": []
+  },
+  {
+   "text": "Gue bisik pelan, ini tanahnya hidup atau ada yang disembunyikan?",
+   "expr": "shocked",
+   "sfx": []
+  }
+ ]
+}
