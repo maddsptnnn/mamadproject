@@ -1,0 +1,120 @@
+{
+ "title": "Gue Hampir Bersin, Satu Gang Panik! 😱🤧 (Bagian 2)",
+ "beats": [
+  {
+   "text": "Dengkuran dari balai warga makin keras, grook grook grook.",
+   "expr": "shocked",
+   "sfx": [
+    {
+     "atWord": "Dengkuran",
+     "sound": "snore_big"
+    }
+   ]
+  },
+  {
+   "text": "Warga antre di tengah gang, semuanya berbisik kayak antre rahasia.",
+   "expr": "confused",
+   "sfx": []
+  },
+  {
+   "text": "Ibu-ibu tukar kabar pakai kertas, tulisannya huruf kapital semua.",
+   "expr": "normal",
+   "sfx": []
+  },
+  {
+   "text": "Satpam tiup peluit, bunyinya cuma psst, warga tetap jalan santai.",
+   "expr": "confused",
+   "sfx": [
+    {
+     "atWord": "peluit",
+     "sound": "whistle_psst"
+    }
+   ]
+  },
+  {
+   "text": "Dia tiup lebih keras, peluitnya tetap sopan, psst psst.",
+   "expr": "thinking",
+   "sfx": [
+    {
+     "atWord": "psst",
+     "sound": "whistle_psst"
+    }
+   ]
+  },
+  {
+   "text": "Lomba tujuh belasan versi bisik dimulai juga di tengah gang.",
+   "expr": "happy",
+   "sfx": []
+  },
+  {
+   "text": "Lomba makan kerupuk tanpa bunyi kriuk, semua mengunyah super pelan.",
+   "expr": "confused",
+   "sfx": [
+    {
+     "atWord": "kriuk",
+     "sound": "bite_crunch"
+    }
+   ]
+  },
+  {
+   "text": "Balap karung pakai langkah jinjit, penonton tepuk tangan tanpa suara.",
+   "expr": "happy",
+   "sfx": []
+  },
+  {
+   "text": "Tarik tambang dimenangkan tim yang bisiknya paling kompak sedunia.",
+   "expr": "normal",
+   "sfx": []
+  },
+  {
+   "text": "Gue jadi wasit, mau teriak mulai, malah bisik mulai.",
+   "expr": "panic",
+   "sfx": []
+  },
+  {
+   "text": "Hidung gue tiba-tiba gatal banget, bersin gue mau keluar.",
+   "expr": "panic",
+   "sfx": []
+  },
+  {
+   "text": "Satu gang langsung menahan napas, semua mata menatap gue.",
+   "expr": "panic",
+   "sfx": []
+  },
+  {
+   "text": "Ibu warung sodorkan tisu pakai gerakan super pelan sekali.",
+   "expr": "thinking",
+   "sfx": []
+  },
+  {
+   "text": "Gue tahan, tahan, tahan, akhirnya bersinnya mundur lagi sendiri.",
+   "expr": "confused",
+   "sfx": []
+  },
+  {
+   "text": "Warga lemas bareng, ada yang langsung duduk di trotoar.",
+   "expr": "normal",
+   "sfx": []
+  },
+  {
+   "text": "Dengkuran balai bunyi lagi, grook, lebih dekat dari sebelumnya.",
+   "expr": "shocked",
+   "sfx": [
+    {
+     "atWord": "Dengkuran",
+     "sound": "snore_big"
+    }
+   ]
+  },
+  {
+   "text": "Pintu balai ikut bergetar, gue bisik, kita masuk sekarang.",
+   "expr": "shocked",
+   "sfx": [
+    {
+     "atWord": "bergetar",
+     "sound": "glass_rattle"
+    }
+   ]
+  }
+ ]
+}
