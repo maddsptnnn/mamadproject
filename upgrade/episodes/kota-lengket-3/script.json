@@ -1,0 +1,148 @@
+{
+ "title": "Ternyata Truk Sirup yang Bocor! 😱🍯 (Bagian 3)",
+ "beats": [
+  {
+   "text": "Sopir truk bangun kaget, dia tidur di kursi depan semalaman.",
+   "expr": "confused",
+   "sfx": [],
+   "action": "idle dari (0.4, -11) ke (0.4, -11), crowd=stuck, ojek=sad, seller=idle, goo=1, truck=1, spray=0"
+  },
+  {
+   "text": "Katanya truk ini bawa sirup gula merah buat pabrik permen.",
+   "expr": "thinking",
+   "sfx": [],
+   "action": "point dari (0.4, -11) ke (0.4, -11), crowd=stuck, ojek=sad, seller=idle, goo=1, truck=1, spray=0"
+  },
+  {
+   "text": "Katupnya bocor dari semalam, sirupnya mengalir ke seluruh gang.",
+   "expr": "shocked",
+   "sfx": [],
+   "action": "idle dari (0.4, -11) ke (0.4, -11), crowd=stuck, ojek=sad, seller=idle, goo=1, truck=1, spray=0"
+  },
+  {
+   "text": "Kena matahari pagi, sirupnya mengering dan jadi lengket begini.",
+   "expr": "confused",
+   "sfx": [],
+   "action": "shake dari (0.4, -11) ke (0.4, -11), crowd=stuck, ojek=sad, seller=stuck, goo=1, truck=1, spray=0"
+  },
+  {
+   "text": "Jadi kota ini bukan kena kutukan, cuma kena sirup bocor.",
+   "expr": "normal",
+   "sfx": [],
+   "action": "idle dari (0.4, -10) ke (0.4, -10), crowd=stuck, ojek=sad, seller=idle, goo=1, truck=1, spray=0"
+  },
+  {
+   "text": "Sopirnya minta maaf, dia langsung menutup katupnya.",
+   "expr": "normal",
+   "sfx": [],
+   "action": "point dari (0.4, -10) ke (0.4, -10), crowd=stuck, ojek=sad, seller=idle, goo=1, truck=1, spray=0"
+  },
+  {
+   "text": "Terus warga bikin rantai ember, air disiram bunyi byur bergantian.",
+   "expr": "happy",
+   "sfx": [
+    {
+     "atWord": "byur",
+     "sound": "rain_patter"
+    }
+   ],
+   "action": "chain dari (0.0, -6) ke (0.0, -6), crowd=chain, ojek=sad, seller=wave, goo=1, truck=1, spray=1"
+  },
+  {
+   "text": "Sirupnya larut kena air, jalanan mulai bersih.",
+   "expr": "happy",
+   "sfx": [],
+   "action": "walk dari (0.0, -6) ke (0.0, -2), crowd=normal, ojek=parked, seller=wave, goo=0.5, truck=1, spray=1"
+  },
+  {
+   "text": "Tangan warga lepas satu-satu, bunyinya plok plok di mana-mana.",
+   "expr": "happy",
+   "sfx": [
+    {
+     "atWord": "plok",
+     "sound": "pop"
+    }
+   ],
+   "action": "shake dari (0.0, -2) ke (0.0, -2), crowd=normal, ojek=parked, seller=happy, goo=0.5, truck=0, spray=0"
+  },
+  {
+   "text": "Ibu warung lepas dari toples, kerupuknya bunyi krek senang.",
+   "expr": "happy",
+   "sfx": [
+    {
+     "atWord": "krek",
+     "sound": "bite_crunch"
+    }
+   ],
+   "action": "walk dari (0.0, -2) ke (0.6, 3), crowd=normal, ojek=parked, seller=happy, goo=0.3, truck=0, spray=0"
+  },
+  {
+   "text": "Abang ojek bisa jalan, dia bunyikan klakson tin.",
+   "expr": "happy",
+   "sfx": [
+    {
+     "atWord": "tin",
+     "sound": "car_horn"
+    }
+   ],
+   "action": "point dari (0.6, 3) ke (0.6, 3), crowd=normal, ojek=parked, seller=happy, goo=0.3, truck=0, spray=0"
+  },
+  {
+   "text": "Kucing oranye lepas, dia meong, terus lari ke gerobak bakso. ke gerobak bakso.",
+   "expr": "happy",
+   "sfx": [
+    {
+     "atWord": "meong",
+     "sound": "cat_meow"
+    }
+   ],
+   "action": "walk dari (0.6, 3) ke (0.2, 6), crowd=normal, ojek=parked, seller=wave, goo=0.2, truck=0, spray=0"
+  },
+  {
+   "text": "Semua warga bebas, gang ini bersih kayak semula.",
+   "expr": "happy",
+   "sfx": [],
+   "action": "walk dari (0.2, 6) ke (0.6, 5.3), crowd=normal, ojek=parked, seller=wave, goo=0.1, truck=0, spray=0"
+  },
+  {
+   "text": "Gue duduk di kursi warung, napas gue lega.",
+   "expr": "normal",
+   "sfx": [],
+   "action": "sitstuck dari (3.55, 5.3) ke (3.55, 5.3), crowd=normal, ojek=parked, seller=happy, goo=0, truck=0, spray=0"
+  },
+  {
+   "text": "Ibu warung kasih gorengan, gue makan bunyi krek.",
+   "expr": "happy",
+   "sfx": [
+    {
+     "atWord": "krek",
+     "sound": "bite_crunch"
+    }
+   ],
+   "action": "eat dari (3.55, 5.3) ke (3.55, 5.3), crowd=normal, ojek=parked, seller=happy, goo=0, truck=0, spray=0"
+  },
+  {
+   "text": "Terus gue mau berdiri pulang, kursi warungnya ikut terangkat nempel.",
+   "expr": "shocked",
+   "sfx": [],
+   "action": "sitstuck dari (3.55, 5.3) ke (3.55, 5.3), crowd=normal, ojek=parked, seller=laugh, goo=0, truck=0, spray=0"
+  },
+  {
+   "text": "Ibu warung ketawa haha, katanya gue langganan tetap sini.",
+   "expr": "confused",
+   "sfx": [
+    {
+     "atWord": "haha",
+     "sound": "laugh_small"
+    }
+   ],
+   "action": "sitstuck dari (3.55, 5.3) ke (3.55, 5.3), crowd=normal, ojek=parked, seller=laugh, goo=0, truck=0, spray=0"
+  },
+  {
+   "text": "Kota ini sudah bebas lengket, kecuali gue di kursi ini.",
+   "expr": "laughing",
+   "sfx": [],
+   "action": "laugh dari (3.55, 5.3) ke (3.55, 5.3), crowd=normal, ojek=parked, seller=laugh, goo=0, truck=0, spray=0"
+  }
+ ]
+}
