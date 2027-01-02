@@ -1,0 +1,110 @@
+{
+ "title": "Ternyata Lampu Festival Ini Biangnya! 😱🌈 (Bagian 3)",
+ "beats": [
+  {
+   "text": "Gue dekati lampu sorotnya, bunyi dengung dari semalam belum berhenti.",
+   "expr": "confused",
+   "sfx": [
+    {
+     "atWord": "dengung",
+     "sound": "hum"
+    }
+   ]
+  },
+  {
+   "text": "Tukang dekor datang, dia pasang lampu itu semalaman sendirian.",
+   "expr": "thinking",
+   "sfx": []
+  },
+  {
+   "text": "Katanya buat panggung festival, biar gang kelihatan meriah banget.",
+   "expr": "normal",
+   "sfx": []
+  },
+  {
+   "text": "Lampu itu menghadap kaca menara air, pantulannya menyebar kemana-mana.",
+   "expr": "shocked",
+   "sfx": []
+  },
+  {
+   "text": "Filter warnanya berputar, merah kuning hijau menimpa seluruh gang.",
+   "expr": "confused",
+   "sfx": []
+  },
+  {
+   "text": "Jadi bukan kota yang berubah, cuma cahaya menipu mata kita.",
+   "expr": "thinking",
+   "sfx": []
+  },
+  {
+   "text": "Pak RT angguk-angguk, celananya masih pink, dia pasrah saja.",
+   "expr": "confused",
+   "sfx": []
+  },
+  {
+   "text": "Gue cabut kabelnya, bunyi klik, semua warna langsung normal.",
+   "expr": "shocked",
+   "sfx": [
+    {
+     "atWord": "klik",
+     "sound": "click"
+    }
+   ]
+  },
+  {
+   "text": "Langit balik biru, daun balik hijau, aspal balik abu-abu.",
+   "expr": "happy",
+   "sfx": []
+  },
+  {
+   "text": "Warga bersorak hore, Ibu warung hitung sisa nasi pelangi.",
+   "expr": "happy",
+   "sfx": [
+    {
+     "atWord": "hore",
+     "sound": "cheer"
+    }
+   ]
+  },
+  {
+   "text": "Nasi pinknya balik putih, antrean langsung bubar pelan-pelan.",
+   "expr": "normal",
+   "sfx": []
+  },
+  {
+   "text": "Motor Pak RT balik merah, dia elus motornya kayak kucing.",
+   "expr": "happy",
+   "sfx": []
+  },
+  {
+   "text": "Kucing ungu lewat lagi, warnanya tetap ungu tidak berubah.",
+   "expr": "shocked",
+   "sfx": []
+  },
+  {
+   "text": "Dia meong sekali, duduk di aspal, bangga banget tampilannya.",
+   "expr": "confused",
+   "sfx": [
+    {
+     "atWord": "meong",
+     "sound": "cat_meow"
+    }
+   ]
+  },
+  {
+   "text": "Gue lihat hoodie gue, tetap oranye, cuma gue yang konsisten.",
+   "expr": "thinking",
+   "sfx": []
+  },
+  {
+   "text": "Gue diam sebentar, mungkin mata gue saja yang capek.",
+   "expr": "normal",
+   "sfx": []
+  },
+  {
+   "text": "Malamnya festival jalan, kucing ungu jadi bintang panggung dadakan.",
+   "expr": "happy",
+   "sfx": []
+  }
+ ]
+}
