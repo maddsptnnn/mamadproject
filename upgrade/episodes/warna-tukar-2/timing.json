@@ -1,0 +1,980 @@
+{
+ "title": "Warga Jualan Nasi Pelangi! 😱🌈 (Bagian 2)",
+ "gapSeconds": 0.12,
+ "voiceDuration": 57.916,
+ "totalDuration": 60.436,
+ "wordCount": 158,
+ "wpmVoiceOnly": 163.7,
+ "wpmWithGaps": 156.9,
+ "sfx": [
+  {
+   "sound": "camera_click",
+   "atWord": "klik",
+   "beat": 1,
+   "time": 1.928
+  },
+  {
+   "sound": "car_horn",
+   "atWord": "tin",
+   "beat": 7,
+   "time": 23.237
+  },
+  {
+   "sound": "police_whistle",
+   "atWord": "prit",
+   "beat": 8,
+   "time": 25.884
+  },
+  {
+   "sound": "laugh_small",
+   "atWord": "haha",
+   "beat": 10,
+   "time": 32.646
+  }
+ ],
+ "beats": [
+  {
+   "index": 1,
+   "text": "Besoknya warga malah foto-foto, bunyi klik di mana-mana.",
+   "start": 0.0,
+   "end": 2.822,
+   "duration": 2.822,
+   "words": [
+    {
+     "word": "Besoknya",
+     "start": 0.0,
+     "end": 0.475
+    },
+    {
+     "word": "warga",
+     "start": 0.475,
+     "end": 0.754
+    },
+    {
+     "word": "malah",
+     "start": 0.754,
+     "end": 1.034
+    },
+    {
+     "word": "foto-foto,",
+     "start": 1.034,
+     "end": 1.649
+    },
+    {
+     "word": "bunyi",
+     "start": 1.649,
+     "end": 1.928
+    },
+    {
+     "word": "klik",
+     "start": 1.928,
+     "end": 2.068
+    },
+    {
+     "word": "di",
+     "start": 2.068,
+     "end": 2.208
+    },
+    {
+     "word": "mana-mana.",
+     "start": 2.208,
+     "end": 2.822
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Ibu warung jualan nasi pelangi, antreannya panjang sampai gang sebelah.",
+   "start": 2.942,
+   "end": 6.668,
+   "duration": 3.726,
+   "words": [
+    {
+     "word": "Ibu",
+     "start": 2.942,
+     "end": 3.275
+    },
+    {
+     "word": "warung",
+     "start": 3.275,
+     "end": 3.608
+    },
+    {
+     "word": "jualan",
+     "start": 3.608,
+     "end": 3.94
+    },
+    {
+     "word": "nasi",
+     "start": 3.94,
+     "end": 4.273
+    },
+    {
+     "word": "pelangi,",
+     "start": 4.273,
+     "end": 4.772
+    },
+    {
+     "word": "antreannya",
+     "start": 4.772,
+     "end": 5.337
+    },
+    {
+     "word": "panjang",
+     "start": 5.337,
+     "end": 5.67
+    },
+    {
+     "word": "sampai",
+     "start": 5.67,
+     "end": 6.003
+    },
+    {
+     "word": "gang",
+     "start": 6.003,
+     "end": 6.169
+    },
+    {
+     "word": "sebelah.",
+     "start": 6.169,
+     "end": 6.668
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Satu piring pink biru kuning, harganya naik dua kali lipat.",
+   "start": 6.788,
+   "end": 10.159,
+   "duration": 3.371,
+   "words": [
+    {
+     "word": "Satu",
+     "start": 6.788,
+     "end": 7.154
+    },
+    {
+     "word": "piring",
+     "start": 7.154,
+     "end": 7.521
+    },
+    {
+     "word": "pink",
+     "start": 7.521,
+     "end": 7.704
+    },
+    {
+     "word": "biru",
+     "start": 7.704,
+     "end": 8.07
+    },
+    {
+     "word": "kuning,",
+     "start": 8.07,
+     "end": 8.437
+    },
+    {
+     "word": "harganya",
+     "start": 8.437,
+     "end": 9.06
+    },
+    {
+     "word": "naik",
+     "start": 9.06,
+     "end": 9.243
+    },
+    {
+     "word": "dua",
+     "start": 9.243,
+     "end": 9.426
+    },
+    {
+     "word": "kali",
+     "start": 9.426,
+     "end": 9.792
+    },
+    {
+     "word": "lipat.",
+     "start": 9.792,
+     "end": 10.159
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Gue beli satu, rasanya nasi biasa, cuma tampilannya konser.",
+   "start": 10.279,
+   "end": 14.069,
+   "duration": 3.79,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 10.279,
+     "end": 10.464
+    },
+    {
+     "word": "beli",
+     "start": 10.464,
+     "end": 10.836
+    },
+    {
+     "word": "satu,",
+     "start": 10.836,
+     "end": 11.208
+    },
+    {
+     "word": "rasanya",
+     "start": 11.208,
+     "end": 11.765
+    },
+    {
+     "word": "nasi",
+     "start": 11.765,
+     "end": 12.137
+    },
+    {
+     "word": "biasa,",
+     "start": 12.137,
+     "end": 12.508
+    },
+    {
+     "word": "cuma",
+     "start": 12.508,
+     "end": 12.88
+    },
+    {
+     "word": "tampilannya",
+     "start": 12.88,
+     "end": 13.697
+    },
+    {
+     "word": "konser.",
+     "start": 13.697,
+     "end": 14.069
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Anak-anak jualan balon warna, gang gue kayak pasar malam.",
+   "start": 14.189,
+   "end": 17.495,
+   "duration": 3.306,
+   "words": [
+    {
+     "word": "Anak-anak",
+     "start": 14.189,
+     "end": 14.979
+    },
+    {
+     "word": "jualan",
+     "start": 14.979,
+     "end": 15.339
+    },
+    {
+     "word": "balon",
+     "start": 15.339,
+     "end": 15.698
+    },
+    {
+     "word": "warna,",
+     "start": 15.698,
+     "end": 16.058
+    },
+    {
+     "word": "gang",
+     "start": 16.058,
+     "end": 16.237
+    },
+    {
+     "word": "gue",
+     "start": 16.237,
+     "end": 16.417
+    },
+    {
+     "word": "kayak",
+     "start": 16.417,
+     "end": 16.776
+    },
+    {
+     "word": "pasar",
+     "start": 16.776,
+     "end": 17.136
+    },
+    {
+     "word": "malam.",
+     "start": 17.136,
+     "end": 17.495
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Rambu lalu lintas tertukar, lampu merah berubah hijau terang.",
+   "start": 17.615,
+   "end": 21.179,
+   "duration": 3.564,
+   "words": [
+    {
+     "word": "Rambu",
+     "start": 17.615,
+     "end": 17.964
+    },
+    {
+     "word": "lalu",
+     "start": 17.964,
+     "end": 18.314
+    },
+    {
+     "word": "lintas",
+     "start": 18.314,
+     "end": 18.663
+    },
+    {
+     "word": "tertukar,",
+     "start": 18.663,
+     "end": 19.257
+    },
+    {
+     "word": "lampu",
+     "start": 19.257,
+     "end": 19.607
+    },
+    {
+     "word": "merah",
+     "start": 19.607,
+     "end": 19.956
+    },
+    {
+     "word": "berubah",
+     "start": 19.956,
+     "end": 20.48
+    },
+    {
+     "word": "hijau",
+     "start": 20.48,
+     "end": 20.83
+    },
+    {
+     "word": "terang.",
+     "start": 20.83,
+     "end": 21.179
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Motor pada jalan bareng, klakson tin tin bunyinya ramai.",
+   "start": 21.299,
+   "end": 24.67,
+   "duration": 3.371,
+   "words": [
+    {
+     "word": "Motor",
+     "start": 21.299,
+     "end": 21.687
+    },
+    {
+     "word": "pada",
+     "start": 21.687,
+     "end": 22.074
+    },
+    {
+     "word": "jalan",
+     "start": 22.074,
+     "end": 22.462
+    },
+    {
+     "word": "bareng,",
+     "start": 22.462,
+     "end": 22.849
+    },
+    {
+     "word": "klakson",
+     "start": 22.849,
+     "end": 23.237
+    },
+    {
+     "word": "tin",
+     "start": 23.237,
+     "end": 23.43
+    },
+    {
+     "word": "tin",
+     "start": 23.43,
+     "end": 23.624
+    },
+    {
+     "word": "bunyinya",
+     "start": 23.624,
+     "end": 24.283
+    },
+    {
+     "word": "ramai.",
+     "start": 24.283,
+     "end": 24.67
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Pak RT tiup peluit prit, semua berhenti di tengah gang.",
+   "start": 24.79,
+   "end": 28.161,
+   "duration": 3.371,
+   "words": [
+    {
+     "word": "Pak",
+     "start": 24.79,
+     "end": 25.009
+    },
+    {
+     "word": "RT",
+     "start": 25.009,
+     "end": 25.228
+    },
+    {
+     "word": "tiup",
+     "start": 25.228,
+     "end": 25.447
+    },
+    {
+     "word": "peluit",
+     "start": 25.447,
+     "end": 25.884
+    },
+    {
+     "word": "prit,",
+     "start": 25.884,
+     "end": 26.103
+    },
+    {
+     "word": "semua",
+     "start": 26.103,
+     "end": 26.541
+    },
+    {
+     "word": "berhenti",
+     "start": 26.541,
+     "end": 27.285
+    },
+    {
+     "word": "di",
+     "start": 27.285,
+     "end": 27.504
+    },
+    {
+     "word": "tengah",
+     "start": 27.504,
+     "end": 27.942
+    },
+    {
+     "word": "gang.",
+     "start": 27.942,
+     "end": 28.161
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Gue hampir ketabrak gerobak, rodanya biru, muatannya pink.",
+   "start": 28.281,
+   "end": 31.716,
+   "duration": 3.435,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 28.281,
+     "end": 28.464
+    },
+    {
+     "word": "hampir",
+     "start": 28.464,
+     "end": 28.829
+    },
+    {
+     "word": "ketabrak",
+     "start": 28.829,
+     "end": 29.45
+    },
+    {
+     "word": "gerobak,",
+     "start": 29.45,
+     "end": 29.998
+    },
+    {
+     "word": "rodanya",
+     "start": 29.998,
+     "end": 30.547
+    },
+    {
+     "word": "biru,",
+     "start": 30.547,
+     "end": 30.912
+    },
+    {
+     "word": "muatannya",
+     "start": 30.912,
+     "end": 31.533
+    },
+    {
+     "word": "pink.",
+     "start": 31.533,
+     "end": 31.716
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Warga ketawa haha, tidak ada yang mau warnanya balik normal.",
+   "start": 31.836,
+   "end": 35.142,
+   "duration": 3.306,
+   "words": [
+    {
+     "word": "Warga",
+     "start": 31.836,
+     "end": 32.16
+    },
+    {
+     "word": "ketawa",
+     "start": 32.16,
+     "end": 32.646
+    },
+    {
+     "word": "haha,",
+     "start": 32.646,
+     "end": 32.971
+    },
+    {
+     "word": "tidak",
+     "start": 32.971,
+     "end": 33.295
+    },
+    {
+     "word": "ada",
+     "start": 33.295,
+     "end": 33.619
+    },
+    {
+     "word": "yang",
+     "start": 33.619,
+     "end": 33.781
+    },
+    {
+     "word": "mau",
+     "start": 33.781,
+     "end": 33.943
+    },
+    {
+     "word": "warnanya",
+     "start": 33.943,
+     "end": 34.494
+    },
+    {
+     "word": "balik",
+     "start": 34.494,
+     "end": 34.818
+    },
+    {
+     "word": "normal.",
+     "start": 34.818,
+     "end": 35.142
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Gue keliling gang, cari sumber kilau warna dari semalam.",
+   "start": 35.262,
+   "end": 38.214,
+   "duration": 2.951,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 35.262,
+     "end": 35.423
+    },
+    {
+     "word": "keliling",
+     "start": 35.423,
+     "end": 35.968
+    },
+    {
+     "word": "gang,",
+     "start": 35.968,
+     "end": 36.128
+    },
+    {
+     "word": "cari",
+     "start": 36.128,
+     "end": 36.449
+    },
+    {
+     "word": "sumber",
+     "start": 36.449,
+     "end": 36.77
+    },
+    {
+     "word": "kilau",
+     "start": 36.77,
+     "end": 37.091
+    },
+    {
+     "word": "warna",
+     "start": 37.091,
+     "end": 37.412
+    },
+    {
+     "word": "dari",
+     "start": 37.412,
+     "end": 37.733
+    },
+    {
+     "word": "semalam.",
+     "start": 37.733,
+     "end": 38.214
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Di ujung gang ada cahaya, mantul dari menara air tinggi.",
+   "start": 38.334,
+   "end": 41.737,
+   "duration": 3.403,
+   "words": [
+    {
+     "word": "Di",
+     "start": 38.334,
+     "end": 38.513
+    },
+    {
+     "word": "ujung",
+     "start": 38.513,
+     "end": 38.871
+    },
+    {
+     "word": "gang",
+     "start": 38.871,
+     "end": 39.05
+    },
+    {
+     "word": "ada",
+     "start": 39.05,
+     "end": 39.408
+    },
+    {
+     "word": "cahaya,",
+     "start": 39.408,
+     "end": 39.946
+    },
+    {
+     "word": "mantul",
+     "start": 39.946,
+     "end": 40.304
+    },
+    {
+     "word": "dari",
+     "start": 40.304,
+     "end": 40.662
+    },
+    {
+     "word": "menara",
+     "start": 40.662,
+     "end": 41.199
+    },
+    {
+     "word": "air",
+     "start": 41.199,
+     "end": 41.378
+    },
+    {
+     "word": "tinggi.",
+     "start": 41.378,
+     "end": 41.737
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Kilainya berubah tiap detik, merah kuning hijau bergantian terus.",
+   "start": 41.857,
+   "end": 45.389,
+   "duration": 3.532,
+   "words": [
+    {
+     "word": "Kilainya",
+     "start": 41.857,
+     "end": 42.434
+    },
+    {
+     "word": "berubah",
+     "start": 42.434,
+     "end": 42.943
+    },
+    {
+     "word": "tiap",
+     "start": 42.943,
+     "end": 43.113
+    },
+    {
+     "word": "detik,",
+     "start": 43.113,
+     "end": 43.453
+    },
+    {
+     "word": "merah",
+     "start": 43.453,
+     "end": 43.793
+    },
+    {
+     "word": "kuning",
+     "start": 43.793,
+     "end": 44.132
+    },
+    {
+     "word": "hijau",
+     "start": 44.132,
+     "end": 44.472
+    },
+    {
+     "word": "bergantian",
+     "start": 44.472,
+     "end": 45.049
+    },
+    {
+     "word": "terus.",
+     "start": 45.049,
+     "end": 45.389
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Gue ikuti cahayanya, arahnya ke balai warga dekat festival.",
+   "start": 45.509,
+   "end": 49.073,
+   "duration": 3.564,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 45.509,
+     "end": 45.672
+    },
+    {
+     "word": "ikuti",
+     "start": 45.672,
+     "end": 46.163
+    },
+    {
+     "word": "cahayanya,",
+     "start": 46.163,
+     "end": 46.882
+    },
+    {
+     "word": "arahnya",
+     "start": 46.882,
+     "end": 47.373
+    },
+    {
+     "word": "ke",
+     "start": 47.373,
+     "end": 47.536
+    },
+    {
+     "word": "balai",
+     "start": 47.536,
+     "end": 47.863
+    },
+    {
+     "word": "warga",
+     "start": 47.863,
+     "end": 48.19
+    },
+    {
+     "word": "dekat",
+     "start": 48.19,
+     "end": 48.517
+    },
+    {
+     "word": "festival.",
+     "start": 48.517,
+     "end": 49.073
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Di sana ada lampu sorot besar, masih menyala sejak semalam.",
+   "start": 49.193,
+   "end": 52.564,
+   "duration": 3.371,
+   "words": [
+    {
+     "word": "Di",
+     "start": 49.193,
+     "end": 49.354
+    },
+    {
+     "word": "sana",
+     "start": 49.354,
+     "end": 49.675
+    },
+    {
+     "word": "ada",
+     "start": 49.675,
+     "end": 49.996
+    },
+    {
+     "word": "lampu",
+     "start": 49.996,
+     "end": 50.317
+    },
+    {
+     "word": "sorot",
+     "start": 50.317,
+     "end": 50.638
+    },
+    {
+     "word": "besar,",
+     "start": 50.638,
+     "end": 50.959
+    },
+    {
+     "word": "masih",
+     "start": 50.959,
+     "end": 51.28
+    },
+    {
+     "word": "menyala",
+     "start": 51.28,
+     "end": 51.761
+    },
+    {
+     "word": "sejak",
+     "start": 51.761,
+     "end": 52.082
+    },
+    {
+     "word": "semalam.",
+     "start": 52.082,
+     "end": 52.564
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Gue mau matikan, tukang dekor bilang itu buat festival kampung.",
+   "start": 52.684,
+   "end": 56.055,
+   "duration": 3.371,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 52.684,
+     "end": 52.858
+    },
+    {
+     "word": "mau",
+     "start": 52.858,
+     "end": 53.031
+    },
+    {
+     "word": "matikan,",
+     "start": 53.031,
+     "end": 53.553
+    },
+    {
+     "word": "tukang",
+     "start": 53.553,
+     "end": 53.9
+    },
+    {
+     "word": "dekor",
+     "start": 53.9,
+     "end": 54.248
+    },
+    {
+     "word": "bilang",
+     "start": 54.248,
+     "end": 54.595
+    },
+    {
+     "word": "itu",
+     "start": 54.595,
+     "end": 54.943
+    },
+    {
+     "word": "buat",
+     "start": 54.943,
+     "end": 55.116
+    },
+    {
+     "word": "festival",
+     "start": 55.116,
+     "end": 55.707
+    },
+    {
+     "word": "kampung.",
+     "start": 55.707,
+     "end": 56.055
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Tiba-tiba lampu itu berputar, warnanya menyapu seluruh gang lagi.",
+   "start": 56.175,
+   "end": 59.836,
+   "duration": 3.661,
+   "words": [
+    {
+     "word": "Tiba-tiba",
+     "start": 56.175,
+     "end": 56.84
+    },
+    {
+     "word": "lampu",
+     "start": 56.84,
+     "end": 57.143
+    },
+    {
+     "word": "itu",
+     "start": 57.143,
+     "end": 57.445
+    },
+    {
+     "word": "berputar,",
+     "start": 57.445,
+     "end": 57.96
+    },
+    {
+     "word": "warnanya",
+     "start": 57.96,
+     "end": 58.474
+    },
+    {
+     "word": "menyapu",
+     "start": 58.474,
+     "end": 58.928
+    },
+    {
+     "word": "seluruh",
+     "start": 58.928,
+     "end": 59.382
+    },
+    {
+     "word": "gang",
+     "start": 59.382,
+     "end": 59.533
+    },
+    {
+     "word": "lagi.",
+     "start": 59.533,
+     "end": 59.836
+    }
+   ]
+  }
+ ]
+}
