@@ -1,0 +1,116 @@
+{
+ "title": "Gue Jadi Raksasa Penolong! 😱 (Bagian 2)",
+ "slot": "Jumat 15 Jan 2027 18.30 WIB",
+ "beats": [
+  {
+   "text": "Kemarin warga jadi mungil, hari ini gue resmi raksasa penolong.",
+   "expr": "normal",
+   "sfx": []
+  },
+  {
+   "text": "Pagi-pagi warga antre naik sendok di depan warung.",
+   "expr": "confused",
+   "sfx": []
+  },
+  {
+   "text": "Gue angkat sendoknya pelan, mereka duduk kayak naik perahu.",
+   "expr": "happy",
+   "sfx": [
+    {
+     "atWord": "angkat",
+     "sound": "lift_pop"
+    }
+   ]
+  },
+  {
+   "text": "Di meja warung, warga bangun kota mini dari kotak korek.",
+   "expr": "happy",
+   "sfx": []
+  },
+  {
+   "text": "Ada rumah mungil, jalan mungil, bahkan warung mungil di dalamnya.",
+   "expr": "thinking",
+   "sfx": []
+  },
+  {
+   "text": "Ibu warung jualan nasi bungkus seukuran permen, tetap laris manis.",
+   "expr": "happy",
+   "sfx": []
+  },
+  {
+   "text": "Gue pasang lampu jalan dari tusuk sate dan korek.",
+   "expr": "normal",
+   "sfx": [
+    {
+     "atWord": "lampu",
+     "sound": "click"
+    }
+   ]
+  },
+  {
+   "text": "Tiap lima menit ada yang memanggil, Mamad tolong ini, tolong itu.",
+   "expr": "panic",
+   "sfx": []
+  },
+  {
+   "text": "Gue angkat jemuran, betulkan genteng, sekalian menyiram tanaman warga.",
+   "expr": "thinking",
+   "sfx": []
+  },
+  {
+   "text": "Badan gue pegal semua, tapi antrean permintaan malah makin panjang.",
+   "expr": "panic",
+   "sfx": []
+  },
+  {
+   "text": "Anak-anak lomba panjat hoodie gue, sampai bahu menang kerupuk.",
+   "expr": "happy",
+   "sfx": [
+    {
+     "atWord": "lomba",
+     "sound": "cheer_small"
+    }
+   ]
+  },
+  {
+   "text": "Satu anak nyangkut di kantong hoodie, ketawa terus dari dalam.",
+   "expr": "happy",
+   "sfx": [
+    {
+     "atWord": "ketawa",
+     "sound": "laugh_small"
+    }
+   ]
+  },
+  {
+   "text": "Gue mau rebahan sebentar saja, warga langsung protes dari bawah.",
+   "expr": "confused",
+   "sfx": []
+  },
+  {
+   "text": "Kata mereka, raksasa penolong tidak boleh tidur siang.",
+   "expr": "panic",
+   "sfx": []
+  },
+  {
+   "text": "Tiba-tiba Bu Lastri datang bawa botol jamu, mukanya serius banget.",
+   "expr": "shocked",
+   "sfx": []
+  },
+  {
+   "text": "Dia bilang, Mamad, kayaknya kemarin kamu minum sesuatu deh.",
+   "expr": "shocked",
+   "sfx": []
+  },
+  {
+   "text": "Gue langsung teringat jamu peninggi badan semalam.",
+   "expr": "shocked",
+   "sfx": [
+    {
+     "atWord": "teringat",
+     "sound": "sting"
+    }
+   ]
+  }
+ ]
+}
