@@ -1,0 +1,135 @@
+{
+ "title": "Pantulan Makin Tinggi, Warga Lomba Lompat! 😱🏠 (Bagian 2)",
+ "beats": [
+  {
+   "text": "Pantulan tanah gang hari ini makin tinggi dari kemarin.",
+   "expr": "shocked",
+   "sfx": [
+    {
+     "atWord": "Pantulan",
+     "sound": "boing"
+    }
+   ]
+  },
+  {
+   "text": "Gue buka pintu, langsung mantul sampai sejajar jemuran tetangga.",
+   "expr": "shocked",
+   "sfx": [
+    {
+     "atWord": "mantul",
+     "sound": "boing"
+    }
+   ]
+  },
+  {
+   "text": "Warga bukannya takut, mereka malah bikin lomba lompat antar atap rendah.",
+   "expr": "happy",
+   "sfx": []
+  },
+  {
+   "text": "Pos ronda dijadikan pos istirahat, satpam jadi jurinya sekalian.",
+   "expr": "thinking",
+   "sfx": []
+  },
+  {
+   "text": "Anak-anak lompat dari teras ke teras, ketawanya haha terus.",
+   "expr": "happy",
+   "sfx": [
+    {
+     "atWord": "haha",
+     "sound": "laugh_small"
+    }
+   ]
+  },
+  {
+   "text": "Ibu-ibu bawa belanjaan sambil memantul, sayurnya tidak tumpah sedikitpun.",
+   "expr": "confused",
+   "sfx": []
+  },
+  {
+   "text": "Gue disuruh antar pesanan nasi ke rumah ujung gang.",
+   "expr": "normal",
+   "sfx": []
+  },
+  {
+   "text": "Setiap langkah gue mantul, kuah di bungkus bunyi koclak koclak.",
+   "expr": "panic",
+   "sfx": [
+    {
+     "atWord": "koclak",
+     "sound": "splash"
+    }
+   ]
+  },
+  {
+   "text": "Di tengah jalan, gerobak sayur mantul melewati kepala gue.",
+   "expr": "shocked",
+   "sfx": [
+    {
+     "atWord": "mantul",
+     "sound": "boing"
+    }
+   ]
+  },
+  {
+   "text": "Penjualnya santai saja, dia melambai dari atas gerobak.",
+   "expr": "confused",
+   "sfx": []
+  },
+  {
+   "text": "Satpam meniup peluit priit, lomba lompat resmi dimulai lagi.",
+   "expr": "thinking",
+   "sfx": [
+    {
+     "atWord": "priit",
+     "sound": "whistle"
+    }
+   ]
+  },
+  {
+   "text": "Bapak-bapak lompat antar atap rendah, mendaratnya bunyi boing boing.",
+   "expr": "happy",
+   "sfx": [
+    {
+     "atWord": "boing",
+     "sound": "boing"
+    }
+   ]
+  },
+  {
+   "text": "Gue antar pesanan sambil memantul, untung nasinya tidak tumpah.",
+   "expr": "panic",
+   "sfx": []
+  },
+  {
+   "text": "Sampai tujuan, yang pesan malah tepuk tangan plok plok.",
+   "expr": "happy",
+   "sfx": [
+    {
+     "atWord": "plok",
+     "sound": "clap"
+    }
+   ]
+  },
+  {
+   "text": "Tiba-tiba satu paving terangkat, di bawahnya kelihatan kain biru besar.",
+   "expr": "shocked",
+   "sfx": []
+  },
+  {
+   "text": "Tanahnya bunyi desis lagi, psssh, lebih keras dari kemarin.",
+   "expr": "panic",
+   "sfx": [
+    {
+     "atWord": "desis",
+     "sound": "hiss"
+    }
+   ]
+  },
+  {
+   "text": "Gue pegang kain itu, kok rasanya kayak matras angin raksasa?",
+   "expr": "shocked",
+   "sfx": []
+  }
+ ]
+}
