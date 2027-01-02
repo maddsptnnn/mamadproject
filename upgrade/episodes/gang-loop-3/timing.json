@@ -1,0 +1,1006 @@
+{
+ "title": "Ternyata Papan Arahnya Diputar! 😱🪧 (Bagian 3)",
+ "gapSeconds": 0.12,
+ "voiceDuration": 62.377,
+ "totalDuration": 64.418,
+ "wordCount": 159,
+ "wpmVoiceOnly": 152.9,
+ "wpmWithGaps": 148.1,
+ "beats": [
+  {
+   "index": 1,
+   "text": "Pagi-pagi gue masih mengintai, papan arahnya bergerak pelan-pelan.",
+   "start": 0.0,
+   "end": 3.56,
+   "duration": 3.56,
+   "words": [
+    {
+     "word": "Pagi-pagi",
+     "start": 0.0,
+     "end": 0.647
+    },
+    {
+     "word": "gue",
+     "start": 0.647,
+     "end": 0.809
+    },
+    {
+     "word": "masih",
+     "start": 0.809,
+     "end": 1.133
+    },
+    {
+     "word": "mengintai,",
+     "start": 1.133,
+     "end": 1.618
+    },
+    {
+     "word": "papan",
+     "start": 1.618,
+     "end": 1.942
+    },
+    {
+     "word": "arahnya",
+     "start": 1.942,
+     "end": 2.427
+    },
+    {
+     "word": "bergerak",
+     "start": 2.427,
+     "end": 2.913
+    },
+    {
+     "word": "pelan-pelan.",
+     "start": 2.913,
+     "end": 3.56
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Ternyata tangan dari balik tembok memutar papan diam-diam.",
+   "start": 3.68,
+   "end": 6.775,
+   "duration": 3.095,
+   "words": [
+    {
+     "word": "Ternyata",
+     "start": 3.68,
+     "end": 4.196
+    },
+    {
+     "word": "tangan",
+     "start": 4.196,
+     "end": 4.54
+    },
+    {
+     "word": "dari",
+     "start": 4.54,
+     "end": 4.884
+    },
+    {
+     "word": "balik",
+     "start": 4.884,
+     "end": 5.228
+    },
+    {
+     "word": "tembok",
+     "start": 5.228,
+     "end": 5.572
+    },
+    {
+     "word": "memutar",
+     "start": 5.572,
+     "end": 6.087
+    },
+    {
+     "word": "papan",
+     "start": 6.087,
+     "end": 6.431
+    },
+    {
+     "word": "diam-diam.",
+     "start": 6.431,
+     "end": 6.775
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Gue lompat keluar, bunyi whoosh, menangkap Bang Ojek pangkalan.",
+   "start": 6.895,
+   "end": 10.389,
+   "duration": 3.494,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 6.895,
+     "end": 7.101
+    },
+    {
+     "word": "lompat",
+     "start": 7.101,
+     "end": 7.512
+    },
+    {
+     "word": "keluar,",
+     "start": 7.512,
+     "end": 7.923
+    },
+    {
+     "word": "bunyi",
+     "start": 7.923,
+     "end": 8.334
+    },
+    {
+     "word": "whoosh,",
+     "start": 8.334,
+     "end": 8.539
+    },
+    {
+     "word": "menangkap",
+     "start": 8.539,
+     "end": 9.156
+    },
+    {
+     "word": "Bang",
+     "start": 9.156,
+     "end": 9.362
+    },
+    {
+     "word": "Ojek",
+     "start": 9.362,
+     "end": 9.773
+    },
+    {
+     "word": "pangkalan.",
+     "start": 9.773,
+     "end": 10.389
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Bang Ojek senyum kaku, tangannya nempel di papan.",
+   "start": 10.509,
+   "end": 13.377,
+   "duration": 2.868,
+   "words": [
+    {
+     "word": "Bang",
+     "start": 10.509,
+     "end": 10.7
+    },
+    {
+     "word": "Ojek",
+     "start": 10.7,
+     "end": 11.083
+    },
+    {
+     "word": "senyum",
+     "start": 11.083,
+     "end": 11.465
+    },
+    {
+     "word": "kaku,",
+     "start": 11.465,
+     "end": 11.848
+    },
+    {
+     "word": "tangannya",
+     "start": 11.848,
+     "end": 12.421
+    },
+    {
+     "word": "nempel",
+     "start": 12.421,
+     "end": 12.804
+    },
+    {
+     "word": "di",
+     "start": 12.804,
+     "end": 12.995
+    },
+    {
+     "word": "papan.",
+     "start": 12.995,
+     "end": 13.377
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Katanya papan diputar biar warga capek, lalu naik ojeknya.",
+   "start": 13.497,
+   "end": 17.096,
+   "duration": 3.599,
+   "words": [
+    {
+     "word": "Katanya",
+     "start": 13.497,
+     "end": 14.066
+    },
+    {
+     "word": "papan",
+     "start": 14.066,
+     "end": 14.445
+    },
+    {
+     "word": "diputar",
+     "start": 14.445,
+     "end": 15.013
+    },
+    {
+     "word": "biar",
+     "start": 15.013,
+     "end": 15.202
+    },
+    {
+     "word": "warga",
+     "start": 15.202,
+     "end": 15.581
+    },
+    {
+     "word": "capek,",
+     "start": 15.581,
+     "end": 15.96
+    },
+    {
+     "word": "lalu",
+     "start": 15.96,
+     "end": 16.339
+    },
+    {
+     "word": "naik",
+     "start": 16.339,
+     "end": 16.528
+    },
+    {
+     "word": "ojeknya.",
+     "start": 16.528,
+     "end": 17.096
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Tanda kapur di tembok juga dia, biar gangnya makin misterius.",
+   "start": 17.216,
+   "end": 20.962,
+   "duration": 3.746,
+   "words": [
+    {
+     "word": "Tanda",
+     "start": 17.216,
+     "end": 17.633
+    },
+    {
+     "word": "kapur",
+     "start": 17.633,
+     "end": 18.049
+    },
+    {
+     "word": "di",
+     "start": 18.049,
+     "end": 18.257
+    },
+    {
+     "word": "tembok",
+     "start": 18.257,
+     "end": 18.673
+    },
+    {
+     "word": "juga",
+     "start": 18.673,
+     "end": 19.089
+    },
+    {
+     "word": "dia,",
+     "start": 19.089,
+     "end": 19.297
+    },
+    {
+     "word": "biar",
+     "start": 19.297,
+     "end": 19.505
+    },
+    {
+     "word": "gangnya",
+     "start": 19.505,
+     "end": 19.922
+    },
+    {
+     "word": "makin",
+     "start": 19.922,
+     "end": 20.338
+    },
+    {
+     "word": "misterius.",
+     "start": 20.338,
+     "end": 20.962
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Masalahnya warga malah duduk di warung, tidak ada naik ojek.",
+   "start": 21.082,
+   "end": 24.445,
+   "duration": 3.363,
+   "words": [
+    {
+     "word": "Masalahnya",
+     "start": 21.082,
+     "end": 21.755
+    },
+    {
+     "word": "warga",
+     "start": 21.755,
+     "end": 22.091
+    },
+    {
+     "word": "malah",
+     "start": 22.091,
+     "end": 22.427
+    },
+    {
+     "word": "duduk",
+     "start": 22.427,
+     "end": 22.764
+    },
+    {
+     "word": "di",
+     "start": 22.764,
+     "end": 22.932
+    },
+    {
+     "word": "warung,",
+     "start": 22.932,
+     "end": 23.268
+    },
+    {
+     "word": "tidak",
+     "start": 23.268,
+     "end": 23.604
+    },
+    {
+     "word": "ada",
+     "start": 23.604,
+     "end": 23.941
+    },
+    {
+     "word": "naik",
+     "start": 23.941,
+     "end": 24.109
+    },
+    {
+     "word": "ojek.",
+     "start": 24.109,
+     "end": 24.445
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Bang Ojek menunduk sedih, motornya bunyi tin pelan.",
+   "start": 24.565,
+   "end": 27.862,
+   "duration": 3.297,
+   "words": [
+    {
+     "word": "Bang",
+     "start": 24.565,
+     "end": 24.771
+    },
+    {
+     "word": "Ojek",
+     "start": 24.771,
+     "end": 25.184
+    },
+    {
+     "word": "menunduk",
+     "start": 25.184,
+     "end": 25.802
+    },
+    {
+     "word": "sedih,",
+     "start": 25.802,
+     "end": 26.214
+    },
+    {
+     "word": "motornya",
+     "start": 26.214,
+     "end": 26.832
+    },
+    {
+     "word": "bunyi",
+     "start": 26.832,
+     "end": 27.244
+    },
+    {
+     "word": "tin",
+     "start": 27.244,
+     "end": 27.45
+    },
+    {
+     "word": "pelan.",
+     "start": 27.45,
+     "end": 27.862
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Gue putar papan arahnya ke jalan keluar sebenarnya.",
+   "start": 27.982,
+   "end": 30.895,
+   "duration": 2.912,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 27.982,
+     "end": 28.154
+    },
+    {
+     "word": "putar",
+     "start": 28.154,
+     "end": 28.496
+    },
+    {
+     "word": "papan",
+     "start": 28.496,
+     "end": 28.839
+    },
+    {
+     "word": "arahnya",
+     "start": 28.839,
+     "end": 29.353
+    },
+    {
+     "word": "ke",
+     "start": 29.353,
+     "end": 29.524
+    },
+    {
+     "word": "jalan",
+     "start": 29.524,
+     "end": 29.867
+    },
+    {
+     "word": "keluar",
+     "start": 29.867,
+     "end": 30.209
+    },
+    {
+     "word": "sebenarnya.",
+     "start": 30.209,
+     "end": 30.895
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Warga langsung berdiri, jalan lurus, benar-benar keluar gang.",
+   "start": 31.015,
+   "end": 34.386,
+   "duration": 3.371,
+   "words": [
+    {
+     "word": "Warga",
+     "start": 31.015,
+     "end": 31.389
+    },
+    {
+     "word": "langsung",
+     "start": 31.389,
+     "end": 31.764
+    },
+    {
+     "word": "berdiri,",
+     "start": 31.764,
+     "end": 32.326
+    },
+    {
+     "word": "jalan",
+     "start": 32.326,
+     "end": 32.7
+    },
+    {
+     "word": "lurus,",
+     "start": 32.7,
+     "end": 33.075
+    },
+    {
+     "word": "benar-benar",
+     "start": 33.075,
+     "end": 33.824
+    },
+    {
+     "word": "keluar",
+     "start": 33.824,
+     "end": 34.198
+    },
+    {
+     "word": "gang.",
+     "start": 34.198,
+     "end": 34.386
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Ibu-ibu melambai, satpam niup peluit prit, sambil tersenyum.",
+   "start": 34.506,
+   "end": 38.206,
+   "duration": 3.7,
+   "words": [
+    {
+     "word": "Ibu-ibu",
+     "start": 34.506,
+     "end": 35.328
+    },
+    {
+     "word": "melambai,",
+     "start": 35.328,
+     "end": 35.945
+    },
+    {
+     "word": "satpam",
+     "start": 35.945,
+     "end": 36.356
+    },
+    {
+     "word": "niup",
+     "start": 36.356,
+     "end": 36.561
+    },
+    {
+     "word": "peluit",
+     "start": 36.561,
+     "end": 36.972
+    },
+    {
+     "word": "prit,",
+     "start": 36.972,
+     "end": 37.178
+    },
+    {
+     "word": "sambil",
+     "start": 37.178,
+     "end": 37.589
+    },
+    {
+     "word": "tersenyum.",
+     "start": 37.589,
+     "end": 38.206
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Gangnya mendadak sepi, Bang Ojek belum dapat penumpang.",
+   "start": 38.326,
+   "end": 41.265,
+   "duration": 2.939,
+   "words": [
+    {
+     "word": "Gangnya",
+     "start": 38.326,
+     "end": 38.672
+    },
+    {
+     "word": "mendadak",
+     "start": 38.672,
+     "end": 39.19
+    },
+    {
+     "word": "sepi,",
+     "start": 39.19,
+     "end": 39.536
+    },
+    {
+     "word": "Bang",
+     "start": 39.536,
+     "end": 39.709
+    },
+    {
+     "word": "Ojek",
+     "start": 39.709,
+     "end": 40.055
+    },
+    {
+     "word": "belum",
+     "start": 40.055,
+     "end": 40.401
+    },
+    {
+     "word": "dapat",
+     "start": 40.401,
+     "end": 40.746
+    },
+    {
+     "word": "penumpang.",
+     "start": 40.746,
+     "end": 41.265
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Gue naik ojeknya sebagai penumpang pertama, biar tidak sedih.",
+   "start": 41.385,
+   "end": 44.962,
+   "duration": 3.577,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 41.385,
+     "end": 41.573
+    },
+    {
+     "word": "naik",
+     "start": 41.573,
+     "end": 41.762
+    },
+    {
+     "word": "ojeknya",
+     "start": 41.762,
+     "end": 42.326
+    },
+    {
+     "word": "sebagai",
+     "start": 42.326,
+     "end": 42.891
+    },
+    {
+     "word": "penumpang",
+     "start": 42.891,
+     "end": 43.456
+    },
+    {
+     "word": "pertama,",
+     "start": 43.456,
+     "end": 44.021
+    },
+    {
+     "word": "biar",
+     "start": 44.021,
+     "end": 44.209
+    },
+    {
+     "word": "tidak",
+     "start": 44.209,
+     "end": 44.586
+    },
+    {
+     "word": "sedih.",
+     "start": 44.586,
+     "end": 44.962
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Motor jalan lurus mengikuti papan, gue pegangan erat di belakang.",
+   "start": 45.082,
+   "end": 48.877,
+   "duration": 3.795,
+   "words": [
+    {
+     "word": "Motor",
+     "start": 45.082,
+     "end": 45.427
+    },
+    {
+     "word": "jalan",
+     "start": 45.427,
+     "end": 45.772
+    },
+    {
+     "word": "lurus",
+     "start": 45.772,
+     "end": 46.117
+    },
+    {
+     "word": "mengikuti",
+     "start": 46.117,
+     "end": 46.807
+    },
+    {
+     "word": "papan,",
+     "start": 46.807,
+     "end": 47.152
+    },
+    {
+     "word": "gue",
+     "start": 47.152,
+     "end": 47.325
+    },
+    {
+     "word": "pegangan",
+     "start": 47.325,
+     "end": 47.842
+    },
+    {
+     "word": "erat",
+     "start": 47.842,
+     "end": 48.187
+    },
+    {
+     "word": "di",
+     "start": 48.187,
+     "end": 48.36
+    },
+    {
+     "word": "belakang.",
+     "start": 48.36,
+     "end": 48.877
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Tiba-tiba bau gorengan datang lagi, warung muncul di depan kami.",
+   "start": 48.997,
+   "end": 52.64,
+   "duration": 3.643,
+   "words": [
+    {
+     "word": "Tiba-tiba",
+     "start": 48.997,
+     "end": 49.691
+    },
+    {
+     "word": "bau",
+     "start": 49.691,
+     "end": 49.864
+    },
+    {
+     "word": "gorengan",
+     "start": 49.864,
+     "end": 50.385
+    },
+    {
+     "word": "datang",
+     "start": 50.385,
+     "end": 50.732
+    },
+    {
+     "word": "lagi,",
+     "start": 50.732,
+     "end": 51.079
+    },
+    {
+     "word": "warung",
+     "start": 51.079,
+     "end": 51.426
+    },
+    {
+     "word": "muncul",
+     "start": 51.426,
+     "end": 51.773
+    },
+    {
+     "word": "di",
+     "start": 51.773,
+     "end": 51.946
+    },
+    {
+     "word": "depan",
+     "start": 51.946,
+     "end": 52.293
+    },
+    {
+     "word": "kami.",
+     "start": 52.293,
+     "end": 52.64
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Ternyata Bang Ojek hafal jalan muter, tangannya belok otomatis.",
+   "start": 52.76,
+   "end": 56.735,
+   "duration": 3.975,
+   "words": [
+    {
+     "word": "Ternyata",
+     "start": 52.76,
+     "end": 53.328
+    },
+    {
+     "word": "Bang",
+     "start": 53.328,
+     "end": 53.517
+    },
+    {
+     "word": "Ojek",
+     "start": 53.517,
+     "end": 53.896
+    },
+    {
+     "word": "hafal",
+     "start": 53.896,
+     "end": 54.275
+    },
+    {
+     "word": "jalan",
+     "start": 54.275,
+     "end": 54.653
+    },
+    {
+     "word": "muter,",
+     "start": 54.653,
+     "end": 55.032
+    },
+    {
+     "word": "tangannya",
+     "start": 55.032,
+     "end": 55.6
+    },
+    {
+     "word": "belok",
+     "start": 55.6,
+     "end": 55.978
+    },
+    {
+     "word": "otomatis.",
+     "start": 55.978,
+     "end": 56.735
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Ibu warung ketawa haha, gorengan bunyi kriuk bareng-bareng.",
+   "start": 56.855,
+   "end": 60.385,
+   "duration": 3.53,
+   "words": [
+    {
+     "word": "Ibu",
+     "start": 56.855,
+     "end": 57.227
+    },
+    {
+     "word": "warung",
+     "start": 57.227,
+     "end": 57.598
+    },
+    {
+     "word": "ketawa",
+     "start": 57.598,
+     "end": 58.156
+    },
+    {
+     "word": "haha,",
+     "start": 58.156,
+     "end": 58.527
+    },
+    {
+     "word": "gorengan",
+     "start": 58.527,
+     "end": 59.085
+    },
+    {
+     "word": "bunyi",
+     "start": 59.085,
+     "end": 59.456
+    },
+    {
+     "word": "kriuk",
+     "start": 59.456,
+     "end": 59.642
+    },
+    {
+     "word": "bareng-bareng.",
+     "start": 59.642,
+     "end": 60.385
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "text": "Gangnya sudah lurus, kami ketawa hahaha, yang muter cuma kami berdua.",
+   "start": 60.505,
+   "end": 64.418,
+   "duration": 3.913,
+   "words": [
+    {
+     "word": "Gangnya",
+     "start": 60.505,
+     "end": 60.845
+    },
+    {
+     "word": "sudah",
+     "start": 60.845,
+     "end": 61.185
+    },
+    {
+     "word": "lurus,",
+     "start": 61.185,
+     "end": 61.526
+    },
+    {
+     "word": "kami",
+     "start": 61.526,
+     "end": 61.866
+    },
+    {
+     "word": "ketawa",
+     "start": 61.866,
+     "end": 62.376
+    },
+    {
+     "word": "hahaha,",
+     "start": 62.376,
+     "end": 62.887
+    },
+    {
+     "word": "yang",
+     "start": 62.887,
+     "end": 63.057
+    },
+    {
+     "word": "muter",
+     "start": 63.057,
+     "end": 63.397
+    },
+    {
+     "word": "cuma",
+     "start": 63.397,
+     "end": 63.737
+    },
+    {
+     "word": "kami",
+     "start": 63.737,
+     "end": 64.078
+    },
+    {
+     "word": "berdua.",
+     "start": 64.078,
+     "end": 64.418
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "sound": "whoosh",
+   "atWord": "whoosh",
+   "beat": 3,
+   "time": 8.334
+  },
+  {
+   "sound": "car_horn",
+   "atWord": "tin",
+   "beat": 8,
+   "time": 27.244
+  },
+  {
+   "sound": "police_whistle",
+   "atWord": "prit",
+   "beat": 11,
+   "time": 36.972
+  },
+  {
+   "sound": "laugh_small",
+   "atWord": "haha",
+   "beat": 17,
+   "time": 58.156
+  },
+  {
+   "sound": "bite_crunch",
+   "atWord": "kriuk",
+   "beat": 17,
+   "time": 59.456
+  },
+  {
+   "sound": "group_laugh",
+   "atWord": "hahaha",
+   "beat": 18,
+   "time": 62.376
+  }
+ ]
+}
