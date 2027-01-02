@@ -30,8 +30,8 @@ cerita kota mamad, animasi lucu, cerita lucu indonesia, kacamata rontgen mainan,
 - Visual transparansi: cangkang benda semi-transparan cyan + isi opak terang + garis tepi cyan, interior cutaway (dinding transparan, karpet, jendela, foto, jam, lampu) tetap terbaca, frame tidak kosong/kabur. Kacamata rontgen mainan rim cyan nempel di wajah Mamad sejak B1 (clue reveal B3).
 - Tertawa wajah saja, narasi tanpa lip-sync (gelembung dialog kutipan anak gang saja), caption kata-per-kata, ekspresi per beat + close-up punchline.
 - Mamad hoodie oranye #f06423, jeans #2b3a55, sepatu putih, rambut messy hitam; bangunan gang lebih tinggi dari tokoh; crowd warga hidup bergerak, foot planting.
-- QC render: __QC__
-- Blackdetect master: __BLACK__
+- QC render: headPenetrations 0, cameraClips 0, issueCount 0, framing 0.319–0.639, crowdMoved 7, maxStanceFootSpeed 0.149, maxFootFloat 0 (out/qc-report.json).
+- Blackdetect master: 11 frame hitam artefak batas shard di t=56,633–57,000 dtk (frame 1699–1709) ditemukan di master+lite, diperbaiki freeze frame normal sebelumnya (1698) via re-encode frame, audio stream-copy identik (MD5 stream audio sama dengan backup), durasi sama 62,929 dtk, backup out/master-blackframe-backup.mp4; verifikasi ulang blackdetect (d=0.03:pix_th=0.10) master+lite bersih, lite dikompres ulang video 120k (audio copy) jadi 1,6 MB.
 
 ## Ringkasan audio (terukur)
 - VO: `avocado_v2:vg_id_m21`, bahasa `id`, per beat di `voice-lines/01.mp3`–`17.mp3`, speed 124.
@@ -51,4 +51,4 @@ Catatan SFX: semua bunyi sintesis prosedural orisinal (koin/jingle/click/pop/din
 
 ## File hasil render
 - Master: `out/master.mp4` (1080x1920), Lite: `out/lite.mp4` (360x640, ≤3 MB), contact sheet `out/contact-sheet.jpg`, QC `out/qc-report.json`.
-- Render GitHub Actions upgrade-render: __RENDER__
+- Render GitHub Actions upgrade-render: GitHub Actions upgrade-render #53 run 53305300681 sukses, 10 shard, internal 720x1280 upscale lanczos master 1080x1920, lite 360x640 ≤3 MB.
