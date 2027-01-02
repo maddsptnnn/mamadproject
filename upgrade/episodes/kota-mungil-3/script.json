@@ -1,0 +1,126 @@
+{
+ "title": "Ternyata Gue yang Membesar! 😱 (Bagian 3)",
+ "slot": "Sabtu 16 Jan 2027 06.30 WIB",
+ "beats": [
+  {
+   "text": "Bu Lastri bilang warga tidak menyusut, gue yang membesar.",
+   "expr": "shocked",
+   "sfx": []
+  },
+  {
+   "text": "Gue ketawa saja, masa iya, kemarin gue masih ukuran normal.",
+   "expr": "happy",
+   "sfx": [
+    {
+     "atWord": "ketawa",
+     "sound": "laugh_small"
+    }
+   ]
+  },
+  {
+   "text": "Dia menyuruh gue berdiri di depan pintu warungnya.",
+   "expr": "thinking",
+   "sfx": []
+  },
+  {
+   "text": "Pintu warung yang biasanya tinggi, sekarang setinggi dada gue.",
+   "expr": "shocked",
+   "sfx": []
+  },
+  {
+   "text": "Header warung juga rendah, gue harus menunduk biar tidak kepentok.",
+   "expr": "panic",
+   "sfx": []
+  },
+  {
+   "text": "Hoodie oranye gue ketat banget, lengannya jadi kayak lengan pendek.",
+   "expr": "confused",
+   "sfx": []
+  },
+  {
+   "text": "Baru gue ingat, semalam gue minum jamu peninggi badan Bu Lastri.",
+   "expr": "shocked",
+   "sfx": [
+    {
+     "atWord": "ingat",
+     "sound": "sting"
+    }
+   ]
+  },
+  {
+   "text": "Katanya biar cepat tinggi, ternyata efeknya kebablasan segini.",
+   "expr": "panic",
+   "sfx": []
+  },
+  {
+   "text": "Warga dari awal memang normal, gue saja yang jadi raksasa.",
+   "expr": "thinking",
+   "sfx": []
+  },
+  {
+   "text": "Gue minum jamu penawarnya, rasanya pahit banget, langsung meringis.",
+   "expr": "panic",
+   "sfx": [
+    {
+     "atWord": "minum",
+     "sound": "gulp"
+    }
+   ]
+  },
+  {
+   "text": "Badan gue bergetar, lalu menyusut sampai ukuran normal lagi.",
+   "expr": "shocked",
+   "sfx": [
+    {
+     "atWord": "menyusut",
+     "sound": "shrink"
+    }
+   ]
+  },
+  {
+   "text": "Warga sorak-sorai, kota mini di meja dibongkar bareng-bareng.",
+   "expr": "happy",
+   "sfx": [
+    {
+     "atWord": "sorak-sorai",
+     "sound": "crowd_cheer"
+    }
+   ]
+  },
+  {
+   "text": "Gue duduk di warung, pesan nasi ayam porsi normal akhirnya.",
+   "expr": "happy",
+   "sfx": []
+  },
+  {
+   "text": "Ibu warung bilang, besok-besok baca label jamu dulu ya, Mad.",
+   "expr": "normal",
+   "sfx": []
+  },
+  {
+   "text": "Gue mengangguk-angguk, kapok jadi raksasa, capeknya bukan main.",
+   "expr": "thinking",
+   "sfx": []
+  },
+  {
+   "text": "Tiba-tiba kucing gang lewat, terasa raksasa di mata gue.",
+   "expr": "shocked",
+   "sfx": [
+    {
+     "atWord": "kucing",
+     "sound": "cat_meow"
+    }
+   ]
+  },
+  {
+   "text": "Gue langsung naik kursi, tolong, kucingnya jangan mendekat dulu!",
+   "expr": "panic",
+   "sfx": [
+    {
+     "atWord": "tolong",
+     "sound": "sting"
+    }
+   ]
+  }
+ ]
+}
