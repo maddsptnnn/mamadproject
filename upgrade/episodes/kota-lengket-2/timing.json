@@ -1,0 +1,983 @@
+{
+ "title": "Warga Nempel Jadi Rantai Manusia! 😱🍯 (Bagian 2)",
+ "gapSeconds": 0.08,
+ "voiceDuration": 63.954,
+ "totalDuration": 65.314,
+ "wordCount": 162,
+ "wpmVoiceOnly": 152.0,
+ "wpmWithGaps": 148.8,
+ "beats": [
+  {
+   "index": 1,
+   "text": "Bunyi tin tadi hilang, jalannya tertutup warga yang nempel.",
+   "start": 0,
+   "end": 3.528,
+   "duration": 3.528,
+   "words": [
+    {
+     "word": "Bunyi",
+     "start": 0,
+     "end": 0.392
+    },
+    {
+     "word": "tin",
+     "start": 0.392,
+     "end": 0.588
+    },
+    {
+     "word": "tadi",
+     "start": 0.588,
+     "end": 0.98
+    },
+    {
+     "word": "hilang,",
+     "start": 0.98,
+     "end": 1.372
+    },
+    {
+     "word": "jalannya",
+     "start": 1.372,
+     "end": 1.96
+    },
+    {
+     "word": "tertutup",
+     "start": 1.96,
+     "end": 2.548
+    },
+    {
+     "word": "warga",
+     "start": 2.548,
+     "end": 2.94
+    },
+    {
+     "word": "yang",
+     "start": 2.94,
+     "end": 3.136
+    },
+    {
+     "word": "nempel.",
+     "start": 3.136,
+     "end": 3.528
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Satpam meniup peluit bunyi prit, peluitnya nempel di bibirnya.",
+   "start": 3.608,
+   "end": 7.379,
+   "duration": 3.771,
+   "words": [
+    {
+     "word": "Satpam",
+     "start": 3.608,
+     "end": 4.027
+    },
+    {
+     "word": "meniup",
+     "start": 4.027,
+     "end": 4.446
+    },
+    {
+     "word": "peluit",
+     "start": 4.446,
+     "end": 4.865
+    },
+    {
+     "word": "bunyi",
+     "start": 4.865,
+     "end": 5.284
+    },
+    {
+     "word": "prit,",
+     "start": 5.284,
+     "end": 5.494
+    },
+    {
+     "word": "peluitnya",
+     "start": 5.494,
+     "end": 6.122
+    },
+    {
+     "word": "nempel",
+     "start": 6.122,
+     "end": 6.541
+    },
+    {
+     "word": "di",
+     "start": 6.541,
+     "end": 6.751
+    },
+    {
+     "word": "bibirnya.",
+     "start": 6.751,
+     "end": 7.379
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Gue tarik tangan tetangga, tetangga sebelah ikut ketarik semuanya.",
+   "start": 7.459,
+   "end": 11.231,
+   "duration": 3.771,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 7.459,
+     "end": 7.631
+    },
+    {
+     "word": "tarik",
+     "start": 7.631,
+     "end": 7.974
+    },
+    {
+     "word": "tangan",
+     "start": 7.974,
+     "end": 8.316
+    },
+    {
+     "word": "tetangga,",
+     "start": 8.316,
+     "end": 8.831
+    },
+    {
+     "word": "tetangga",
+     "start": 8.831,
+     "end": 9.345
+    },
+    {
+     "word": "sebelah",
+     "start": 9.345,
+     "end": 9.859
+    },
+    {
+     "word": "ikut",
+     "start": 9.859,
+     "end": 10.202
+    },
+    {
+     "word": "ketarik",
+     "start": 10.202,
+     "end": 10.716
+    },
+    {
+     "word": "semuanya.",
+     "start": 10.716,
+     "end": 11.231
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Sekarang kami jadi rantai manusia, sampai ujung gang sana.",
+   "start": 11.311,
+   "end": 14.699,
+   "duration": 3.389,
+   "words": [
+    {
+     "word": "Sekarang",
+     "start": 11.311,
+     "end": 11.846
+    },
+    {
+     "word": "kami",
+     "start": 11.846,
+     "end": 12.202
+    },
+    {
+     "word": "jadi",
+     "start": 12.202,
+     "end": 12.559
+    },
+    {
+     "word": "rantai",
+     "start": 12.559,
+     "end": 12.916
+    },
+    {
+     "word": "manusia,",
+     "start": 12.916,
+     "end": 13.451
+    },
+    {
+     "word": "sampai",
+     "start": 13.451,
+     "end": 13.808
+    },
+    {
+     "word": "ujung",
+     "start": 13.808,
+     "end": 14.164
+    },
+    {
+     "word": "gang",
+     "start": 14.164,
+     "end": 14.343
+    },
+    {
+     "word": "sana.",
+     "start": 14.343,
+     "end": 14.699
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Rantai manusia itu jalan serentak, tapi cuma maju selangkah.",
+   "start": 14.779,
+   "end": 18.69,
+   "duration": 3.91,
+   "words": [
+    {
+     "word": "Rantai",
+     "start": 14.779,
+     "end": 15.152
+    },
+    {
+     "word": "manusia",
+     "start": 15.152,
+     "end": 15.71
+    },
+    {
+     "word": "itu",
+     "start": 15.71,
+     "end": 16.083
+    },
+    {
+     "word": "jalan",
+     "start": 16.083,
+     "end": 16.455
+    },
+    {
+     "word": "serentak,",
+     "start": 16.455,
+     "end": 17.014
+    },
+    {
+     "word": "tapi",
+     "start": 17.014,
+     "end": 17.386
+    },
+    {
+     "word": "cuma",
+     "start": 17.386,
+     "end": 17.759
+    },
+    {
+     "word": "maju",
+     "start": 17.759,
+     "end": 18.131
+    },
+    {
+     "word": "selangkah.",
+     "start": 18.131,
+     "end": 18.69
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Ibu warung datang bawa ember, airnya disiram bunyi byur.",
+   "start": 18.77,
+   "end": 22.576,
+   "duration": 3.806,
+   "words": [
+    {
+     "word": "Ibu",
+     "start": 18.77,
+     "end": 19.193
+    },
+    {
+     "word": "warung",
+     "start": 19.193,
+     "end": 19.616
+    },
+    {
+     "word": "datang",
+     "start": 19.616,
+     "end": 20.039
+    },
+    {
+     "word": "bawa",
+     "start": 20.039,
+     "end": 20.462
+    },
+    {
+     "word": "ember,",
+     "start": 20.462,
+     "end": 20.884
+    },
+    {
+     "word": "airnya",
+     "start": 20.884,
+     "end": 21.307
+    },
+    {
+     "word": "disiram",
+     "start": 21.307,
+     "end": 21.942
+    },
+    {
+     "word": "bunyi",
+     "start": 21.942,
+     "end": 22.365
+    },
+    {
+     "word": "byur.",
+     "start": 22.365,
+     "end": 22.576
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Airnya cuma bikin jalan licin, lengketnya tetap tidak mau hilang.",
+   "start": 22.656,
+   "end": 26.636,
+   "duration": 3.98,
+   "words": [
+    {
+     "word": "Airnya",
+     "start": 22.656,
+     "end": 23.054
+    },
+    {
+     "word": "cuma",
+     "start": 23.054,
+     "end": 23.452
+    },
+    {
+     "word": "bikin",
+     "start": 23.452,
+     "end": 23.85
+    },
+    {
+     "word": "jalan",
+     "start": 23.85,
+     "end": 24.248
+    },
+    {
+     "word": "licin,",
+     "start": 24.248,
+     "end": 24.646
+    },
+    {
+     "word": "lengketnya",
+     "start": 24.646,
+     "end": 25.243
+    },
+    {
+     "word": "tetap",
+     "start": 25.243,
+     "end": 25.641
+    },
+    {
+     "word": "tidak",
+     "start": 25.641,
+     "end": 26.039
+    },
+    {
+     "word": "mau",
+     "start": 26.039,
+     "end": 26.238
+    },
+    {
+     "word": "hilang.",
+     "start": 26.238,
+     "end": 26.636
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Terus warga ditaburi tepung warung, jadi putih kayak hantu.",
+   "start": 26.716,
+   "end": 30.244,
+   "duration": 3.528,
+   "words": [
+    {
+     "word": "Terus",
+     "start": 26.716,
+     "end": 27.069
+    },
+    {
+     "word": "warga",
+     "start": 27.069,
+     "end": 27.422
+    },
+    {
+     "word": "ditaburi",
+     "start": 27.422,
+     "end": 28.127
+    },
+    {
+     "word": "tepung",
+     "start": 28.127,
+     "end": 28.48
+    },
+    {
+     "word": "warung,",
+     "start": 28.48,
+     "end": 28.833
+    },
+    {
+     "word": "jadi",
+     "start": 28.833,
+     "end": 29.186
+    },
+    {
+     "word": "putih",
+     "start": 29.186,
+     "end": 29.538
+    },
+    {
+     "word": "kayak",
+     "start": 29.538,
+     "end": 29.891
+    },
+    {
+     "word": "hantu.",
+     "start": 29.891,
+     "end": 30.244
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Kucing oranye meong, bulunya putih kena tepung.",
+   "start": 30.324,
+   "end": 33.226,
+   "duration": 2.902,
+   "words": [
+    {
+     "word": "Kucing",
+     "start": 30.324,
+     "end": 30.711
+    },
+    {
+     "word": "oranye",
+     "start": 30.711,
+     "end": 31.291
+    },
+    {
+     "word": "meong,",
+     "start": 31.291,
+     "end": 31.485
+    },
+    {
+     "word": "bulunya",
+     "start": 31.485,
+     "end": 32.065
+    },
+    {
+     "word": "putih",
+     "start": 32.065,
+     "end": 32.452
+    },
+    {
+     "word": "kena",
+     "start": 32.452,
+     "end": 32.839
+    },
+    {
+     "word": "tepung.",
+     "start": 32.839,
+     "end": 33.226
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Gue coba lompat, mendaratnya nempel dua kaki bunyi plok.",
+   "start": 33.306,
+   "end": 36.868,
+   "duration": 3.563,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 33.306,
+     "end": 33.515
+    },
+    {
+     "word": "coba",
+     "start": 33.515,
+     "end": 33.934
+    },
+    {
+     "word": "lompat,",
+     "start": 33.934,
+     "end": 34.354
+    },
+    {
+     "word": "mendaratnya",
+     "start": 34.354,
+     "end": 35.192
+    },
+    {
+     "word": "nempel",
+     "start": 35.192,
+     "end": 35.611
+    },
+    {
+     "word": "dua",
+     "start": 35.611,
+     "end": 35.821
+    },
+    {
+     "word": "kaki",
+     "start": 35.821,
+     "end": 36.24
+    },
+    {
+     "word": "bunyi",
+     "start": 36.24,
+     "end": 36.659
+    },
+    {
+     "word": "plok.",
+     "start": 36.659,
+     "end": 36.868
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Abang ojek menarik gue pakai motor, motornya malah ikut nempel.",
+   "start": 36.948,
+   "end": 41.068,
+   "duration": 4.119,
+   "words": [
+    {
+     "word": "Abang",
+     "start": 36.948,
+     "end": 37.341
+    },
+    {
+     "word": "ojek",
+     "start": 37.341,
+     "end": 37.733
+    },
+    {
+     "word": "menarik",
+     "start": 37.733,
+     "end": 38.321
+    },
+    {
+     "word": "gue",
+     "start": 38.321,
+     "end": 38.518
+    },
+    {
+     "word": "pakai",
+     "start": 38.518,
+     "end": 38.91
+    },
+    {
+     "word": "motor,",
+     "start": 38.91,
+     "end": 39.302
+    },
+    {
+     "word": "motornya",
+     "start": 39.302,
+     "end": 39.891
+    },
+    {
+     "word": "malah",
+     "start": 39.891,
+     "end": 40.283
+    },
+    {
+     "word": "ikut",
+     "start": 40.283,
+     "end": 40.675
+    },
+    {
+     "word": "nempel.",
+     "start": 40.675,
+     "end": 41.068
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Ban motornya berputar di tempat, bunyinya krek krek.",
+   "start": 41.148,
+   "end": 44.362,
+   "duration": 3.215,
+   "words": [
+    {
+     "word": "Ban",
+     "start": 41.148,
+     "end": 41.362
+    },
+    {
+     "word": "motornya",
+     "start": 41.362,
+     "end": 42.005
+    },
+    {
+     "word": "berputar",
+     "start": 42.005,
+     "end": 42.648
+    },
+    {
+     "word": "di",
+     "start": 42.648,
+     "end": 42.862
+    },
+    {
+     "word": "tempat,",
+     "start": 42.862,
+     "end": 43.291
+    },
+    {
+     "word": "bunyinya",
+     "start": 43.291,
+     "end": 43.934
+    },
+    {
+     "word": "krek",
+     "start": 43.934,
+     "end": 44.148
+    },
+    {
+     "word": "krek.",
+     "start": 44.148,
+     "end": 44.362
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Gue olesi sandal pakai minyak goreng, tetap nempel.",
+   "start": 44.442,
+   "end": 47.205,
+   "duration": 2.763,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 44.442,
+     "end": 44.615
+    },
+    {
+     "word": "olesi",
+     "start": 44.615,
+     "end": 45.133
+    },
+    {
+     "word": "sandal",
+     "start": 45.133,
+     "end": 45.478
+    },
+    {
+     "word": "pakai",
+     "start": 45.478,
+     "end": 45.824
+    },
+    {
+     "word": "minyak",
+     "start": 45.824,
+     "end": 46.169
+    },
+    {
+     "word": "goreng,",
+     "start": 46.169,
+     "end": 46.514
+    },
+    {
+     "word": "tetap",
+     "start": 46.514,
+     "end": 46.86
+    },
+    {
+     "word": "nempel.",
+     "start": 46.86,
+     "end": 47.205
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Minyaknya cuma bikin sandal gue wangi, kayak gorengan baru matang.",
+   "start": 47.285,
+   "end": 50.952,
+   "duration": 3.667,
+   "words": [
+    {
+     "word": "Minyaknya",
+     "start": 47.285,
+     "end": 47.809
+    },
+    {
+     "word": "cuma",
+     "start": 47.809,
+     "end": 48.158
+    },
+    {
+     "word": "bikin",
+     "start": 48.158,
+     "end": 48.507
+    },
+    {
+     "word": "sandal",
+     "start": 48.507,
+     "end": 48.857
+    },
+    {
+     "word": "gue",
+     "start": 48.857,
+     "end": 49.031
+    },
+    {
+     "word": "wangi,",
+     "start": 49.031,
+     "end": 49.381
+    },
+    {
+     "word": "kayak",
+     "start": 49.381,
+     "end": 49.73
+    },
+    {
+     "word": "gorengan",
+     "start": 49.73,
+     "end": 50.254
+    },
+    {
+     "word": "baru",
+     "start": 50.254,
+     "end": 50.603
+    },
+    {
+     "word": "matang.",
+     "start": 50.603,
+     "end": 50.952
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Terus gue lihat jejak ban cokelat, mengikuti jalan gang.",
+   "start": 51.032,
+   "end": 54.525,
+   "duration": 3.493,
+   "words": [
+    {
+     "word": "Terus",
+     "start": 51.032,
+     "end": 51.42
+    },
+    {
+     "word": "gue",
+     "start": 51.42,
+     "end": 51.614
+    },
+    {
+     "word": "lihat",
+     "start": 51.614,
+     "end": 52.002
+    },
+    {
+     "word": "jejak",
+     "start": 52.002,
+     "end": 52.391
+    },
+    {
+     "word": "ban",
+     "start": 52.391,
+     "end": 52.585
+    },
+    {
+     "word": "cokelat,",
+     "start": 52.585,
+     "end": 53.167
+    },
+    {
+     "word": "mengikuti",
+     "start": 53.167,
+     "end": 53.943
+    },
+    {
+     "word": "jalan",
+     "start": 53.943,
+     "end": 54.331
+    },
+    {
+     "word": "gang.",
+     "start": 54.331,
+     "end": 54.525
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Gue ikuti jejak lengket itu, langkah gue bunyi plok setiap kali.",
+   "start": 54.605,
+   "end": 58.551,
+   "duration": 3.945,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 54.605,
+     "end": 54.802
+    },
+    {
+     "word": "ikuti",
+     "start": 54.802,
+     "end": 55.394
+    },
+    {
+     "word": "jejak",
+     "start": 55.394,
+     "end": 55.789
+    },
+    {
+     "word": "lengket",
+     "start": 55.789,
+     "end": 56.183
+    },
+    {
+     "word": "itu,",
+     "start": 56.183,
+     "end": 56.578
+    },
+    {
+     "word": "langkah",
+     "start": 56.578,
+     "end": 56.972
+    },
+    {
+     "word": "gue",
+     "start": 56.972,
+     "end": 57.17
+    },
+    {
+     "word": "bunyi",
+     "start": 57.17,
+     "end": 57.564
+    },
+    {
+     "word": "plok",
+     "start": 57.564,
+     "end": 57.761
+    },
+    {
+     "word": "setiap",
+     "start": 57.761,
+     "end": 58.156
+    },
+    {
+     "word": "kali.",
+     "start": 58.156,
+     "end": 58.551
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Di ujung gang ada truk tangki besar parkir miring.",
+   "start": 58.631,
+   "end": 61.706,
+   "duration": 3.076,
+   "words": [
+    {
+     "word": "Di",
+     "start": 58.631,
+     "end": 58.836
+    },
+    {
+     "word": "ujung",
+     "start": 58.836,
+     "end": 59.246
+    },
+    {
+     "word": "gang",
+     "start": 59.246,
+     "end": 59.451
+    },
+    {
+     "word": "ada",
+     "start": 59.451,
+     "end": 59.861
+    },
+    {
+     "word": "truk",
+     "start": 59.861,
+     "end": 60.066
+    },
+    {
+     "word": "tangki",
+     "start": 60.066,
+     "end": 60.476
+    },
+    {
+     "word": "besar",
+     "start": 60.476,
+     "end": 60.886
+    },
+    {
+     "word": "parkir",
+     "start": 60.886,
+     "end": 61.296
+    },
+    {
+     "word": "miring.",
+     "start": 61.296,
+     "end": 61.706
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "text": "Katup tangkinya menetes, bunyinya gluk gluk di aspal.",
+   "start": 61.786,
+   "end": 65.314,
+   "duration": 3.528,
+   "words": [
+    {
+     "word": "Katup",
+     "start": 61.786,
+     "end": 62.227
+    },
+    {
+     "word": "tangkinya",
+     "start": 62.227,
+     "end": 62.889
+    },
+    {
+     "word": "menetes,",
+     "start": 62.889,
+     "end": 63.55
+    },
+    {
+     "word": "bunyinya",
+     "start": 63.55,
+     "end": 64.212
+    },
+    {
+     "word": "gluk",
+     "start": 64.212,
+     "end": 64.432
+    },
+    {
+     "word": "gluk",
+     "start": 64.432,
+     "end": 64.653
+    },
+    {
+     "word": "di",
+     "start": 64.653,
+     "end": 64.873
+    },
+    {
+     "word": "aspal.",
+     "start": 64.873,
+     "end": 65.314
+    }
+   ]
+  }
+ ]
+}
