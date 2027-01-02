@@ -1,0 +1,105 @@
+{
+ "title": "Semua Bicara Pantun! (Bagian 1) 😱🎤",
+ "beats": [
+  {
+   "text": "Pagi ini satu kota gue cuma bisa bicara pakai pantun.",
+   "expr": "shocked",
+   "sfx": []
+  },
+  {
+   "text": "Gue bangun, sikat gigi, perut bunyi kriuk minta sarapan.",
+   "expr": "confused",
+   "sfx": [
+    {
+     "atWord": "kriuk",
+     "sound": "bite_crunch"
+    }
+   ]
+  },
+  {
+   "text": "Di gang, ibu-ibu nyapa gue pakai pantun empat baris.",
+   "expr": "confused",
+   "sfx": []
+  },
+  {
+   "text": "Gue jawab normal, semua warga langsung menoleh kaget bareng.",
+   "expr": "shocked",
+   "sfx": []
+  },
+  {
+   "text": "Katanya yang nggak berima dianggap nggak sopan hari ini.",
+   "expr": "thinking",
+   "sfx": []
+  },
+  {
+   "text": "Gue lari ke warung Bu Lastri sebelum perut makin protes.",
+   "expr": "panic",
+   "sfx": []
+  },
+  {
+   "text": "Gue pesan nasi ayam, Bu Lastri jawabnya pantun juga.",
+   "expr": "normal",
+   "sfx": []
+  },
+  {
+   "text": "Rimanya ayam ketemu bayam, piring gue isinya bayam.",
+   "expr": "shocked",
+   "sfx": []
+  },
+  {
+   "text": "Gue protes pelan, Bu Lastri malah nambah pantun baru.",
+   "expr": "confused",
+   "sfx": []
+  },
+  {
+   "text": "Sekarang rimanya teh ketemu sate, gelas gue jadi sate.",
+   "expr": "shocked",
+   "sfx": []
+  },
+  {
+   "text": "Gue coba ikut berima biar pesanan gue bener lagi.",
+   "expr": "thinking",
+   "sfx": []
+  },
+  {
+   "text": "Pergi ke pasar membeli duku, gue berhenti, lupa lanjutannya.",
+   "expr": "panic",
+   "sfx": []
+  },
+  {
+   "text": "Warga serentak nyambung pantun gue kayak paduan suara dadakan.",
+   "expr": "shocked",
+   "sfx": []
+  },
+  {
+   "text": "Hasilnya gue dapat duku, bukan nasi ayam yang gue mau.",
+   "expr": "sad",
+   "sfx": []
+  },
+  {
+   "text": "Gue makan duku di bangku warung, perut tetap bunyi kriuk.",
+   "expr": "sad",
+   "sfx": [
+    {
+     "atWord": "kriuk",
+     "sound": "bite_crunch"
+    }
+   ]
+  },
+  {
+   "text": "Tiba-tiba toa gang bunyi ting, isinya pengumuman pantun juga.",
+   "expr": "shocked",
+   "sfx": [
+    {
+     "atWord": "ting",
+     "sound": "ting"
+    }
+   ]
+  },
+  {
+   "text": "Pantun terakhirnya nyebut nama gue tiga kali berturut-turut tanpa berhenti.",
+   "expr": "panic",
+   "sfx": []
+  }
+ ]
+}
