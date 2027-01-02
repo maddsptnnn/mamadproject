@@ -1,0 +1,126 @@
+{
+ "title": "Satu Kota Jadi Mungil! 😱 (Bagian 1)",
+ "slot": "Jumat 15 Jan 2027 12.30 WIB",
+ "beats": [
+  {
+   "text": "Pagi ini semua warga kota tiba-tiba mungil, setinggi lutut gue.",
+   "expr": "shocked",
+   "sfx": []
+  },
+  {
+   "text": "Gue keluar gang, ibu warung melambai dari bawah, kecil banget.",
+   "expr": "shocked",
+   "sfx": []
+  },
+  {
+   "text": "Bapak satpam meniup peluit, bunyinya cuma ciit pelan.",
+   "expr": "confused",
+   "sfx": [
+    {
+     "atWord": "ciit",
+     "sound": "whistle_tiny"
+    }
+   ]
+  },
+  {
+   "text": "Motor mungil lewat, klaksonnya bunyi tin tin kayak mainan.",
+   "expr": "confused",
+   "sfx": [
+    {
+     "atWord": "tin",
+     "sound": "horn_tiny"
+    }
+   ]
+  },
+  {
+   "text": "Pengendaranya minta tolong, motornya nyangkut di retakan jalan.",
+   "expr": "thinking",
+   "sfx": []
+  },
+  {
+   "text": "Gue angkat motor itu pakai dua jari, gampang banget ternyata.",
+   "expr": "happy",
+   "sfx": [
+    {
+     "atWord": "angkat",
+     "sound": "lift_pop"
+    }
+   ]
+  },
+  {
+   "text": "Warga langsung sorak-sorai, gue resmi jadi raksasa penolong kota.",
+   "expr": "happy",
+   "sfx": [
+    {
+     "atWord": "sorak-sorai",
+     "sound": "crowd_cheer"
+    }
+   ]
+  },
+  {
+   "text": "Ibu warung mau menyeberang genangan, kayak danau buat dia.",
+   "expr": "thinking",
+   "sfx": []
+  },
+  {
+   "text": "Gue turunkan telapak tangan, dia naik sambil bawa keranjang sayur.",
+   "expr": "normal",
+   "sfx": []
+  },
+  {
+   "text": "Gue antar dia menyeberang, airnya cuma sampai mata kaki gue.",
+   "expr": "happy",
+   "sfx": [
+    {
+     "atWord": "airnya",
+     "sound": "splash_small"
+    }
+   ]
+  },
+  {
+   "text": "Di seberang dia kasih kerupuk mungil, ukurannya sebesar kuku gue.",
+   "expr": "happy",
+   "sfx": [
+    {
+     "atWord": "kerupuk",
+     "sound": "bite_crunch"
+    }
+   ]
+  },
+  {
+   "text": "Anak-anak minta digendong, gue angkat satu-satu pelan-pelan.",
+   "expr": "normal",
+   "sfx": []
+  },
+  {
+   "text": "Mereka teriak kegirangan dari bahu gue, kayak naik gunung.",
+   "expr": "happy",
+   "sfx": [
+    {
+     "atWord": "teriak",
+     "sound": "cheer_small"
+    }
+   ]
+  },
+  {
+   "text": "Terus semua warga datang bawa tangga, tali, sama daftar permintaan.",
+   "expr": "confused",
+   "sfx": []
+  },
+  {
+   "text": "Ada yang minta dibetulkan genteng, ada yang minta diambilkan layangan.",
+   "expr": "thinking",
+   "sfx": []
+  },
+  {
+   "text": "Gue baru mau duduk, terdengar teriakan minta tolong.",
+   "expr": "shocked",
+   "sfx": []
+  },
+  {
+   "text": "Gue menoleh pelan, ternyata satu RT antre di belakang gue.",
+   "expr": "shocked",
+   "sfx": []
+  }
+ ]
+}
