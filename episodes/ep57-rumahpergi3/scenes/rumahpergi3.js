@@ -413,7 +413,7 @@ export default {
       put(S.rumahB,5.8,0,-3.5,-6,1.18)
       put(S.rumahKecil,-2.2,0,-1.5,10,0.72); S.rumahKecil.rotation.z=-0.10-bp*0.10
       put(S.rumahA,-11.5,0,-4.5,16,0.9)
-      show(S.mamad,-6.4,0,7.4,16,F(n,['oh','smile','happy'])); gest(S.mamad,14)
+      show(S.mamad,-3.8,0,7.4,16,F(n,['oh','smile','happy'])); gest(S.mamad,14)
       wide(-1)
     }else if(k===7){lap(S.s7); circle(0.05)
       S.rumahB.rotation.z=-0.07; S.rumahC.rotation.z=0.07
@@ -445,7 +445,7 @@ export default {
       wide(1)
     }else if(k===12){lap(S.s12); circle(0.07)
       put(S.rumahGue,0,0,-1.0,0,1.12)
-      show(S.mamad,0,11.6,0.6,6,F(n,['smile','happy','smile'])); gest(S.mamad,4)
+      show(S.mamad,0,11.6,0.6,6,F(n,['smile','happy','smile'])); gest(S.mamad,4); S.mamad.airborne=true; S.mamad.touching=true
       show(S.tini,-6.6,0,6.4,16,F(n,['smile','happy','smile'])); wave(S.tini,14)
       show(S.budi,6.8,0,6.4,-16,F(n,['happy','smile','happy'])); clap(S.budi,-14)
       wide(-1)
@@ -453,12 +453,12 @@ export default {
       put(S.rumahGue,-8+bp*5,Math.abs(Math.sin(t*7))*0.3,1.2,72,0.95); walkLegs(S.rumahGue,0)
       put(S.rumahA,0.5+bp*5,Math.abs(Math.sin(t*7+2))*0.3,0.2,72,0.9); walkLegs(S.rumahA,2)
       put(S.rumahB,8.5+bp*4,Math.abs(Math.sin(t*7+4))*0.3,1.2,72,0.9); walkLegs(S.rumahB,4)
-      show(S.mamad,-5.4,0,7.8,16,F(n,['smile','happy','smile'])); wave(S.mamad,14)
+      show(S.mamad,-3.6,0,7.6,16,F(n,['smile','happy','smile'])); wave(S.mamad,14)
       wide(1)
     }else if(k===14){put(S.kota,0,0,0); put(S.s14,0,15.8,-4); put(S.confetti,0,0,4.5)
       put(S.rumahGue,-7.5,0,0.5,10,0.98); put(S.rumahA,1.5,0,-1.5,-6,0.95); put(S.rumahC,9.5,0,0.5,-14,0.9)
-      show(S.mamad,-7.5,10.6,1.6,12,F(n,['happy','laugh','happy'])); wave(S.mamad,10)
-      show(S.tini,1.5,10.2,-0.4,-8,F(n,['laugh','happy','laugh'])); wave(S.tini,-6)
+      show(S.mamad,-7.5,10.6,1.6,12,F(n,['happy','laugh','happy'])); wave(S.mamad,10); S.mamad.airborne=true; S.mamad.touching=true
+      show(S.tini,1.5,10.2,-0.4,-8,F(n,['laugh','happy','laugh'])); wave(S.tini,-6); S.tini.airborne=true; S.tini.touching=true
       show(S.budi,-2.6,0,7.6,14,F(n,['happy','laugh','happy'])); clap(S.budi,12)
       show(S.sinta,5.8,0,7.6,-14,F(n,['smile','happy','laugh'])); wave(S.sinta,-12)
       wide(-1)
@@ -506,9 +506,9 @@ export default {
       put(S.rumahGue,-10.5,0,-5.0,16,0.98)
       put(S.mungil,5.4,0,2.8,-10,1.3); S.mungil.userData.doorPivot.rotation.y=-1.9
       put(S.kucing,1.4,0,7.0,-20,1.35)
-      put(S.koin,-3.8,0,7.6,0,1.0)
-      show(S.mamad,-6.8,0,7.2,16,F(n,['oh','smirk','happy'])); shrug(S.mamad,14)
-      show(S.tini,9.2,0,6.4,-16,F(n,['smirk','laugh','happy'])); point(S.tini,-22)
+      put(S.koin,-2.0,0,8.4,0,1.0)
+      show(S.mamad,-5.0,0,7.2,16,F(n,['oh','smirk','happy'])); shrug(S.mamad,14)
+      show(S.tini,7.8,0,6.4,-16,F(n,['smirk','laugh','happy'])); point(S.tini,-22)
       wide(1)
     }
     S.all.forEach((c,i)=>{if(c.root.visible&&c.blink)c.blink(((t+i*1.31)%3.7)<0.12)})
