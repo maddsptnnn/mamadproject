@@ -1,0 +1,992 @@
+{
+ "title": "Hewan Gang Bongkar Rahasia Warga! 😱🐔 (Bagian 2)",
+ "gapSeconds": 0.12,
+ "voiceDuration": 60.433,
+ "totalDuration": 62.353,
+ "wordCount": 158,
+ "wpmVoiceOnly": 156.9,
+ "wpmWithGaps": 152.0,
+ "sfx": [
+  {
+   "sound": "cat_meow",
+   "atWord": "meong",
+   "beat": 1,
+   "time": 0.639
+  },
+  {
+   "sound": "rooster_crow",
+   "atWord": "kokok",
+   "beat": 4,
+   "time": 10.989
+  },
+  {
+   "sound": "dog_bark",
+   "atWord": "gonggong",
+   "beat": 6,
+   "time": 18.886
+  },
+  {
+   "sound": "police_whistle",
+   "atWord": "prit",
+   "beat": 7,
+   "time": 24.211
+  },
+  {
+   "sound": "bird_chirp",
+   "atWord": "cuit-cuit",
+   "beat": 8,
+   "time": 26.664
+  },
+  {
+   "sound": "laugh_small",
+   "atWord": "haha",
+   "beat": 9,
+   "time": 32.755
+  }
+ ],
+ "beats": [
+  {
+   "index": 1,
+   "text": "Kucing itu meong dulu, baru membongkar rahasia pertama gang ini.",
+   "start": 0,
+   "end": 3.329,
+   "duration": 3.329,
+   "words": [
+    {
+     "word": "Kucing",
+     "start": 0,
+     "end": 0.319
+    },
+    {
+     "word": "itu",
+     "start": 0.319,
+     "end": 0.639
+    },
+    {
+     "word": "meong",
+     "start": 0.639,
+     "end": 0.822
+    },
+    {
+     "word": "dulu,",
+     "start": 0.822,
+     "end": 1.141
+    },
+    {
+     "word": "baru",
+     "start": 1.141,
+     "end": 1.461
+    },
+    {
+     "word": "membongkar",
+     "start": 1.461,
+     "end": 1.916
+    },
+    {
+     "word": "rahasia",
+     "start": 1.916,
+     "end": 2.371
+    },
+    {
+     "word": "pertama",
+     "start": 2.371,
+     "end": 2.826
+    },
+    {
+     "word": "gang",
+     "start": 2.826,
+     "end": 3.009
+    },
+    {
+     "word": "ini.",
+     "start": 3.009,
+     "end": 3.329
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Katanya Pak RT sembunyiin gorengan di laci meja ronda.",
+   "start": 3.449,
+   "end": 6.653,
+   "duration": 3.204,
+   "words": [
+    {
+     "word": "Katanya",
+     "start": 3.449,
+     "end": 3.956
+    },
+    {
+     "word": "Pak",
+     "start": 3.956,
+     "end": 4.161
+    },
+    {
+     "word": "RT",
+     "start": 4.161,
+     "end": 4.365
+    },
+    {
+     "word": "sembunyiin",
+     "start": 4.365,
+     "end": 4.873
+    },
+    {
+     "word": "gorengan",
+     "start": 4.873,
+     "end": 5.38
+    },
+    {
+     "word": "di",
+     "start": 5.38,
+     "end": 5.585
+    },
+    {
+     "word": "laci",
+     "start": 5.585,
+     "end": 5.941
+    },
+    {
+     "word": "meja",
+     "start": 5.941,
+     "end": 6.297
+    },
+    {
+     "word": "ronda.",
+     "start": 6.297,
+     "end": 6.653
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Pak RT batuk-batuk, wajahnya merah kayak sambal warung Bu Lastri.",
+   "start": 6.773,
+   "end": 10.508,
+   "duration": 3.735,
+   "words": [
+    {
+     "word": "Pak",
+     "start": 6.773,
+     "end": 6.987
+    },
+    {
+     "word": "RT",
+     "start": 6.987,
+     "end": 7.202
+    },
+    {
+     "word": "batuk-batuk,",
+     "start": 7.202,
+     "end": 7.893
+    },
+    {
+     "word": "wajahnya",
+     "start": 7.893,
+     "end": 8.426
+    },
+    {
+     "word": "merah",
+     "start": 8.426,
+     "end": 8.799
+    },
+    {
+     "word": "kayak",
+     "start": 8.799,
+     "end": 9.173
+    },
+    {
+     "word": "sambal",
+     "start": 9.173,
+     "end": 9.546
+    },
+    {
+     "word": "warung",
+     "start": 9.546,
+     "end": 9.92
+    },
+    {
+     "word": "Bu",
+     "start": 9.92,
+     "end": 10.134
+    },
+    {
+     "word": "Lastri.",
+     "start": 10.134,
+     "end": 10.508
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Ayam kokok lagi, katanya Bu Lastri ngutang jagung tiga karung.",
+   "start": 10.628,
+   "end": 14.238,
+   "duration": 3.61,
+   "words": [
+    {
+     "word": "Ayam",
+     "start": 10.628,
+     "end": 10.989
+    },
+    {
+     "word": "kokok",
+     "start": 10.989,
+     "end": 11.35
+    },
+    {
+     "word": "lagi,",
+     "start": 11.35,
+     "end": 11.711
+    },
+    {
+     "word": "katanya",
+     "start": 11.711,
+     "end": 12.225
+    },
+    {
+     "word": "Bu",
+     "start": 12.225,
+     "end": 12.433
+    },
+    {
+     "word": "Lastri",
+     "start": 12.433,
+     "end": 12.794
+    },
+    {
+     "word": "ngutang",
+     "start": 12.794,
+     "end": 13.155
+    },
+    {
+     "word": "jagung",
+     "start": 13.155,
+     "end": 13.516
+    },
+    {
+     "word": "tiga",
+     "start": 13.516,
+     "end": 13.877
+    },
+    {
+     "word": "karung.",
+     "start": 13.877,
+     "end": 14.238
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Bu Lastri langsung kasih jagung, ayamnya diam sambil makan jagung.",
+   "start": 14.358,
+   "end": 17.936,
+   "duration": 3.579,
+   "words": [
+    {
+     "word": "Bu",
+     "start": 14.358,
+     "end": 14.572
+    },
+    {
+     "word": "Lastri",
+     "start": 14.572,
+     "end": 14.946
+    },
+    {
+     "word": "langsung",
+     "start": 14.946,
+     "end": 15.32
+    },
+    {
+     "word": "kasih",
+     "start": 15.32,
+     "end": 15.694
+    },
+    {
+     "word": "jagung,",
+     "start": 15.694,
+     "end": 16.068
+    },
+    {
+     "word": "ayamnya",
+     "start": 16.068,
+     "end": 16.6
+    },
+    {
+     "word": "diam",
+     "start": 16.6,
+     "end": 16.815
+    },
+    {
+     "word": "sambil",
+     "start": 16.815,
+     "end": 17.189
+    },
+    {
+     "word": "makan",
+     "start": 17.189,
+     "end": 17.563
+    },
+    {
+     "word": "jagung.",
+     "start": 17.563,
+     "end": 17.936
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Anjing satpam gonggong pelan, membongkar siapa tidur pas ronda.",
+   "start": 18.056,
+   "end": 21.791,
+   "duration": 3.735,
+   "words": [
+    {
+     "word": "Anjing",
+     "start": 18.056,
+     "end": 18.471
+    },
+    {
+     "word": "satpam",
+     "start": 18.471,
+     "end": 18.886
+    },
+    {
+     "word": "gonggong",
+     "start": 18.886,
+     "end": 19.301
+    },
+    {
+     "word": "pelan,",
+     "start": 19.301,
+     "end": 19.716
+    },
+    {
+     "word": "membongkar",
+     "start": 19.716,
+     "end": 20.308
+    },
+    {
+     "word": "siapa",
+     "start": 20.308,
+     "end": 20.723
+    },
+    {
+     "word": "tidur",
+     "start": 20.723,
+     "end": 21.138
+    },
+    {
+     "word": "pas",
+     "start": 21.138,
+     "end": 21.376
+    },
+    {
+     "word": "ronda.",
+     "start": 21.376,
+     "end": 21.791
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Satpamnya pura-pura sibuk, peluitnya bunyi prit tanpa sengaja lagi.",
+   "start": 21.911,
+   "end": 25.584,
+   "duration": 3.673,
+   "words": [
+    {
+     "word": "Satpamnya",
+     "start": 21.911,
+     "end": 22.401
+    },
+    {
+     "word": "pura-pura",
+     "start": 22.401,
+     "end": 23.036
+    },
+    {
+     "word": "sibuk,",
+     "start": 23.036,
+     "end": 23.379
+    },
+    {
+     "word": "peluitnya",
+     "start": 23.379,
+     "end": 23.868
+    },
+    {
+     "word": "bunyi",
+     "start": 23.868,
+     "end": 24.211
+    },
+    {
+     "word": "prit",
+     "start": 24.211,
+     "end": 24.409
+    },
+    {
+     "word": "tanpa",
+     "start": 24.409,
+     "end": 24.752
+    },
+    {
+     "word": "sengaja",
+     "start": 24.752,
+     "end": 25.241
+    },
+    {
+     "word": "lagi.",
+     "start": 25.241,
+     "end": 25.584
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Burung di atap cuit-cuit, katanya ada jemuran hilang kemarin.",
+   "start": 25.704,
+   "end": 29.377,
+   "duration": 3.673,
+   "words": [
+    {
+     "word": "Burung",
+     "start": 25.704,
+     "end": 26.077
+    },
+    {
+     "word": "di",
+     "start": 26.077,
+     "end": 26.291
+    },
+    {
+     "word": "atap",
+     "start": 26.291,
+     "end": 26.664
+    },
+    {
+     "word": "cuit-cuit,",
+     "start": 26.664,
+     "end": 27.037
+    },
+    {
+     "word": "katanya",
+     "start": 27.037,
+     "end": 27.568
+    },
+    {
+     "word": "ada",
+     "start": 27.568,
+     "end": 27.941
+    },
+    {
+     "word": "jemuran",
+     "start": 27.941,
+     "end": 28.472
+    },
+    {
+     "word": "hilang",
+     "start": 28.472,
+     "end": 28.845
+    },
+    {
+     "word": "kemarin.",
+     "start": 28.845,
+     "end": 29.377
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Ternyata jemurannya nyangkut di kabel, semua warga ketawa haha.",
+   "start": 29.497,
+   "end": 33.107,
+   "duration": 3.61,
+   "words": [
+    {
+     "word": "Ternyata",
+     "start": 29.497,
+     "end": 29.997
+    },
+    {
+     "word": "jemurannya",
+     "start": 29.997,
+     "end": 30.648
+    },
+    {
+     "word": "nyangkut",
+     "start": 30.648,
+     "end": 30.999
+    },
+    {
+     "word": "di",
+     "start": 30.999,
+     "end": 31.201
+    },
+    {
+     "word": "kabel,",
+     "start": 31.201,
+     "end": 31.552
+    },
+    {
+     "word": "semua",
+     "start": 31.552,
+     "end": 31.903
+    },
+    {
+     "word": "warga",
+     "start": 31.903,
+     "end": 32.255
+    },
+    {
+     "word": "ketawa",
+     "start": 32.255,
+     "end": 32.755
+    },
+    {
+     "word": "haha.",
+     "start": 32.755,
+     "end": 33.107
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Hewan-hewan lalu kompak, menuntut makan tepat waktu setiap hari.",
+   "start": 33.227,
+   "end": 36.837,
+   "duration": 3.61,
+   "words": [
+    {
+     "word": "Hewan-hewan",
+     "start": 33.227,
+     "end": 33.877
+    },
+    {
+     "word": "lalu",
+     "start": 33.877,
+     "end": 34.228
+    },
+    {
+     "word": "kompak,",
+     "start": 34.228,
+     "end": 34.579
+    },
+    {
+     "word": "menuntut",
+     "start": 34.579,
+     "end": 35.08
+    },
+    {
+     "word": "makan",
+     "start": 35.08,
+     "end": 35.432
+    },
+    {
+     "word": "tepat",
+     "start": 35.432,
+     "end": 35.783
+    },
+    {
+     "word": "waktu",
+     "start": 35.783,
+     "end": 36.134
+    },
+    {
+     "word": "setiap",
+     "start": 36.134,
+     "end": 36.485
+    },
+    {
+     "word": "hari.",
+     "start": 36.485,
+     "end": 36.837
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Kucing minta ikan segar, ayam minta jagung, anjing minta tulang.",
+   "start": 36.957,
+   "end": 40.504,
+   "duration": 3.548,
+   "words": [
+    {
+     "word": "Kucing",
+     "start": 36.957,
+     "end": 37.311
+    },
+    {
+     "word": "minta",
+     "start": 37.311,
+     "end": 37.666
+    },
+    {
+     "word": "ikan",
+     "start": 37.666,
+     "end": 38.021
+    },
+    {
+     "word": "segar,",
+     "start": 38.021,
+     "end": 38.376
+    },
+    {
+     "word": "ayam",
+     "start": 38.376,
+     "end": 38.73
+    },
+    {
+     "word": "minta",
+     "start": 38.73,
+     "end": 39.085
+    },
+    {
+     "word": "jagung,",
+     "start": 39.085,
+     "end": 39.44
+    },
+    {
+     "word": "anjing",
+     "start": 39.44,
+     "end": 39.795
+    },
+    {
+     "word": "minta",
+     "start": 39.795,
+     "end": 40.149
+    },
+    {
+     "word": "tulang.",
+     "start": 40.149,
+     "end": 40.504
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Burung minta kabelnya bersih, jangan ada layangan nyangkut lagi.",
+   "start": 40.624,
+   "end": 44.047,
+   "duration": 3.423,
+   "words": [
+    {
+     "word": "Burung",
+     "start": 40.624,
+     "end": 40.972
+    },
+    {
+     "word": "minta",
+     "start": 40.972,
+     "end": 41.319
+    },
+    {
+     "word": "kabelnya",
+     "start": 41.319,
+     "end": 41.814
+    },
+    {
+     "word": "bersih,",
+     "start": 41.814,
+     "end": 42.162
+    },
+    {
+     "word": "jangan",
+     "start": 42.162,
+     "end": 42.509
+    },
+    {
+     "word": "ada",
+     "start": 42.509,
+     "end": 42.857
+    },
+    {
+     "word": "layangan",
+     "start": 42.857,
+     "end": 43.352
+    },
+    {
+     "word": "nyangkut",
+     "start": 43.352,
+     "end": 43.699
+    },
+    {
+     "word": "lagi.",
+     "start": 43.699,
+     "end": 44.047
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Warga mulai negosiasi, Pak RT mencatat tuntutan di buku.",
+   "start": 44.167,
+   "end": 47.402,
+   "duration": 3.235,
+   "words": [
+    {
+     "word": "Warga",
+     "start": 44.167,
+     "end": 44.51
+    },
+    {
+     "word": "mulai",
+     "start": 44.51,
+     "end": 44.853
+    },
+    {
+     "word": "negosiasi,",
+     "start": 44.853,
+     "end": 45.489
+    },
+    {
+     "word": "Pak",
+     "start": 45.489,
+     "end": 45.686
+    },
+    {
+     "word": "RT",
+     "start": 45.686,
+     "end": 45.883
+    },
+    {
+     "word": "mencatat",
+     "start": 45.883,
+     "end": 46.372
+    },
+    {
+     "word": "tuntutan",
+     "start": 46.372,
+     "end": 46.861
+    },
+    {
+     "word": "di",
+     "start": 46.861,
+     "end": 47.059
+    },
+    {
+     "word": "buku.",
+     "start": 47.059,
+     "end": 47.402
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Tiba-tiba semua hewan diam, menatap mangkok makan mereka bareng.",
+   "start": 47.522,
+   "end": 51.132,
+   "duration": 3.61,
+   "words": [
+    {
+     "word": "Tiba-tiba",
+     "start": 47.522,
+     "end": 48.172
+    },
+    {
+     "word": "semua",
+     "start": 48.172,
+     "end": 48.523
+    },
+    {
+     "word": "hewan",
+     "start": 48.523,
+     "end": 48.875
+    },
+    {
+     "word": "diam,",
+     "start": 48.875,
+     "end": 49.076
+    },
+    {
+     "word": "menatap",
+     "start": 49.076,
+     "end": 49.577
+    },
+    {
+     "word": "mangkok",
+     "start": 49.577,
+     "end": 49.928
+    },
+    {
+     "word": "makan",
+     "start": 49.928,
+     "end": 50.28
+    },
+    {
+     "word": "mereka",
+     "start": 50.28,
+     "end": 50.781
+    },
+    {
+     "word": "bareng.",
+     "start": 50.781,
+     "end": 51.132
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Mangkoknya sama, bungkus pakannya baru, warnanya ungu terang mencolok.",
+   "start": 51.252,
+   "end": 55.018,
+   "duration": 3.766,
+   "words": [
+    {
+     "word": "Mangkoknya",
+     "start": 51.252,
+     "end": 51.754
+    },
+    {
+     "word": "sama,",
+     "start": 51.754,
+     "end": 52.105
+    },
+    {
+     "word": "bungkus",
+     "start": 52.105,
+     "end": 52.457
+    },
+    {
+     "word": "pakannya",
+     "start": 52.457,
+     "end": 52.959
+    },
+    {
+     "word": "baru,",
+     "start": 52.959,
+     "end": 53.311
+    },
+    {
+     "word": "warnanya",
+     "start": 53.311,
+     "end": 53.813
+    },
+    {
+     "word": "ungu",
+     "start": 53.813,
+     "end": 54.165
+    },
+    {
+     "word": "terang",
+     "start": 54.165,
+     "end": 54.516
+    },
+    {
+     "word": "mencolok.",
+     "start": 54.516,
+     "end": 55.018
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Kucing mengendus bungkus itu, lalu bilang, ini biang masalahnya.",
+   "start": 55.138,
+   "end": 58.748,
+   "duration": 3.61,
+   "words": [
+    {
+     "word": "Kucing",
+     "start": 55.138,
+     "end": 55.505
+    },
+    {
+     "word": "mengendus",
+     "start": 55.505,
+     "end": 56.027
+    },
+    {
+     "word": "bungkus",
+     "start": 56.027,
+     "end": 56.393
+    },
+    {
+     "word": "itu,",
+     "start": 56.393,
+     "end": 56.76
+    },
+    {
+     "word": "lalu",
+     "start": 56.76,
+     "end": 57.126
+    },
+    {
+     "word": "bilang,",
+     "start": 57.126,
+     "end": 57.493
+    },
+    {
+     "word": "ini",
+     "start": 57.493,
+     "end": 57.859
+    },
+    {
+     "word": "biang",
+     "start": 57.859,
+     "end": 58.07
+    },
+    {
+     "word": "masalahnya.",
+     "start": 58.07,
+     "end": 58.748
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Di bungkusnya tertulis besar, pakan khusus burung beo pintar.",
+   "start": 58.868,
+   "end": 62.353,
+   "duration": 3.485,
+   "words": [
+    {
+     "word": "Di",
+     "start": 58.868,
+     "end": 59.091
+    },
+    {
+     "word": "bungkusnya",
+     "start": 59.091,
+     "end": 59.643
+    },
+    {
+     "word": "tertulis",
+     "start": 59.643,
+     "end": 60.195
+    },
+    {
+     "word": "besar,",
+     "start": 60.195,
+     "end": 60.582
+    },
+    {
+     "word": "pakan",
+     "start": 60.582,
+     "end": 60.969
+    },
+    {
+     "word": "khusus",
+     "start": 60.969,
+     "end": 61.356
+    },
+    {
+     "word": "burung",
+     "start": 61.356,
+     "end": 61.744
+    },
+    {
+     "word": "beo",
+     "start": 61.744,
+     "end": 61.966
+    },
+    {
+     "word": "pintar.",
+     "start": 61.966,
+     "end": 62.353
+    }
+   ]
+  }
+ ]
+}
