@@ -1,0 +1,141 @@
+{
+ "title": "Tangga ke Warung Jadi 50 Anak Tangga! 😱🪜 (Bagian 1)",
+ "beats": [
+  {
+   "text": "Tangga warung yang biasanya sepuluh, pagi ini jadi lima puluh.",
+   "expr": "shocked",
+   "pose": "surprise",
+   "sfx": []
+  },
+  {
+   "text": "Gue hitung ulang pelan-pelan, hasilnya tetap lima puluh, bukan sepuluh.",
+   "expr": "confused",
+   "pose": "point",
+   "sfx": []
+  },
+  {
+   "text": "Bu Lastri melambai dari atas, kecil banget kayak semut.",
+   "expr": "shocked",
+   "pose": "point",
+   "sfx": []
+  },
+  {
+   "text": "Gue naik sambil ngos-ngosan, lutut gue bunyi kretek tiap langkah.",
+   "expr": "panic",
+   "pose": "climb",
+   "sfx": [
+    {
+     "atWord": "ngos-ngosan",
+     "sound": "panting"
+    },
+    {
+     "atWord": "kretek",
+     "sound": "creak"
+    }
+   ]
+  },
+  {
+   "text": "Di anak tangga dua puluh, warga bikin pos istirahat dadakan.",
+   "expr": "confused",
+   "pose": "climb",
+   "sfx": []
+  },
+  {
+   "text": "Ibu-ibu bawa bekal nasi, katanya sekalian piknik di tangga.",
+   "expr": "normal",
+   "pose": "idle",
+   "sfx": []
+  },
+  {
+   "text": "Satpam gang jadi pemandu, peluitnya bunyi prit prit keras.",
+   "expr": "confused",
+   "pose": "climb",
+   "sfx": [
+    {
+     "atWord": "prit",
+     "sound": "whistle"
+    }
+   ]
+  },
+  {
+   "text": "Dia teriak, rombongan pertama jangan berhenti di tengah jalan.",
+   "expr": "panic",
+   "pose": "climb",
+   "sfx": []
+  },
+  {
+   "text": "Gue pegang pegangan tangga, tangan gue gemetar kayak habis push-up.",
+   "expr": "panic",
+   "pose": "rail",
+   "sfx": []
+  },
+  {
+   "text": "Anak kecil nyalip gue sambil bawa es teh dua.",
+   "expr": "shocked",
+   "pose": "climb",
+   "sfx": []
+  },
+  {
+   "text": "Dia bilang, bang, tangga ini enak buat latihan lari.",
+   "expr": "confused",
+   "pose": "idle",
+   "sfx": []
+  },
+  {
+   "text": "Di tangga empat puluh, gue duduk, napas gue habis total.",
+   "expr": "panic",
+   "pose": "sit",
+   "sfx": [
+    {
+     "atWord": "napas",
+     "sound": "panting"
+    }
+   ]
+  },
+  {
+   "text": "Warga tepuk tangan, katanya gue hampir sampai puncak warung.",
+   "expr": "happy",
+   "pose": "idle",
+   "sfx": [
+    {
+     "atWord": "tepuk",
+     "sound": "clap"
+    }
+   ]
+  },
+  {
+   "text": "Akhirnya gue sampai atas, warungnya ternyata tutup istirahat siang.",
+   "expr": "shocked",
+   "pose": "surprise",
+   "sfx": []
+  },
+  {
+   "text": "Ada tulisan, buka lagi nanti, pendaki harap sabar menunggu.",
+   "expr": "confused",
+   "pose": "point",
+   "sfx": []
+  },
+  {
+   "text": "Gue ketawa haha, perut gue bunyi, gorengan belum kebeli.",
+   "expr": "laughing",
+   "pose": "laugh",
+   "sfx": [
+    {
+     "atWord": "haha",
+     "sound": "laugh_small"
+    }
+   ]
+  },
+  {
+   "text": "Pas gue mau turun, tangganya nambah lagi di bawah.",
+   "expr": "panic",
+   "pose": "surprise",
+   "sfx": [
+    {
+     "atWord": "nambah",
+     "sound": "thud_big"
+    }
+   ]
+  }
+ ]
+}
