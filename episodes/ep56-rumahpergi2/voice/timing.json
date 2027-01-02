@@ -1,0 +1,1019 @@
+{
+ "provider": "imported-lines",
+ "voice": "23 per-line files",
+ "duration": 65.846,
+ "lines": [
+  {
+   "index": 0,
+   "text": "Ternyata bukan cuma rumah gue yang jalan.",
+   "start": 0,
+   "speechStart": 0.05,
+   "end": 2.384,
+   "words": [
+    {
+     "word": "Ternyata",
+     "start": 0.05,
+     "end": 0.532
+    },
+    {
+     "word": "bukan",
+     "start": 0.532,
+     "end": 0.858
+    },
+    {
+     "word": "cuma",
+     "start": 0.858,
+     "end": 1.171
+    },
+    {
+     "word": "rumah",
+     "start": 1.171,
+     "end": 1.496
+    },
+    {
+     "word": "gue",
+     "start": 1.496,
+     "end": 1.679
+    },
+    {
+     "word": "yang",
+     "start": 1.679,
+     "end": 1.874
+    },
+    {
+     "word": "jalan.",
+     "start": 1.874,
+     "end": 2.334
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "text": "Pagi itu semua rumah kota bangun bersamaan.",
+   "start": 2.534,
+   "speechStart": 2.584,
+   "end": 5.278,
+   "words": [
+    {
+     "word": "Pagi",
+     "start": 2.584,
+     "end": 2.909
+    },
+    {
+     "word": "itu",
+     "start": 2.909,
+     "end": 3.22
+    },
+    {
+     "word": "semua",
+     "start": 3.22,
+     "end": 3.558
+    },
+    {
+     "word": "rumah",
+     "start": 3.558,
+     "end": 3.897
+    },
+    {
+     "word": "kota",
+     "start": 3.897,
+     "end": 4.222
+    },
+    {
+     "word": "bangun",
+     "start": 4.222,
+     "end": 4.574
+    },
+    {
+     "word": "bersamaan.",
+     "start": 4.574,
+     "end": 5.228
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Mereka jalan beriringan persis rombongan mudik besar.",
+   "start": 5.428,
+   "speechStart": 5.478,
+   "end": 8.195,
+   "words": [
+    {
+     "word": "Mereka",
+     "start": 5.478,
+     "end": 5.88
+    },
+    {
+     "word": "jalan",
+     "start": 5.88,
+     "end": 6.167
+    },
+    {
+     "word": "beriringan",
+     "start": 6.167,
+     "end": 6.718
+    },
+    {
+     "word": "persis",
+     "start": 6.718,
+     "end": 7.016
+    },
+    {
+     "word": "rombongan",
+     "start": 7.016,
+     "end": 7.453
+    },
+    {
+     "word": "mudik",
+     "start": 7.453,
+     "end": 7.74
+    },
+    {
+     "word": "besar.",
+     "start": 7.74,
+     "end": 8.145
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Rumah Bu Tini membawa warungnya sekalian ikut.",
+   "start": 8.345,
+   "speechStart": 8.395,
+   "end": 11.015,
+   "words": [
+    {
+     "word": "Rumah",
+     "start": 8.395,
+     "end": 8.705
+    },
+    {
+     "word": "Bu",
+     "start": 8.705,
+     "end": 8.866
+    },
+    {
+     "word": "Tini",
+     "start": 8.866,
+     "end": 9.163
+    },
+    {
+     "word": "membawa",
+     "start": 9.163,
+     "end": 9.609
+    },
+    {
+     "word": "warungnya",
+     "start": 9.609,
+     "end": 10.081
+    },
+    {
+     "word": "sekalian",
+     "start": 10.081,
+     "end": 10.54
+    },
+    {
+     "word": "ikut.",
+     "start": 10.54,
+     "end": 10.965
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Rumah guru mengantre rapi membawa papan tulis.",
+   "start": 11.165,
+   "speechStart": 11.215,
+   "end": 13.711,
+   "words": [
+    {
+     "word": "Rumah",
+     "start": 11.215,
+     "end": 11.51
+    },
+    {
+     "word": "guru",
+     "start": 11.51,
+     "end": 11.793
+    },
+    {
+     "word": "mengantre",
+     "start": 11.793,
+     "end": 12.242
+    },
+    {
+     "word": "rapi",
+     "start": 12.242,
+     "end": 12.525
+    },
+    {
+     "word": "membawa",
+     "start": 12.525,
+     "end": 12.95
+    },
+    {
+     "word": "papan",
+     "start": 12.95,
+     "end": 13.245
+    },
+    {
+     "word": "tulis.",
+     "start": 13.245,
+     "end": 13.661
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Rumah satpam paling belakang menjaga rombongan kami.",
+   "start": 13.861,
+   "speechStart": 13.911,
+   "end": 16.522,
+   "words": [
+    {
+     "word": "Rumah",
+     "start": 13.911,
+     "end": 14.199
+    },
+    {
+     "word": "satpam",
+     "start": 14.199,
+     "end": 14.499
+    },
+    {
+     "word": "paling",
+     "start": 14.499,
+     "end": 14.798
+    },
+    {
+     "word": "belakang",
+     "start": 14.798,
+     "end": 15.225
+    },
+    {
+     "word": "menjaga",
+     "start": 15.225,
+     "end": 15.64
+    },
+    {
+     "word": "rombongan",
+     "start": 15.64,
+     "end": 16.078
+    },
+    {
+     "word": "kami.",
+     "start": 16.078,
+     "end": 16.472
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Jalanan macet total, isinya rumah semua sekarang.",
+   "start": 16.672,
+   "speechStart": 16.722,
+   "end": 19.547,
+   "words": [
+    {
+     "word": "Jalanan",
+     "start": 16.722,
+     "end": 17.168
+    },
+    {
+     "word": "macet",
+     "start": 17.168,
+     "end": 17.478
+    },
+    {
+     "word": "total,",
+     "start": 17.478,
+     "end": 17.859
+    },
+    {
+     "word": "isinya",
+     "start": 17.859,
+     "end": 18.293
+    },
+    {
+     "word": "rumah",
+     "start": 18.293,
+     "end": 18.602
+    },
+    {
+     "word": "semua",
+     "start": 18.602,
+     "end": 18.912
+    },
+    {
+     "word": "sekarang.",
+     "start": 18.912,
+     "end": 19.497
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Angkot terjebak di antara dua rumah ngobrol.",
+   "start": 19.697,
+   "speechStart": 19.747,
+   "end": 22.121,
+   "words": [
+    {
+     "word": "Angkot",
+     "start": 19.747,
+     "end": 20.07
+    },
+    {
+     "word": "terjebak",
+     "start": 20.07,
+     "end": 20.529
+    },
+    {
+     "word": "di",
+     "start": 20.529,
+     "end": 20.69
+    },
+    {
+     "word": "antara",
+     "start": 20.69,
+     "end": 21.125
+    },
+    {
+     "word": "dua",
+     "start": 21.125,
+     "end": 21.298
+    },
+    {
+     "word": "rumah",
+     "start": 21.298,
+     "end": 21.608
+    },
+    {
+     "word": "ngobrol.",
+     "start": 21.608,
+     "end": 22.071
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Jendela mereka berkedip, sopirnya cuma bisa klakson.",
+   "start": 22.271,
+   "speechStart": 22.321,
+   "end": 24.94,
+   "words": [
+    {
+     "word": "Jendela",
+     "start": 22.321,
+     "end": 22.713
+    },
+    {
+     "word": "mereka",
+     "start": 22.713,
+     "end": 23.094
+    },
+    {
+     "word": "berkedip,",
+     "start": 23.094,
+     "end": 23.559
+    },
+    {
+     "word": "sopirnya",
+     "start": 23.559,
+     "end": 23.962
+    },
+    {
+     "word": "cuma",
+     "start": 23.962,
+     "end": 24.223
+    },
+    {
+     "word": "bisa",
+     "start": 24.223,
+     "end": 24.484
+    },
+    {
+     "word": "klakson.",
+     "start": 24.484,
+     "end": 24.89
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Rumah kecil nyalip santai lewat gang sempit.",
+   "start": 25.09,
+   "speechStart": 25.14,
+   "end": 27.623,
+   "words": [
+    {
+     "word": "Rumah",
+     "start": 25.14,
+     "end": 25.481
+    },
+    {
+     "word": "kecil",
+     "start": 25.481,
+     "end": 25.822
+    },
+    {
+     "word": "nyalip",
+     "start": 25.822,
+     "end": 26.177
+    },
+    {
+     "word": "santai",
+     "start": 26.177,
+     "end": 26.532
+    },
+    {
+     "word": "lewat",
+     "start": 26.532,
+     "end": 26.873
+    },
+    {
+     "word": "gang",
+     "start": 26.873,
+     "end": 27.078
+    },
+    {
+     "word": "sempit.",
+     "start": 27.078,
+     "end": 27.573
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Rumah besar miring waktu melewati jembatan kota.",
+   "start": 27.773,
+   "speechStart": 27.823,
+   "end": 30.514,
+   "words": [
+    {
+     "word": "Rumah",
+     "start": 27.823,
+     "end": 28.125
+    },
+    {
+     "word": "besar",
+     "start": 28.125,
+     "end": 28.428
+    },
+    {
+     "word": "miring",
+     "start": 28.428,
+     "end": 28.742
+    },
+    {
+     "word": "waktu",
+     "start": 28.742,
+     "end": 29.045
+    },
+    {
+     "word": "melewati",
+     "start": 29.045,
+     "end": 29.602
+    },
+    {
+     "word": "jembatan",
+     "start": 29.602,
+     "end": 30.049
+    },
+    {
+     "word": "kota.",
+     "start": 30.049,
+     "end": 30.464
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Gue menghitung, seratus rumah sudah lewat barusan.",
+   "start": 30.664,
+   "speechStart": 30.714,
+   "end": 33.363,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 30.714,
+     "end": 30.883
+    },
+    {
+     "word": "menghitung,",
+     "start": 30.883,
+     "end": 31.413
+    },
+    {
+     "word": "seratus",
+     "start": 31.413,
+     "end": 31.848
+    },
+    {
+     "word": "rumah",
+     "start": 31.848,
+     "end": 32.15
+    },
+    {
+     "word": "sudah",
+     "start": 32.15,
+     "end": 32.452
+    },
+    {
+     "word": "lewat",
+     "start": 32.452,
+     "end": 32.754
+    },
+    {
+     "word": "barusan.",
+     "start": 32.754,
+     "end": 33.313
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Seribu langkah kayu bunyinya menggema sepanjang jalan.",
+   "start": 33.513,
+   "speechStart": 33.563,
+   "end": 36.419,
+   "words": [
+    {
+     "word": "Seribu",
+     "start": 33.563,
+     "end": 33.984
+    },
+    {
+     "word": "langkah",
+     "start": 33.984,
+     "end": 34.309
+    },
+    {
+     "word": "kayu",
+     "start": 34.309,
+     "end": 34.597
+    },
+    {
+     "word": "bunyinya",
+     "start": 34.597,
+     "end": 35.042
+    },
+    {
+     "word": "menggema",
+     "start": 35.042,
+     "end": 35.487
+    },
+    {
+     "word": "sepanjang",
+     "start": 35.487,
+     "end": 35.944
+    },
+    {
+     "word": "jalan.",
+     "start": 35.944,
+     "end": 36.369
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Warga akhirnya sarapan di atap rumah masing-masing.",
+   "start": 36.569,
+   "speechStart": 36.619,
+   "end": 39.264,
+   "words": [
+    {
+     "word": "Warga",
+     "start": 36.619,
+     "end": 36.917
+    },
+    {
+     "word": "akhirnya",
+     "start": 36.917,
+     "end": 37.359
+    },
+    {
+     "word": "sarapan",
+     "start": 37.359,
+     "end": 37.789
+    },
+    {
+     "word": "di",
+     "start": 37.789,
+     "end": 37.944
+    },
+    {
+     "word": "atap",
+     "start": 37.944,
+     "end": 38.231
+    },
+    {
+     "word": "rumah",
+     "start": 38.231,
+     "end": 38.53
+    },
+    {
+     "word": "masing-masing.",
+     "start": 38.53,
+     "end": 39.214
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Bu Tini jualan bakso dari atapnya.",
+   "start": 39.414,
+   "speechStart": 39.464,
+   "end": 41.833,
+   "words": [
+    {
+     "word": "Bu",
+     "start": 39.464,
+     "end": 39.654
+    },
+    {
+     "word": "Tini",
+     "start": 39.654,
+     "end": 40.006
+    },
+    {
+     "word": "jualan",
+     "start": 40.006,
+     "end": 40.387
+    },
+    {
+     "word": "bakso",
+     "start": 40.387,
+     "end": 40.753
+    },
+    {
+     "word": "dari",
+     "start": 40.753,
+     "end": 41.105
+    },
+    {
+     "word": "atapnya.",
+     "start": 41.105,
+     "end": 41.783
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Guru tetap mengajar dari genteng rumah sebelah.",
+   "start": 41.983,
+   "speechStart": 42.033,
+   "end": 44.381,
+   "words": [
+    {
+     "word": "Guru",
+     "start": 42.033,
+     "end": 42.298
+    },
+    {
+     "word": "tetap",
+     "start": 42.298,
+     "end": 42.573
+    },
+    {
+     "word": "mengajar",
+     "start": 42.573,
+     "end": 42.982
+    },
+    {
+     "word": "dari",
+     "start": 42.982,
+     "end": 43.246
+    },
+    {
+     "word": "genteng",
+     "start": 43.246,
+     "end": 43.545
+    },
+    {
+     "word": "rumah",
+     "start": 43.545,
+     "end": 43.82
+    },
+    {
+     "word": "sebelah.",
+     "start": 43.82,
+     "end": 44.331
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Satpam meniup peluit tiap rumah mau nyalip.",
+   "start": 44.531,
+   "speechStart": 44.581,
+   "end": 46.746,
+   "words": [
+    {
+     "word": "Satpam",
+     "start": 44.581,
+     "end": 44.908
+    },
+    {
+     "word": "meniup",
+     "start": 44.908,
+     "end": 45.235
+    },
+    {
+     "word": "peluit",
+     "start": 45.235,
+     "end": 45.561
+    },
+    {
+     "word": "tiap",
+     "start": 45.561,
+     "end": 45.75
+    },
+    {
+     "word": "rumah",
+     "start": 45.75,
+     "end": 46.064
+    },
+    {
+     "word": "mau",
+     "start": 46.064,
+     "end": 46.24
+    },
+    {
+     "word": "nyalip.",
+     "start": 46.24,
+     "end": 46.696
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Rombongan berhenti di lapangan luas luar kota.",
+   "start": 46.896,
+   "speechStart": 46.946,
+   "end": 49.422,
+   "words": [
+    {
+     "word": "Rombongan",
+     "start": 46.946,
+     "end": 47.433
+    },
+    {
+     "word": "berhenti",
+     "start": 47.433,
+     "end": 47.908
+    },
+    {
+     "word": "di",
+     "start": 47.908,
+     "end": 48.074
+    },
+    {
+     "word": "lapangan",
+     "start": 48.074,
+     "end": 48.548
+    },
+    {
+     "word": "luas",
+     "start": 48.548,
+     "end": 48.741
+    },
+    {
+     "word": "luar",
+     "start": 48.741,
+     "end": 48.933
+    },
+    {
+     "word": "kota.",
+     "start": 48.933,
+     "end": 49.372
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "text": "Semua rumah membentuk lingkaran mengelilingi satu pohon.",
+   "start": 49.572,
+   "speechStart": 49.622,
+   "end": 53.236,
+   "words": [
+    {
+     "word": "Semua",
+     "start": 49.622,
+     "end": 49.99
+    },
+    {
+     "word": "rumah",
+     "start": 49.99,
+     "end": 50.357
+    },
+    {
+     "word": "membentuk",
+     "start": 50.357,
+     "end": 50.916
+    },
+    {
+     "word": "lingkaran",
+     "start": 50.916,
+     "end": 51.476
+    },
+    {
+     "word": "mengelilingi",
+     "start": 51.476,
+     "end": 52.314
+    },
+    {
+     "word": "satu",
+     "start": 52.314,
+     "end": 52.667
+    },
+    {
+     "word": "pohon.",
+     "start": 52.667,
+     "end": 53.186
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "text": "Pohon tua raksasa itu belum pernah gue lihat.",
+   "start": 53.386,
+   "speechStart": 53.436,
+   "end": 55.892,
+   "words": [
+    {
+     "word": "Pohon",
+     "start": 53.436,
+     "end": 53.739
+    },
+    {
+     "word": "tua",
+     "start": 53.739,
+     "end": 53.909
+    },
+    {
+     "word": "raksasa",
+     "start": 53.909,
+     "end": 54.346
+    },
+    {
+     "word": "itu",
+     "start": 54.346,
+     "end": 54.625
+    },
+    {
+     "word": "belum",
+     "start": 54.625,
+     "end": 54.928
+    },
+    {
+     "word": "pernah",
+     "start": 54.928,
+     "end": 55.244
+    },
+    {
+     "word": "gue",
+     "start": 55.244,
+     "end": 55.414
+    },
+    {
+     "word": "lihat.",
+     "start": 55.414,
+     "end": 55.842
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "text": "Tiba-tiba semua pintu rumah terbuka bersamaan pelan.",
+   "start": 56.042,
+   "speechStart": 56.092,
+   "end": 58.858,
+   "words": [
+    {
+     "word": "Tiba-tiba",
+     "start": 56.092,
+     "end": 56.644
+    },
+    {
+     "word": "semua",
+     "start": 56.644,
+     "end": 56.938
+    },
+    {
+     "word": "pintu",
+     "start": 56.938,
+     "end": 57.231
+    },
+    {
+     "word": "rumah",
+     "start": 57.231,
+     "end": 57.525
+    },
+    {
+     "word": "terbuka",
+     "start": 57.525,
+     "end": 57.948
+    },
+    {
+     "word": "bersamaan",
+     "start": 57.948,
+     "end": 58.394
+    },
+    {
+     "word": "pelan.",
+     "start": 58.394,
+     "end": 58.808
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "text": "Pintunya menghadap pohon, seperti menunggu sesuatu keluar.",
+   "start": 59.008,
+   "speechStart": 59.058,
+   "end": 62.42,
+   "words": [
+    {
+     "word": "Pintunya",
+     "start": 59.058,
+     "end": 59.547
+    },
+    {
+     "word": "menghadap",
+     "start": 59.547,
+     "end": 60.048
+    },
+    {
+     "word": "pohon,",
+     "start": 60.048,
+     "end": 60.454
+    },
+    {
+     "word": "seperti",
+     "start": 60.454,
+     "end": 60.929
+    },
+    {
+     "word": "menunggu",
+     "start": 60.929,
+     "end": 61.417
+    },
+    {
+     "word": "sesuatu",
+     "start": 61.417,
+     "end": 61.892
+    },
+    {
+     "word": "keluar.",
+     "start": 61.892,
+     "end": 62.37
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "text": "Lalu dari dalam pohon terdengar ketukan... pelan.",
+   "start": 62.57,
+   "speechStart": 62.62,
+   "end": 65.246,
+   "words": [
+    {
+     "word": "Lalu",
+     "start": 62.62,
+     "end": 62.902
+    },
+    {
+     "word": "dari",
+     "start": 62.902,
+     "end": 63.183
+    },
+    {
+     "word": "dalam",
+     "start": 63.183,
+     "end": 63.476
+    },
+    {
+     "word": "pohon",
+     "start": 63.476,
+     "end": 63.769
+    },
+    {
+     "word": "terdengar",
+     "start": 63.769,
+     "end": 64.215
+    },
+    {
+     "word": "ketukan...",
+     "start": 64.215,
+     "end": 64.782
+    },
+    {
+     "word": "pelan.",
+     "start": 64.782,
+     "end": 65.196
+    }
+   ]
+  }
+ ]
+}
