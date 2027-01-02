@@ -1,0 +1,135 @@
+{
+ "title": "Satu Kota Harus Berbisik! 😱🤫 (Bagian 1)",
+ "beats": [
+  {
+   "text": "Pagi ini satu kota tiba-tiba harus berbisik, termasuk gue.",
+   "expr": "shocked",
+   "sfx": []
+  },
+  {
+   "text": "Gue teriak manggil ibu warung, lampu gang langsung berkedip.",
+   "expr": "shocked",
+   "sfx": [
+    {
+     "atWord": "berkedip",
+     "sound": "flicker_buzz"
+    }
+   ]
+  },
+  {
+   "text": "Kaca warung bergetar, piring-piring di rak bunyi ting ting.",
+   "expr": "confused",
+   "sfx": [
+    {
+     "atWord": "bergetar",
+     "sound": "glass_rattle"
+    }
+   ]
+  },
+  {
+   "text": "Motor lewat pelan, klaksonnya cuma bunyi psst psst doang.",
+   "expr": "confused",
+   "sfx": [
+    {
+     "atWord": "klaksonnya",
+     "sound": "horn_whisper"
+    }
+   ]
+  },
+  {
+   "text": "Pengendara bingung, dia pencet klakson lagi, tetap bunyi psst.",
+   "expr": "thinking",
+   "sfx": [
+    {
+     "atWord": "psst",
+     "sound": "psst"
+    }
+   ]
+  },
+  {
+   "text": "Toa pos ronda ikut berbisik, pengumuman jadi kayak rahasia negara.",
+   "expr": "confused",
+   "sfx": [
+    {
+     "atWord": "berbisik",
+     "sound": "psst"
+    }
+   ]
+  },
+  {
+   "text": "Warga keluar rumah satu-satu, semua ngomong pakai bisik-bisik pelan.",
+   "expr": "thinking",
+   "sfx": []
+  },
+  {
+   "text": "Ibu warung terima pesanan pakai bahasa isyarat dadakan.",
+   "expr": "normal",
+   "sfx": []
+  },
+  {
+   "text": "Gue bisik pesan nasi ayam, dia dengarnya nasi bayam.",
+   "expr": "shocked",
+   "sfx": []
+  },
+  {
+   "text": "Gue ulang lebih jelas, malah dikasih es teh anget.",
+   "expr": "confused",
+   "sfx": []
+  },
+  {
+   "text": "Anak kecil mau ketawa haha, ibunya langsung menutup mulutnya.",
+   "expr": "panic",
+   "sfx": [
+    {
+     "atWord": "haha",
+     "sound": "laugh_small"
+    }
+   ]
+  },
+  {
+   "text": "Satpam angkat peluitnya, terus mikir, terus diturunin lagi pelan.",
+   "expr": "thinking",
+   "sfx": []
+  },
+  {
+   "text": "Kucing gang mau meong keras, suaranya keluar cuma hembusan.",
+   "expr": "confused",
+   "sfx": [
+    {
+     "atWord": "meong",
+     "sound": "cat_whisper"
+    }
+   ]
+  },
+  {
+   "text": "Semua orang jalan jinjit, takut sandalnya bunyi terlalu keras.",
+   "expr": "panic",
+   "sfx": []
+  },
+  {
+   "text": "Tiba-tiba dari balai warga terdengar dengkuran raksasa, grook.",
+   "expr": "shocked",
+   "sfx": [
+    {
+     "atWord": "dengkuran",
+     "sound": "snore_big"
+    }
+   ]
+  },
+  {
+   "text": "Lampu gang berkedip lagi, kaca warung ikut bergetar keras.",
+   "expr": "panic",
+   "sfx": [
+    {
+     "atWord": "bergetar",
+     "sound": "glass_rattle"
+    }
+   ]
+  },
+  {
+   "text": "Gue bisik pelan, itu siapa yang berani tidur sekencang itu?",
+   "expr": "shocked",
+   "sfx": []
+  }
+ ]
+}
