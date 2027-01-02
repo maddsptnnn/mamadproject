@@ -1,0 +1,989 @@
+{
+ "title": "Ternyata Di Bawah Paving Ada Matras Raksasa! 😱🎈 (Bagian 3)",
+ "gapSeconds": 0.12,
+ "voiceDuration": 60.464,
+ "totalDuration": 63.284,
+ "wordCount": 155,
+ "wpmVoiceOnly": 153.8,
+ "wpmWithGaps": 149.1,
+ "sfx": [
+  {
+   "sound": "boing",
+   "atWord": "trampolin",
+   "beat": 5,
+   "time": 18.464
+  },
+  {
+   "sound": "laugh_small",
+   "atWord": "haha",
+   "beat": 7,
+   "time": 23.869
+  },
+  {
+   "sound": "boing",
+   "atWord": "memantul",
+   "beat": 8,
+   "time": 28.926
+  },
+  {
+   "sound": "hiss",
+   "atWord": "desis",
+   "beat": 9,
+   "time": 32.884
+  },
+  {
+   "sound": "clap",
+   "atWord": "plok",
+   "beat": 13,
+   "time": 45.849
+  },
+  {
+   "sound": "horn_tut",
+   "atWord": "klaksonnya",
+   "beat": 14,
+   "time": 49.167
+  },
+  {
+   "sound": "boing",
+   "atWord": "boing",
+   "beat": 16,
+   "time": 57.86
+  },
+  {
+   "sound": "laugh_small",
+   "atWord": "Ternyata",
+   "beat": 17,
+   "time": 58.852
+  }
+ ],
+ "beats": [
+  {
+   "index": 1,
+   "text": "Pagi ini gue kumpulkan warga, kita bongkar paving tengah gang.",
+   "start": 0.0,
+   "end": 3.468,
+   "duration": 3.468,
+   "words": [
+    {
+     "word": "Pagi",
+     "start": 0.0,
+     "end": 0.352
+    },
+    {
+     "word": "ini",
+     "start": 0.352,
+     "end": 0.704
+    },
+    {
+     "word": "gue",
+     "start": 0.704,
+     "end": 0.88
+    },
+    {
+     "word": "kumpulkan",
+     "start": 0.88,
+     "end": 1.47
+    },
+    {
+     "word": "warga,",
+     "start": 1.47,
+     "end": 1.822
+    },
+    {
+     "word": "kita",
+     "start": 1.822,
+     "end": 2.174
+    },
+    {
+     "word": "bongkar",
+     "start": 2.174,
+     "end": 2.587
+    },
+    {
+     "word": "paving",
+     "start": 2.587,
+     "end": 2.939
+    },
+    {
+     "word": "tengah",
+     "start": 2.939,
+     "end": 3.292
+    },
+    {
+     "word": "gang.",
+     "start": 3.292,
+     "end": 3.468
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Di bawahnya ada matras biru raksasa, sebesar lapangan voli.",
+   "start": 3.588,
+   "end": 7.087,
+   "duration": 3.5,
+   "words": [
+    {
+     "word": "Di",
+     "start": 3.588,
+     "end": 3.744
+    },
+    {
+     "word": "bawahnya",
+     "start": 3.744,
+     "end": 4.267
+    },
+    {
+     "word": "ada",
+     "start": 4.267,
+     "end": 4.58
+    },
+    {
+     "word": "matras",
+     "start": 4.58,
+     "end": 4.892
+    },
+    {
+     "word": "biru",
+     "start": 4.892,
+     "end": 5.205
+    },
+    {
+     "word": "raksasa,",
+     "start": 5.205,
+     "end": 5.728
+    },
+    {
+     "word": "sebesar",
+     "start": 5.728,
+     "end": 6.251
+    },
+    {
+     "word": "lapangan",
+     "start": 6.251,
+     "end": 6.775
+    },
+    {
+     "word": "voli.",
+     "start": 6.775,
+     "end": 7.087
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Ada tulisan kontraktor kelurahan, uji coba peredam gempa katanya.",
+   "start": 7.207,
+   "end": 11.062,
+   "duration": 3.855,
+   "words": [
+    {
+     "word": "Ada",
+     "start": 7.207,
+     "end": 7.507
+    },
+    {
+     "word": "tulisan",
+     "start": 7.507,
+     "end": 8.008
+    },
+    {
+     "word": "kontraktor",
+     "start": 8.008,
+     "end": 8.51
+    },
+    {
+     "word": "kelurahan,",
+     "start": 8.51,
+     "end": 9.161
+    },
+    {
+     "word": "uji",
+     "start": 9.161,
+     "end": 9.46
+    },
+    {
+     "word": "coba",
+     "start": 9.46,
+     "end": 9.76
+    },
+    {
+     "word": "peredam",
+     "start": 9.76,
+     "end": 10.261
+    },
+    {
+     "word": "gempa",
+     "start": 10.261,
+     "end": 10.56
+    },
+    {
+     "word": "katanya.",
+     "start": 10.56,
+     "end": 11.062
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Ternyata semalam mereka pasang matras itu di bawah paving gang.",
+   "start": 11.182,
+   "end": 14.746,
+   "duration": 3.564,
+   "words": [
+    {
+     "word": "Ternyata",
+     "start": 11.182,
+     "end": 11.732
+    },
+    {
+     "word": "semalam",
+     "start": 11.732,
+     "end": 12.282
+    },
+    {
+     "word": "mereka",
+     "start": 12.282,
+     "end": 12.775
+    },
+    {
+     "word": "pasang",
+     "start": 12.775,
+     "end": 13.104
+    },
+    {
+     "word": "matras",
+     "start": 13.104,
+     "end": 13.432
+    },
+    {
+     "word": "itu",
+     "start": 13.432,
+     "end": 13.761
+    },
+    {
+     "word": "di",
+     "start": 13.761,
+     "end": 13.925
+    },
+    {
+     "word": "bawah",
+     "start": 13.925,
+     "end": 14.253
+    },
+    {
+     "word": "paving",
+     "start": 14.253,
+     "end": 14.582
+    },
+    {
+     "word": "gang.",
+     "start": 14.582,
+     "end": 14.746
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Katup udaranya lupa dikempiskan, jadi tanahnya elastis kayak trampolin.",
+   "start": 14.866,
+   "end": 18.979,
+   "duration": 4.113,
+   "words": [
+    {
+     "word": "Katup",
+     "start": 14.866,
+     "end": 15.174
+    },
+    {
+     "word": "udaranya",
+     "start": 15.174,
+     "end": 15.843
+    },
+    {
+     "word": "lupa",
+     "start": 15.843,
+     "end": 16.15
+    },
+    {
+     "word": "dikempiskan,",
+     "start": 16.15,
+     "end": 16.819
+    },
+    {
+     "word": "jadi",
+     "start": 16.819,
+     "end": 17.126
+    },
+    {
+     "word": "tanahnya",
+     "start": 17.126,
+     "end": 17.641
+    },
+    {
+     "word": "elastis",
+     "start": 17.641,
+     "end": 18.156
+    },
+    {
+     "word": "kayak",
+     "start": 18.156,
+     "end": 18.464
+    },
+    {
+     "word": "trampolin.",
+     "start": 18.464,
+     "end": 18.979
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Satpam garuk kepala, pantas dia mantul masuk pos terus.",
+   "start": 19.099,
+   "end": 22.599,
+   "duration": 3.5,
+   "words": [
+    {
+     "word": "Satpam",
+     "start": 19.099,
+     "end": 19.511
+    },
+    {
+     "word": "garuk",
+     "start": 19.511,
+     "end": 19.922
+    },
+    {
+     "word": "kepala,",
+     "start": 19.922,
+     "end": 20.54
+    },
+    {
+     "word": "pantas",
+     "start": 20.54,
+     "end": 20.952
+    },
+    {
+     "word": "dia",
+     "start": 20.952,
+     "end": 21.158
+    },
+    {
+     "word": "mantul",
+     "start": 21.158,
+     "end": 21.569
+    },
+    {
+     "word": "masuk",
+     "start": 21.569,
+     "end": 21.981
+    },
+    {
+     "word": "pos",
+     "start": 21.981,
+     "end": 22.187
+    },
+    {
+     "word": "terus.",
+     "start": 22.187,
+     "end": 22.599
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Ibu warung ketawa haha, akhirnya nampannya bisa diam lagi.",
+   "start": 22.719,
+   "end": 26.122,
+   "duration": 3.403,
+   "words": [
+    {
+     "word": "Ibu",
+     "start": 22.719,
+     "end": 23.048
+    },
+    {
+     "word": "warung",
+     "start": 23.048,
+     "end": 23.376
+    },
+    {
+     "word": "ketawa",
+     "start": 23.376,
+     "end": 23.869
+    },
+    {
+     "word": "haha,",
+     "start": 23.869,
+     "end": 24.198
+    },
+    {
+     "word": "akhirnya",
+     "start": 24.198,
+     "end": 24.749
+    },
+    {
+     "word": "nampannya",
+     "start": 24.749,
+     "end": 25.3
+    },
+    {
+     "word": "bisa",
+     "start": 25.3,
+     "end": 25.629
+    },
+    {
+     "word": "diam",
+     "start": 25.629,
+     "end": 25.793
+    },
+    {
+     "word": "lagi.",
+     "start": 25.793,
+     "end": 26.122
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Petugas kontraktor datang, dia minta maaf sambil memantul juga.",
+   "start": 26.242,
+   "end": 29.903,
+   "duration": 3.661,
+   "words": [
+    {
+     "word": "Petugas",
+     "start": 26.242,
+     "end": 26.853
+    },
+    {
+     "word": "kontraktor",
+     "start": 26.853,
+     "end": 27.465
+    },
+    {
+     "word": "datang,",
+     "start": 27.465,
+     "end": 27.83
+    },
+    {
+     "word": "dia",
+     "start": 27.83,
+     "end": 28.013
+    },
+    {
+     "word": "minta",
+     "start": 28.013,
+     "end": 28.378
+    },
+    {
+     "word": "maaf",
+     "start": 28.378,
+     "end": 28.561
+    },
+    {
+     "word": "sambil",
+     "start": 28.561,
+     "end": 28.926
+    },
+    {
+     "word": "memantul",
+     "start": 28.926,
+     "end": 29.538
+    },
+    {
+     "word": "juga.",
+     "start": 29.538,
+     "end": 29.903
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Dia putar katupnya pelan-pelan, bunyinya desis psssh panjang.",
+   "start": 30.023,
+   "end": 33.974,
+   "duration": 3.951,
+   "words": [
+    {
+     "word": "Dia",
+     "start": 30.023,
+     "end": 30.226
+    },
+    {
+     "word": "putar",
+     "start": 30.226,
+     "end": 30.634
+    },
+    {
+     "word": "katupnya",
+     "start": 30.634,
+     "end": 31.316
+    },
+    {
+     "word": "pelan-pelan,",
+     "start": 31.316,
+     "end": 32.202
+    },
+    {
+     "word": "bunyinya",
+     "start": 32.202,
+     "end": 32.884
+    },
+    {
+     "word": "desis",
+     "start": 32.884,
+     "end": 33.292
+    },
+    {
+     "word": "psssh",
+     "start": 33.292,
+     "end": 33.496
+    },
+    {
+     "word": "panjang.",
+     "start": 33.496,
+     "end": 33.974
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Matrasnya kempis sedikit demi sedikit, pantulan warga makin rendah.",
+   "start": 34.094,
+   "end": 37.852,
+   "duration": 3.758,
+   "words": [
+    {
+     "word": "Matrasnya",
+     "start": 34.094,
+     "end": 34.632
+    },
+    {
+     "word": "kempis",
+     "start": 34.632,
+     "end": 34.953
+    },
+    {
+     "word": "sedikit",
+     "start": 34.953,
+     "end": 35.491
+    },
+    {
+     "word": "demi",
+     "start": 35.491,
+     "end": 35.812
+    },
+    {
+     "word": "sedikit,",
+     "start": 35.812,
+     "end": 36.35
+    },
+    {
+     "word": "pantulan",
+     "start": 36.35,
+     "end": 36.888
+    },
+    {
+     "word": "warga",
+     "start": 36.888,
+     "end": 37.21
+    },
+    {
+     "word": "makin",
+     "start": 37.21,
+     "end": 37.531
+    },
+    {
+     "word": "rendah.",
+     "start": 37.531,
+     "end": 37.852
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Anak kecil sedih, taman bermain gratisnya mau tutup hari ini.",
+   "start": 37.972,
+   "end": 41.633,
+   "duration": 3.661,
+   "words": [
+    {
+     "word": "Anak",
+     "start": 37.972,
+     "end": 38.326
+    },
+    {
+     "word": "kecil",
+     "start": 38.326,
+     "end": 38.679
+    },
+    {
+     "word": "sedih,",
+     "start": 38.679,
+     "end": 39.033
+    },
+    {
+     "word": "taman",
+     "start": 39.033,
+     "end": 39.387
+    },
+    {
+     "word": "bermain",
+     "start": 39.387,
+     "end": 39.803
+    },
+    {
+     "word": "gratisnya",
+     "start": 39.803,
+     "end": 40.395
+    },
+    {
+     "word": "mau",
+     "start": 40.395,
+     "end": 40.572
+    },
+    {
+     "word": "tutup",
+     "start": 40.572,
+     "end": 40.926
+    },
+    {
+     "word": "hari",
+     "start": 40.926,
+     "end": 41.279
+    },
+    {
+     "word": "ini.",
+     "start": 41.279,
+     "end": 41.633
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Gue coba melangkah, tanahnya sudah keras seperti biasa lagi.",
+   "start": 41.753,
+   "end": 44.575,
+   "duration": 2.822,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 41.753,
+     "end": 41.887
+    },
+    {
+     "word": "coba",
+     "start": 41.887,
+     "end": 42.155
+    },
+    {
+     "word": "melangkah,",
+     "start": 42.155,
+     "end": 42.604
+    },
+    {
+     "word": "tanahnya",
+     "start": 42.604,
+     "end": 43.054
+    },
+    {
+     "word": "sudah",
+     "start": 43.054,
+     "end": 43.322
+    },
+    {
+     "word": "keras",
+     "start": 43.322,
+     "end": 43.59
+    },
+    {
+     "word": "seperti",
+     "start": 43.59,
+     "end": 44.039
+    },
+    {
+     "word": "biasa",
+     "start": 44.039,
+     "end": 44.307
+    },
+    {
+     "word": "lagi.",
+     "start": 44.307,
+     "end": 44.575
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Warga tepuk tangan plok plok, gang akhirnya normal kembali.",
+   "start": 44.695,
+   "end": 48.098,
+   "duration": 3.403,
+   "words": [
+    {
+     "word": "Warga",
+     "start": 44.695,
+     "end": 45.08
+    },
+    {
+     "word": "tepuk",
+     "start": 45.08,
+     "end": 45.464
+    },
+    {
+     "word": "tangan",
+     "start": 45.464,
+     "end": 45.849
+    },
+    {
+     "word": "plok",
+     "start": 45.849,
+     "end": 46.041
+    },
+    {
+     "word": "plok,",
+     "start": 46.041,
+     "end": 46.234
+    },
+    {
+     "word": "gang",
+     "start": 46.234,
+     "end": 46.426
+    },
+    {
+     "word": "akhirnya",
+     "start": 46.426,
+     "end": 47.07
+    },
+    {
+     "word": "normal",
+     "start": 47.07,
+     "end": 47.454
+    },
+    {
+     "word": "kembali.",
+     "start": 47.454,
+     "end": 48.098
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Motor lewat mulus, klaksonnya bunyi tut sekali saja sekarang.",
+   "start": 48.218,
+   "end": 51.492,
+   "duration": 3.274,
+   "words": [
+    {
+     "word": "Motor",
+     "start": 48.218,
+     "end": 48.535
+    },
+    {
+     "word": "lewat",
+     "start": 48.535,
+     "end": 48.851
+    },
+    {
+     "word": "mulus,",
+     "start": 48.851,
+     "end": 49.167
+    },
+    {
+     "word": "klaksonnya",
+     "start": 49.167,
+     "end": 49.697
+    },
+    {
+     "word": "bunyi",
+     "start": 49.697,
+     "end": 50.014
+    },
+    {
+     "word": "tut",
+     "start": 50.014,
+     "end": 50.172
+    },
+    {
+     "word": "sekali",
+     "start": 50.172,
+     "end": 50.646
+    },
+    {
+     "word": "saja",
+     "start": 50.646,
+     "end": 50.963
+    },
+    {
+     "word": "sekarang.",
+     "start": 50.963,
+     "end": 51.492
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Gerobak bakso jalan pelan, mangkoknya diam tidak bunyi lagi.",
+   "start": 51.612,
+   "end": 55.177,
+   "duration": 3.564,
+   "words": [
+    {
+     "word": "Gerobak",
+     "start": 51.612,
+     "end": 52.219
+    },
+    {
+     "word": "bakso",
+     "start": 52.219,
+     "end": 52.58
+    },
+    {
+     "word": "jalan",
+     "start": 52.58,
+     "end": 52.942
+    },
+    {
+     "word": "pelan,",
+     "start": 52.942,
+     "end": 53.304
+    },
+    {
+     "word": "mangkoknya",
+     "start": 53.304,
+     "end": 53.91
+    },
+    {
+     "word": "diam",
+     "start": 53.91,
+     "end": 54.091
+    },
+    {
+     "word": "tidak",
+     "start": 54.091,
+     "end": 54.453
+    },
+    {
+     "word": "bunyi",
+     "start": 54.453,
+     "end": 54.815
+    },
+    {
+     "word": "lagi.",
+     "start": 54.815,
+     "end": 55.177
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Tiba-tiba kucing gang mantul tinggi, bunyinya boing satu kali.",
+   "start": 55.297,
+   "end": 58.732,
+   "duration": 3.435,
+   "words": [
+    {
+     "word": "Tiba-tiba",
+     "start": 55.297,
+     "end": 56.055
+    },
+    {
+     "word": "kucing",
+     "start": 56.055,
+     "end": 56.404
+    },
+    {
+     "word": "gang",
+     "start": 56.404,
+     "end": 56.578
+    },
+    {
+     "word": "mantul",
+     "start": 56.578,
+     "end": 56.927
+    },
+    {
+     "word": "tinggi,",
+     "start": 56.927,
+     "end": 57.276
+    },
+    {
+     "word": "bunyinya",
+     "start": 57.276,
+     "end": 57.86
+    },
+    {
+     "word": "boing",
+     "start": 57.86,
+     "end": 58.034
+    },
+    {
+     "word": "satu",
+     "start": 58.034,
+     "end": 58.383
+    },
+    {
+     "word": "kali.",
+     "start": 58.383,
+     "end": 58.732
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Ternyata dia lompat dari kasur jemuran, bukan tanahnya lagi.",
+   "start": 58.852,
+   "end": 62.384,
+   "duration": 3.532,
+   "words": [
+    {
+     "word": "Ternyata",
+     "start": 58.852,
+     "end": 59.414
+    },
+    {
+     "word": "dia",
+     "start": 59.414,
+     "end": 59.582
+    },
+    {
+     "word": "lompat",
+     "start": 59.582,
+     "end": 59.917
+    },
+    {
+     "word": "dari",
+     "start": 59.917,
+     "end": 60.253
+    },
+    {
+     "word": "kasur",
+     "start": 60.253,
+     "end": 60.589
+    },
+    {
+     "word": "jemuran,",
+     "start": 60.589,
+     "end": 61.151
+    },
+    {
+     "word": "bukan",
+     "start": 61.151,
+     "end": 61.486
+    },
+    {
+     "word": "tanahnya",
+     "start": 61.486,
+     "end": 62.048
+    },
+    {
+     "word": "lagi.",
+     "start": 62.048,
+     "end": 62.384
+    }
+   ]
+  }
+ ]
+}
