@@ -1,0 +1,948 @@
+{
+ "title": "Ternyata Ada Kipas Raksasa di Bawah Gang! 😱🌀 (Bagian 3)",
+ "gapSeconds": 0.12,
+ "voiceDuration": 60.864,
+ "totalDuration": 62.904,
+ "wordCount": 155,
+ "wpmVoiceOnly": 152.8,
+ "wpmWithGaps": 147.8,
+ "beats": [
+  {
+   "index": 1,
+   "text": "Ternyata di bawah gang ada kipas raksasa berputar kencang.",
+   "start": 0.0,
+   "end": 3.558,
+   "duration": 3.558,
+   "words": [
+    {
+     "word": "Ternyata",
+     "start": 0.0,
+     "end": 0.562
+    },
+    {
+     "word": "di",
+     "start": 0.562,
+     "end": 0.749
+    },
+    {
+     "word": "bawah",
+     "start": 0.749,
+     "end": 1.124
+    },
+    {
+     "word": "gang",
+     "start": 1.124,
+     "end": 1.311
+    },
+    {
+     "word": "ada",
+     "start": 1.311,
+     "end": 1.685
+    },
+    {
+     "word": "kipas",
+     "start": 1.685,
+     "end": 2.06
+    },
+    {
+     "word": "raksasa",
+     "start": 2.06,
+     "end": 2.622
+    },
+    {
+     "word": "berputar",
+     "start": 2.622,
+     "end": 3.184
+    },
+    {
+     "word": "kencang.",
+     "start": 3.184,
+     "end": 3.558
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "text": "Kipas itu blower pengering gang, baru dipasang Pak RT.",
+   "start": 3.678,
+   "end": 7.001,
+   "duration": 3.323,
+   "words": [
+    {
+     "word": "Kipas",
+     "start": 3.678,
+     "end": 4.069
+    },
+    {
+     "word": "itu",
+     "start": 4.069,
+     "end": 4.46
+    },
+    {
+     "word": "blower",
+     "start": 4.46,
+     "end": 4.851
+    },
+    {
+     "word": "pengering",
+     "start": 4.851,
+     "end": 5.437
+    },
+    {
+     "word": "gang,",
+     "start": 5.437,
+     "end": 5.633
+    },
+    {
+     "word": "baru",
+     "start": 5.633,
+     "end": 6.024
+    },
+    {
+     "word": "dipasang",
+     "start": 6.024,
+     "end": 6.61
+    },
+    {
+     "word": "Pak",
+     "start": 6.61,
+     "end": 6.806
+    },
+    {
+     "word": "RT.",
+     "start": 6.806,
+     "end": 7.001
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "text": "Habis hujan, Pak RT menyalakannya supaya paving cepat kering.",
+   "start": 7.121,
+   "end": 10.687,
+   "duration": 3.566,
+   "words": [
+    {
+     "word": "Habis",
+     "start": 7.121,
+     "end": 7.478
+    },
+    {
+     "word": "hujan,",
+     "start": 7.478,
+     "end": 7.834
+    },
+    {
+     "word": "Pak",
+     "start": 7.834,
+     "end": 8.013
+    },
+    {
+     "word": "RT",
+     "start": 8.013,
+     "end": 8.191
+    },
+    {
+     "word": "menyalakannya",
+     "start": 8.191,
+     "end": 9.082
+    },
+    {
+     "word": "supaya",
+     "start": 9.082,
+     "end": 9.617
+    },
+    {
+     "word": "paving",
+     "start": 9.617,
+     "end": 9.974
+    },
+    {
+     "word": "cepat",
+     "start": 9.974,
+     "end": 10.33
+    },
+    {
+     "word": "kering.",
+     "start": 10.33,
+     "end": 10.687
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "text": "Semalam tombol remotenya kepencet mode turbo paling kencang.",
+   "start": 10.807,
+   "end": 14.372,
+   "duration": 3.565,
+   "words": [
+    {
+     "word": "Semalam",
+     "start": 10.807,
+     "end": 11.342
+    },
+    {
+     "word": "tombol",
+     "start": 11.342,
+     "end": 11.698
+    },
+    {
+     "word": "remotenya",
+     "start": 11.698,
+     "end": 12.411
+    },
+    {
+     "word": "kepencet",
+     "start": 12.411,
+     "end": 12.946
+    },
+    {
+     "word": "mode",
+     "start": 12.946,
+     "end": 13.302
+    },
+    {
+     "word": "turbo",
+     "start": 13.302,
+     "end": 13.659
+    },
+    {
+     "word": "paling",
+     "start": 13.659,
+     "end": 14.015
+    },
+    {
+     "word": "kencang.",
+     "start": 14.015,
+     "end": 14.372
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "text": "Anginnya keluar dari celah paving dan gorong-gorong gang.",
+   "start": 14.492,
+   "end": 17.884,
+   "duration": 3.392,
+   "words": [
+    {
+     "word": "Anginnya",
+     "start": 14.492,
+     "end": 15.09
+    },
+    {
+     "word": "keluar",
+     "start": 15.09,
+     "end": 15.489
+    },
+    {
+     "word": "dari",
+     "start": 15.489,
+     "end": 15.888
+    },
+    {
+     "word": "celah",
+     "start": 15.888,
+     "end": 16.287
+    },
+    {
+     "word": "paving",
+     "start": 16.287,
+     "end": 16.687
+    },
+    {
+     "word": "dan",
+     "start": 16.687,
+     "end": 16.886
+    },
+    {
+     "word": "gorong-gorong",
+     "start": 16.886,
+     "end": 17.684
+    },
+    {
+     "word": "gang.",
+     "start": 17.684,
+     "end": 17.884
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "text": "Benda ringan naik dulu, gerobak dan motor menyusul.",
+   "start": 18.004,
+   "end": 20.752,
+   "duration": 2.749,
+   "words": [
+    {
+     "word": "Benda",
+     "start": 18.004,
+     "end": 18.347
+    },
+    {
+     "word": "ringan",
+     "start": 18.347,
+     "end": 18.691
+    },
+    {
+     "word": "naik",
+     "start": 18.691,
+     "end": 18.863
+    },
+    {
+     "word": "dulu,",
+     "start": 18.863,
+     "end": 19.206
+    },
+    {
+     "word": "gerobak",
+     "start": 19.206,
+     "end": 19.722
+    },
+    {
+     "word": "dan",
+     "start": 19.722,
+     "end": 19.893
+    },
+    {
+     "word": "motor",
+     "start": 19.893,
+     "end": 20.237
+    },
+    {
+     "word": "menyusul.",
+     "start": 20.237,
+     "end": 20.752
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "text": "Pak RT panik, remotenya ikut melayang makin tinggi.",
+   "start": 20.872,
+   "end": 23.872,
+   "duration": 2.999,
+   "words": [
+    {
+     "word": "Pak",
+     "start": 20.872,
+     "end": 21.049
+    },
+    {
+     "word": "RT",
+     "start": 21.049,
+     "end": 21.225
+    },
+    {
+     "word": "panik,",
+     "start": 21.225,
+     "end": 21.578
+    },
+    {
+     "word": "remotenya",
+     "start": 21.578,
+     "end": 22.284
+    },
+    {
+     "word": "ikut",
+     "start": 22.284,
+     "end": 22.637
+    },
+    {
+     "word": "melayang",
+     "start": 22.637,
+     "end": 23.166
+    },
+    {
+     "word": "makin",
+     "start": 23.166,
+     "end": 23.519
+    },
+    {
+     "word": "tinggi.",
+     "start": 23.519,
+     "end": 23.872
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "text": "Gue lompat menangkap remote, bunyinya pop di tangan.",
+   "start": 23.992,
+   "end": 26.853,
+   "duration": 2.862,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 23.992,
+     "end": 24.171
+    },
+    {
+     "word": "lompat",
+     "start": 24.171,
+     "end": 24.528
+    },
+    {
+     "word": "menangkap",
+     "start": 24.528,
+     "end": 25.065
+    },
+    {
+     "word": "remote,",
+     "start": 25.065,
+     "end": 25.601
+    },
+    {
+     "word": "bunyinya",
+     "start": 25.601,
+     "end": 26.138
+    },
+    {
+     "word": "pop",
+     "start": 26.138,
+     "end": 26.317
+    },
+    {
+     "word": "di",
+     "start": 26.317,
+     "end": 26.496
+    },
+    {
+     "word": "tangan.",
+     "start": 26.496,
+     "end": 26.853
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "text": "Gue tekan tombol merah, kipasnya pelan bunyi nging menurun.",
+   "start": 26.973,
+   "end": 30.538,
+   "duration": 3.565,
+   "words": [
+    {
+     "word": "Gue",
+     "start": 26.973,
+     "end": 27.171
+    },
+    {
+     "word": "tekan",
+     "start": 27.171,
+     "end": 27.568
+    },
+    {
+     "word": "tombol",
+     "start": 27.568,
+     "end": 27.964
+    },
+    {
+     "word": "merah,",
+     "start": 27.964,
+     "end": 28.36
+    },
+    {
+     "word": "kipasnya",
+     "start": 28.36,
+     "end": 28.954
+    },
+    {
+     "word": "pelan",
+     "start": 28.954,
+     "end": 29.35
+    },
+    {
+     "word": "bunyi",
+     "start": 29.35,
+     "end": 29.746
+    },
+    {
+     "word": "nging",
+     "start": 29.746,
+     "end": 29.944
+    },
+    {
+     "word": "menurun.",
+     "start": 29.944,
+     "end": 30.538
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "text": "Semua benda turun pelan, sandal gue mendarat terakhir.",
+   "start": 30.658,
+   "end": 34.331,
+   "duration": 3.673,
+   "words": [
+    {
+     "word": "Semua",
+     "start": 30.658,
+     "end": 31.09
+    },
+    {
+     "word": "benda",
+     "start": 31.09,
+     "end": 31.523
+    },
+    {
+     "word": "turun",
+     "start": 31.523,
+     "end": 31.955
+    },
+    {
+     "word": "pelan,",
+     "start": 31.955,
+     "end": 32.387
+    },
+    {
+     "word": "sandal",
+     "start": 32.387,
+     "end": 32.819
+    },
+    {
+     "word": "gue",
+     "start": 32.819,
+     "end": 33.035
+    },
+    {
+     "word": "mendarat",
+     "start": 33.035,
+     "end": 33.683
+    },
+    {
+     "word": "terakhir.",
+     "start": 33.683,
+     "end": 34.331
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "text": "Gerobak bakso mendarat bunyi bruk, kuahnya tetap aman semua.",
+   "start": 34.451,
+   "end": 38.406,
+   "duration": 3.954,
+   "words": [
+    {
+     "word": "Gerobak",
+     "start": 34.451,
+     "end": 35.076
+    },
+    {
+     "word": "bakso",
+     "start": 35.076,
+     "end": 35.492
+    },
+    {
+     "word": "mendarat",
+     "start": 35.492,
+     "end": 36.116
+    },
+    {
+     "word": "bunyi",
+     "start": 36.116,
+     "end": 36.532
+    },
+    {
+     "word": "bruk,",
+     "start": 36.532,
+     "end": 36.741
+    },
+    {
+     "word": "kuahnya",
+     "start": 36.741,
+     "end": 37.157
+    },
+    {
+     "word": "tetap",
+     "start": 37.157,
+     "end": 37.573
+    },
+    {
+     "word": "aman",
+     "start": 37.573,
+     "end": 37.989
+    },
+    {
+     "word": "semua.",
+     "start": 37.989,
+     "end": 38.406
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "text": "Motor Bang Ojek mendarat, dia langsung angkat tangan bersyukur.",
+   "start": 38.526,
+   "end": 41.988,
+   "duration": 3.462,
+   "words": [
+    {
+     "word": "Motor",
+     "start": 38.526,
+     "end": 38.91
+    },
+    {
+     "word": "Bang",
+     "start": 38.91,
+     "end": 39.103
+    },
+    {
+     "word": "Ojek",
+     "start": 39.103,
+     "end": 39.487
+    },
+    {
+     "word": "mendarat,",
+     "start": 39.487,
+     "end": 40.064
+    },
+    {
+     "word": "dia",
+     "start": 40.064,
+     "end": 40.257
+    },
+    {
+     "word": "langsung",
+     "start": 40.257,
+     "end": 40.641
+    },
+    {
+     "word": "angkat",
+     "start": 40.641,
+     "end": 41.026
+    },
+    {
+     "word": "tangan",
+     "start": 41.026,
+     "end": 41.411
+    },
+    {
+     "word": "bersyukur.",
+     "start": 41.411,
+     "end": 41.988
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "text": "Meja warung turun lagi, Bu Lastri ketawa haha lega sekali.",
+   "start": 42.108,
+   "end": 45.846,
+   "duration": 3.738,
+   "words": [
+    {
+     "word": "Meja",
+     "start": 42.108,
+     "end": 42.464
+    },
+    {
+     "word": "warung",
+     "start": 42.464,
+     "end": 42.82
+    },
+    {
+     "word": "turun",
+     "start": 42.82,
+     "end": 43.176
+    },
+    {
+     "word": "lagi,",
+     "start": 43.176,
+     "end": 43.532
+    },
+    {
+     "word": "Bu",
+     "start": 43.532,
+     "end": 43.71
+    },
+    {
+     "word": "Lastri",
+     "start": 43.71,
+     "end": 44.066
+    },
+    {
+     "word": "ketawa",
+     "start": 44.066,
+     "end": 44.6
+    },
+    {
+     "word": "haha",
+     "start": 44.6,
+     "end": 44.956
+    },
+    {
+     "word": "lega",
+     "start": 44.956,
+     "end": 45.312
+    },
+    {
+     "word": "sekali.",
+     "start": 45.312,
+     "end": 45.846
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "text": "Warga melepas tali ikatan sambil bersorak senang bersama.",
+   "start": 45.966,
+   "end": 49.359,
+   "duration": 3.393,
+   "words": [
+    {
+     "word": "Warga",
+     "start": 45.966,
+     "end": 46.305
+    },
+    {
+     "word": "melepas",
+     "start": 46.305,
+     "end": 46.814
+    },
+    {
+     "word": "tali",
+     "start": 46.814,
+     "end": 47.153
+    },
+    {
+     "word": "ikatan",
+     "start": 47.153,
+     "end": 47.662
+    },
+    {
+     "word": "sambil",
+     "start": 47.662,
+     "end": 48.002
+    },
+    {
+     "word": "bersorak",
+     "start": 48.002,
+     "end": 48.51
+    },
+    {
+     "word": "senang",
+     "start": 48.51,
+     "end": 48.85
+    },
+    {
+     "word": "bersama.",
+     "start": 48.85,
+     "end": 49.359
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "text": "Kucing oranye mendarat tepat di atas remote Pak RT.",
+   "start": 49.479,
+   "end": 52.773,
+   "duration": 3.295,
+   "words": [
+    {
+     "word": "Kucing",
+     "start": 49.479,
+     "end": 49.845
+    },
+    {
+     "word": "oranye",
+     "start": 49.845,
+     "end": 50.394
+    },
+    {
+     "word": "mendarat",
+     "start": 50.394,
+     "end": 50.943
+    },
+    {
+     "word": "tepat",
+     "start": 50.943,
+     "end": 51.309
+    },
+    {
+     "word": "di",
+     "start": 51.309,
+     "end": 51.492
+    },
+    {
+     "word": "atas",
+     "start": 51.492,
+     "end": 51.858
+    },
+    {
+     "word": "remote",
+     "start": 51.858,
+     "end": 52.407
+    },
+    {
+     "word": "Pak",
+     "start": 52.407,
+     "end": 52.59
+    },
+    {
+     "word": "RT.",
+     "start": 52.59,
+     "end": 52.773
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "text": "Kakinya menekan tombol turbo, bunyinya klik kecil sekali.",
+   "start": 52.893,
+   "end": 56.287,
+   "duration": 3.393,
+   "words": [
+    {
+     "word": "Kakinya",
+     "start": 52.893,
+     "end": 53.429
+    },
+    {
+     "word": "menekan",
+     "start": 53.429,
+     "end": 53.965
+    },
+    {
+     "word": "tombol",
+     "start": 53.965,
+     "end": 54.322
+    },
+    {
+     "word": "turbo,",
+     "start": 54.322,
+     "end": 54.679
+    },
+    {
+     "word": "bunyinya",
+     "start": 54.679,
+     "end": 55.215
+    },
+    {
+     "word": "klik",
+     "start": 55.215,
+     "end": 55.394
+    },
+    {
+     "word": "kecil",
+     "start": 55.394,
+     "end": 55.751
+    },
+    {
+     "word": "sekali.",
+     "start": 55.751,
+     "end": 56.287
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "text": "Whoosh, semua benda naik lagi setinggi lutut kami.",
+   "start": 56.407,
+   "end": 59.328,
+   "duration": 2.922,
+   "words": [
+    {
+     "word": "Whoosh,",
+     "start": 56.407,
+     "end": 56.601
+    },
+    {
+     "word": "semua",
+     "start": 56.601,
+     "end": 56.991
+    },
+    {
+     "word": "benda",
+     "start": 56.991,
+     "end": 57.381
+    },
+    {
+     "word": "naik",
+     "start": 57.381,
+     "end": 57.575
+    },
+    {
+     "word": "lagi",
+     "start": 57.575,
+     "end": 57.965
+    },
+    {
+     "word": "setinggi",
+     "start": 57.965,
+     "end": 58.549
+    },
+    {
+     "word": "lutut",
+     "start": 58.549,
+     "end": 58.939
+    },
+    {
+     "word": "kami.",
+     "start": 58.939,
+     "end": 59.328
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "text": "Besok remote gue ikat di tiang, kucingnya gue kasih gorengan.",
+   "start": 59.448,
+   "end": 62.904,
+   "duration": 3.456,
+   "words": [
+    {
+     "word": "Besok",
+     "start": 59.448,
+     "end": 59.812
+    },
+    {
+     "word": "remote",
+     "start": 59.812,
+     "end": 60.358
+    },
+    {
+     "word": "gue",
+     "start": 60.358,
+     "end": 60.54
+    },
+    {
+     "word": "ikat",
+     "start": 60.54,
+     "end": 60.903
+    },
+    {
+     "word": "di",
+     "start": 60.903,
+     "end": 61.085
+    },
+    {
+     "word": "tiang,",
+     "start": 61.085,
+     "end": 61.267
+    },
+    {
+     "word": "kucingnya",
+     "start": 61.267,
+     "end": 61.813
+    },
+    {
+     "word": "gue",
+     "start": 61.813,
+     "end": 61.995
+    },
+    {
+     "word": "kasih",
+     "start": 61.995,
+     "end": 62.358
+    },
+    {
+     "word": "gorengan.",
+     "start": 62.358,
+     "end": 62.904
+    }
+   ]
+  }
+ ]
+}
