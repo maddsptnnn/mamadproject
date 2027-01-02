@@ -359,7 +359,7 @@ export default {
       r.scale.setScalar(0.7+u*2.6); r.material.opacity=0.95*(1-u)})
     const wide=(side=1)=>cam([side*1.1-bp*0.4*side,7.4-bp*0.4,23.2-bp*1.2],[-0.4,6.2,-1.5],62)
     const kota=(sg)=>{put(S.kota,0,0,0); if(sg)put(sg,0,16.4,-4)}
-    const lap=(sg)=>{put(S.lapangan,0,0,0); if(sg)put(sg,0,18.6,1.5)}
+    const lap=(sg)=>{put(S.lapangan,0,0,0); if(sg)put(sg,0,15.6,1.5)}
     if(k===0){kota(S.s0)
       put(S.hMamad,4.6+bp*2.2,0,0.5,-8,0.92); put(S.hA,-9.5,0,-3.5,6,0.8); put(S.hB,13.5,0,-4.5,-6,0.75)
       show(S.mamad,-3.6,0,7.6,16,F(n,['oh','shock','scared'])); point(S.mamad,24)
@@ -406,7 +406,7 @@ export default {
       show(S.budi,-1.6,0,9.6,12,F(n,['shock','scared','shock'])); up(S.budi,10)
       show(S.mamad,4.8,0,9.4,-16,F(n,['oh','smirk','smile'])); gest(S.mamad,-14)
       wide(-1)
-    }else if(k===9){put(S.gang,0,0,0); put(S.s9,0,16.8,-4)
+    }else if(k===9){put(S.gang,0,0,0); put(S.s9,0,14.6,1.5)
       put(S.hKecil,-1.5+bp*3.4,0,0.5,4,1.05); put(S.hBesar,0,0,-13,0,0.7)
       show(S.mamad,-4.4,0,8.2,18,F(n,['oh','shock','smile'])); point(S.mamad,24)
       show(S.tini,4.6,0,8.4,-18,F(n,['oh','happy','laugh'])); wave(S.tini,-16)
