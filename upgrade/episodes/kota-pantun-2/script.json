@@ -1,0 +1,115 @@
+{
+ "title": "Janji Pantun Gue Ditagih! (Bagian 2) 😱🧾",
+ "beats": [
+  {
+   "text": "Pengumuman toa itu manggil gue ke balai warga sekarang.",
+   "expr": "shocked",
+   "sfx": []
+  },
+  {
+   "text": "Gue jalan, antrian warga ngikutin sambil balas pantun bergantian.",
+   "expr": "confused",
+   "sfx": []
+  },
+  {
+   "text": "Satpam niup peluit prit, lalu ngatur lalu lintas pakai pantun.",
+   "expr": "normal",
+   "sfx": [
+    {
+     "atWord": "prit",
+     "sound": "police_whistle"
+    }
+   ]
+  },
+  {
+   "text": "Motor berhenti mendadak, klaksonnya bunyi tin, pengendaranya ikut berima.",
+   "expr": "shocked",
+   "sfx": [
+    {
+     "atWord": "tin",
+     "sound": "car_horn"
+    }
+   ]
+  },
+  {
+   "text": "Di balai, Pak RT nunggu gue depan papan pengumuman besar.",
+   "expr": "normal",
+   "sfx": []
+  },
+  {
+   "text": "Pak RT bilang kota butuh satu orang nutup pantun terakhir.",
+   "expr": "thinking",
+   "sfx": []
+  },
+  {
+   "text": "Gue kepleset berima, siap Pak, gue yang traktir semua.",
+   "expr": "panic",
+   "sfx": []
+  },
+  {
+   "text": "Warga langsung sorak hahaha, gue baru sadar itu janji.",
+   "expr": "panic",
+   "sfx": [
+    {
+     "atWord": "hahaha",
+     "sound": "group_laugh"
+    }
+   ]
+  },
+  {
+   "text": "Ibu warung datang bawa catatan utang sarapan satu kota.",
+   "expr": "shocked",
+   "sfx": []
+  },
+  {
+   "text": "Kucing oranye pun antri bawa mangkok kosong, meong sekali.",
+   "expr": "confused",
+   "sfx": [
+    {
+     "atWord": "meong",
+     "sound": "cat_meow"
+    }
+   ]
+  },
+  {
+   "text": "Gue kabur pelan, tapi tiap langkah gue dibalas pantun.",
+   "expr": "panic",
+   "sfx": []
+  },
+  {
+   "text": "Satpam nutup gang pakai pita, katanya janji harus ditepati.",
+   "expr": "shocked",
+   "sfx": []
+  },
+  {
+   "text": "Gue janji lagi tanpa sadar, besok gue masak se-RT.",
+   "expr": "panic",
+   "sfx": []
+  },
+  {
+   "text": "Warga tepuk tangan, Pak RT nyatet janji gue di papan.",
+   "expr": "shocked",
+   "sfx": []
+  },
+  {
+   "text": "Sekarang utang gue dua, traktir semua dan masak se-RT.",
+   "expr": "sad",
+   "sfx": []
+  },
+  {
+   "text": "Malamnya toa bunyi lagi ting, pantunnya makin kencang sendiri.",
+   "expr": "shocked",
+   "sfx": [
+    {
+     "atWord": "ting",
+     "sound": "ting"
+    }
+   ]
+  },
+  {
+   "text": "Dan suara di toa itu mirip suara gue sendiri.",
+   "expr": "panic",
+   "sfx": []
+  }
+ ]
+}
