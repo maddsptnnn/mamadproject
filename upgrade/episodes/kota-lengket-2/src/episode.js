@@ -240,8 +240,11 @@ function mamadPose(t){
     case 'chain': p=idlePose(pos,yaw,t,{expr,seed:11});
       p.handR=[-1.85,3.1,.15];p.handL=[1.85,3.1,.15];p.spinePitch=Math.sin(t*2)*.05;break;
     case 'sitstuck': p=sitPose(pos,yaw,t,{expr,seatH:.87});
+      p.handR=[-.7,2.5,.7];p.handL=[.7,2.5,.7];break;
+    case 'sitlift': p=sitPose(pos,yaw,t,{expr,seatH:.87});
       p.handR=[-.7,2.5,.7];p.handL=[.7,2.5,.7];
-      if(u>.45){p.pos=pos.clone();p.pos.y=Math.sin((u-.45)/.55*Math.PI)*.55;p.spinePitch=-.12}break;
+      if(u>.45){p.pos=pos.clone();p.pos.y=Math.sin((u-.45)/.55*Math.PI)*.55;p.spinePitch=-.12}
+      p.stance={L:false,R:false};break;
     case 'idle': p=idlePose(pos,yaw,t,{expr,seed:11});break;
     default: p=walkPose(pos,yaw,t,dist,{speed:2.6,expr,lookYaw:Math.sin(t*.8)*.18});
   }
@@ -415,7 +418,7 @@ export function updateSceneAtTime(t){
     if(fl)setStrand(strandFootL,fl,new THREE.Vector3(fl.x,.05,fl.z));else strandFootL.visible=false;
     if(fr)setStrand(strandFootR,fr,new THREE.Vector3(fr.x,.05,fr.z));else strandFootR.visible=false;
   }else{strandFootL.visible=false;strandFootR.visible=false}
-  benchSeat.visible=b.pose==='sitstuck'||b.pose==='eat'||b.pose==='laugh';
+  benchSeat.visible=b.pose==='sitstuck'||b.pose==='sitlift'||b.pose==='eat'||b.pose==='laugh';
   if(benchSeat.visible)benchSeat.position.set(3.55,.78+Math.max(0,mp.pos.y||0),5.3);
   chalkStick.visible=false;
   { // kamera tracking per beat, cut keras di awal beat (loop gag)
