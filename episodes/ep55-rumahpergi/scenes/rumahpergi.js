@@ -493,16 +493,16 @@ export default {
       wide(-1)
     }else if(k===2){put(S.kota,0,0,0); put(S.s2,0,16.4,-4); walkAmp=1
       put(S.rumah,-3+bp*7,0,-1.2,0,0.98)
-      show(S.mamad,-7.4,0,7.6,16,F(n,['oh','shock','scared'])); shrug(S.mamad,14)
-      show(S.sinta,7.8,0,6.0,-16,F(n,['smile','oh','smile'])); wave(S.sinta,-14)
+      show(S.mamad,-5.2,0,7.6,16,F(n,['oh','shock','scared'])); shrug(S.mamad,14)
+      show(S.sinta,5.6,0,5.2,-16,F(n,['smile','oh','smile'])); wave(S.sinta,-14)
       wide(1)
     }else if(k===3){put(S.kota,0,0,0); put(S.s3,0,16.4,-4); walkAmp=1
       put(S.rumah,2.6,0,0.6,0,1.18)
-      show(S.mamad,-6.6,0,7.8,16,F(n,['oh','shock','oh'])); point(S.mamad,22)
+      show(S.mamad,-5.4,0,7.8,16,F(n,['oh','shock','oh'])); point(S.mamad,22)
       wide(-1)
     }else if(k===4){put(S.kota,0,0,0); put(S.halaman,0,0.15,0.5); put(S.s4,0,16.4,-4)
       put(S.keset,1.8,0.5,5.4,0,0.95)
-      show(S.mamad,-5.6,0,7.6,16,F(n,['oh','sad','shock'])); shrug(S.mamad,14)
+      show(S.mamad,-4.8,0,7.6,16,F(n,['oh','sad','shock'])); shrug(S.mamad,14)
       put(S.kucing,7.6,0.4,6.4,-20,1.0)
       wide(1)
     }else if(k===5){put(S.kota,0,0,0); put(S.halaman,0,0.15,-1); put(S.s5,0,16.4,-4)
@@ -516,7 +516,7 @@ export default {
       wide(1)
     }else if(k===7){put(S.kota,0,0,0); put(S.s7,0,16.4,-4); walkAmp=1
       put(S.rumah,1+bp*6.5,0,-1.2,0,0.98)
-      show(S.mamad,-6.8+bp*2.2,Math.abs(Math.sin(t*10))*0.3,7.6,14,F(n,['determined','oh','determined'])); runPose(S.mamad,12); S.mamad.airborne=true; S.mamad.touching=true
+      show(S.mamad,-5.4+bp*1.6,Math.abs(Math.sin(t*10))*0.3,7.6,14,F(n,['determined','oh','determined'])); runPose(S.mamad,12); S.mamad.airborne=true; S.mamad.touching=true
       wide(-1)
     }else if(k===8){put(S.kota,0,0,0); put(S.s8,0,16.4,-4); walkAmp=1
       put(S.rumah,5.4+bp*2.6,0,-1.6,0,0.92)
@@ -525,25 +525,25 @@ export default {
       wide(1)
     }else if(k===9){put(S.kota,0,0,0); put(S.s9,0,16.4,-4); walkAmp=0.8
       put(S.rumah,6.8,0,-2.2,0,0.85)
-      show(S.sinta,-7.2,0,6.2,16,F(n,['smile','happy','laugh'])); wave(S.sinta,14)
+      show(S.sinta,-5.4,0,6.2,16,F(n,['smile','happy','laugh'])); wave(S.sinta,14)
       show(S.budi,-2.2,0,7.8,10,F(n,['happy','smile','happy'])); wave(S.budi,8)
       show(S.mamad,2.6,0,6.0,-14,F(n,['oh','shock','oh'])); shrug(S.mamad,-12)
       wide(-1)
     }else if(k===10){put(S.kota,0,0,0); put(S.s10,0,16.4,-4)
       put(S.rumah,3.8,0,-1.4,0,0.95)
-      show(S.tini,-6.4,0,6.2,16,F(n,['smile','happy','smile'])); wave(S.tini,14)
+      show(S.tini,-5.4,0,6.2,16,F(n,['smile','happy','smile'])); wave(S.tini,14)
       show(S.mamad,-1.6,0,7.8,12,F(n,['oh','shock','oh'])); point(S.mamad,20)
       wide(1)
     }else if(k===11){put(S.kota,0,0,0); put(S.s11,0,16.4,-4); roofBow=0.55; chew=1
       put(S.rumah,3.2,0,-1.8,0,0.98)
       put(S.bakso,3.2,0,5.6,0,2.5); S.bakso.userData.steam.position.y=2.6+Math.sin(t*3)*0.3
-      show(S.tini,-6.6,0,6.2,16,F(n,['happy','laugh','happy'])); clap(S.tini,14)
+      show(S.tini,-5.4,0,6.2,16,F(n,['happy','laugh','happy'])); clap(S.tini,14)
       show(S.mamad,-1.8,0,8.2,12,F(n,['oh','shock','oh'])); shrug(S.mamad,10)
       wide(-1)
     }else if(k===12){put(S.kota,0,0,0); put(S.s12,0,16.4,-4); roofBow=0.8; chew=1; wink=0.4
       put(S.rumah,2.8,0,-0.6,0,1.12)
       put(S.bakso,2.8,0,6.2,0,2.2); S.bakso.userData.steam.position.y=2.6+Math.sin(t*3.4)*0.3
-      show(S.mamad,-6.4,0,7.8,16,F(n,['oh','shock','smirk'])); point(S.mamad,22)
+      show(S.mamad,-5.2,0,7.8,16,F(n,['oh','shock','smirk'])); point(S.mamad,22)
       wide(1)
     }else if(k===13){put(S.kota,0,0,0); put(S.s13,0,16.4,-4); roofBow=0.35; chew=0.6
       put(S.rumah,5.6,0,-2.2,0,0.88)
@@ -552,24 +552,24 @@ export default {
       wide(-1)
     }else if(k===14){put(S.kota,0,0,0); put(S.pasar,0,0,-0.5); put(S.s14,0,16.4,-4); walkAmp=1
       put(S.rumah,-4+bp*7.5,0,0.8,0,0.92)
-      show(S.mamad,-7.6+bp*2.4,Math.abs(Math.sin(t*10))*0.3,7.8,14,F(n,['determined','oh','determined'])); runPose(S.mamad,12); S.mamad.airborne=true; S.mamad.touching=true
+      show(S.mamad,-5.6+bp*1.8,Math.abs(Math.sin(t*10))*0.3,7.8,14,F(n,['determined','oh','determined'])); runPose(S.mamad,12); S.mamad.airborne=true; S.mamad.touching=true
       wide(1)
     }else if(k===15){put(S.kota,0,0,0); put(S.pasar,0,0,-0.5); put(S.s15,0,16.4,-4)
       put(S.rumah,1.8,0,0.2,0,0.9)
-      show(S.sinta,-7.4,0,6.4,16,F(n,['smile','oh','smile'])); gest(S.sinta,14)
+      show(S.sinta,-5.6,0,6.4,16,F(n,['smile','oh','smile'])); gest(S.sinta,14)
       show(S.budi,-3.0,0,7.8,10,F(n,['oh','smile','happy'])); wave(S.budi,8)
-      show(S.kunci,8.6,0,5.6,-16,F(n,['determined','smile','determined'])); gest(S.kunci,-14)
+      show(S.kunci,5.8,0,5.4,-16,F(n,['determined','smile','determined'])); gest(S.kunci,-14)
       wide(-1)
     }else if(k===16){put(S.kota,0,0,0); put(S.pasar,0,0,-0.5); put(S.s16,0,16.4,-4)
       put(S.rumah,3.4,0,-0.8,0,0.95)
       put(S.penggaris,3.4,5.6,4.6,-8,1.15)
-      show(S.kunci,-2.4,0,6.4,16,F(n,['determined','oh','determined'])); point(S.kunci,22)
-      show(S.mamad,-6.8,0,7.8,14,F(n,['oh','shock','oh'])); shrug(S.mamad,12)
+      show(S.kunci,-2.2,0,5.8,16,F(n,['determined','oh','determined'])); point(S.kunci,22)
+      show(S.mamad,-5.8,0,8.6,14,F(n,['oh','shock','oh'])); shrug(S.mamad,12)
       wide(1)
     }else if(k===17){put(S.kota,0,0,0); put(S.pasar,0,0,-0.5); put(S.s17,0,16.4,-4); wink=1
       put(S.rumah,2.6,0,-0.4,0,1.1)
       put(S.spark,2.6,10.2,4.2,0,0.75)
-      show(S.mamad,-6.2,0,7.8,16,F(n,['oh','shock','scared'])); up(S.mamad,14)
+      show(S.mamad,-5.2,0,7.8,16,F(n,['oh','shock','scared'])); up(S.mamad,14)
       wide(-1)
     }else if(k===18){put(S.kota,0,0,0); put(S.s18,0,16.4,-4); walkAmp=0.6
       put(S.rumah,6.4,0,-1.8,0,0.9)
@@ -578,22 +578,22 @@ export default {
       wide(1)
     }else if(k===19){put(S.kota,0,0,0); put(S.gerbang,0,0,-0.5); put(S.s19,0,16.4,-4)
       put(S.rumah,2.4,0,0.6,0,0.95)
-      show(S.mamad,-6.4,0,7.8,16,F(n,['oh','shock','oh'])); point(S.mamad,22)
-      show(S.satpam,8.4,0,6.0,-16,F(n,['determined','oh','smile'])); gest(S.satpam,-14)
+      show(S.mamad,-5.2,0,7.8,16,F(n,['oh','shock','oh'])); point(S.mamad,22)
+      show(S.satpam,5.8,0,5.4,-16,F(n,['determined','oh','smile'])); gest(S.satpam,-14)
       wide(-1)
     }else if(k===20){put(S.kota,0,0,0); put(S.gerbang,0,0,-0.5); put(S.s20,0,16.4,-4); doorOpen=1; mapOn=0.6
       put(S.rumah,2.6,0,0.2,0,1.05)
-      show(S.mamad,-6.2,0,7.8,16,F(n,['oh','shock','scared'])); lookUp(S.mamad,14)
+      show(S.mamad,-5.2,0,7.8,16,F(n,['oh','shock','scared'])); lookUp(S.mamad,14)
       wide(1)
     }else if(k===21){put(S.peta,0,0,0); put(S.s21,0.6,15.4,-4.5,0,0.95); gutterPoint=1; mapOn=1
       put(S.rumah,9.8,0,1.8,0,0.82); doorOpen=1
       put(S.spark,6.2,18.2,-3.5,0,0.8)
-      show(S.mamad,-5.8,0,7.4,16,F(n,['oh','shock','oh'])); point(S.mamad,24)
+      show(S.mamad,-4.2,0,7.4,16,F(n,['oh','shock','oh'])); point(S.mamad,24)
       inCam(-1)
     }else{put(S.kota,0,0,0); put(S.gerbang,0,0,-0.5); put(S.s22,0,16.4,-4); doorOpen=1; mapOn=1; gutterPoint=0.7; wink=0.5
       put(S.rumah,3.0,0,0.2,0,1.02)
       put(S.spark,3.0,9.6,4.6,0,0.65)
-      show(S.mamad,-6.0,0,7.8,16,F(n,['oh','smirk','happy'])); shrug(S.mamad,14)
+      show(S.mamad,-5.0,0,7.8,16,F(n,['oh','smirk','happy'])); shrug(S.mamad,14)
       put(S.kucing,-9.2,0,6.2,20,1.0)
       wide(1)
     }
